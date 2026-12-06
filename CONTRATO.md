@@ -67,7 +67,9 @@ Página cheia do mesmo conteúdo ("abrir em outra aba"). Sem `chave`, lista todo
 
 ### `POST /ai/api/ajuda/eventos`
 
-Uso do painel, para o painel de status: `{ "tipo": "abriu_painel" | "viu_video_curto" | "viu_video_longo" | "perguntou_ia" | "chamou_humano", "chave": "..." }`. Resposta `204`.
+Uso do painel, para o painel de status: `{ "tipo": "abriu_painel" | "viu_video_curto" | "viu_video_longo" | "perguntou_ia" | "chamou_humano" | "enviou_audio", "chave": "..." }`. Resposta `204`.
+
+`enviou_audio`: a pessoa mandou uma mensagem de voz para a The Members IA (botão do microfone, até 2 minutos). Quem grava é o backend, na hora do envio, com a tela onde a pessoa estava (fora do painel, `ai:/ai/themembers-ai`): o painel não precisa mandar este evento. O áudio é transcrito, o texto vira a mensagem e o arquivo é apagado depois da transcrição.
 
 ## 3. Mensagens entre o painel e a The Members IA (iframe, mesma origem)
 
