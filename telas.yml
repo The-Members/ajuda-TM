@@ -1,0 +1,1375 @@
+# Inventário das telas do painel (admin-TM). Formato: CONTRATO.md, seção 4.
+#
+# prioridade: 1 = caminho principal de quem cria e vende (ganha texto e vídeo primeiro)
+#             2 = tela em uso, fora do caminho principal
+#             3 = legada, órfã (sem link no painel) ou fora do painel logado
+# fontes: globs a partir da pasta onde os repositórios ficam lado a lado. `yarn verificar` avisa quando um glob não casa com nada.
+# fontes_hash: escrito por `yarn verificar --registrar`. Não edite na mão.
+#
+# Rotas com parâmetro no fim (por exemplo /content/create/course/123) usam a chave do caminho pai:
+# o backend sobe pelos caminhos pais até achar a tela.
+
+# Início e Plataformas
+
+- chave: admin:/inicio
+  slug: inicio
+  titulo_tela: Início
+  area: inicio
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/inicio.tsx
+    - admin-TM/src/features/Home/**
+    - admin-TM/src/features/Setup/**
+  flag: null
+
+- chave: admin:/apps
+  slug: plataformas
+  titulo_tela: Plataformas
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/apps.tsx
+    - admin-TM/src/features/Apps/**
+  flag: null
+
+- chave: admin:/organization
+  slug: escolher-conta
+  titulo_tela: Escolher conta
+  area: conta
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/organization.tsx
+    - admin-TM/src/Templates/Organizations/**
+  flag: null
+
+# Área de membros: abas da plataforma (?index=)
+
+- chave: admin:/plataformas/edit/:id
+  slug: area-de-membros
+  titulo_tela: Área de membros
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/plataformas/edit/[id_platform].tsx
+    - admin-TM/src/Templates/Platform/PlatformEdit/index.tsx
+    - admin-TM/src/Templates/Platform/PlatformEdit/components/Title/**
+    - admin-TM/src/Templates/Platform/PlatformEdit/components/TabsContent/index.tsx
+  flag: null
+
+- chave: admin:/plataformas/edit/:id#conteudo
+  slug: conteudo-cursos
+  titulo_tela: Conteúdo
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/Templates/Platform/PlatformEdit/services/**
+    - admin-TM/src/Templates/Content/index.tsx
+    - admin-TM/src/Templates/Content/Courses/**
+    - admin-TM/src/Templates/Content/components/**
+  flag: null
+
+- chave: admin:/plataformas/edit/:id#community
+  slug: alunos
+  titulo_tela: Alunos
+  area: alunos
+  prioridade: 1
+  fontes:
+    - admin-TM/src/Templates/Platform/PlatformEdit/components/TabsContent/Tabs/Community/**
+  flag: null
+
+- chave: admin:/plataformas/edit/:id#settings
+  slug: configuracoes-plataforma
+  titulo_tela: Configurações da plataforma
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/Templates/Platform/PlatformEdit/components/TabsContent/Tabs/Configurations/**
+  flag: null
+
+- chave: admin:/plataformas/edit/:id#reports
+  slug: relatorios-plataforma
+  titulo_tela: Relatórios
+  area: conteudo
+  prioridade: 2
+  fontes:
+    - admin-TM/src/Templates/Platform/PlatformEdit/components/TabsContent/Tabs/CourseDashboard/**
+    - admin-TM/src/features/CoursesReport/**
+    - admin-TM/src/Templates/Platform/Metrics/**
+  flag: null
+
+- chave: admin:/plataformas/edit/:id#assessments
+  slug: avaliacoes
+  titulo_tela: Avaliações
+  area: conteudo
+  prioridade: 2
+  fontes:
+    - admin-TM/src/Templates/Platform/PlatformEdit/components/TabsContent/index.tsx
+    - admin-TM/src/pages/plataformas/correcao.tsx
+    - admin-TM/src/pages/plataformas/resultados.tsx
+  flag: null
+
+- chave: admin:/plataformas/edit/:id#tools
+  slug: ferramentas-plataforma
+  titulo_tela: Ferramentas da plataforma
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/Templates/PlatformTools/index.tsx
+    - admin-TM/src/Templates/PlatformTools/usePlatformTools.ts
+  flag: null
+
+# Conteúdo: cursos, módulos e aulas
+
+- chave: admin:/content/create/course
+  slug: criar-curso
+  titulo_tela: Novo curso
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/create/course/[...course].tsx
+    - admin-TM/src/features/CourseForm/**
+  flag: null
+  fontes_hash: b210baa9ef7d9386b1abe02516625075c761852b65da9527d81de1d3d9cdca30
+
+- chave: admin:/content/update/course
+  slug: editar-curso
+  titulo_tela: Editar curso
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/update/course/[...course].tsx
+    - admin-TM/src/features/CourseForm/**
+    - admin-TM/src/components/UpdateCoursePageHeader.tsx
+  flag: null
+
+- chave: admin:/content/create/course/module
+  slug: criar-modulo
+  titulo_tela: Novo módulo
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/create/course/module/[...create_module].tsx
+    - admin-TM/src/features/ModuleForm/**
+  flag: null
+
+- chave: admin:/content/update/module/:id
+  slug: modulos-do-curso
+  titulo_tela: Módulos do curso
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/update/module/[id].tsx
+    - admin-TM/src/Templates/Content/update/**
+  flag: null
+
+- chave: admin:/content/update/module/:id/:id
+  slug: editar-modulo
+  titulo_tela: Editar módulo
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/update/module/[id]/[module].tsx
+    - admin-TM/src/features/ModuleForm/**
+  flag: null
+
+- chave: admin:/content/create/lesson
+  slug: criar-aula
+  titulo_tela: Nova aula
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/create/lesson/[...id].tsx
+    - admin-TM/src/features/Lesson/**
+    - admin-TM/src/Templates/Content/Create/CreateLesson/**
+  flag: null
+
+- chave: admin:/content/update/lesson
+  slug: editar-aula
+  titulo_tela: Editar aula
+  area: conteudo
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/content/update/lesson/[...id].tsx
+    - admin-TM/src/features/Lesson/**
+    - admin-TM/src/features/MultiDescriptionLesson/**
+  flag: null
+
+- chave: admin:/plataformas/correcao
+  slug: corrigir-avaliacao
+  titulo_tela: Correção de avaliação
+  area: conteudo
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/correcao.tsx
+  flag: null
+
+- chave: admin:/plataformas/resultados
+  slug: resultados-avaliacao
+  titulo_tela: Resultados da avaliação
+  area: conteudo
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/resultados.tsx
+  flag: null
+
+- chave: admin:/quiz
+  slug: quiz
+  titulo_tela: Quiz
+  area: conteudo
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/quiz/index.tsx
+  flag: null
+
+# Alunos
+
+- chave: admin:/comunidade/alunos
+  slug: perfil-do-aluno
+  titulo_tela: Aluno
+  area: alunos
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/comunidade/alunos/[...student].tsx
+    - admin-TM/src/Templates/comunidade/**
+  flag: null
+
+- chave: admin:/comunidade/tickets/gerenciar
+  slug: ticket-do-aluno
+  titulo_tela: Ticket do aluno
+  area: alunos
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/comunidade/tickets/gerenciar/[...ticket].tsx
+    - admin-TM/src/features/CommunityTickets/**
+  flag: null
+
+# Ferramentas da área de membros
+
+- chave: admin:/plataformas/ferramentas/upselling/:id
+  slug: upselling
+  titulo_tela: Upselling
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/upselling/[id].tsx
+    - admin-TM/src/features/Upselling/**
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/upselling/:id/create
+  slug: criar-upselling
+  titulo_tela: Novo upselling
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/upselling/[id]/create.tsx
+    - admin-TM/src/features/Upselling/**
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/upselling/:id/:id/edit
+  slug: editar-upselling
+  titulo_tela: Editar upselling
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/upselling/[id]/[upselling_id]/edit.tsx
+    - admin-TM/src/features/Upselling/**
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/push_notification/:id
+  slug: notificacoes-push
+  titulo_tela: Notificações push
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/push_notification/[id].tsx
+    - admin-TM/src/features/PushNotifications/**
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/push_notification/:id/configuration
+  slug: configurar-notificacoes-push
+  titulo_tela: Configurar notificações push
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/push_notification/[id]/configuration.tsx
+    - admin-TM/src/features/PushNotifications/**
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/webhooks/:id
+  slug: webhooks
+  titulo_tela: Webhooks
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/webhooks/[tenant_id].tsx
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/webhooks/:id/:id
+  slug: editar-webhook
+  titulo_tela: Webhook
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/webhooks/[tenant_id]/[webhook_id].tsx
+  flag: null
+
+- chave: admin:/plataformas/ferramentas/easy-access
+  slug: acesso-facil
+  titulo_tela: Acesso fácil
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/plataformas/ferramentas/easy-access/index.tsx
+  flag: null
+
+- chave: admin:/ferramentas/manage/experience
+  slug: tm-experience
+  titulo_tela: TM Experience
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/ferramentas/manage/experience/index.tsx
+    - admin-TM/src/Templates/PlatformTools/TMExperience/**
+  flag: null
+
+- chave: admin:/ferramentas/manage/experience/create
+  slug: criar-tm-experience
+  titulo_tela: Nova experiência
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/ferramentas/manage/experience/create/index.tsx
+    - admin-TM/src/pages/ferramentas/manage/experience/create/create_notification.tsx
+    - admin-TM/src/Templates/PlatformTools/TMExperience/**
+  flag: null
+
+- chave: admin:/ferramentas/manage/listboss
+  slug: listboss
+  titulo_tela: ListBoss
+  area: ferramentas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/ferramentas/manage/listboss.tsx
+    - admin-TM/src/Templates/PlatformTools/ListBoss/**
+  flag: null
+
+- chave: admin:/ferramentas/manage/integrations
+  slug: integracoes-ferramentas
+  titulo_tela: Integrações de e-mail
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/ferramentas/manage/integrations/index.tsx
+  flag: null
+
+- chave: admin:/ferramentas/manage/integrations/activecampaign
+  slug: integracao-activecampaign
+  titulo_tela: ActiveCampaign
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/ferramentas/manage/integrations/activeCampaign.tsx
+  flag: null
+
+- chave: admin:/ferramentas/manage/integrations/leadlovers
+  slug: integracao-leadlovers-ferramentas
+  titulo_tela: LeadLovers
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/ferramentas/manage/integrations/leadLovers.tsx
+  flag: null
+
+# Vender: produtos e ofertas
+
+- chave: admin:/produto
+  slug: produtos
+  titulo_tela: Produtos
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/produto/index.tsx
+    - admin-TM/src/features/Products/components/**
+    - admin-TM/src/features/Products/Create/**
+    - admin-TM/src/features/Products/hooks/useCreateProductDeepLink.ts
+  flag: null
+  fontes_hash: 802c9082261ab5515347e3348135bf815287077daefaa192811da09c95e65766
+
+- chave: admin:/produto/edit/:id
+  slug: editar-produto
+  titulo_tela: Produto
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/produto/edit/[id_product].tsx
+    - admin-TM/src/Templates/Product/Edit/**
+    - admin-TM/src/features/Products/Edit/**
+    - admin-TM/src/features/Products/Offers/**
+  flag: null
+  fontes_hash: 2c30559fa388e7df3957b532b5757bb4ede8287b78605def6206bf30c1e5781d
+
+- chave: admin:/checkout/funis
+  slug: teste-ab
+  titulo_tela: Teste A/B
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/checkout/funis.tsx
+    - admin-TM/src/features/Funnels/**
+  flag: checkout:smart-links
+
+# Checkout: abas (?tab=)
+
+- chave: admin:/checkout
+  slug: checkout
+  titulo_tela: Checkout
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/checkout/index.tsx
+    - admin-TM/src/features/TheBank/index.tsx
+    - admin-TM/src/features/TheBank/data/tabs.ts
+    - admin-TM/src/features/TheBank/contexts/TabsContext.tsx
+    - admin-TM/src/features/TheBank/components/Header/**
+  flag: null
+
+- chave: admin:/checkout#vendas
+  slug: vendas-checkout
+  titulo_tela: Vendas
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/checkout/index.tsx
+    - admin-TM/src/features/TheBank/layouts/MySales/**
+    - admin-TM/src/features/TheBank/components/Filters/**
+    - admin-TM/src/features/TheBank/components/ShowValueCard/**
+    - admin-TM/src/features/TheBank/components/Table/**
+    - admin-TM/src/features/TheBank/data/tabs.ts
+  flag: null
+  fontes_hash: c8b0f28716a273954e02d12482c4055ff6881c906c94b2a2fb957fad1f145498
+
+- chave: admin:/checkout/ao-vivo
+  slug: vendas-ao-vivo
+  titulo_tela: Ao vivo
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/checkout/ao-vivo.tsx
+    - admin-TM/src/features/LiveView/**
+  flag: checkout:live-view
+
+- chave: admin:/checkout#analytics
+  slug: analytics-checkout
+  titulo_tela: Analytics
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/features/TheBank/index.tsx
+    - admin-TM/src/features/Funnels/**
+  flag: checkout:smart-links
+
+- chave: admin:/checkout#assinaturas
+  slug: assinaturas-checkout
+  titulo_tela: Assinaturas
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/Subscriptions/**
+  flag: null
+
+- chave: admin:/checkout#carteira
+  slug: carteira
+  titulo_tela: Carteira
+  area: financeiro
+  prioridade: 1
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/Wallet/**
+  flag: null
+
+- chave: admin:/checkout#auditoria-carteira
+  slug: auditoria-carteira
+  titulo_tela: Auditoria da carteira
+  area: financeiro
+  prioridade: 2
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/WalletAudit/**
+  flag: null
+
+- chave: admin:/checkout#coprodutores
+  slug: coprodutores
+  titulo_tela: Coprodutores
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/CoProducers/**
+    - admin-TM/src/features/CoProducers/**
+  flag: null
+
+- chave: admin:/checkout#ferramentas
+  slug: ferramentas-checkout
+  titulo_tela: Ferramentas do checkout
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/Tools/**
+  flag: null
+
+- chave: admin:/checkout#solicitarreembolso
+  slug: reembolsos
+  titulo_tela: Reembolsos
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/RefundRequest/**
+  flag: null
+
+- chave: admin:/checkout#chargeback
+  slug: chargeback
+  titulo_tela: Chargeback
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/features/TheBank/layouts/Chargeback/**
+  flag: null
+
+- chave: admin:/cadastro-checkout/atualizacao
+  slug: atualizar-cadastro-checkout
+  titulo_tela: Atualização do cadastro do checkout
+  area: financeiro
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/cadastro-checkout/atualizacao/index.tsx
+    - admin-TM/src/features/CheckoutRegistration/**
+  flag: null
+
+- chave: admin:/cadastro-checkout/atualizacao/formulario
+  slug: formulario-cadastro-checkout
+  titulo_tela: Formulário do cadastro do checkout
+  area: financeiro
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/cadastro-checkout/atualizacao/formulario/index.tsx
+    - admin-TM/src/features/CheckoutRegistration/**
+  flag: null
+
+- chave: admin:/prova-de-vida
+  slug: prova-de-vida
+  titulo_tela: Prova de vida
+  area: financeiro
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/prova-de-vida/[...id]/index.tsx
+    - admin-TM/src/features/LivenessCheck/**
+  flag: null
+
+# Minha conta: seções (?section=)
+
+- chave: admin:/minhaconta
+  slug: minha-conta
+  titulo_tela: Minha conta
+  area: conta
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/minhaConta/index.tsx
+    - admin-TM/src/features/MyAccount/**
+  flag: null
+
+- chave: admin:/minhaconta#profile
+  slug: minha-conta-perfil
+  titulo_tela: Perfil
+  area: conta
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/minhaConta/index.tsx
+    - admin-TM/src/features/MyAccount/**
+  flag: null
+
+- chave: admin:/minhaconta#thebank
+  slug: minha-conta-checkout
+  titulo_tela: Dados do checkout
+  area: conta
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/minhaConta/index.tsx
+    - admin-TM/src/features/MyAccount/**
+    - admin-TM/src/features/TheBankProfile/**
+  flag: null
+
+- chave: admin:/minhaconta#plan
+  slug: minha-conta-plano
+  titulo_tela: Plano
+  area: conta
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/minhaConta/index.tsx
+    - admin-TM/src/features/MyAccount/**
+    - admin-TM/src/features/MyPlan/**
+    - admin-TM/src/features/TheMembersPlan/**
+  flag: null
+
+- chave: admin:/minhaconta#notifications
+  slug: minha-conta-notificacoes
+  titulo_tela: Notificações
+  area: conta
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/minhaConta/index.tsx
+    - admin-TM/src/features/MyAccount/**
+  flag: null
+
+- chave: admin:/time
+  slug: time
+  titulo_tela: Time
+  area: conta
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/time/index.tsx
+    - admin-TM/src/Templates/TeamPage/**
+  flag: null
+
+- chave: admin:/time/:id
+  slug: membro-do-time
+  titulo_tela: Membro do time
+  area: conta
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/time/[id].tsx
+    - admin-TM/src/Templates/RoleOrganization/**
+  flag: null
+
+- chave: admin:/armazenamento
+  slug: armazenamento
+  titulo_tela: Armazenamento
+  area: conta
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/armazenamento/index.tsx
+    - admin-TM/src/Templates/Storage/**
+  flag: null
+
+# Construir com IA
+
+- chave: admin:/construir-com-ia/mcp
+  slug: mcp
+  titulo_tela: MCP
+  area: ia
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/construir-com-ia/mcp.tsx
+    - admin-TM/src/features/Mcp/**
+  flag: mcp:clientes
+
+- chave: admin:/configuracoes/mcp/autorizar
+  slug: autorizar-mcp
+  titulo_tela: Autorizar app de IA
+  area: ia
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/mcp/autorizar.tsx
+    - admin-TM/src/features/Mcp/**
+  flag: mcp:clientes
+
+# Afiliados
+
+- chave: admin:/sistema-afiliados
+  slug: afiliados
+  titulo_tela: Sistema de afiliados
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/sistema-afiliados/index.tsx
+    - admin-TM/src/Templates/Indications/**
+  flag: null
+
+- chave: admin:/sistema-afiliados/configuracoes
+  slug: configurar-afiliados
+  titulo_tela: Configurações de afiliados
+  area: vendas
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/sistema-afiliados/configuracoes.tsx
+    - admin-TM/src/Templates/Indications/**
+  flag: null
+
+# Integrações (uma tela por parceiro)
+
+- chave: admin:/configuracoes/integracoes/appmax
+  slug: integracao-appmax
+  titulo_tela: Integração Appmax
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/appmax/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/assiny
+  slug: integracao-assiny
+  titulo_tela: Integração Assiny
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/assiny/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/braip
+  slug: integracao-braip
+  titulo_tela: Integração Braip
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/braip/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/celetus
+  slug: integracao-celetus
+  titulo_tela: Integração Celetus
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/celetus/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/cloudflare
+  slug: integracao-cloudflare
+  titulo_tela: Integração Cloudflare
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/cloudflare/index.tsx
+    - admin-TM/src/pages/configuracoes/integracoes/cloudflare/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/doppus
+  slug: integracao-doppus
+  titulo_tela: Integração Doppus
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/doppus/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/eduzz
+  slug: integracao-eduzz
+  titulo_tela: Integração Eduzz
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/eduzz/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/facebook
+  slug: integracao-facebook
+  titulo_tela: Integração Facebook
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/facebook/index.tsx
+    - admin-TM/src/pages/configuracoes/integracoes/facebook/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/google
+  slug: integracao-google
+  titulo_tela: Integração Google
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/google/index.tsx
+    - admin-TM/src/pages/configuracoes/integracoes/google/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/greenn
+  slug: integracao-greenn
+  titulo_tela: Integração Greenn
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/greenn/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/guru
+  slug: integracao-guru
+  titulo_tela: Integração Guru
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/guru/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/herospark
+  slug: integracao-herospark
+  titulo_tela: Integração HeroSpark
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/herospark/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/hotmart
+  slug: integracao-hotmart
+  titulo_tela: Integração Hotmart
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/hotmart/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/hubla
+  slug: integracao-hubla
+  titulo_tela: Integração Hubla
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/hubla/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/kirvano
+  slug: integracao-kirvano
+  titulo_tela: Integração Kirvano
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/kirvano/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/kiwify
+  slug: integracao-kiwify
+  titulo_tela: Integração Kiwify
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/kiwify/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/leadlovers
+  slug: integracao-leadlovers
+  titulo_tela: Integração LeadLovers
+  area: integracoes
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/leadLovers/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/lia
+  slug: integracao-lia
+  titulo_tela: Integração Lia
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/lia/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/monetizze
+  slug: integracao-monetizze
+  titulo_tela: Integração Monetizze
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/monetizze/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/onprofit
+  slug: integracao-onprofit
+  titulo_tela: Integração OnProfit
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/onprofit/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/pandavideo
+  slug: integracao-pandavideo
+  titulo_tela: Integração Panda Video
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/pandavideo/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/payt
+  slug: integracao-payt
+  titulo_tela: Integração Payt
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/payt/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/perfectpay
+  slug: integracao-perfectpay
+  titulo_tela: Integração PerfectPay
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/perfectpay/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/theaccess
+  slug: integracao-theaccess
+  titulo_tela: Integração TheAccess
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/theaccess/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/ticto
+  slug: integracao-ticto
+  titulo_tela: Integração Ticto
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/ticto/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/vimeo
+  slug: integracao-vimeo
+  titulo_tela: Integração Vimeo
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/vimeo/index.tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/voomp
+  slug: integracao-voomp
+  titulo_tela: Integração Voomp
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/voomp/[...index].tsx
+  flag: null
+
+- chave: admin:/configuracoes/integracoes/yampi
+  slug: integracao-yampi
+  titulo_tela: Integração Yampi
+  area: integracoes
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/configuracoes/integracoes/yampi/[...index].tsx
+  flag: null
+
+# Coprodutor: telas abertas por link de convite (fora do painel logado)
+
+- chave: admin:/coprodutor/convite/:id
+  slug: convite-coprodutor
+  titulo_tela: Convite de coprodução
+  area: coprodutor
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/coprodutor/convite/**
+    - admin-TM/src/features/Invite/**
+  flag: null
+
+- chave: admin:/coprodutor/convite/:id/registro
+  slug: registro-coprodutor
+  titulo_tela: Cadastro do coprodutor
+  area: coprodutor
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/coprodutor/convite/[id]/registro/**
+    - admin-TM/src/features/Invite/**
+  flag: null
+
+- chave: admin:/coprodutor/contrato/:id/alteracao
+  slug: alteracao-contrato-coprodutor
+  titulo_tela: Alteração de contrato de coprodução
+  area: coprodutor
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/coprodutor/contrato/[id]/alteracao/**
+  flag: null
+
+- chave: admin:/coprodutor/contrato/:id/cancelamento
+  slug: cancelamento-contrato-coprodutor
+  titulo_tela: Cancelamento de contrato de coprodução
+  area: coprodutor
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/coprodutor/contrato/[id]/cancelamento/**
+  flag: null
+
+- chave: admin:/coprodutor/auth/otp
+  slug: codigo-coprodutor
+  titulo_tela: Código de acesso do coprodutor
+  area: coprodutor
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/coprodutor/auth/otp/index.tsx
+    - admin-TM/src/features/OTP/**
+  flag: null
+
+# Entrada e cadastro (antes do login)
+
+- chave: admin:/
+  slug: entrar
+  titulo_tela: Entrar
+  area: acesso
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/index.tsx
+    - admin-TM/src/Templates/Login/**
+    - admin-TM/src/features/DashboardLogin/**
+  flag: null
+
+- chave: admin:/auth/otp
+  slug: codigo-de-acesso
+  titulo_tela: Código de acesso
+  area: acesso
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/auth/otp/index.tsx
+    - admin-TM/src/features/OTP/**
+  flag: null
+
+- chave: admin:/signup
+  slug: criar-conta
+  titulo_tela: Criar conta
+  area: acesso
+  prioridade: 2
+  fontes:
+    - admin-TM/src/pages/signup.tsx
+    - admin-TM/src/features/SelfSetup/**
+  flag: null
+
+- chave: admin:/signup-manual
+  slug: criar-conta-manual
+  titulo_tela: Criar conta (manual)
+  area: acesso
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/signup-manual.tsx
+  flag: null
+
+- chave: admin:/resetpassword
+  slug: redefinir-senha
+  titulo_tela: Redefinir senha
+  area: acesso
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/resetpassword.tsx
+  flag: null
+
+- chave: admin:/loja-inativa
+  slug: loja-inativa
+  titulo_tela: Loja inativa
+  area: acesso
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/loja-inativa/index.tsx
+  flag: null
+
+# Legadas e órfãs (prioridade 3): rota antiga, redirecionada ou sem link no painel
+
+- chave: admin:/dashboard
+  slug: dashboard-antigo
+  titulo_tela: Painel antigo (redireciona para Início)
+  area: inicio
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/dashboard.tsx
+    - admin-TM/src/Templates/DashboardTemplate/**
+  flag: null
+
+- chave: admin:/content
+  slug: conteudo-antigo
+  titulo_tela: Conteúdo (rota antiga)
+  area: conteudo
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/content/index.tsx
+    - admin-TM/src/Templates/Content/index.tsx
+  flag: null
+
+- chave: admin:/content/create/author
+  slug: criar-autor
+  titulo_tela: Novo autor
+  area: conteudo
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/content/create/author.tsx
+    - admin-TM/src/Templates/Content/Authors/**
+  flag: null
+
+- chave: admin:/content/create/ebook
+  slug: criar-ebook
+  titulo_tela: Novo e-book
+  area: conteudo
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/content/create/ebook.tsx
+    - admin-TM/src/Templates/Content/EBooks/**
+  flag: null
+
+- chave: admin:/plataformas/avaliacoes
+  slug: avaliacoes-antigo
+  titulo_tela: Avaliações (rota antiga)
+  area: conteudo
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/plataformas/Avaliacoes.tsx
+  flag: null
+
+- chave: admin:/plataformas/aproveavaliacao
+  slug: aprovar-avaliacao-antigo
+  titulo_tela: Aprovar avaliação (rota antiga)
+  area: conteudo
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/plataformas/aproveAvaliacao.tsx
+  flag: null
+
+- chave: admin:/ferramentas
+  slug: ferramentas-antigo
+  titulo_tela: Ferramentas (rota antiga)
+  area: ferramentas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/ferramentas/index.tsx
+  flag: null
+
+- chave: admin:/ferramentas-plataforma
+  slug: ferramentas-plataforma-antigo
+  titulo_tela: Ferramentas da plataforma (rota antiga)
+  area: ferramentas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/ferramentas-plataforma/index.tsx
+  flag: null
+
+- chave: admin:/produto/novo
+  slug: criar-produto-antigo
+  titulo_tela: Novo produto (assistente antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/produto/novo.tsx
+    - admin-TM/src/Templates/Product/create/**
+  flag: null
+
+- chave: admin:/produtos
+  slug: produtos-antigo
+  titulo_tela: Produtos (lista antiga)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/produtos/index.tsx
+  flag: null
+
+- chave: admin:/produtos/edit
+  slug: editar-produto-antigo
+  titulo_tela: Editar produto (tela antiga)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/produtos/edit/index.tsx
+    - admin-TM/src/Templates/Product/update/**
+  flag: null
+
+- chave: admin:/planos
+  slug: planos-antigo
+  titulo_tela: Planos (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/planos/index.tsx
+    - admin-TM/src/Templates/Plans/**
+  flag: null
+
+- chave: admin:/planos/edit
+  slug: editar-plano-antigo
+  titulo_tela: Editar plano (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/planos/edit/[...plan].tsx
+  flag: null
+
+- chave: admin:/criarplano
+  slug: criar-plano-antigo
+  titulo_tela: Criar plano (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/criarplano/index.tsx
+  flag: null
+
+- chave: admin:/meuplano
+  slug: meu-plano-antigo
+  titulo_tela: Meu plano (redireciona para Minha conta)
+  area: conta
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/meuplano/index.tsx
+  flag: null
+
+- chave: admin:/minhaconta/old
+  slug: minha-conta-antiga
+  titulo_tela: Minha conta (tela antiga)
+  area: conta
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/minhaConta/old.tsx
+  flag: null
+
+- chave: admin:/profile
+  slug: perfil-antigo
+  titulo_tela: Perfil (tela antiga)
+  area: conta
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/profile/index.tsx
+  flag: null
+
+- chave: admin:/thebank/profile
+  slug: perfil-checkout-antigo
+  titulo_tela: Perfil do checkout (rota antiga)
+  area: conta
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/thebank/profile/index.tsx
+  flag: null
+
+- chave: admin:/charges
+  slug: cobrancas-antigo
+  titulo_tela: Cobranças (antigo)
+  area: financeiro
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/charges/index.tsx
+    - admin-TM/src/Templates/Charges/**
+  flag: null
+
+- chave: admin:/finances
+  slug: financeiro-antigo
+  titulo_tela: Financeiro (antigo)
+  area: financeiro
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/finances.tsx
+  flag: null
+
+- chave: admin:/purchases
+  slug: compras-antigo
+  titulo_tela: Compras (antigo)
+  area: financeiro
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/purchases.tsx
+  flag: null
+
+- chave: admin:/reports
+  slug: relatorios-antigo
+  titulo_tela: Relatórios (antigo)
+  area: conteudo
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/reports.tsx
+  flag: null
+
+- chave: admin:/vendas
+  slug: vendas-antigo
+  titulo_tela: Vendas (tela antiga)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/vendas/index.tsx
+  flag: null
+
+- chave: admin:/vendas/assinaturas
+  slug: assinaturas-antigo
+  titulo_tela: Assinaturas (tela antiga)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/vendas/assinaturas.tsx
+  flag: null
+
+- chave: admin:/vendas/reembolso
+  slug: reembolso-antigo
+  titulo_tela: Reembolso (tela antiga)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/vendas/reembolso.tsx
+  flag: null
+
+- chave: admin:/assinatura
+  slug: assinatura-antigo
+  titulo_tela: Assinatura (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/assinatura/index.tsx
+  flag: null
+
+- chave: admin:/assinatura/emailsalerta
+  slug: emails-de-alerta-antigo
+  titulo_tela: E-mails de alerta (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/assinatura/emailsAlerta/index.tsx
+  flag: null
+
+- chave: admin:/assinatura/emailsalerta/renovacaoemail
+  slug: email-de-renovacao-antigo
+  titulo_tela: E-mail de renovação (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/assinatura/emailsAlerta/renovacaoEmail.tsx
+  flag: null
+
+- chave: admin:/assinatura/retentativascobranca
+  slug: retentativas-de-cobranca-antigo
+  titulo_tela: Retentativas de cobrança (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/assinatura/retentativasCobranca.tsx
+  flag: null
+
+- chave: admin:/assinatura/segmentacoes/organizesegmentacoes
+  slug: organizar-segmentacoes-antigo
+  titulo_tela: Organizar segmentações (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/assinatura/segmentacoes/organizeSegmentacoes.tsx
+  flag: null
+
+- chave: admin:/assinatura/segmentacoes/segmentacao
+  slug: segmentacao-antigo
+  titulo_tela: Segmentação (antigo)
+  area: vendas
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/assinatura/segmentacoes/segmentacao.tsx
+  flag: null
+
+- chave: admin:/criartable
+  slug: criar-tabela-antigo
+  titulo_tela: Criar tabela (teste interno)
+  area: interno
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/criarTable.tsx
+  flag: null
+
+- chave: admin:/redirect
+  slug: redirecionamento
+  titulo_tela: Redirecionamento
+  area: interno
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/redirect/index.tsx
+  flag: null
+
+- chave: admin:/logout
+  slug: sair
+  titulo_tela: Sair
+  area: acesso
+  prioridade: 3
+  fontes:
+    - admin-TM/src/pages/logout.tsx
+  flag: null

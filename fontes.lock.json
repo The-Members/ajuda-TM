@@ -1,0 +1,22 @@
+{
+  "criar-curso": {
+    "hash": "b210baa9ef7d9386b1abe02516625075c761852b65da9527d81de1d3d9cdca30",
+    "registrado_em": "2026-12-06T21:26:36.996Z",
+    "arquivos": 15
+  },
+  "produtos": {
+    "hash": "802c9082261ab5515347e3348135bf815287077daefaa192811da09c95e65766",
+    "registrado_em": "2026-12-06T21:26:36.996Z",
+    "arquivos": 51
+  },
+  "editar-produto": {
+    "hash": "2c30559fa388e7df3957b532b5757bb4ede8287b78605def6206bf30c1e5781d",
+    "registrado_em": "2026-12-06T21:26:36.996Z",
+    "arquivos": 187
+  },
+  "vendas-checkout": {
+    "hash": "c8b0f28716a273954e02d12482c4055ff6881c906c94b2a2fb957fad1f145498",
+    "registrado_em": "2026-12-06T21:26:36.996Z",
+    "arquivos": 121
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ajuda-tm",
+  "private": true,
+  "type": "module",
+  "packageManager": "yarn@4.18.1",
+  "workspaces": [
+    "motion"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.ts",
+    "narrar": "node scripts/narrar.ts",
+    "gravar": "node scripts/gravar.ts",
+    "montar": "node scripts/montar.ts",
+    "produzir": "node scripts/produzir.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.env
+.auth/
+saida/
+motion/public/gravacoes/
+motion/out/
+.yarn/*
+!.yarn/releases
+*.log
