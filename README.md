@@ -99,3 +99,11 @@ Isso escreve `url`, `poster` e `duracao_s` no frontmatter do `texto.md`. Confira
 ## Licença do Remotion
 
 O Remotion é gratuito para pessoas e para empresas de até três funcionários. Empresas maiores precisam da licença paga (remotion.dev/license). Confira antes de usar em produção.
+
+## Painel de status
+
+```powershell
+yarn painel
+```
+
+Gera `saida/painel/telas.json` a partir do `status.json`. É o arquivo que alimenta o painel "Central de Ajuda: status das telas". A rotina semanal roda `yarn verificar`, depois `yarn painel`, e envia o arquivo para o painel.
