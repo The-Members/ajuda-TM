@@ -180,7 +180,8 @@ try {
 
         const primeiro = grupo.flatMap((f) => f.captura?.alvos ?? [])[0];
         if (primeiro) await localizar(page, primeiro).scrollIntoViewIfNeeded({ timeout: 20_000 }).catch(() => {});
-        await page.mouse.move(2, ALTURA - 2);
+        // Longe do menu lateral (ele abre ao passar o mouse) e de qualquer botão.
+        await page.mouse.move(LARGURA / 2, 2);
         await page.waitForTimeout(600);
 
         for (const figura of grupo) {
