@@ -1,0 +1,494 @@
+slug: vendas/coprodutores
+area: vendas
+idioma: pt
+titulo: Como convidar um coprodutor
+resumo: Convide um parceiro para dividir as vendas de um produto. Escolha os produtos, a duração do contrato e a comissão de cada um.
+resumo_busca: "Em Vendas › Coprodutores: convide um coprodutor, escolha produtos, duração e comissão, acompanhe os convites e altere ou cancele a coprodução."
+palavras_chave:
+  - coprodutor
+  - coprodutores
+  - coprodução
+  - sócio
+  - parceiro
+  - parceria
+  - dividir vendas
+  - divisão de vendas
+  - comissão
+  - split
+  - convite
+  - convidar
+  - contrato
+  - vitalício
+  - temporário
+  - nota fiscal
+  - compartilhada
+  - membro de equipe
+  - cancelar coprodução
+  - reenviar convite
+fatos:
+  - Até <b>12</b> coprodutores por produto
+  - Até <b>99%</b> da comissão para coprodutores
+  - Vale só depois do <b>aceite</b> do coprodutor
+  - Nota fiscal <b>Pelo produtor</b> ou <b>Compartilhada</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai convidar um parceiro para receber parte das vendas de um produto. A divisão acontece sozinha, a cada venda. Depois, você acompanha os convites e altera ou cancela a coprodução.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto que vende pelo checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - O e-mail do coprodutor. Ele não pode ser trocado depois que o convite é enviado.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Convide um coprodutor
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Coprodutores</strong>
+            onde: Menu › Vendas › Coprodutores
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Coprodutores</strong>.</p>
+              - tipo: figura
+                imagem: coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores do checkout, com o botão Novo coprodutor e as abas Adicionados, Convidados e Cancelados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44.75
+                    topo: 23.4
+                    largura: 10.5
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Coprodutores</strong>.
+          - titulo: Clique em <strong>Novo coprodutor</strong>
+            onde: Menu › Vendas › Coprodutores
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no canto direito. A janela <strong>Convidar novo coprodutor</strong> abre à direita.</p>
+              - tipo: figura
+                imagem: coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores do checkout, com o botão Novo coprodutor e as abas Adicionados, Convidados e Cancelados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80
+                    topo: 36.4
+                    largura: 14
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo coprodutor</strong>.
+          - titulo: Digite o e-mail do coprodutor
+            onde: Vendas › Coprodutores › Novo coprodutor
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>E-mail do coprodutor</strong>, digite o e-mail do seu parceiro. O convite vai para esse e-mail.</p>
+              - tipo: figura
+                imagem: coprodutores/2
+                formato: jpg
+                alt: Janela Convidar novo coprodutor com um e-mail de exemplo e Membro de equipe ligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 17.4
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>E-mail do coprodutor</strong>.
+          - titulo: Escolha se ele entra na sua equipe
+            onde: Vendas › Coprodutores › Novo coprodutor
+            blocos:
+              - tipo: texto
+                html: "<p>Ligue <strong>Membro de equipe</strong> só se o coprodutor vai mexer no seu painel. Depois, escolha o nível de acesso: <strong>Designer</strong>, <strong>Suporte</strong> ou <strong>Diretoria</strong>.</p>"
+              - tipo: figura
+                imagem: coprodutores/2
+                formato: jpg
+                alt: Janela Convidar novo coprodutor com um e-mail de exemplo e Membro de equipe ligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 25.4
+                    largura: 27.12
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 34.4
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Membro de equipe</strong>: dá acesso ao seu painel."
+                  - letra: B
+                    html: <strong>Selecione o nível de acesso</strong>.
+          - titulo: Clique em <strong>Selecionar</strong>
+            onde: Vendas › Coprodutores › Novo coprodutor
+            blocos:
+              - tipo: texto
+                html: <p>Na linha <strong>Produtos</strong>, clique em <strong>Selecionar</strong>. Abre a lista dos seus produtos com checkout TheMembers.</p>
+              - tipo: figura
+                imagem: coprodutores/2
+                formato: jpg
+                alt: Janela Convidar novo coprodutor com um e-mail de exemplo e Membro de equipe ligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 43
+                    largura: 27.12
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: <strong>Produtos</strong> › <strong>Selecionar</strong>.
+          - titulo: Marque os produtos
+            onde: Novo coprodutor › Produtos › Selecionar
+            blocos:
+              - tipo: texto
+                html: <p>Marque a caixa de cada produto que o coprodutor vai dividir com você. Para achar um produto, use <strong>Buscar produtos...</strong>.</p>
+              - tipo: figura
+                imagem: coprodutores/3
+                formato: jpg
+                alt: Janela Selecione os produtos do coprodutor com um produto marcado, contrato Vitalício e comissão de 30% (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 39.4
+                    largura: 3.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Caixa do produto.
+          - titulo: Escolha a duração do contrato
+            onde: Novo coprodutor › Produtos › Selecionar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Duração do contrato</strong>, escolha <strong>Vitalício</strong> (sem data para acabar) ou <strong>Temporário</strong>. Em <strong>Temporário</strong>, escolha a data final.</p>
+              - tipo: figura
+                imagem: coprodutores/3
+                formato: jpg
+                alt: Janela Selecione os produtos do coprodutor com um produto marcado, contrato Vitalício e comissão de 30% (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.62
+                    topo: 39.4
+                    largura: 21.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Duração do contrato</strong>.
+          - titulo: Digite a comissão
+            onde: Novo coprodutor › Produtos › Selecionar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Comissão</strong>, digite a parte de cada venda que vai para o coprodutor. A barra mostra quanto ainda está disponível e quantos coprodutores o produto já tem.</p>
+              - tipo: figura
+                imagem: coprodutores/3
+                formato: jpg
+                alt: Janela Selecione os produtos do coprodutor com um produto marcado, contrato Vitalício e comissão de 30% (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.75
+                    topo: 39.4
+                    largura: 6
+                    altura: 6
+                  - letra: B
+                    esquerda: 69.75
+                    topo: 39.8
+                    largura: 21.88
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Comissão</strong>: a parte do coprodutor."
+                  - letra: B
+                    html: Quanto ainda está disponível e quantos coprodutores o produto tem (até 12).
+              - tipo: aviso
+                estilo: info
+                html: <p>A soma das comissões de um produto vai até 99%. Se passar, a janela avisa e não fecha até você ajustar.</p>
+          - titulo: Clique em <strong>Concluir e fechar</strong>
+            onde: Novo coprodutor › Produtos › Selecionar
+            blocos:
+              - tipo: texto
+                html: <p>A lista fecha e a janela mostra quantos produtos você escolheu.</p>
+              - tipo: figura
+                imagem: coprodutores/3
+                formato: jpg
+                alt: Janela Selecione os produtos do coprodutor com um produto marcado, contrato Vitalício e comissão de 30% (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.88
+                    topo: 83.4
+                    largura: 12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Concluir e fechar</strong>.
+          - titulo: Escolha a <strong>Emissão de nota fiscal</strong>
+            onde: Vendas › Coprodutores › Novo coprodutor
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>Pelo produtor</strong> se você emite a nota da venda inteira. Escolha <strong>Compartilhada</strong> se cada um emite a nota da sua parte.</p>
+              - tipo: figura
+                imagem: coprodutores/4
+                formato: jpg
+                alt: Janela Convidar novo coprodutor com 1 produto selecionado e as opções de nota fiscal
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 43
+                    largura: 27.12
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 50
+                    largura: 27.12
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: Produtos escolhidos.
+                  - letra: B
+                    html: <strong>Emissão de nota fiscal</strong>.
+          - titulo: Clique em <strong>Convidar coprodutor</strong>
+            onde: Vendas › Coprodutores › Novo coprodutor
+            blocos:
+              - tipo: texto
+                html: <p>O convite vai para o e-mail do coprodutor e aparece na aba <strong>Convidados</strong>.</p>
+              - tipo: figura
+                imagem: coprodutores/4
+                formato: jpg
+                alt: Janela Convidar novo coprodutor com 1 produto selecionado e as opções de nota fiscal
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.62
+                    topo: 90.8
+                    largura: 14
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Convidar coprodutor</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O convite foi enviado. A divisão das vendas começa quando o coprodutor aceitar.</p>
+  - id: convites
+    rotulo: Outra tarefa
+    titulo: Acompanhe os convites
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Convidados</strong>
+            onde: Vendas › Coprodutores › Convidados
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra cada convite, o status, quantos produtos ele tem e as datas de envio e de aceite. Os status são <strong>Convidado</strong>, <strong>Convite aceito</strong>, <strong>Convite recusado</strong>, <strong>Convite cancelado</strong> e <strong>Convite expirado</strong>.</p>
+              - tipo: figura
+                imagem: coprodutores/5
+                formato: jpg
+                alt: Aba Convidados com a lista de convites e o menu de um convite aberto (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.75
+                    topo: 34.4
+                    largura: 9
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 37
+                    topo: 55
+                    largura: 13.38
+                    altura: 7.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Convidados</strong>.
+                  - letra: B
+                    html: Status do convite.
+          - titulo: Clique nos três pontos do convite
+            onde: Vendas › Coprodutores › Convidados
+            blocos:
+              - tipo: texto
+                html: "<p>Escolha <strong>Copiar link do convite</strong> para mandar o link você mesmo, ou <strong>Ver detalhes</strong> para conferir o convite. <strong>Cancelar envio do convite</strong> cancela o convite: o coprodutor não consegue mais aceitar.</p>"
+              - tipo: figura
+                imagem: coprodutores/5
+                formato: jpg
+                alt: Aba Convidados com a lista de convites e o menu de um convite aberto (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.38
+                    topo: 60.6
+                    largura: 16.25
+                    altura: 16
+                legenda:
+                  - letra: A
+                    html: Menu do convite.
+          - titulo: Confira os detalhes
+            onde: Vendas › Coprodutores › Convidados
+            blocos:
+              - tipo: texto
+                html: "<p>A janela mostra o e-mail, os produtos e a nota fiscal do convite. Ela é só para leitura: o convite enviado não pode ser alterado.</p>"
+              - tipo: figura
+                imagem: coprodutores/6
+                formato: jpg
+                alt: Detalhes de um convite enviado, só para leitura (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.75
+                    topo: 17.4
+                    largura: 20.5
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 74.75
+                    topo: 25.6
+                    largura: 20.5
+                    altura: 6.2
+                  - letra: C
+                    esquerda: 74.75
+                    topo: 33
+                    largura: 20.5
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: E-mail do convite.
+                  - letra: B
+                    html: Produtos do convite.
+                  - letra: C
+                    html: Nota fiscal escolhida.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você viu como está cada convite. Para corrigir um convite, cancele o envio e mande um novo.</p>
+  - id: alterar
+    rotulo: Outra tarefa
+    titulo: Altere ou cancele uma coprodução
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Adicionados</strong>
+            onde: Vendas › Coprodutores › Adicionados
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam os coprodutores que aceitaram o convite. Os status são <strong>Ativo</strong>, <strong>Alteração pendente</strong>, <strong>Aguardando cancelamento</strong> e <strong>Cadastro em aprovação</strong>.</p>
+              - tipo: figura
+                imagem: coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores do checkout, com o botão Novo coprodutor e as abas Adicionados, Convidados e Cancelados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.75
+                    topo: 53.4
+                    largura: 9
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Adicionados</strong>.
+          - titulo: Escolha o que mudar
+            onde: Vendas › Coprodutores › Adicionados
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do coprodutor, clique em <strong>Adicionar produto</strong> para incluir produtos. Nos três pontos, clique em <strong>Editar</strong> para mudar a nota fiscal, o acesso ao painel ou os produtos.</p>
+          - titulo: Clique em <strong>Solicitar alterações</strong>
+            onde: Vendas › Coprodutores › Adicionados
+            blocos:
+              - tipo: texto
+                html: <p>Confira e clique em <strong>Confirmar solicitação</strong>. A mudança só vale depois que o coprodutor aceitar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O pedido foi enviado ao coprodutor. Você recebe um aviso quando ele aceitar.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Para encerrar a parceria, clique nos três pontos e em <strong>Solicitar cancelamento</strong>. O coprodutor continua recebendo até aceitar o cancelamento. Enquanto houver uma alteração esperando aceite, use <strong>Cancelar alterações</strong> para desfazer o pedido.</p>
+  - id: reenviar
+    rotulo: Outra tarefa
+    titulo: Reenvie um convite cancelado
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Cancelados</strong>
+            onde: Vendas › Coprodutores › Cancelados
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam os convites e contratos cancelados ou expirados. Todos aparecem como <strong>Cancelado</strong>.</p>
+              - tipo: figura
+                imagem: coprodutores/7
+                formato: jpg
+                alt: Aba Cancelados da página Coprodutores, ainda vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.75
+                    topo: 34.4
+                    largura: 8.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Cancelados</strong>.
+          - titulo: Clique em <strong>Reenviar convite</strong>
+            onde: Vendas › Coprodutores › Cancelados
+            blocos:
+              - tipo: texto
+                html: "<p>Nos três pontos do coprodutor, clique em <strong>Reenviar convite</strong>. A janela abre com os dados dele: ajuste os produtos e clique em <strong>Reenviar convite</strong>.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Um novo convite foi enviado ao coprodutor.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quando o coprodutor começa a receber?
+            html: <p>Só depois que ele aceita o convite. As vendas feitas antes disso não são divididas. O mesmo vale para mudanças no contrato.</p>
+          - pergunta: O que o coprodutor precisa fazer?
+            html: "<p>Ele abre o link do e-mail e cria a conta de coprodutor: dados pessoais, endereço e dados do banco. Depois, verifica a identidade e aceita o convite. A conta do banco precisa estar no mesmo CPF ou CNPJ do cadastro.</p>"
+          - pergunta: O link do convite expirou. E agora?
+            html: <p>Cada link abre uma vez só. Se o coprodutor abrir de novo, a TheMembers manda um novo link para o e-mail dele.</p>
+          - pergunta: Posso convidar a mesma pessoa duas vezes?
+            html: <p>Não ao mesmo tempo. Cancele o envio do convite atual e mande um novo.</p>
+relacionados:
+  - vendas/ferramentas
+  - vendas/historico-vendas
+  - vendas/assinaturas
+  - vendas/reembolsos

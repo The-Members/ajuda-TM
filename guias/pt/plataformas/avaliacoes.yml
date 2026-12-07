@@ -1,0 +1,343 @@
+slug: plataformas/avaliacoes
+area: plataformas
+idioma: pt
+titulo: Como ver e corrigir as respostas das avaliações
+resumo: Veja quem respondeu cada avaliação, aprove ou reprove as respostas e acompanhe o resultado dos alunos.
+resumo_busca: "Em Avaliações: abra as respostas de uma avaliação, corrija as pendentes e veja status, nota e resumo."
+palavras_chave:
+  - avaliações
+  - avaliação
+  - respostas
+  - ver respostas
+  - corrigir
+  - correção
+  - corrigir avaliação
+  - aprovar
+  - reprovar
+  - nota
+  - quiz
+  - prova
+  - exercício
+  - discursiva
+  - envio de arquivo
+  - comportamental
+  - perfil
+  - aprovados
+  - reprovados
+  - pendentes
+fatos:
+  - "<b>2</b> tipos: <b>Comum</b> e <b>Comportamental</b>"
+  - Corrija em <b>Pendentes</b>
+  - Status e nota em <b>Corrigido</b>
+  - Aprovar e Reprovar valem <b>na hora</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir as respostas de uma avaliação e corrigir as que esperam por você. No fim, você vê se o aluno foi aprovado e a nota dele.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A Área de membros da sua plataforma aberta. <a href="guia:plataformas/area-de-membros">Veja como usar a Área de membros</a>.
+          - Uma aula de avaliação no curso, com pelo menos uma resposta de aluno. <a href="guia:plataformas/aula-avaliacao">Veja como criar uma aula de avaliação</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Avaliações</strong>
+            onde: Menu › Plataformas › Área de membros › Avaliações
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra todas as avaliações da plataforma, com o <strong>Tipo</strong> e o <strong>Status</strong> (<strong>ativa</strong> ou <strong>inativa</strong>).</p>
+              - tipo: figura
+                imagem: avaliacoes/1
+                formato: jpg
+                alt: Aba Avaliações com a lista de avaliações (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.5
+                    topo: 23
+                    largura: 6.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Avaliações</strong>.
+          - titulo: Encontre a avaliação
+            onde: Avaliações
+            blocos:
+              - tipo: texto
+                html: "<p>Digite o nome em <strong>Nome</strong>. Ou escolha o tipo em <strong>Tipo</strong>: <strong>Comum</strong> ou <strong>Comportamental</strong>.</p>"
+              - tipo: figura
+                imagem: avaliacoes/1
+                formato: jpg
+                alt: Campos de busca Nome e Tipo no topo da lista de avaliações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.75
+                    topo: 53.6
+                    largura: 30
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 39.38
+                    topo: 53.6
+                    largura: 30
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome</strong>: procura pelo nome da avaliação."
+                  - letra: B
+                    html: "<strong>Tipo</strong>: mostra só <strong>Comum</strong> ou só <strong>Comportamental</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Comum</strong> é a avaliação com correção e nota. <strong>Comportamental</strong> mostra o perfil do aluno em um gráfico. Veja a <a href="#comportamental">avaliação comportamental</a>.</p>
+          - titulo: Clique em <strong>Ver respostas</strong>
+            onde: Avaliações
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Ver respostas</strong> na linha da avaliação. A tela abre com o nome da avaliação no topo.</p>
+              - tipo: figura
+                imagem: avaliacoes/1
+                formato: jpg
+                alt: Botão Ver respostas na primeira avaliação da lista (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 62.2
+                    largura: 9.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Ver respostas</strong>.
+          - titulo: Veja quem respondeu
+            onde: Avaliações › Ver respostas › Usuários
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um aluno que respondeu. <strong>Pendentes</strong> mostra quantas respostas esperam correção. <strong>Status</strong> mostra <strong>Aguardando correção</strong> ou <strong>Corrigido</strong>.</p>
+              - tipo: figura
+                imagem: avaliacoes/2
+                formato: jpg
+                alt: Aba Usuários de uma avaliação comum, com as colunas Nome, email, Pendentes e Status, ainda sem respostas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.75
+                    topo: 38.2
+                    largura: 52.75
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 61.25
+                    topo: 38.2
+                    largura: 19.25
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Busca por <strong>Nome</strong> ou <strong>email</strong> do aluno.
+                  - letra: B
+                    html: As colunas <strong>Pendentes</strong> e <strong>Status</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Enquanto ninguém responder, a lista mostra <strong>Nenhuma resposta encontrada</strong>.</p>
+          - titulo: Clique em <strong>Visualizar</strong>
+            onde: Avaliações › Ver respostas › Usuários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Visualizar</strong> na linha do aluno. A tela <strong>Correção</strong> abre com as respostas dele.</p>
+              - tipo: figura
+                imagem: avaliacoes/5
+                formato: jpg
+                alt: Lista de alunos que responderam, com o botão Visualizar em cada linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83
+                    topo: 47.4
+                    largura: 9
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Visualizar</strong>: abre as respostas desse aluno."
+          - titulo: Clique em <strong>Aprovar</strong> ou <strong>Reprovar</strong>
+            onde: Ver respostas › Visualizar › Correção
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Pendentes</strong>, leia cada pergunta e a resposta do aluno. Se ele enviou um arquivo, clique em <strong>Clique para visualizar o arquivo</strong>. Depois clique em <strong>Aprovar</strong> ou <strong>Reprovar</strong>.</p>
+              - tipo: figura
+                imagem: avaliacoes/3
+                formato: jpg
+                alt: Tela Correção com as abas Pendentes e Corrigido, ainda sem respostas para corrigir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 28.4
+                    largura: 8.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "A aba <strong>Pendentes</strong>: as respostas que esperam correção."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> o clique vale na hora e a resposta sai de <strong>Pendentes</strong>. Não há botão para desfazer.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Sem nada para corrigir, aparece <strong>0 (zero) respostas a serem corrigidas!</strong></p>
+          - titulo: Veja o resultado em <strong>Corrigido</strong>
+            onde: Ver respostas › Visualizar › Correção
+            blocos:
+              - tipo: texto
+                html: "<p>Clique na aba <strong>Corrigido</strong>. Você vê o <strong>Status</strong> do aluno (<strong>Aprovado</strong> ou <strong>Reprovado</strong>), a <strong>Nota</strong> e cada resposta: verde quando aprovada, vermelha quando reprovada.</p>"
+              - tipo: figura
+                imagem: avaliacoes/3
+                formato: jpg
+                alt: Aba Corrigido na tela Correção
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.5
+                    topo: 28.4
+                    largura: 7.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "A aba <strong>Corrigido</strong>: status, nota e respostas corrigidas."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As respostas estão corrigidas, e o aluno já tem status e nota.</p>
+  - id: resumo
+    rotulo: Outra tarefa
+    titulo: Ver o resumo da avaliação
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Dashboard</strong>
+            onde: Avaliações › Ver respostas › Dashboard
+            blocos:
+              - tipo: texto
+                html: <p>Na tela da avaliação, clique na aba <strong>Dashboard</strong>. Você vê quantos alunos foram aprovados, reprovados e quantos aguardam aprovação.</p>
+              - tipo: figura
+                imagem: avaliacoes/4
+                formato: jpg
+                alt: Aba Dashboard da avaliação com os gráficos Alunos aprovados, Alunos reprovados e Aguardando aprovação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.12
+                    topo: 28.4
+                    largura: 9
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.75
+                    topo: 40.4
+                    largura: 32.25
+                    altura: 39.2
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Dashboard</strong>.
+                  - letra: B
+                    html: <strong>Alunos aprovados</strong>, <strong>Alunos reprovados</strong> e <strong>Aguardando aprovação</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você tem o resumo da avaliação em um só lugar.</p>
+  - id: comportamental
+    rotulo: Outra tarefa
+    titulo: Ver o resultado de uma avaliação comportamental
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na avaliação <strong>Comportamental</strong> não há correção. A lista de alunos não tem <strong>Pendentes</strong> nem <strong>Status</strong>.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Visualizar</strong>
+            onde: Avaliações › Ver respostas › Usuários
+            blocos:
+              - tipo: texto
+                html: <p>Abra a avaliação com <strong>Ver respostas</strong>. Depois clique em <strong>Visualizar</strong> na linha do aluno.</p>
+              - tipo: figura
+                imagem: avaliacoes/5
+                formato: jpg
+                alt: Alunos que responderam uma avaliação comportamental, com o botão Visualizar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83
+                    topo: 47.4
+                    largura: 9
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Visualizar</strong>.
+          - titulo: Veja o gráfico do aluno
+            onde: Ver respostas › Visualizar › Dashboard
+            blocos:
+              - tipo: texto
+                html: <p>A tela <strong>Correção</strong> abre na aba <strong>Dashboard</strong>. O gráfico mostra os pontos do aluno em cada perfil da avaliação.</p>
+              - tipo: figura
+                imagem: avaliacoes/6
+                formato: jpg
+                alt: "Tela Correção de uma avaliação comportamental: aluno e gráfico de perfil (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.75
+                    topo: 37.6
+                    largura: 89.5
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 32.88
+                    topo: 56.4
+                    largura: 37.5
+                    altura: 43.6
+                legenda:
+                  - letra: A
+                    html: "O aluno: nome e e-mail."
+                  - letra: B
+                    html: O gráfico com os pontos de cada perfil.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê o perfil do aluno nessa avaliação.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Errei ao aprovar ou reprovar. Dá para mudar?
+            html: "<p>Não pela tela de correção: a resposta sai de <strong>Pendentes</strong> e não há botão para desfazer. Confira antes de clicar.</p>"
+          - pergunta: Como baixo a lista de aprovados e reprovados?
+            html: <p>Use a aba <strong>Relatórios</strong> e a categoria <strong>Avaliações</strong>. <a href="guia:plataformas/relatorios">Veja como encontrar e baixar um relatório</a>.</p>
+          - pergunta: Onde coloco um feedback para cada alternativa?
+            html: <p>Na própria avaliação, quando você cria as perguntas da aula. Veja em <a href="guia:plataformas/aula-avaliacao">Como criar uma aula de avaliação</a>.</p>
+          - pergunta: Por que a minha lista diz Nenhuma resposta encontrada?
+            html: <p>Nenhum aluno respondeu essa avaliação ainda. As respostas aparecem assim que o primeiro aluno enviar.</p>
+relacionados:
+  - plataformas/aula-avaliacao
+  - plataformas/certificado-curso
+  - plataformas/relatorios
+  - plataformas/relatorios-avaliacoes-certificados-convites

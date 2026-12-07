@@ -1,0 +1,360 @@
+slug: vendas/historico-vendas
+area: vendas
+idioma: pt
+titulo: Como acompanhar, filtrar e exportar suas vendas
+resumo: Veja todos os pedidos do seu checkout, encontre uma venda e baixe um relatório em planilha.
+resumo_busca: Em Vendas › Vendas, escolha o período, filtre os pedidos, busque uma venda, escolha as colunas e exporte um relatório CSV.
+palavras_chave:
+  - vendas
+  - pedidos
+  - histórico de pedidos
+  - minhas vendas
+  - transações
+  - filtros
+  - status
+  - buscar venda
+  - exportar
+  - relatório
+  - csv
+  - planilha
+  - eventos de transação
+  - taxa de aprovação
+  - taxa de conversão
+  - reembolsos
+  - colunas
+  - visualizar
+fatos:
+  - "<b>4</b> filtros: status, ofertas, pagamento e origem"
+  - Busca por <b>ID</b>, <b>nome</b> ou <b>e-mail</b>
+  - Relatório em <b>CSV</b> enviado por e-mail
+  - Até <b>365 dias</b> por relatório
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a lista de pedidos do seu checkout, filtrar e buscar uma venda. No fim, vai exportar um relatório em planilha.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Vendas</strong>
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Depois, clique na aba <strong>Vendas</strong>.</p>
+              - tipo: figura
+                imagem: historico-vendas/1
+                formato: jpg
+                alt: Tela Checkout na aba Vendas, com o período, os filtros e os cartões de resumo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.6
+                    largura: 4
+                    altura: 6
+                  - letra: B
+                    esquerda: 16.62
+                    topo: 23.4
+                    largura: 7.12
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong> no menu.
+                  - letra: B
+                    html: Aba <strong>Vendas</strong>.
+          - titulo: Escolha o período
+            onde: Vendas › Vendas › Período
+            blocos:
+              - tipo: texto
+                html: <p>A tela abre com os últimos 30 dias. Clique na data para mudar. Digite as datas ou escolha uma opção em <strong>Selecione uma predefinição</strong>, como <strong>Últimos 7 dias</strong> ou <strong>Todo o tempo</strong>.</p>
+              - tipo: figura
+                imagem: historico-vendas/2
+                formato: jpg
+                alt: Calendário de período aberto, com as datas de início e fim e a lista de predefinições
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.75
+                    topo: 36.4
+                    largura: 19.75
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 40.12
+                    topo: 46.2
+                    largura: 43.62
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 40.12
+                    topo: 52.8
+                    largura: 43.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Período da tela. Clique para abrir o calendário.
+                  - letra: B
+                    html: Data de início e data de fim.
+                  - letra: C
+                    html: "<strong>Selecione uma predefinição</strong>: períodos prontos, de <strong>Hoje</strong> a <strong>Todo o tempo</strong>."
+          - titulo: Filtre os pedidos
+            onde: Vendas › Vendas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Status</strong>, <strong>Ofertas</strong>, <strong>Pagamento</strong> ou <strong>Origem</strong> e marque as opções. A lista muda na hora. Para tirar os filtros, clique em <strong>Limpar</strong>.</p>
+              - tipo: figura
+                imagem: historico-vendas/3
+                formato: jpg
+                alt: Filtro Status aberto, com os status Concluída, Paga, Aguardando pagamento, Expirada, Reembolsada e outros
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 46.6
+                    largura: 43.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 10.5
+                    topo: 52.6
+                    largura: 27.25
+                    altura: 45
+                legenda:
+                  - letra: A
+                    html: Filtros <strong>Status</strong>, <strong>Ofertas</strong>, <strong>Pagamento</strong>, <strong>Origem</strong> e o botão <strong>Limpar</strong>.
+                  - letra: B
+                    html: "Opções do filtro. Exemplo: <strong>Paga</strong> ou <strong>Reembolsada</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> em <strong>Origem</strong>, <strong>Direta</strong> é a venda feita no seu link e <strong>Afiliação</strong> é a venda feita por um afiliado.</p>
+          - titulo: Veja os números do período
+            onde: Vendas › Vendas › Cartões de resumo
+            blocos:
+              - tipo: texto
+                html: <p>O cartão <strong>Vendas</strong> mostra o total e os pagamentos aprovados. Use as setas para ver os <strong>Reembolsos</strong>. Passe o mouse no <strong>i</strong> para ver como a <strong>Taxa de aprovação do cartão</strong> é calculada.</p>
+              - tipo: figura
+                imagem: historico-vendas/4
+                formato: jpg
+                alt: Cartões Vendas e Taxa de aprovação do cartão, com a explicação da taxa aberta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 57.75
+                    topo: 60.2
+                    largura: 11.12
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 68.5
+                    topo: 60.8
+                    largura: 2.5
+                    altura: 4
+                  - letra: C
+                    esquerda: 89.38
+                    topo: 60.8
+                    largura: 2.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "Setas: troca entre <strong>Vendas</strong> e <strong>Reembolsos</strong>."
+                  - letra: B
+                    html: "Olho: esconde ou mostra os valores."
+                  - letra: C
+                    html: Explicação da <strong>Taxa de aprovação do cartão</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Taxa de aprovação:</strong> conta só cartão. Recusas por saldo, cartão bloqueado ou dados errados ficam de fora. Ela atualiza a cada 30 minutos.</p>
+          - titulo: Busque um pedido
+            onde: Vendas › Vendas › Histórico de pedidos
+            blocos:
+              - tipo: texto
+                html: <p>Desça até <strong>Histórico de pedidos</strong>. Escolha <strong>Vendas únicas</strong> ou <strong>Recorrentes</strong> (assinaturas). Em <strong>Buscar vendas...</strong>, digite o ID do pedido, o nome ou o e-mail do cliente.</p>
+              - tipo: figura
+                imagem: historico-vendas/5
+                formato: jpg
+                alt: Histórico de pedidos com as abas, a busca e a tabela de pedidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 19
+                    largura: 18.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 26.4
+                    largura: 16.75
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 12.38
+                    topo: 34
+                    largura: 79.62
+                    altura: 66
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas únicas</strong> e <strong>Recorrentes</strong>.
+                  - letra: B
+                    html: Campo <strong>Buscar vendas...</strong>
+                  - letra: C
+                    html: Pedidos. <strong>Sua parte</strong> é o valor que fica com você. Clique em um pedido para ver os detalhes.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> a lista mostra 20 pedidos. No fim dela, clique em <strong>Carregar mais 20</strong> para ver mais. <a href="guia:vendas/detalhes-pedido">Veja como ver os detalhes de um pedido</a>.</p>
+          - titulo: Escolha as colunas
+            onde: Vendas › Vendas › Histórico de pedidos › Visualizar
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Visualizar</strong>. Em <strong>Exibir colunas</strong>, desmarque o que não quer ver. <strong>Criação</strong> e <strong>ID</strong> sempre aparecem.</p>
+              - tipo: figura
+                imagem: historico-vendas/6
+                formato: jpg
+                alt: Menu Visualizar aberto com a lista Exibir colunas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 26.4
+                    largura: 10.25
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 79.5
+                    topo: 32.4
+                    largura: 12.5
+                    altura: 44
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Visualizar</strong>.
+                  - letra: B
+                    html: "<strong>Exibir colunas</strong>: marque ou desmarque cada coluna."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você encontra qualquer venda do seu checkout.</p>
+  - id: exportar
+    rotulo: Outra tarefa
+    titulo: Exportar um relatório
+    nota: Receba as vendas do período em uma planilha (arquivo CSV).
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Exportar</strong> e escolha o tipo
+            onde: Vendas › Vendas › Exportar
+            blocos:
+              - tipo: texto
+                html: <p>Na janela <strong>Exportar relatório</strong>, clique no tipo de relatório que você quer.</p>
+              - tipo: figura
+                imagem: historico-vendas/7
+                formato: jpg
+                alt: Janela Exportar relatório com os tipos Vendas, Eventos de transação, Assinaturas e Carrinhos abandonados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.12
+                    topo: 36.4
+                    largura: 9.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 30.25
+                    topo: 30.2
+                    largura: 43.62
+                    altura: 36
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Exportar</strong>.
+                  - letra: B
+                    html: "Tipos: <strong>Vendas</strong> (uma linha por pedido), <strong>Eventos de transação</strong> (cada tentativa, aprovação e recusa), <strong>Assinaturas</strong>. <strong>Carrinhos abandonados</strong> ainda não está disponível."
+          - titulo: Escolha o período
+            onde: Exportar relatório › Selecione o período
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo de datas e escolha o início e o fim. O período pode ter até 365 dias.</p>
+              - tipo: figura
+                imagem: historico-vendas/8
+                formato: jpg
+                alt: Janela Exportar relatório com o campo Selecione o período e o limite de 365 dias
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 60.2
+                    largura: 43.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo de período.
+          - titulo: Filtre, se quiser, e clique em <strong>Exportar relatório</strong>
+            onde: Exportar relatório › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Desça na janela. Clique nos <strong>Status</strong>, nas <strong>Ofertas</strong>, no <strong>Pagamento</strong> e no <strong>Tipo de cobrança</strong> que quer no arquivo. Sem filtro, vai tudo. Depois, clique em <strong>Exportar relatório</strong>.</p>
+              - tipo: figura
+                imagem: historico-vendas/9
+                formato: jpg
+                alt: Janela Exportar relatório com os filtros Ofertas, Pagamento e Tipo de cobrança e o botão Exportar relatório
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 42.4
+                    largura: 43.5
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 30.25
+                    topo: 56.4
+                    largura: 32.38
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 30.25
+                    topo: 70.4
+                    largura: 25
+                    altura: 7.2
+                  - letra: D
+                    esquerda: 61.62
+                    topo: 78.8
+                    largura: 12.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Ofertas</strong>: escolha uma ou mais."
+                  - letra: B
+                    html: "<strong>Pagamento</strong>: <strong>Cartão de crédito</strong>, <strong>Pix</strong> ou <strong>Boleto</strong>."
+                  - letra: C
+                    html: "<strong>Tipo de cobrança</strong>: <strong>Venda única</strong> ou <strong>Recorrente</strong>."
+                  - letra: D
+                    html: Botão <strong>Exportar relatório</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> só um relatório é gerado por vez. Espere o e-mail do anterior antes de pedir outro.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Em breve você recebe um e-mail com o link para baixar o arquivo CSV.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Para qual e-mail vai o relatório?
+            html: <p>Para o e-mail do seu cadastro no checkout da TheMembers.</p>
+          - pergunta: Qual a diferença entre os relatórios Vendas e Eventos de transação?
+            html: "<p><strong>Vendas</strong> tem uma linha por pedido. <strong>Eventos de transação</strong> tem uma linha para cada passo do pagamento: tentativa, aprovação, recusa e reembolso. Por isso, um mesmo pedido aparece várias vezes nele.</p>"
+          - pergunta: Como a taxa de aprovação do cartão é calculada?
+            html: <p>São os pagamentos aprovados divididos pelos recusados no cartão. Tentativas do mesmo comprador, com o mesmo cartão, valor e produto em até 28 dias contam como 1 pedido. Se algo muda na compra, conta como um pedido novo.</p>
+relacionados:
+  - vendas/detalhes-pedido
+  - vendas/assinaturas
+  - primeiros-passos/metricas
+  - vendas/reembolsos

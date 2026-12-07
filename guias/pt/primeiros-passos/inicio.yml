@@ -1,0 +1,251 @@
+slug: primeiros-passos/inicio
+area: primeiros-passos
+idioma: pt
+titulo: Como começar a vender pela tela Início
+resumo: A tela Início mostra o que falta para você vender. Siga os passos e veja onde clicar.
+resumo_busca: Use o checklist da tela Início e encontre as áreas do menu.
+palavras_chave:
+  - inicio
+  - home
+  - checklist
+  - começar
+  - primeira venda
+  - cadastro
+  - menu
+  - navegação
+  - onboarding
+fatos:
+  - <b>4</b> passos até a primeira venda
+  - Faça na <b>ordem que quiser</b>
+  - Leva <b>poucos minutos</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ver quantos passos faltam para vender e abrir o próximo passo com um clique.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Veja quantos passos faltam
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: "<p>O número mostra quantos passos você já fez. Exemplo: <strong>2/4</strong> quer dizer 2 de 4.</p>"
+              - tipo: figura
+                imagem: primeiros-passos/1
+                formato: jpg
+                alt: Tela Início com o título Faltam 2 passos para você começar a vender e o contador 2/4
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 44
+                    largura: 27
+                    altura: 6.5
+                legenda:
+                  - letra: A
+                    html: Contador de passos feitos.
+          - titulo: Clique no botão do passo recomendado
+            onde: Início › Recomendado agora
+            blocos:
+              - tipo: texto
+                html: "<p>O passo com <strong>Recomendado agora</strong> é o melhor para fazer agora. Clique no botão azul dele. Exemplo: <strong>Concluir cadastro</strong>.</p>"
+              - tipo: figura
+                imagem: primeiros-passos/1
+                formato: jpg
+                alt: Passo Conclua o seu cadastro para receber, com o selo Recomendado agora e o botão Concluir cadastro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 47.3
+                    topo: 24.2
+                    largura: 49.8
+                    altura: 17.2
+                  - letra: B
+                    esquerda: 81.8
+                    topo: 29.4
+                    largura: 14
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Passo com o selo <strong>Recomendado agora</strong>.
+                  - letra: B
+                    html: Botão que abre esse passo.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> sem o cadastro para receber, ninguém consegue pagar pelo seu produto.</p>
+          - titulo: Confira os passos prontos
+            onde: Início
+            blocos:
+              - tipo: texto
+                html: <p>Passos com ✓ e <strong>Concluído</strong> já estão feitos. Não precisa mexer neles. Para montar o que você entrega, veja <a href="guia:plataformas/visao-geral">como encontrar o que você entrega em Plataformas</a>.</p>
+              - tipo: figura
+                imagem: primeiros-passos/1
+                formato: jpg
+                alt: Passos Crie o seu produto e Monte o que você entrega marcados como Concluído
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 47.3
+                    topo: 14.8
+                    largura: 49.8
+                    altura: 9
+                  - letra: B
+                    esquerda: 47.3
+                    topo: 41.8
+                    largura: 49.8
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: "<strong>Crie o seu produto</strong>: o que você vende, como um curso."
+                  - letra: B
+                    html: "<strong>Monte o que você entrega</strong>: a área onde o aluno vê o conteúdo."
+          - titulo: Espere liberar o link de venda
+            onde: Início › Divulgue o seu link de venda
+            blocos:
+              - tipo: texto
+                html: <p>Este passo abre sozinho quando o produto estiver criado e o cadastro aprovado. Até lá, ele mostra <strong>Ainda não disponível</strong>.</p>
+              - tipo: figura
+                imagem: primeiros-passos/1
+                formato: jpg
+                alt: Passo Divulgue o seu link de venda com o aviso Ainda não disponível
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 47.3
+                    topo: 51.6
+                    largura: 49.8
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: Passo bloqueado por enquanto.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que falta para começar a vender.</p>
+  - id: menu
+    rotulo: Como fazer
+    titulo: Encontrar as áreas do menu
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu com os nomes
+            onde: Canto inferior esquerdo
+            blocos:
+              - tipo: texto
+                html: <p>O menu começa só com ícones. Clique na seta <strong>›</strong> no canto inferior esquerdo.</p>
+              - tipo: figura
+                imagem: primeiros-passos/1
+                formato: jpg
+                alt: Menu lateral recolhido, só com ícones, e a seta no canto inferior esquerdo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.4
+                    topo: 94
+                    largura: 4
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Seta que abre o menu.
+          - titulo: Clique na área que você quer
+            onde: Menu lateral
+            blocos:
+              - tipo: texto
+                html: <p>As áreas ficam em grupos. Veja o que tem em cada uma:</p>
+              - tipo: figura
+                imagem: primeiros-passos/2
+                formato: jpg
+                alt: Menu lateral aberto, com os grupos Vender, Dinheiro, Clientes, Automação e Construir com IA
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.6
+                    topo: 9.2
+                    largura: 18
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 0.6
+                    topo: 13.8
+                    largura: 18
+                    altura: 9.2
+                  - letra: C
+                    esquerda: 0.6
+                    topo: 24
+                    largura: 18
+                    altura: 12.4
+                  - letra: D
+                    esquerda: 0.6
+                    topo: 37
+                    largura: 18
+                    altura: 7.8
+                  - letra: E
+                    esquerda: 0.6
+                    topo: 45.4
+                    largura: 18
+                    altura: 7.8
+                  - letra: F
+                    esquerda: 0.6
+                    topo: 53.8
+                    largura: 18
+                    altura: 7.8
+                  - letra: G
+                    esquerda: 0.6
+                    topo: 62.2
+                    largura: 18
+                    altura: 8
+                  - letra: H
+                    esquerda: 0.6
+                    topo: 93.2
+                    largura: 18
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: "<strong>IA TheMembers</strong>: assistente que responde suas dúvidas."
+                  - letra: B
+                    html: "<strong>Início</strong> e <strong>Plataformas</strong>: onde fica o conteúdo dos alunos."
+                  - letra: C
+                    html: "<strong>Vendas</strong> e <strong>Produtos</strong>: o que você vende e quem comprou."
+                  - letra: D
+                    html: "<strong>Financeiro</strong>: seu dinheiro e seus saques."
+                  - letra: E
+                    html: "<strong>CRM</strong>: a lista dos seus clientes."
+                  - letra: F
+                    html: "<strong>Agentes de IA</strong>: robôs que atendem por você."
+                  - letra: G
+                    html: "<strong>MCP</strong>: conecta a sua conta a outras IAs."
+                  - letra: H
+                    html: "<strong>Soltar menu</strong>: fecha o menu de novo."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde fica cada área do painel.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso seguir a ordem dos passos?
+            html: <p>Não. Faça na ordem que quiser. Só o link de venda espera os outros.</p>
+          - pergunta: Por que ninguém consegue pagar?
+            html: <p>O cadastro para receber ainda não foi feito ou aprovado. Clique em <strong>Concluir cadastro</strong> na tela Início.</p>
+relacionados:
+  - primeiros-passos/antes-de-lancar
+  - primeiros-passos/ia-themembers
+  - plataformas/visao-geral
+  - primeiros-passos/organizacao

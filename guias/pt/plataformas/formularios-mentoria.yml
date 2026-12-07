@@ -1,0 +1,544 @@
+slug: plataformas/formularios-mentoria
+area: plataformas
+idioma: pt
+titulo: Como criar e enviar formulários da mentoria
+resumo: Monte um formulário com as suas perguntas. Depois, escolha quando ele chega aos alunos do programa.
+resumo_busca: Crie formulários na aba Formulários de um programa de mentoria e envie no primeiro acesso ou de tempos em tempos.
+palavras_chave:
+  - formulário
+  - formulários
+  - questionário
+  - pesquisa
+  - NPS
+  - check-in
+  - primeiro acesso
+  - onboarding
+  - formulário recorrente
+  - perguntas
+  - respostas
+  - ficha do cliente
+  - tags
+  - mentoria
+  - biblioteca de formulários
+  - template
+fatos:
+  - <b>9</b> tipos de pergunta
+  - Envio no <b>primeiro acesso</b> ou recorrente
+  - Respostas podem virar <b>tags</b>
+  - Recurso em <b>BETA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um formulário com perguntas para os alunos de um programa de mentoria. Depois, vai escolher se ele chega no primeiro acesso ou de tempos em tempos.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - Para dar tags pelas respostas, tags criadas em <strong>Mentorias › Tags</strong>. <a href="guia:plataformas/tags-mentoria">Veja como criar e gerenciar tags</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Formulários
+            onde: Mentorias › Mentorias › programa › Formulários
+            blocos:
+              - tipo: texto
+                html: <p>Abra o programa de mentoria. Clique na aba <strong>Formulários</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/1
+                formato: jpg
+                alt: Aba Formulários do programa com o botão Gerenciar modelos e o cartão Primeiro acesso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.12
+                    topo: 39
+                    largura: 9.38
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 84.88
+                    topo: 45.6
+                    largura: 13.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Formulários</strong>.
+                  - letra: B
+                    html: "<strong>Gerenciar modelos</strong>: abre os seus formulários."
+          - titulo: Clique em Gerenciar modelos
+            onde: Mentorias › Mentorias › programa › Formulários › Gerenciar modelos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Gerenciar modelos</strong>. Abre a <strong>Biblioteca de formulários</strong>. Clique em <strong>Novo formulário</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/2
+                formato: jpg
+                alt: Biblioteca de formulários com os botões Disparos automáticos, Ver arquivados e Novo formulário e um formulário na lista
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.62
+                    topo: 45.6
+                    largura: 11.38
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 55.8
+                    largura: 91.38
+                    altura: 15
+                legenda:
+                  - letra: A
+                    html: <strong>Novo formulário</strong>.
+                  - letra: B
+                    html: Os formulários que você já tem. <strong>Editar</strong> abre um deles.
+              - tipo: aviso
+                estilo: info
+                html: <p>Os formulários da biblioteca servem para todas as mentorias da sua organização.</p>
+          - titulo: Escolha como começar
+            onde: … › Gerenciar modelos › Novo formulário
+            blocos:
+              - tipo: texto
+                html: <p>Para criar do seu jeito, use <strong>Começar do zero</strong>. Para partir de perguntas prontas, use <strong>Usar template pronto</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/3
+                formato: jpg
+                alt: Página Novo formulário com Começar do zero à esquerda e Usar template pronto à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 48.8
+                    largura: 41.38
+                    altura: 30.8
+                  - letra: B
+                    esquerda: 54.62
+                    topo: 48.8
+                    largura: 41.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Começar do zero</strong>: um formulário vazio."
+                  - letra: B
+                    html: "<strong>Usar template pronto</strong>: perguntas já prontas."
+          - titulo: Crie o formulário
+            onde: … › Gerenciar modelos › Novo formulário
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>Nome</strong> e clique em <strong>Criar formulário</strong>. Ou clique em <strong>Usar template</strong> no modelo que você quer.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/3
+                formato: jpg
+                alt: Página Novo formulário com Começar do zero à esquerda e Usar template pronto à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.5
+                    topo: 80
+                    largura: 11.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 84.12
+                    topo: 67.4
+                    largura: 10.62
+                    altura: 20.8
+                legenda:
+                  - letra: A
+                    html: <strong>Criar formulário</strong>.
+                  - letra: B
+                    html: "<strong>Usar template</strong>: <strong>Diagnóstico de primeiro acesso</strong> (5 perguntas) ou <strong>NPS de boas-vindas</strong> (1 pergunta)."
+          - titulo: Clique em Nova pergunta
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>O formulário abre no editor. Clique em <strong>Nova pergunta</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/4
+                formato: jpg
+                alt: Editor do formulário com a lista de perguntas, Nova pergunta, Gerenciar estilização e Ver respostas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.12
+                    topo: 50.2
+                    largura: 88.12
+                    altura: 13.2
+                  - letra: B
+                    esquerda: 8
+                    topo: 63.8
+                    largura: 10.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: As perguntas do formulário. <strong>Editar</strong> muda uma delas.
+                  - letra: B
+                    html: <strong>Nova pergunta</strong>.
+          - titulo: Preencha a pergunta
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o <strong>Tipo</strong>. Escreva o <strong>Texto da pergunta</strong>. Nas perguntas de escolha, escreva as opções.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/5
+                formato: jpg
+                alt: Painel Nova pergunta com o tipo Escolha única, o texto da pergunta e duas opções (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 19.6
+                    largura: 49.62
+                    altura: 9.6
+                  - letra: B
+                    esquerda: 49
+                    topo: 29.6
+                    largura: 49.62
+                    altura: 9.6
+                  - letra: C
+                    esquerda: 49
+                    topo: 52.8
+                    largura: 49.62
+                    altura: 14.2
+                  - letra: D
+                    esquerda: 49
+                    topo: 71.2
+                    largura: 49.62
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Tipo</strong>: texto, número, data, sim/não, escolha, escala de 0 a 10 ou arquivo."
+                  - letra: B
+                    html: "<strong>Texto da pergunta</strong>: o que o aluno lê."
+                  - letra: C
+                    html: Marque <strong>Obrigatória</strong> se o aluno precisa responder. Marque <strong>Aparece na ficha do cliente (equipe)?</strong> para ver a resposta na página do aluno.
+                  - letra: D
+                    html: "<strong>Opções e tag automática</strong>: um valor, o texto que o aluno vê e, se quiser, uma tag para quem escolher a opção."
+          - titulo: Clique em Adicionar pergunta
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar pergunta</strong>. Repita os passos 5 a 7 para cada pergunta.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/5
+                formato: jpg
+                alt: Painel Nova pergunta com o tipo Escolha única, o texto da pergunta e duas opções (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.62
+                    topo: 92.2
+                    largura: 13
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar pergunta</strong>.
+          - titulo: Clique em Gerenciar estilização
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>No editor, clique em <strong>Gerenciar estilização</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/4
+                formato: jpg
+                alt: Editor do formulário com a lista de perguntas, Nova pergunta, Gerenciar estilização e Ver respostas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 86.6
+                    largura: 13.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Gerenciar estilização</strong>.
+          - titulo: Escreva as mensagens e salve
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Confira o nome. Escreva as mensagens de abertura e de conclusão. Clique em <strong>Salvar alterações</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/6
+                formato: jpg
+                alt: Painel Estilização e mensagens com nome, descrição, mensagens, cor primária e Salvar alterações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 19.6
+                    largura: 49.62
+                    altura: 22.8
+                  - letra: B
+                    esquerda: 49
+                    topo: 42.8
+                    largura: 49.62
+                    altura: 34.6
+                  - letra: C
+                    esquerda: 49
+                    topo: 77.8
+                    largura: 49.62
+                    altura: 9.6
+                  - letra: D
+                    esquerda: 86.62
+                    topo: 93.4
+                    largura: 12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do formulário</strong> e <strong>Descrição interna (opcional)</strong>, que só a equipe vê.
+                  - letra: B
+                    html: <strong>Mensagem de boas-vindas</strong> aparece no topo. <strong>Mensagem de conclusão</strong> aparece no final.
+                  - letra: C
+                    html: "<strong>Cor primária</strong>: a cor do topo e do botão de envio."
+                  - letra: D
+                    html: <strong>Salvar alterações</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Excluir formulário</strong> apaga o formulário. Só clique se quiser apagá-lo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu formulário está pronto. Agora escolha quando ele chega aos alunos.</p>
+  - id: primeiro-acesso
+    rotulo: Outra tarefa
+    titulo: Enviar no primeiro acesso
+    nota: O aluno responde ao entrar no portal da mentoria pela primeira vez.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha o formulário
+            onde: Mentorias › Mentorias › programa › Formulários
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Formulários</strong>, vá até <strong>Primeiro acesso</strong>. Em <strong>Template</strong>, escolha o formulário. Deixe <strong>Ativo para esta mentoria</strong> marcado.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/1
+                formato: jpg
+                alt: Aba Formulários do programa com o botão Gerenciar modelos e o cartão Primeiro acesso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 68.2
+                    largura: 87.62
+                    altura: 9.6
+                  - letra: B
+                    esquerda: 8.25
+                    topo: 78.2
+                    largura: 15.62
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Template</strong>: o formulário."
+                  - letra: B
+                    html: <strong>Ativo para esta mentoria</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Para não enviar nada no primeiro acesso, escolha <strong>— Desativar primeiro acesso —</strong>.</p>
+          - titulo: Clique em Salvar
+            onde: Mentorias › Mentorias › programa › Formulários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/1
+                formato: jpg
+                alt: Aba Formulários do programa com o botão Gerenciar modelos e o cartão Primeiro acesso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.5
+                    topo: 84.8
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cada aluno responde o formulário ao entrar no portal da mentoria pela primeira vez.</p>
+  - id: recorrente
+    rotulo: Outra tarefa
+    titulo: Enviar de tempos em tempos
+    nota: O formulário vai para todos os alunos ativos, de tempos em tempos.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha o formulário
+            onde: Mentorias › Mentorias › programa › Formulários
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Formulários</strong>, desça até <strong>Formulários recorrentes</strong>. Em <strong>Template</strong>, escolha o formulário.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/7
+                formato: jpg
+                alt: Cartão Adicionar formulário recorrente com Template, Cadência, Dia do período, Ativo e Adicionar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 57
+                    largura: 87.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>Template</strong>.
+          - titulo: Escolha a frequência
+            onde: Mentorias › Mentorias › programa › Formulários
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Cadência</strong>, escolha <strong>Mensal</strong>, <strong>Semanal</strong>, <strong>Quinzenal</strong> ou <strong>Trimestral</strong>. Depois, escolha o <strong>Dia do período</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/7
+                formato: jpg
+                alt: Cartão Adicionar formulário recorrente com Template, Cadência, Dia do período, Ativo e Adicionar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 67
+                    largura: 43.88
+                    altura: 9.6
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 67
+                    largura: 43.88
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cadência</strong>.
+                  - letra: B
+                    html: "<strong>Dia do período</strong>: no mensal, de 1 a 28 (dia do mês). No semanal e no quinzenal, de 1 a 7 (1 = segunda)."
+          - titulo: Clique em Adicionar
+            onde: Mentorias › Mentorias › programa › Formulários
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Ativo</strong> marcado. Clique em <strong>Adicionar</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/7
+                formato: jpg
+                alt: Cartão Adicionar formulário recorrente com Template, Cadência, Dia do período, Ativo e Adicionar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 79.4
+                    largura: 6.75
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 87.75
+                    topo: 86
+                    largura: 8.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativo</strong>.
+                  - letra: B
+                    html: <strong>Adicionar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Você pode ter vários formulários recorrentes. Por exemplo, um check-in mensal e um NPS trimestral.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O formulário vai para todos os alunos ativos da mentoria, na frequência que você escolheu.</p>
+  - id: respostas
+    rotulo: Outra tarefa
+    titulo: Ver as respostas
+    nota: Veja o que os alunos responderam em cada formulário.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Ver respostas
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Abra o formulário em <strong>Gerenciar modelos</strong>. Clique em <strong>Ver respostas</strong>.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/4
+                formato: jpg
+                alt: Editor do formulário com a lista de perguntas, Nova pergunta, Gerenciar estilização e Ver respostas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.12
+                    topo: 86.6
+                    largura: 10.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ver respostas</strong>.
+          - titulo: Veja as respostas
+            onde: … › Gerenciar modelos › formulário
+            blocos:
+              - tipo: texto
+                html: <p>O painel <strong>Respostas recebidas</strong> mostra as últimas respostas deste formulário.</p>
+              - tipo: figura
+                imagem: formularios-mentoria/8
+                formato: jpg
+                alt: Painel Respostas recebidas, ainda sem respostas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.5
+                    topo: 7.4
+                    largura: 17.25
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 41.5
+                    topo: 17.8
+                    largura: 57
+                    altura: 12
+                legenda:
+                  - letra: A
+                    html: <strong>Respostas recebidas</strong>.
+                  - letra: B
+                    html: As respostas. Sem respostas, aparece <strong>Nenhuma resposta registrada ainda.</strong>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que os alunos responderam.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual tipo de pergunta devo escolher?
+            html: <p><strong>Texto curto</strong> ou <strong>Texto longo</strong> para respostas livres. <strong>Escolha única</strong> ou <strong>Múltipla escolha</strong> para opções. <strong>Escala (0-10)</strong> para notas, como no NPS. Há também <strong>Número</strong>, <strong>Data</strong>, <strong>Sim/Não</strong> e <strong>Upload de arquivo</strong>.</p>
+          - pergunta: Como uma resposta vira tag?
+            html: <p>Nas perguntas de escolha, escolha uma tag para cada opção. Na <strong>Escala (0-10)</strong>, crie faixas de nota em <strong>+ Adicionar banda</strong>, cada uma com a sua tag. O aluno recebe a tag ao responder.</p>
+          - pergunta: Qual a diferença entre arquivar e excluir?
+            html: <p><strong>Arquivar</strong> tira o formulário da lista, e você o vê de novo em <strong>Ver arquivados</strong>. Ao arquivar, escolha <strong>Apenas arquivar</strong> ou <strong>Arquivar e desativar tarefas</strong>. <strong>Excluir formulário</strong> apaga de vez.</p>
+          - pergunta: Onde vejo a resposta na página do aluno?
+            html: <p>Marque <strong>Aparece na ficha do cliente (equipe)?</strong> na pergunta. A resposta aparece no bloco <strong>Ficha do cliente</strong> da página do aluno, só para a equipe.</p>
+relacionados:
+  - plataformas/alunos-mentoria
+  - plataformas/tags-mentoria
+  - plataformas/criar-mentoria
+  - plataformas/abas-mentorias

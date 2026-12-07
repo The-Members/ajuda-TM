@@ -1,0 +1,377 @@
+slug: vendas/webhooks-checkout
+area: vendas
+idioma: pt
+titulo: Como criar um webhook no checkout
+resumo: "Um webhook avisa outro sistema na hora em que algo acontece nas suas vendas. Por exemplo: um pagamento foi aprovado."
+resumo_busca: "Crie um webhook em Vendas › Ferramentas › Webhooks: nome, URL, produtos, eventos e token de segurança. Edite, desligue ou escolha as colunas da lista."
+palavras_chave:
+  - webhook
+  - webhooks
+  - webhook do checkout
+  - criar webhook
+  - novo webhook
+  - token de segurança
+  - eventos
+  - pagamento aprovado
+  - pix gerado
+  - boleto gerado
+  - abandono de carrinho
+  - liberar acesso
+  - integração
+  - zapier
+  - make
+  - n8n
+  - pluga
+  - nota fiscal
+fatos:
+  - Envia os dados <b>na hora</b> do evento
+  - Você escolhe os <b>produtos</b> e os <b>eventos</b>
+  - Um <b>Token de segurança</b> para cada webhook
+  - A chave <b>Status</b> liga e desliga <b>na hora</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um webhook no checkout. Ele manda os dados de uma venda para outro sistema, como Zapier ou <a href="guia:vendas/nota-fiscal">um emissor de nota fiscal</a>, sempre que acontecer o que você escolher.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso à aba <strong>Ferramentas</strong>, em <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja como usar as Ferramentas do checkout</a>.
+          - O endereço (<strong>URL</strong>) do sistema que vai receber os dados. Quem cuida desse sistema passa esse endereço para você.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra os <strong>Webhooks</strong>
+            onde: Menu › Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Vendas</strong> e abra a aba <strong>Ferramentas</strong>. No cartão <strong>Webhooks</strong>, clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Webhooks e o botão Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 36.6
+                    largura: 28
+                    altura: 33
+                  - letra: B
+                    esquerda: 83.12
+                    topo: 59.4
+                    largura: 8.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Webhooks</strong>.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Novo webhook</strong>
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar novo webhook</strong>, à direita.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Página Webhooks com o botão Novo webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Novo webhook</strong>.
+          - titulo: Digite o <strong>Nome do webhook</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Use um nome que diga para onde vão os dados, por exemplo "Webhook de vendas". O nome precisa ter pelo menos 3 letras.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/2
+                formato: jpg
+                alt: Janela Criar novo webhook com nome e URL de exemplo e a lista de produtos aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 14.8
+                    largura: 27.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do webhook</strong>.
+          - titulo: Cole a <strong>URL</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Cole o endereço do sistema que vai receber os dados. Ele começa com <strong>https://</strong>.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/2
+                formato: jpg
+                alt: Campo URL preenchido com um endereço de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 25.8
+                    largura: 27.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>URL</strong>.
+          - titulo: Escolha os <strong>Produtos</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Produtos</strong> e marque os produtos que devem disparar o webhook. Marque <strong>Todos</strong> para usar todos os produtos.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/2
+                formato: jpg
+                alt: Lista de produtos aberta com o primeiro produto marcado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 36.8
+                    largura: 27.12
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 45.4
+                    largura: 27.25
+                    altura: 50.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Produtos</strong>: mostra os produtos escolhidos."
+                  - letra: B
+                    html: A lista. Use <strong>Buscar...</strong> para achar um produto e <strong>Carregar mais 5</strong> para ver mais.
+          - titulo: Escolha os <strong>Eventos</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Eventos</strong>. O campo já vem com <strong>Todos</strong>. Para mandar só alguns, desmarque <strong>Todos</strong> e marque os eventos que quiser. Role a lista para ver todos os grupos.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/3
+                formato: jpg
+                alt: Lista de eventos aberta, com Todos e os grupos Pedido e Transacional marcados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 47
+                    largura: 27.12
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 71.88
+                    topo: 62
+                    largura: 26.5
+                    altura: 5.2
+                  - letra: C
+                    esquerda: 71.88
+                    topo: 66.2
+                    largura: 26.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Eventos</strong>.
+                  - letra: B
+                    html: "<strong>Todos</strong>: marca ou desmarca todos os eventos."
+                  - letra: C
+                    html: Os eventos vêm em grupos, como <strong>Pedido</strong> e <strong>Transacional</strong>.
+          - titulo: Copie o <strong>Token de segurança</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>O token já vem pronto. Copie o código e entregue a quem cuida do outro sistema. Com ele, o sistema confere que os dados vieram do seu checkout.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p>Não mostre o token para mais ninguém.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/4
+                formato: jpg
+                alt: Janela Criar novo webhook com o token escondido e o botão Criar webhook (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 57.2
+                    largura: 27.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Token de segurança</strong>.
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Confira os campos e clique em <strong>Criar webhook</strong>, no fim da janela.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/4
+                formato: jpg
+                alt: Botão Criar webhook no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.88
+                    topo: 90.8
+                    largura: 10.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar webhook</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu webhook aparece na lista, ligado. A partir de agora, ele avisa o outro sistema a cada evento escolhido.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Editar ou desligar um webhook
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na lista de <strong>Webhooks</strong>, cada linha tem uma chave e um lápis.</p>
+      - tipo: passos
+        itens:
+          - titulo: Para editar, clique no lápis
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Editar webhook</strong>, igual à de criar. Mude o que quiser e clique em <strong>Salvar alterações</strong>.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Lista de webhooks com o lápis de editar em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.38
+                    topo: 69.8
+                    largura: 3.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O lápis.
+          - titulo: Para desligar, clique na chave de <strong>Status</strong>
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Azul quer dizer ligado. Cinza quer dizer desligado. Clique de novo para ligar.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p>A chave muda na hora, sem pedir confirmação.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Lista de webhooks com a chave de Status em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.25
+                    topo: 70.8
+                    largura: 4.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Status</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu webhook está do jeito que você quer.</p>
+  - id: colunas
+    rotulo: Outra tarefa
+    titulo: Escolher as colunas da lista
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Esconda as colunas da lista que você não precisa ver.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Visualizar</strong>
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre o menu <strong>Exibir colunas</strong>.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/5
+                formato: jpg
+                alt: Menu Exibir colunas aberto abaixo do botão Visualizar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.88
+                    topo: 55.2
+                    largura: 10.38
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Visualizar</strong>.
+          - titulo: Desmarque as colunas que quer esconder
+            onde: Webhooks › Visualizar › Exibir colunas
+            blocos:
+              - tipo: texto
+                html: <p>Cada coluna marcada aparece na lista. Clique numa coluna para tirar ou pôr a marca.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/5
+                formato: jpg
+                alt: Menu Exibir colunas com Nome do webhook, URL, Produtos, Eventos e Status marcados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 61.2
+                    largura: 16.62
+                    altura: 28
+                legenda:
+                  - letra: A
+                    html: <strong>Exibir colunas</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A lista mostra só as colunas marcadas.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que quer dizer cada grupo de eventos?
+            html: "<p><strong>Pedido</strong>: o pedido foi cancelado, expirou ou foi concluído. <strong>Transacional</strong>: o pagamento foi aprovado, recusado ou reembolsado, ou um Pix ou boleto foi gerado. <strong>Liberação de acesso</strong>: o acesso do comprador foi liberado ou tirado. <strong>Outros</strong>: o comprador abandonou o carrinho. <strong>Assinatura</strong>: avisos antes e depois do vencimento e mudanças no ciclo. No fim da lista ficam os eventos de coprodução.</p>"
+          - pergunta: Qual a diferença para os webhooks da Área de membros?
+            html: <p>Os webhooks do checkout avisam sobre vendas e pagamentos. Os da Área de membros avisam sobre os cursos, por exemplo quando um aluno conclui uma aula. <a href="guia:plataformas/webhooks">Veja como criar um webhook na Área de membros</a>.</p>
+          - pergunta: Preciso saber programar?
+            html: <p>Você não. Mas o sistema que recebe os dados precisa estar pronto para isso. Quem cuida dele encontra os detalhes técnicos em <strong>Acesse a documentação</strong>, no topo da página Webhooks.</p>
+          - pergunta: Posso apagar um webhook?
+            html: <p>A lista não tem botão de apagar. Para parar os envios, desligue a chave de <strong>Status</strong>.</p>
+relacionados:
+  - vendas/automacoes
+  - vendas/integrar-crm
+  - vendas/whatsapp-grupos
+  - vendas/ferramentas

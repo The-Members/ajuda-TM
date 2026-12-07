@@ -1,0 +1,203 @@
+slug: plataformas/exportar-alunos
+area: plataformas
+idioma: pt
+titulo: Como exportar a base de alunos
+resumo: Baixe a lista dos seus alunos e das matrículas em um arquivo de planilha.
+resumo_busca: Baixe todos os alunos e as matrículas em um arquivo CSV, pelo relatório Alunos e matrículas.
+palavras_chave:
+  - exportar
+  - exportação
+  - base de alunos
+  - lista de alunos
+  - baixar alunos
+  - planilha
+  - csv
+  - excel
+  - relatório de alunos
+  - matrículas
+  - download
+  - e-mails dos alunos
+fatos:
+  - Arquivo <b>CSV</b>, com <b>todas as linhas</b>
+  - Link válido por <b>7 dias</b>
+  - Escolha o <b>período</b> e os <b>produtos</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai baixar um arquivo com os seus alunos, os produtos de cada um e a situação da matrícula. Você escolhe o período e os produtos.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Relatórios</strong>
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua plataforma e clique em <strong>Relatórios</strong>.</p>
+              - tipo: figura
+                imagem: exportar-alunos/1
+                formato: jpg
+                alt: Central de Relatórios com a aba Relatórios, o filtro Alunos e o relatório Alunos e matrículas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 6.8
+                    largura: 6
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Relatórios</strong>.
+          - titulo: Abra <strong>Alunos e matrículas</strong>
+            onde: Área de membros › Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Alunos</strong> para ver só os relatórios de alunos. Depois clique em <strong>Abrir</strong> no relatório <strong>Alunos e matrículas</strong>.</p>
+              - tipo: figura
+                imagem: exportar-alunos/1
+                formato: jpg
+                alt: Filtro Alunos e o cartão do relatório Alunos e matrículas com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 42.8
+                    largura: 6.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Alunos</strong>: mostra só os relatórios de alunos."
+                  - letra: B
+                    html: "<strong>Alunos e matrículas</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período
+            onde: Relatórios › Alunos e matrículas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Clique em um atalho, como <strong>12 meses</strong>. Ou clique nas datas e escolha o início e o fim.</p>
+              - tipo: figura
+                imagem: exportar-alunos/2
+                formato: jpg
+                alt: Filtros do relatório Alunos e matrículas com o período 12 meses escolhido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 23.4
+                    largura: 22.75
+                    altura: 19.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Período</strong>: os atalhos e as datas."
+          - titulo: Escolha os produtos e clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Alunos e matrículas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Para baixar só alguns produtos, clique em <strong>Produtos</strong> e marque-os. Para baixar todos, deixe <strong>Todos</strong>. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: exportar-alunos/2
+                formato: jpg
+                alt: Filtro Produtos e o botão Aplicar filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 79
+                    largura: 22.75
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 8
+                    topo: 90
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Produtos</strong>: deixe <strong>Todos</strong> ou marque os produtos."
+                  - letra: B
+                    html: "<strong>Aplicar filtros</strong>: atualiza a tabela."
+          - titulo: Clique em <strong>Baixar</strong>
+            onde: Relatórios › Alunos e matrículas
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a mensagem <strong>Estamos gerando o arquivo</strong>. O arquivo traz todas as linhas, não só as da tela.</p>
+              - tipo: figura
+                imagem: exportar-alunos/2
+                formato: jpg
+                alt: Botão Baixar acima da tabela do relatório (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 11.6
+                    largura: 8.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Baixar</strong>: pede o arquivo."
+          - titulo: Em <strong>Arquivos gerados</strong>, clique em <strong>Baixar</strong>
+            onde: Relatórios › Alunos e matrículas › Arquivos gerados
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até o fim. Espere a situação mudar para <strong>Pronto</strong> e clique em <strong>Baixar</strong> na linha do arquivo.</p>
+              - tipo: figura
+                imagem: exportar-alunos/3
+                formato: jpg
+                alt: Lista Arquivos gerados com um arquivo Pronto de 120 linhas e o botão Baixar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.75
+                    topo: 86.4
+                    largura: 8.25
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 89.12
+                    topo: 88.2
+                    largura: 7.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Pronto</strong>: o arquivo está pronto. Antes disso aparece <strong>Na fila</strong> ou <strong>Gerando</strong>."
+                  - letra: B
+                    html: "<strong>Baixar</strong>: salva o arquivo no seu computador."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A base de alunos está no seu computador, em um arquivo CSV.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que vem no arquivo?
+            html: "<p>As colunas do relatório: <strong>Aluno</strong>, <strong>E-mail</strong>, <strong>Produto</strong>, <strong>Situação</strong>, <strong>Entrada</strong>, <strong>Vencimento</strong>, <strong>Cancelamento</strong>, <strong>Forma de pagamento</strong>, <strong>Forma de cancelamento</strong> e <strong>Removida em</strong>. Cada linha é uma matrícula.</p>"
+          - pergunta: Como abro o arquivo?
+            html: <p>É um arquivo CSV. Abra com o Excel, o Google Planilhas ou outro programa de planilhas.</p>
+          - pergunta: Posso baixar mais de 2 anos?
+            html: <p>Sim. A tela mostra até 2 anos, mas o arquivo aceita períodos maiores. Escolha as datas e clique em <strong>Baixar</strong>.</p>
+          - pergunta: Por quanto tempo o arquivo fica disponível?
+            html: <p>O link vale por 7 dias e é só seu. Depois disso, baixe de novo.</p>
+relacionados:
+  - plataformas/turmas
+  - plataformas/gerenciar-aluno
+  - plataformas/importar-alunos-csv
+  - plataformas/relatorios

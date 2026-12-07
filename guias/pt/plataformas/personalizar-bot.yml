@@ -1,0 +1,239 @@
+slug: plataformas/personalizar-bot
+area: plataformas
+idioma: pt
+titulo: Como personalizar o bot de gravação
+resumo: Mude o nome e a imagem que o MentorBot mostra nas reuniões e escolha se as gravações vão direto para o portal.
+resumo_busca: "Em Mentorias › Reuniões › Personalização do bot: mude o nome e a imagem do bot de gravação e escolha se as gravações vão direto para o portal."
+palavras_chave:
+  - bot
+  - mentorbot
+  - bot de gravação
+  - personalizar bot
+  - nome do bot
+  - imagem do bot
+  - foto do bot
+  - gravação
+  - compartilhar gravações
+  - portal
+  - reuniões
+  - mentoria
+fatos:
+  - Vale para <b>toda a organização</b>
+  - Imagem <b>16:9</b>, em JPEG, até <b>1,25 MB</b>
+  - Sem imagem, o bot usa a logo <b>The Members</b>
+  - Recurso em <b>BETA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai dar um nome e uma imagem ao bot que grava suas reuniões. Também vai escolher se as gravações vão direto para o portal dos alunos.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Personalização do bot
+            onde: Mentorias › Reuniões › Personalização do bot
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Mentorias</strong>, clique em <strong>Reuniões</strong>. Depois, clique em <strong>Personalização do bot</strong>.</p>
+              - tipo: figura
+                imagem: personalizar-bot/1
+                formato: jpg
+                alt: Aba Personalização do bot
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20
+                    topo: 33.4
+                    largura: 14.38
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Personalização do bot</strong>.
+          - titulo: Digite o nome do bot
+            onde: Mentorias › Reuniões › Personalização do bot
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do bot na reunião</strong>, digite o nome que os participantes vão ver. A <strong>Pré-visualização</strong> mostra o nome na hora.</p>
+              - tipo: figura
+                imagem: personalizar-bot/2
+                formato: jpg
+                alt: Formulário Nome e imagem do bot com o nome de exemplo Mentoria Exemplo e a pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 32.4
+                    largura: 46
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 67.75
+                    topo: 33.4
+                    largura: 24.5
+                    altura: 22.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do bot na reunião</strong>.
+                  - letra: B
+                    html: <strong>Pré-visualização</strong> do bot na reunião.
+          - titulo: Escolha se as gravações vão para o portal
+            onde: Mentorias › Reuniões › Personalização do bot
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Compartilhar gravações automaticamente no portal</strong> marcado para liberar cada gravação aos alunos assim que ficar pronta. Desmarque para liberar você mesmo, reunião por reunião.</p>
+              - tipo: figura
+                imagem: personalizar-bot/2
+                formato: jpg
+                alt: Formulário Nome e imagem do bot com o nome de exemplo Mentoria Exemplo e a pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 42.8
+                    largura: 46
+                    altura: 12.8
+                legenda:
+                  - letra: A
+                    html: Caixa <strong>Compartilhar gravações automaticamente no portal</strong>.
+          - titulo: Escolha uma imagem
+            onde: Mentorias › Reuniões › Personalização do bot
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Carregar imagem</strong>, clique no botão e escolha uma imagem JPEG do seu computador. A janela <strong>Recortar imagem</strong> abre.</p>
+              - tipo: figura
+                imagem: personalizar-bot/2
+                formato: jpg
+                alt: Formulário Nome e imagem do bot com o nome de exemplo Mentoria Exemplo e a pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 75.8
+                    largura: 46
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Carregar imagem</strong>.
+          - titulo: Ajuste o recorte
+            onde: Mentorias › Reuniões › Personalização do bot › Recortar imagem
+            blocos:
+              - tipo: texto
+                html: <p>Arraste e redimensione a moldura para escolher a parte da imagem que aparece. A moldura segue o formato 16:9.</p>
+              - tipo: figura
+                imagem: personalizar-bot/3
+                formato: jpg
+                alt: Janela Recortar imagem com uma imagem de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.12
+                    topo: 27.6
+                    largura: 54.12
+                    altura: 49.4
+                legenda:
+                  - letra: A
+                    html: Moldura do recorte.
+          - titulo: Clique em Aplicar recorte
+            onde: Mentorias › Reuniões › Personalização do bot › Recortar imagem
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Aplicar recorte</strong>.</p>
+              - tipo: figura
+                imagem: personalizar-bot/3
+                formato: jpg
+                alt: Janela Recortar imagem com uma imagem de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.25
+                    topo: 82.4
+                    largura: 11.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Aplicar recorte</strong>.
+          - titulo: Confira a pré-visualização
+            onde: Mentorias › Reuniões › Personalização do bot
+            blocos:
+              - tipo: texto
+                html: <p>Veja a nova imagem na <strong>Pré-visualização</strong>. Abaixo do botão, <strong>Por guardar</strong> mostra o nome do arquivo.</p>
+              - tipo: figura
+                imagem: personalizar-bot/4
+                formato: jpg
+                alt: Formulário com a imagem de exemplo por guardar e a pré-visualização atualizada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.75
+                    topo: 33.4
+                    largura: 24.5
+                    altura: 22.6
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 75.8
+                    largura: 50.25
+                    altura: 11.4
+                legenda:
+                  - letra: A
+                    html: <strong>Pré-visualização</strong> com a nova imagem.
+                  - letra: B
+                    html: "<strong>Por guardar</strong>: a imagem que será salva."
+          - titulo: Clique em Guardar personalização
+            onde: Mentorias › Reuniões › Personalização do bot
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Guardar personalização</strong>.</p>
+              - tipo: figura
+                imagem: personalizar-bot/4
+                formato: jpg
+                alt: Formulário com a imagem de exemplo por guardar e a pré-visualização atualizada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 88.6
+                    largura: 15.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Guardar personalização</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O bot vai usar esse nome e essa imagem nas próximas reuniões que gravar.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Isso vale para todas as mentorias?
+            html: <p>Sim. O nome, a imagem e a opção de compartilhar valem para toda a organização.</p>
+          - pergunta: O que acontece se eu não enviar uma imagem?
+            html: <p>O bot usa a logo The Members.</p>
+          - pergunta: A mudança vale para uma reunião que já está acontecendo?
+            html: <p>Não. O nome e a imagem vão para o bot nas novas reuniões.</p>
+          - pergunta: Se eu desmarcar o compartilhamento, como libero uma gravação?
+            html: '<p>Você libera cada gravação depois, nos detalhes da reunião: na lista de <strong>Reuniões</strong>, clique em <strong>Ver reunião</strong>. <a href="guia:plataformas/ver-reuniao#portal">Veja como publicar a gravação no portal</a>.</p>'
+          - pergunta: Para que serve a aba MentorBot?
+            html: <p>Por enquanto ela só mostra <strong>Em breve</strong>.</p>
+relacionados:
+  - plataformas/reunioes-mentoria
+  - plataformas/ver-reuniao
+  - plataformas/abas-mentorias
+  - plataformas/conectar-google-calendar

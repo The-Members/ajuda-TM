@@ -1,0 +1,394 @@
+slug: vendas/automacoes
+area: vendas
+idioma: pt
+titulo: Como enviar suas vendas para o Zapier, Make, n8n ou Pluga
+resumo: Ligue o checkout a uma ferramenta de automação ou de e-mail. A cada venda, ela recebe os dados e faz o resto sozinha.
+resumo_busca: Copie a URL do webhook no Zapier, Make, n8n, Pluga ou na sua ferramenta de e-mail e cole num novo webhook em Vendas › Ferramentas › Webhooks.
+palavras_chave:
+  - automação
+  - automações
+  - integração
+  - zapier
+  - zap
+  - catch hook
+  - make
+  - integromat
+  - custom webhook
+  - n8n
+  - pluga
+  - pluga webhooks
+  - e-mail marketing
+  - disparador de e-mails
+  - abandono de carrinho
+  - webhook
+  - url do webhook
+fatos:
+  - Funciona com <b>Zapier</b>, <b>Make</b>, <b>n8n</b> e <b>Pluga</b>
+  - Também com ferramentas de <b>e-mail</b>
+  - Você escolhe os <b>produtos</b> e os <b>eventos</b>
+  - "Sem código: só <b>copiar e colar</b> uma URL"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai copiar um endereço (<strong>URL</strong>) na sua ferramenta de automação. Depois, vai colar esse endereço num webhook do checkout. Um webhook é um aviso automático que o checkout manda a cada venda.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma conta no Zapier, no Make, no n8n, na Pluga ou na sua ferramenta de e-mail.
+          - Saber criar um webhook no checkout. <a href="guia:vendas/webhooks-checkout">Veja como criar um webhook no checkout</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Copie a URL na sua ferramenta
+            onde: Fora do painel
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua ferramenta e crie uma automação que começa com um webhook. Ela gera uma URL. Copie essa URL. Siga a parte da sua ferramenta:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - <a href="#zapier">No Zapier</a>
+                  - <a href="#make">No Make</a>
+                  - <a href="#n8n">No n8n</a>
+                  - <a href="#pluga">Na Pluga</a>
+                  - <a href="#email">Na ferramenta de e-mail</a>
+          - titulo: Abra os <strong>Webhooks</strong>
+            onde: Menu › Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>No painel, clique em <strong>Vendas</strong> e abra a aba <strong>Ferramentas</strong>. No cartão <strong>Webhooks</strong>, clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Webhooks e o botão Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 36.6
+                    largura: 28
+                    altura: 33
+                  - letra: B
+                    esquerda: 83.12
+                    topo: 59.4
+                    largura: 8.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Webhooks</strong>.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Novo webhook</strong>
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar novo webhook</strong>, à direita.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Página Webhooks com o botão Novo webhook (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Novo webhook</strong>.
+          - titulo: Dê um nome e cole a <strong>URL</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do webhook</strong>, use o nome da ferramenta, por exemplo "Zapier". Em <strong>URL</strong>, cole a URL que você copiou no passo 1.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/2
+                formato: jpg
+                alt: Janela Criar novo webhook com nome e URL de exemplo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 14.8
+                    largura: 27.12
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 25.8
+                    largura: 27.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do webhook</strong>.
+                  - letra: B
+                    html: "<strong>URL</strong>: cole aqui a URL da ferramenta."
+          - titulo: Escolha os <strong>Produtos</strong> e os <strong>Eventos</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Produtos</strong>, marque os produtos que vão para a ferramenta. Em <strong>Eventos</strong>, deixe <strong>Todos</strong> ou marque só os que a sua automação usa.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/3
+                formato: jpg
+                alt: Lista de eventos aberta, com Todos e os grupos Pedido e Transacional marcados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 47
+                    largura: 27.12
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 71.88
+                    topo: 62
+                    largura: 26.5
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: <strong>Eventos</strong>.
+                  - letra: B
+                    html: "<strong>Todos</strong>: marca ou desmarca todos os eventos."
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no fim da janela. O webhook aparece na lista, ligado.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/4
+                formato: jpg
+                alt: Botão Criar webhook no fim da janela (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.88
+                    topo: 90.8
+                    largura: 10.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar webhook</strong>.
+          - titulo: Confira na sua ferramenta
+            onde: Fora do painel
+            blocos:
+              - tipo: texto
+                html: <p>Espere o primeiro evento, como um Pix gerado ou uma venda. Depois, abra a sua ferramenta e veja se os dados chegaram. A parte de cada ferramenta diz onde olhar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A cada evento escolhido, o checkout manda os dados para a sua ferramenta, e a automação roda sozinha.</p>
+  - id: zapier
+    rotulo: Zapier
+    titulo: No Zapier
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O Zapier só tem telas em inglês.</p>
+      - tipo: passos
+        itens:
+          - titulo: Crie um Zap
+            onde: Zapier › + Create
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>+ Create</strong> e depois em <strong>Zap workflows</strong>.</p>
+          - titulo: Escolha <strong>Webhooks by Zapier</strong>
+            onde: Zapier › Trigger
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Trigger</strong> e escolha <strong>Webhooks by Zapier</strong>. Em <strong>Event</strong>, escolha <strong>Catch Hook</strong> e clique em <strong>Continue</strong> duas vezes.</p>
+          - titulo: Copie a URL
+            onde: Zapier › Trigger › Test
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Test</strong>, clique em <strong>Copy</strong> ao lado da URL. Crie o webhook no checkout com ela (passos 2 a 6).</p>
+          - titulo: Clique em <strong>Test trigger</strong>
+            onde: Zapier › Trigger › Test
+            blocos:
+              - tipo: texto
+                html: <p>Depois do primeiro evento, volte ao Zapier e clique em <strong>Test trigger</strong>. Escolha o registro que chegou e clique em <strong>Continue with selected record</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Zapier recebeu os dados. Agora adicione as ações do seu Zap e ligue o Zap.</p>
+  - id: make
+    rotulo: Make
+    titulo: No Make
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O Make só tem telas em inglês.</p>
+      - tipo: passos
+        itens:
+          - titulo: Crie um cenário
+            onde: Make › Scenarios
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Create scenario</strong>, no canto de cima, à direita.</p>
+          - titulo: Escolha <strong>Custom webhook</strong>
+            onde: Make › Scenario
+            blocos:
+              - tipo: texto
+                html: <p>Busque por <strong>Webhooks</strong> e escolha <strong>Custom webhook</strong>.</p>
+          - titulo: Dê um nome ao webhook
+            onde: Make › Custom webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Add</strong>. Em <strong>Webhook name</strong>, digite um nome, por exemplo "TheMembers". Clique em <strong>Save</strong>.</p>
+          - titulo: Copie a URL
+            onde: Make › Custom webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Copy address to clipboard</strong>. Crie o webhook no checkout com essa URL (passos 2 a 6).</p>
+          - titulo: Clique em <strong>Run once</strong>
+            onde: Make › Scenario
+            blocos:
+              - tipo: texto
+                html: <p>O Make fica esperando. Quando o primeiro evento chegar, ele aprende quais dados vêm do checkout.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Make recebeu os dados. Agora adicione os próximos módulos e ligue o cenário.</p>
+  - id: n8n
+    rotulo: n8n
+    titulo: No n8n
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O n8n mostra as telas em inglês.</p>
+      - tipo: passos
+        itens:
+          - titulo: Crie um workflow
+            onde: n8n › Overview
+            blocos:
+              - tipo: texto
+                html: <p>Clique no <strong>+</strong> do menu e escolha <strong>Workflow</strong>.</p>
+          - titulo: Adicione o passo <strong>Webhook</strong>
+            onde: n8n › Workflow
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Add first step</strong>, busque por <strong>Webhook</strong> e escolha essa opção.</p>
+          - titulo: Escolha <strong>POST</strong>
+            onde: n8n › Webhook
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>HTTP Method</strong>, escolha <strong>POST</strong>. Na autenticação, deixe <strong>None</strong>.</p>
+          - titulo: Copie a <strong>Production URL</strong>
+            onde: n8n › Webhook › Webhook URLs
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Webhook URLs</strong>, clique em <strong>Production URL</strong> e copie o endereço. Crie o webhook no checkout com ele (passos 2 a 6).</p>
+          - titulo: Publique o workflow
+            onde: n8n › Workflow
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Publish</strong>. A <strong>Production URL</strong> só recebe dados com o workflow publicado.</p>
+      - tipo: aviso
+        estilo: info
+        html: "<p>A <strong>Test URL</strong> serve só para testar: ela fica ativa por 2 minutos depois de <strong>Listen for test event</strong>. No checkout, use a <strong>Production URL</strong>.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cada evento aparece na aba <strong>Executions</strong> do n8n.</p>
+  - id: pluga
+    rotulo: Pluga
+    titulo: Na Pluga
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Crie uma automatização
+            onde: Pluga
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar automatização</strong>. Dê um nome e confirme.</p>
+          - titulo: Escolha <strong>Pluga Webhooks</strong>
+            onde: Pluga › Ferramenta de origem
+            blocos:
+              - tipo: texto
+                html: <p>Na ferramenta, escolha <strong>Pluga Webhooks</strong>. No gatilho, escolha <strong>Notificação recebida</strong>. Clique em <strong>Continuar</strong>.</p>
+          - titulo: Conecte uma conta
+            onde: Pluga › Pluga Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Conecte uma conta nova e continue.</p>
+          - titulo: Copie a URL
+            onde: Pluga › Pluga Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>A Pluga mostra uma URL só desta automatização. Copie a URL e crie o webhook no checkout com ela (passos 2 a 6).</p>
+          - titulo: Termine a automatização
+            onde: Pluga › Destinos e ações
+            blocos:
+              - tipo: texto
+                html: <p>Escolha para onde os dados vão e o que fazer com eles. Depois, finalize a automatização.</p>
+      - tipo: aviso
+        estilo: warn
+        html: <p>Os nomes dos botões da Pluga podem mudar um pouco. Se ela pedir um modelo dos dados, use os exemplos da <strong>documentação</strong> do link <strong>Acesse a documentação</strong>, no topo da página Webhooks.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A cada evento escolhido, a Pluga recebe os dados e roda a automatização.</p>
+  - id: email
+    rotulo: E-mail
+    titulo: Na ferramenta de e-mail
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Muitas ferramentas de e-mail marketing recebem webhooks. Com isso, elas mandam e-mails sozinhas a cada venda.</p>
+      - tipo: passos
+        itens:
+          - titulo: Ache a URL de webhook
+            onde: Sua ferramenta de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Procure a área de webhooks ou de integrações da sua ferramenta. Copie a URL que ela der para receber dados.</p>
+          - titulo: Crie o webhook no checkout
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Siga os passos 2 a 6. Dê ao webhook o nome da ferramenta. Em <strong>Eventos</strong>, marque só o que deve gerar um e-mail.</p>
+          - titulo: Monte o fluxo de e-mails
+            onde: Sua ferramenta de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Na sua ferramenta, crie o fluxo que começa quando o webhook chega.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Quer mandar um e-mail para quem não terminou a compra? Em <strong>Eventos</strong>, marque <strong>Abandono de carrinho</strong>, no grupo <strong>Outros</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A sua ferramenta manda os e-mails sozinha a cada evento escolhido.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Uso o ActiveCampaign. Preciso de um webhook?
+            html: <p>Não. O ActiveCampaign tem ligação própria nas Ferramentas. <a href="guia:vendas/activecampaign-utmify">Veja como conectar o ActiveCampaign</a>.</p>
+          - pergunta: Posso ligar mais de uma ferramenta?
+            html: <p>Sim. Crie um webhook para cada ferramenta, cada um com a sua URL.</p>
+          - pergunta: Os dados não chegaram. O que eu confiro?
+            html: <p>Veja se a URL foi colada inteira e se a chave de <strong>Status</strong> do webhook está ligada. Confira também se o produto e o evento estão marcados. No n8n, o workflow precisa estar publicado.</p>
+          - pergunta: Onde vejo quais dados o checkout manda?
+            html: <p>Na página <strong>Webhooks</strong>, clique em <strong>Acesse a documentação</strong>. Lá estão os exemplos de cada evento.</p>
+relacionados:
+  - vendas/webhooks-checkout
+  - vendas/integrar-crm
+  - vendas/whatsapp-grupos
+  - vendas/activecampaign-utmify

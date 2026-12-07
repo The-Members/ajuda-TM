@@ -1,0 +1,341 @@
+slug: plataformas/letreiro
+area: plataformas
+idioma: pt
+titulo: Como criar o letreiro das aulas
+resumo: Coloque um texto que passa correndo embaixo de todas as aulas, com o nome dos alunos e um link, se quiser.
+resumo_busca: Em Edição › Página de aula › Letreiro, clique em Criar letreiro, escreva o texto (use $nome_aluno para nomes de alunos), escolha a velocidade e o produto e clique em Salvar.
+palavras_chave:
+  - letreiro
+  - letreiro animado
+  - tarja rotativa
+  - texto em movimento
+  - animação de texto
+  - texto interativo
+  - $nome_aluno
+  - nome do aluno
+  - página de aula
+  - aviso na aula
+  - link na aula
+fatos:
+  - <b>1</b> letreiro por plataforma
+  - Aparece em <b>todas</b> as aulas
+  - Velocidade de <b>10</b> a <b>150</b>
+  - Nada muda até você clicar em <b>Salvar</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar o letreiro: uma faixa com um texto que se move para o lado, logo abaixo do conteúdo de cada aula.</p><p>Use para avisos, o contato do suporte ou o link de uma oferta.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua plataforma aberta com a sua conta de dono, para ver o botão <strong>Edição</strong>. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma</a>.
+          - Um produto criado. O letreiro pede um produto, mesmo sem usar nomes de alunos. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/1
+                formato: jpg
+                alt: Página inicial da plataforma do aluno com o botão Edição no alto, à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Página de aula</strong>
+            onde: Edição › Página de aula
+            blocos:
+              - tipo: figura
+                imagem: aparencia/1
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Página de aula
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 86.4
+                    largura: 35
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Página de aula</strong>.
+          - titulo: Clique em <strong>Letreiro</strong>
+            onde: Edição › Página de aula › Letreiro
+            blocos:
+              - tipo: figura
+                imagem: aparencia/5
+                formato: jpg
+                alt: Menu Página de aula com as opções Ajustes gerais e Letreiro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 22.6
+                    largura: 35.75
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Letreiro</strong>.
+          - titulo: Clique em <strong>Criar letreiro</strong>
+            onde: Letreiro › Meus letreiros
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Novo letreiro</strong>.</p>
+              - tipo: figura
+                imagem: letreiro/1
+                formato: jpg
+                alt: Painel Letreiro com a lista Meus letreiros e o botão Criar letreiro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 35.4
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar letreiro</strong>.
+              - tipo: aviso
+                estilo: info
+                html: '<p>Cada plataforma tem só um letreiro. Se já existe um, o botão fica cinza: <a href="#editar-remover">edite o letreiro</a> em vez de criar outro.</p>'
+          - titulo: Digite o texto
+            onde: Novo letreiro › Texto do letreiro
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Texto do letreiro</strong>, escreva a mensagem. Para mostrar o nome de um aluno, escreva <strong>$nome_aluno</strong> no texto. Por exemplo: “$nome_aluno acabou de entrar na turma!”.</p>"
+              - tipo: figura
+                imagem: letreiro/3
+                formato: jpg
+                alt: Janela do letreiro com um texto de exemplo, a velocidade 40, a pré-visualização, o produto, o link e o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 7.6
+                    largura: 35
+                    altura: 20.8
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Texto do letreiro</strong> e a dica sobre <strong>$nome_aluno</strong>.
+          - titulo: Escolha a velocidade
+            onde: Novo letreiro › Definir velocidade do texto
+            blocos:
+              - tipo: texto
+                html: <p>Arraste a bolinha em <strong>Definir velocidade do texto</strong>. Quanto maior o número, mais rápido o texto passa. A <strong>Pré-visualização</strong> mostra como fica.</p>
+              - tipo: figura
+                imagem: letreiro/3
+                formato: jpg
+                alt: Janela do letreiro com a barra de velocidade e a pré-visualização (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 31.2
+                    largura: 35
+                    altura: 9.2
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 42.6
+                    largura: 35
+                    altura: 18.2
+                legenda:
+                  - letra: A
+                    html: Barra <strong>Definir velocidade do texto</strong> (de 10 a 150; começa em 40).
+                  - letra: B
+                    html: <strong>Pré-visualização</strong> do letreiro.
+          - titulo: Escolha o produto
+            onde: Novo letreiro › Selecione o produto para os nomes aleatórios
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Selecione o produto para os nomes aleatórios</strong>, escolha um produto. O <strong>$nome_aluno</strong> vira o nome de um aluno desse produto, escolhido ao acaso.</p>
+              - tipo: figura
+                imagem: letreiro/3
+                formato: jpg
+                alt: Janela do letreiro com a lista de produtos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 61.2
+                    largura: 35
+                    altura: 10.2
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Selecione o produto para os nomes aleatórios</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O produto não limita quem vê o letreiro. Ele aparece para todos os alunos, em todas as aulas.</p>
+          - titulo: Cole um link (opcional)
+            onde: Novo letreiro › Ao clicar no letreiro, direcionar para
+            blocos:
+              - tipo: texto
+                html: <p>Para abrir uma página quando o aluno clicar no letreiro, cole o link em <strong>Ao clicar no letreiro, direcionar para</strong>. Comece com <strong>https://</strong>.</p>
+              - tipo: figura
+                imagem: letreiro/3
+                formato: jpg
+                alt: Janela do letreiro com o campo de link preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 76.6
+                    largura: 35
+                    altura: 10.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Ao clicar no letreiro, direcionar para</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Novo letreiro
+            blocos:
+              - tipo: texto
+                html: <p>Aparece <strong>Letreiro salvo com sucesso.</strong></p>
+              - tipo: figura
+                imagem: letreiro/3
+                formato: jpg
+                alt: Botão Salvar no fim da janela do letreiro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 91.2
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Confira em uma aula
+            onde: Plataforma do aluno › Curso › Aula
+            blocos:
+              - tipo: texto
+                html: <p>Abra qualquer aula. O letreiro passa logo abaixo do conteúdo da aula.</p>
+              - tipo: figura
+                imagem: letreiro/4
+                formato: jpg
+                alt: Página de uma aula na plataforma do aluno com o letreiro abaixo do conteúdo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 2
+                    topo: 39.8
+                    largura: 67.38
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: O letreiro, passando da direita para a esquerda.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O letreiro aparece em todas as aulas da sua plataforma.</p>
+  - id: editar-remover
+    rotulo: Outra tarefa
+    titulo: Editar ou remover o letreiro
+    nota: Faça isso no mesmo painel, em <strong>Edição › Página de aula › Letreiro</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>⋯</strong>
+            onde: Letreiro › Meus letreiros › ⋯
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos três pontinhos ao lado do texto do letreiro.</p>
+              - tipo: figura
+                imagem: letreiro/1
+                formato: jpg
+                alt: Painel Letreiro com o letreiro na lista e o botão de três pontinhos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 94.5
+                    topo: 24.2
+                    largura: 3.25
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋯</strong> do letreiro.
+          - titulo: Escolha <strong>Editar</strong> ou <strong>Remover</strong>
+            onde: ⋯ › Editar
+            blocos:
+              - tipo: texto
+                html: "<p><strong>Editar</strong> abre a janela <strong>Editar letreiro</strong>, com os mesmos campos. Mude o que quiser e clique em <strong>Salvar</strong>. <strong>Remover</strong> pede confirmação: clique em <strong>Deletar letreiro</strong>.</p>"
+              - tipo: figura
+                imagem: letreiro/2
+                formato: jpg
+                alt: Menu do letreiro aberto com as opções Editar e Remover
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.5
+                    topo: 25.4
+                    largura: 18.25
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 76.5
+                    topo: 30
+                    largura: 18.25
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+                  - letra: B
+                    html: <strong>Remover</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> remover o letreiro não tem volta.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O letreiro foi alterado ou removido.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso ter um letreiro diferente em cada curso?
+            html: <p>Não. A plataforma tem um letreiro só, e ele aparece em todas as aulas de todos os cursos.</p>
+          - pergunta: Por que o botão <strong>Criar letreiro</strong> está cinza?
+            html: <p>Porque a plataforma já tem um letreiro. Clique em <strong>⋯</strong> e em <strong>Editar</strong> para mudar o texto.</p>
+          - pergunta: Que nomes aparecem no lugar de <strong>$nome_aluno</strong>?
+            html: <p>Nomes de alunos do produto que você escolheu, sorteados ao acaso. Se não quiser nomes, escreva o texto sem <strong>$nome_aluno</strong>. A escolha do produto continua obrigatória.</p>
+          - pergunta: Apareceu “Insira uma URL válida”. O que fazer?
+            html: "<p>O link precisa ser completo, começando com <strong>https://</strong>. Por exemplo: https://suapagina.com.br.</p>"
+relacionados:
+  - plataformas/aparencia
+  - plataformas/multidescricao
+  - plataformas/funil-anuncios
+  - plataformas/ver-como-aluno

@@ -1,0 +1,377 @@
+slug: plataformas/comentarios
+area: plataformas
+idioma: pt
+titulo: Como moderar os comentários
+resumo: Ligue os comentários das aulas, escolha se eles precisam da sua aprovação e responda aos alunos.
+resumo_busca: "Em Alunos › Comentários: ligue os comentários, peça aprovação, leia, responda, marque como lido ou apague."
+palavras_chave:
+  - comentários
+  - comentário
+  - moderar comentários
+  - moderação
+  - aprovar comentários
+  - mediante à aprovação
+  - habilitar comentários
+  - responder comentário
+  - comentários das aulas
+  - apagar comentário
+  - deletar comentário
+  - marcar como lido
+  - comunidade
+fatos:
+  - "<b>2</b> chaves: comentários e aprovação"
+  - "<b>4</b> abas: Pendentes, Não lidos, Lidos, Excluídos"
+  - Responda sem sair do painel
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar os comentários nas aulas e decidir se eles aparecem na hora ou só depois da sua aprovação. Depois, vai ler, responder e organizar o que os alunos escrevem.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso com aulas na sua plataforma. Os alunos comentam nas aulas. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra os <strong>Comentários</strong>
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, clique na aba <strong>Alunos</strong>. No menu à esquerda, clique em <strong>Comentários</strong>.</p>
+              - tipo: figura
+                imagem: comentarios/1
+                formato: jpg
+                alt: Tela Comentários com as chaves Habilitar comentários e Mediante à aprovação e as abas Pendentes, Não lidos, Lidos e Excluídos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 45.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Clique em <strong>Comentários</strong>.
+          - titulo: Escolha <strong>Plataforma</strong>
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p><strong>Plataforma</strong> mostra os comentários feitos nas aulas. Ela já vem escolhida.</p>
+              - tipo: figura
+                imagem: comentarios/1
+                formato: jpg
+                alt: Tela Comentários com as chaves Habilitar comentários e Mediante à aprovação e as abas Pendentes, Não lidos, Lidos e Excluídos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 51.4
+                    largura: 15
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Plataforma</strong>: comentários das aulas."
+          - titulo: Ligue os comentários
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Ligue a chave <strong>Habilitar comentários</strong>. Assim, os alunos podem comentar nas aulas.</p>
+              - tipo: figura
+                imagem: comentarios/1
+                formato: jpg
+                alt: Tela Comentários com as chaves Habilitar comentários e Mediante à aprovação e as abas Pendentes, Não lidos, Lidos e Excluídos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 60
+                    largura: 67
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Habilitar comentários</strong>: chave azul = ligada."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a chave não tem botão de salvar. A mudança vale na hora.</p>
+          - titulo: Escolha se quer aprovar antes
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Mediante à aprovação</strong> para ler cada comentário antes de ele aparecer na aula. Desligada, o comentário aparece na hora.</p>
+              - tipo: figura
+                imagem: comentarios/1
+                formato: jpg
+                alt: Tela Comentários com as chaves Habilitar comentários e Mediante à aprovação e as abas Pendentes, Não lidos, Lidos e Excluídos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 64.6
+                    largura: 67
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "<strong>Mediante à aprovação</strong>: ligada, você aprova cada comentário."
+          - titulo: Aprove os comentários novos
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Pendentes</strong>. Ali ficam os comentários esperando a sua aprovação. Aprove cada um no próprio comentário.</p>
+              - tipo: figura
+                imagem: comentarios/1
+                formato: jpg
+                alt: Tela Comentários com as chaves Habilitar comentários e Mediante à aprovação e as abas Pendentes, Não lidos, Lidos e Excluídos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 70
+                    largura: 17.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Pendentes</strong>: comentários para aprovar."
+              - tipo: aviso
+                estilo: info
+                html: <p>Depois de aprovado, o comentário aparece na aula e vai para <strong>Não lidos</strong>.</p>
+          - titulo: Leia os comentários
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Não lidos</strong> para ver os comentários novos.</p>
+              - tipo: figura
+                imagem: comentarios/2
+                formato: jpg
+                alt: Aba Lidos com a lista de comentários dos alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.5
+                    topo: 70
+                    largura: 17.5
+                    altura: 7
+                  - letra: B
+                    esquerda: 62
+                    topo: 70
+                    largura: 17.5
+                    altura: 7
+                  - letra: C
+                    esquerda: 78.5
+                    topo: 70
+                    largura: 17.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Não lidos</strong>: comentários novos."
+                  - letra: B
+                    html: "<strong>Lidos</strong>: os que você já marcou como lidos."
+                  - letra: C
+                    html: "<strong>Excluídos</strong>: os que foram apagados."
+          - titulo: Veja a aula do comentário
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>No comentário, clique em <strong>Ver na aula</strong>. A aula onde o aluno comentou abre.</p>
+              - tipo: figura
+                imagem: comentarios/2
+                formato: jpg
+                alt: Aba Lidos com a lista de comentários dos alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.62
+                    topo: 88.6
+                    largura: 9
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Ver na aula</strong>.
+          - titulo: Responda ao aluno
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Clique no botão de balão. Escreva em <strong>Sua Resposta</strong> e clique em <strong>Responder</strong>.</p>
+              - tipo: figura
+                imagem: comentarios/3
+                formato: jpg
+                alt: Comentário com o campo Sua Resposta e o botão Responder abertos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.25
+                    topo: 7.2
+                    largura: 4.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 31.8
+                    largura: 60.75
+                    altura: 16.6
+                  - letra: C
+                    esquerda: 33.38
+                    topo: 48.2
+                    largura: 9
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O botão de responder.
+                  - letra: B
+                    html: "<strong>Sua Resposta</strong>: escreva aqui."
+                  - letra: C
+                    html: Clique em <strong>Responder</strong>.
+          - titulo: Veja as respostas
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Respostas</strong> para ver o que já foi respondido, com a data.</p>
+              - tipo: figura
+                imagem: comentarios/4
+                formato: jpg
+                alt: Comentário com a resposta da plataforma aberta em Respostas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.38
+                    topo: 35.4
+                    largura: 8.62
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 38.38
+                    topo: 40.6
+                    largura: 55.75
+                    altura: 11.4
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Respostas</strong>.
+                  - letra: B
+                    html: A resposta, com o nome e a data.
+          - titulo: Abra as opções do comentário
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>No comentário, clique no botão <strong>⋯</strong>.</p>
+              - tipo: figura
+                imagem: comentarios/2
+                formato: jpg
+                alt: Aba Lidos com a lista de comentários dos alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90
+                    topo: 88.6
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>⋯</strong>.
+          - titulo: Marque como lido ou apague
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>Marcar como lida</strong> para tirar o comentário de <strong>Não lidos</strong>. Escolha <strong>Deletar</strong> para apagar.</p>
+              - tipo: figura
+                imagem: comentarios/5
+                formato: jpg
+                alt: Menu do comentário aberto com as opções Marcar como lida e Deletar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.38
+                    topo: 47.4
+                    largura: 14.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 75.38
+                    topo: 52.4
+                    largura: 14.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Marcar como lida</strong>: o comentário vai para <strong>Lidos</strong>."
+                  - letra: B
+                    html: "<strong>Deletar</strong>: apaga o comentário."
+          - titulo: Modere a <strong>Comunidade</strong>
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Comunidade</strong> para ver os comentários da comunidade da plataforma.</p>
+              - tipo: figura
+                imagem: comentarios/6
+                formato: jpg
+                alt: Comentários da Comunidade com as abas Pendentes, Rejeitadas e Aprovadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.75
+                    topo: 51.4
+                    largura: 15
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 29
+                    topo: 60
+                    largura: 26.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Comunidade</strong>.
+                  - letra: B
+                    html: <strong>Pendentes</strong>, <strong>Rejeitadas</strong> e <strong>Aprovadas</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Para ligar a moderação de posts em um canal, veja <a href="guia:plataformas/moderar-comunidade">Como moderar a comunidade</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os comentários da sua plataforma estão sob controle. Volte em <strong>Pendentes</strong> e <strong>Não lidos</strong> sempre que quiser.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Desliguei Mediante à aprovação. O que muda?
+            html: <p>Os comentários novos aparecem na aula na hora, sem passar por <strong>Pendentes</strong>.</p>
+          - pergunta: Desliguei Habilitar comentários. Os alunos ainda comentam?
+            html: <p>Não. A chave liga e desliga os comentários nas aulas.</p>
+          - pergunta: Posso responder a uma dúvida aqui?
+            html: <p>Aqui ficam os comentários. As dúvidas têm a sua própria lista, em <strong>Dúvidas</strong>, no mesmo menu. <a href="guia:plataformas/duvidas">Veja como responder dúvidas</a>.</p>
+          - pergunta: Como acho o comentário de um aluno?
+            html: <p>Use o campo <strong>Buscar...</strong> acima da lista. Mude a ordem em <strong>Mais recentes</strong> ou <strong>Mais antigos</strong>.</p>
+relacionados:
+  - plataformas/duvidas
+  - plataformas/menu-alunos
+  - plataformas/criar-curso
+  - plataformas/notificacoes-lembrete

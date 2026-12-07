@@ -1,0 +1,447 @@
+slug: plataformas/conteudo-gratuito-botao-compra
+area: plataformas
+idioma: pt
+titulo: Como oferecer conteúdo gratuito e um botão de compra na vitrine
+resumo: Libere um curso de graça para quem entra com um produto gratuito. Mostre os cursos que a pessoa ainda não tem com um cadeado e um botão de compra.
+resumo_busca: Libere um curso de graça (status Liberado nos Entregáveis), mostre um botão de compra nos cursos bloqueados e escolha se a vitrine mostra o conteúdo bloqueado.
+palavras_chave:
+  - conteúdo gratuito
+  - curso grátis
+  - gratuito
+  - grátis
+  - amostra
+  - degustação
+  - bônus
+  - isca
+  - lead
+  - sem checkout
+  - botão de compra
+  - upsell
+  - + Upsell
+  - cadeado
+  - conteúdo bloqueado
+  - bloqueado
+  - liberado
+  - exibir conteúdo bloqueado
+  - ocultar conteúdo bloqueado
+  - esconder cursos
+  - vitrine
+  - entregáveis
+  - link de venda
+fatos:
+  - "<b>Liberado</b>: o aluno assiste"
+  - "<b>Bloqueado</b>: cadeado e botão de compra"
+  - O status <b>salva na hora</b>
+  - Vale para <b>curso e módulo</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai liberar um curso de graça dentro de um produto gratuito. Quem entrar com esse produto assiste ao curso sem pagar.</p><p>Depois, veja como mostrar um botão de compra nos cursos bloqueados e como esconder da vitrine o que o aluno não tem.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Liberado, Bloqueado e a vitrine
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Liberado
+            html: <p>O curso está no produto do aluno. Ele abre e assiste.</p>
+          - titulo: Bloqueado
+            html: <p>O curso aparece com cadeado. O botão de compra leva para a sua página de venda.</p>
+          - titulo: Exibir conteúdo bloqueado
+            html: <p>Liga ou desliga, na vitrine, os cursos que não estão no produto do aluno.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso pronto. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+          - 'Um produto gratuito: na criação do produto, escolha o checkout <strong>Sem checkout</strong>. <a href="guia:produtos/criar-produto#sem-checkout">Veja como criar um produto sem checkout</a>.'
+          - "Para o botão de compra: o link da página de venda de um produto pago que entrega o mesmo curso como <strong>Liberado</strong>."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Liberar um curso de graça
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o produto gratuito
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Produtos</strong> no menu. Na linha do produto gratuito, clique em <strong>Editar</strong>.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/4
+                formato: jpg
+                alt: Lista de produtos com o botão Editar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 58.8
+                    largura: 6
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Clique em <strong>Entregáveis</strong>
+            onde: Produtos › Produto › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam a plataforma e os cursos que o produto entrega.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/1
+                formato: jpg
+                alt: Página do produto na aba Entregáveis, com a plataforma School Music na lista
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.75
+                    topo: 23.8
+                    largura: 9.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Entregáveis</strong>.
+          - titulo: Abra a lista de cursos
+            onde: Entregáveis › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>Clique no <strong>+</strong> ao lado do nome da plataforma. A lista de <strong>Cursos</strong> se abre.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/1
+                formato: jpg
+                alt: Página do produto na aba Entregáveis, com a plataforma School Music na lista
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.75
+                    topo: 82
+                    largura: 3.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>+</strong> da plataforma.
+          - titulo: Escolha <strong>Liberado</strong>
+            onde: Entregáveis › Cursos
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do curso, abra a lista de status e escolha <strong>Liberado</strong>. O curso ainda não está na lista? Clique em <strong>+ Curso</strong> e adicione. <a href="guia:produtos/entregaveis">Veja como adicionar um curso ao produto</a>.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/2
+                formato: jpg
+                alt: Lista de Cursos dos Entregáveis com o curso Testes da equipe no status Liberado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50
+                    topo: 61.4
+                    largura: 32.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista de status com <strong>Liberado</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o status muda na hora, sem botão de salvar.</p>
+          - titulo: Convide as pessoas
+            onde: Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>Crie um convite com esse produto e envie o link. Quem se cadastrar pelo link ganha o curso. <a href="guia:plataformas/convites">Veja como criar um convite</a>.</p>
+              - tipo: figura
+                imagem: convites/3
+                formato: jpg
+                alt: Janela Novo convite com o campo Adicionar produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 72.4
+                    largura: 36.12
+                    altura: 14.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Adicionar produtos</strong>: escolha o produto gratuito."
+              - tipo: aviso
+                estilo: info
+                html: <p>Para dar o curso a alunos que você já tem, <a href="guia:plataformas/importar-alunos-csv">importe a lista em um CSV</a> com esse produto.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quem entrar com o produto gratuito assiste ao curso sem pagar.</p>
+  - id: botao-compra
+    rotulo: Outra tarefa
+    titulo: Mostrar um botão de compra
+    nota: Mostre um curso com cadeado e um botão que leva para a página de venda.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha <strong>Bloqueado</strong>
+            onde: Produtos › Produto › Entregáveis › Cursos
+            blocos:
+              - tipo: texto
+                html: <p>Abra os Entregáveis do produto gratuito, como no <a href="#passo-a-passo">passo a passo acima</a>. Na linha do curso pago, escolha <strong>Bloqueado</strong>.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/3
+                formato: jpg
+                alt: Lista de Cursos dos Entregáveis com o curso no status Bloqueado e o botão + Upsell
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50
+                    topo: 61.4
+                    largura: 22.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista de status com <strong>Bloqueado</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o status muda na hora, sem botão de salvar.</p>
+          - titulo: Clique em <strong>+ Upsell</strong>
+            onde: Entregáveis › Cursos › + Upsell
+            blocos:
+              - tipo: texto
+                html: <p>O botão aparece ao lado do status <strong>Bloqueado</strong>.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/3
+                formato: jpg
+                alt: Lista de Cursos dos Entregáveis com o curso no status Bloqueado e o botão + Upsell
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 72.62
+                    topo: 61.4
+                    largura: 9.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>+ Upsell</strong>.
+          - titulo: Cole o link e escreva o texto
+            onde: + Upsell › Upsell
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Link personalizado de venda</strong>, cole o link da página de venda. Em <strong>Texto do botão (CTA)</strong>, escreva o texto do botão.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/4
+                formato: jpg
+                alt: Janela Upsell com o link e o texto do botão preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.38
+                    topo: 18.2
+                    largura: 37.25
+                    altura: 10.2
+                  - letra: B
+                    esquerda: 61.38
+                    topo: 30.8
+                    largura: 37.25
+                    altura: 10
+                legenda:
+                  - letra: A
+                    html: <strong>Link personalizado de venda</strong>.
+                  - letra: B
+                    html: <strong>Texto do botão (CTA)</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: + Upsell › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>O botão de compra aparece no curso para quem tem o produto gratuito.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/4
+                formato: jpg
+                alt: Janela Upsell com o link e o texto do botão preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 57.8
+                    largura: 14.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Abra o curso e clique em <strong>Informações</strong>
+            onde: Área de membros › Conteúdo › Curso › Informações
+            blocos:
+              - tipo: texto
+                html: <p>Agora, o botão para quem não tem o curso em nenhum produto. Na aba <strong>Conteúdo</strong>, abra o curso.</p>
+              - tipo: figura
+                imagem: criar-modulo/2
+                formato: jpg
+                alt: Página do curso na aba Módulos, com as abas Módulos, Informações e Certificado (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.5
+                    topo: 24.6
+                    largura: 7.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Informações</strong>.
+          - titulo: Preencha o link e o texto
+            onde: Conteúdo › Curso › Informações
+            blocos:
+              - tipo: texto
+                html: <p>No fim da página, cole o link em <strong>Link de venda do plano que este curso está incluído</strong>. Escreva o texto em <strong>Texto chamada para o botão de compra</strong>.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/5
+                formato: jpg
+                alt: Fim da aba Informações do curso com o link de venda e o texto do botão preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 62.4
+                    largura: 87.62
+                    altura: 10.4
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 75
+                    largura: 87.62
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Link de venda do plano que este curso está incluído</strong>.
+                  - letra: B
+                    html: <strong>Texto chamada para o botão de compra</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Conteúdo › Curso › Informações
+            blocos:
+              - tipo: texto
+                html: <p>Pronto para salvar.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/5
+                formato: jpg
+                alt: Fim da aba Informações do curso com o link de venda e o texto do botão preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 86.2
+                    largura: 19.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar alterações</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Para quem não tem o curso ver o cadeado, ligue <strong>Exibir conteúdo bloqueado</strong> na vitrine. <a href="#vitrine">Veja abaixo</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O curso aparece com cadeado e um botão de compra que leva para a sua página de venda.</p>
+  - id: vitrine
+    rotulo: Outra tarefa
+    titulo: Mostrar ou esconder o conteúdo bloqueado
+    nota: Escolha se a vitrine mostra os cursos que o aluno ainda não tem.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Entre na plataforma do aluno com a sua conta. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma</a>. Depois, clique em <strong>Edição</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/1
+                formato: jpg
+                alt: Plataforma do aluno com o botão Edição no canto superior direito
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Vitrine</strong>
+            onde: Plataforma do aluno › Edição › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>O menu <strong>Você está no modo edição</strong> abre do lado direito.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/6
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Vitrine
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 51.8
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Vitrine</strong>.
+          - titulo: Ligue ou desligue <strong>Exibir conteúdo bloqueado</strong>
+            onde: Edição › Vitrine › Conteúdo bloqueado
+            blocos:
+              - tipo: texto
+                html: "<p>Ligado: o aluno vê os cursos que não tem, com cadeado. Desligado: ele vê só o que tem.</p>"
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/7
+                formato: jpg
+                alt: Seção Conteúdo bloqueado da Vitrine com o botão Exibir conteúdo bloqueado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 47.8
+                    largura: 17.12
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Exibir conteúdo bloqueado</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a mudança vale na hora, sem botão de salvar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A vitrine mostra ou esconde os cursos que o aluno ainda não tem.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre <strong>Bloqueado</strong> e <strong>Exibir conteúdo bloqueado</strong>?
+            html: "<p><strong>Bloqueado</strong> vale para quem tem o produto: o curso sempre aparece com cadeado. <strong>Exibir conteúdo bloqueado</strong> vale para os cursos que não estão no produto do aluno.</p>"
+          - pergunta: O aluno compra e o curso libera sozinho?
+            html: <p>Sim, se o link leva para a venda de um produto pago que entrega o curso como <strong>Liberado</strong>.</p>
+          - pergunta: E se eu não colocar o link?
+            html: <p>O curso aparece com cadeado, mas sem botão de compra.</p>
+          - pergunta: Dá para fazer isso em um módulo?
+            html: <p>Sim. Clique no <strong>+</strong> do curso nos Entregáveis e mude o status do módulo. O módulo também tem campos de upsell. <a href="guia:plataformas/criar-modulo">Veja o guia do módulo</a>.</p>
+relacionados:
+  - plataformas/vitrine-cursos
+  - plataformas/convites
+  - plataformas/funil-anuncios
+  - plataformas/criar-modulo

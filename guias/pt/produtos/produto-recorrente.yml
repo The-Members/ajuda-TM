@@ -1,0 +1,395 @@
+slug: produtos/produto-recorrente
+area: produtos
+idioma: pt
+titulo: "Como vender por assinatura: produto recorrente, planos e período de teste"
+resumo: Cobre seus alunos todo mês, semana ou ano, de forma automática. Crie planos com períodos diferentes e deixe a pessoa testar grátis antes de pagar.
+resumo_busca: Crie um produto recorrente (assinatura) em Produtos › Criar produto, adicione planos com outros períodos em Ofertas e dê um período de teste grátis na oferta.
+palavras_chave:
+  - assinatura
+  - recorrente
+  - recorrência
+  - plano
+  - plano mensal
+  - plano anual
+  - semanal
+  - mensalidade
+  - período de teste
+  - teste grátis
+  - teste gratuito
+  - trial
+  - cobrar a cada
+  - cobrança automática
+  - produto recorrente
+  - oferta recorrente
+fatos:
+  - Cobra a cada <b>1 semana</b> até <b>2 anos</b>
+  - <b>1 plano</b> = 1 oferta com o seu link
+  - Teste grátis de <b>1 a 365</b> dias
+  - O tipo de cobrança <b>não muda</b> depois
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um produto <strong>recorrente</strong>: a pessoa assina e paga de forma automática, de tempos em tempos. Depois, vai criar outros planos e dar dias de teste grátis.</p>"
+  - id: entenda
+    rotulo: Entenda
+    titulo: Assinatura, plano e período de teste
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Assinatura
+            html: <p>O comprador paga um valor fixo a cada período. A cobrança se repete sozinha até ele cancelar.</p>
+          - titulo: Plano
+            html: "<p>Cada plano é uma oferta do produto, com preço e período próprios. Exemplo: mensal e anual.</p>"
+          - titulo: Período de teste
+            html: <p>Dias grátis antes da primeira cobrança. Vale só para ofertas recorrentes.</p>
+      - tipo: texto
+        html: "<p>Exemplo: um clube de receitas cobra R$ 49,90 por mês. O mesmo produto tem um plano anual de R$ 497,00 e 7 dias grátis para testar.</p>"
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Crie um produto recorrente
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Criar produto</strong>
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Produtos</strong>. No canto direito, clique em <strong>Criar produto</strong>. A janela <strong>Criar um novo produto</strong> abre.</p>
+              - tipo: figura
+                imagem: criar-produto/1
+                formato: jpg
+                alt: Tela Produtos com a lista de produtos e o botão Criar produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 35.6
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar produto</strong>.
+          - titulo: Digite o nome e o preço
+            onde: Criar um novo produto
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do produto</strong>, digite o nome da assinatura. Em <strong>Preço</strong>, digite o valor de cada cobrança.</p>
+              - tipo: figura
+                imagem: produto-recorrente/1
+                formato: jpg
+                alt: Janela Criar um novo produto com o nome Clube do bolo de pote e o preço de R$ 49,90
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 31.4
+                    largura: 44
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28
+                    topo: 42.4
+                    largura: 44
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do produto</strong>.
+                  - letra: B
+                    html: "<strong>Preço</strong>: o valor cobrado a cada período."
+          - titulo: Em <strong>Tipo de cobrança</strong>, clique em <strong>Recorrente</strong>
+            onde: Criar um novo produto › Tipo de cobrança
+            blocos:
+              - tipo: texto
+                html: <p>Desça na janela. Clique em <strong>Recorrente</strong>. Os campos do período aparecem logo abaixo.</p>
+              - tipo: figura
+                imagem: produto-recorrente/2
+                formato: jpg
+                alt: Parte de baixo da janela com Recorrente escolhido, o período de 1 mês e o botão Criar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49.5
+                    topo: 67
+                    largura: 22.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Recorrente</strong>.
+          - titulo: Escolha de quanto em quanto tempo cobrar
+            onde: Criar um novo produto › Tipo de cobrança
+            blocos:
+              - tipo: texto
+                html: <p>Digite o número e escolha <strong>semana(s)</strong>, <strong>mês(es)</strong> ou <strong>ano(s)</strong>. Para cobrar todo mês, deixe <strong>1</strong> e <strong>mês(es)</strong>.</p>
+              - tipo: figura
+                imagem: produto-recorrente/2
+                formato: jpg
+                alt: Campo do período com 1 e mês(es)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 75
+                    largura: 44
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "O período: de <strong>1 semana</strong> até <strong>2 anos</strong>."
+          - titulo: Clique em <strong>Criar produto</strong>
+            onde: Criar um novo produto
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar produto</strong>, no fim da janela. A página do produto abre.</p>
+              - tipo: figura
+                imagem: produto-recorrente/2
+                formato: jpg
+                alt: Botão Criar produto no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.75
+                    topo: 87
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar produto</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p>Os outros campos da janela são iguais aos de um produto comum. <a href="guia:produtos/criar-produto">Veja como preencher cada um</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu produto recorrente está criado. A primeira oferta, a <strong>OFERTA BASE</strong>, já cobra no período que você escolheu.</p>
+  - id: plano
+    rotulo: Outra tarefa
+    titulo: Crie outro plano
+    nota: Cada plano é uma oferta nova do mesmo produto. Ela tem o seu próprio preço, período e link.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Na aba <strong>Ofertas</strong>, clique em <strong>Criar oferta</strong>
+            onde: Produtos › produto › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Abra o produto. Na aba <strong>Ofertas</strong>, a coluna <strong>Cobrança</strong> mostra o período de cada plano. Clique em <strong>Criar oferta</strong>.</p>
+              - tipo: figura
+                imagem: produto-recorrente/3
+                formato: jpg
+                alt: Aba Ofertas do produto com a oferta base cobrada a cada 1 mês e o botão Criar oferta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.88
+                    topo: 48.2
+                    largura: 9.25
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 33.5
+                    topo: 69.6
+                    largura: 19.25
+                    altura: 16.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong>.
+                  - letra: B
+                    html: "<strong>Cobrança</strong>: preço e período do plano."
+          - titulo: Digite o nome e o preço do plano
+            onde: Criar nova oferta
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome da oferta</strong>, digite o nome do plano, como "Plano anual". Em <strong>Preço</strong>, digite o valor de cada cobrança. A prévia à direita mostra como o comprador vê.</p>
+              - tipo: figura
+                imagem: produto-recorrente/4
+                formato: jpg
+                alt: Tela Criar nova oferta com o nome Plano anual, o preço de R$ 497,00, Recorrente e cobrança a cada 1 ano
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 22.2
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 39.2
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 52.5
+                    topo: 45.2
+                    largura: 13
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da oferta</strong>.
+                  - letra: B
+                    html: <strong>Preço</strong>.
+                  - letra: C
+                    html: A prévia do checkout.
+          - titulo: Clique em <strong>Recorrente</strong> e escolha o período
+            onde: Criar nova oferta › Detalhes
+            blocos:
+              - tipo: texto
+                html: "<p>Na aba <strong>Detalhes</strong>, em <strong>Tipo de cobrança</strong>, clique em <strong>Recorrente</strong>. Em <strong>Cobrar a cada</strong>, escolha o período. Para um plano anual: <strong>1</strong> e <strong>ano(s)</strong>.</p>"
+              - tipo: figura
+                imagem: produto-recorrente/4
+                formato: jpg
+                alt: Tipo de cobrança Recorrente e Cobrar a cada 1 ano(s)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24.25
+                    topo: 61.2
+                    largura: 19.12
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 73.2
+                    largura: 37.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Recorrente</strong>.
+                  - letra: B
+                    html: "<strong>Cobrar a cada</strong>: de 1 semana até 2 anos."
+          - titulo: Clique em <strong>Criar oferta</strong>
+            onde: Criar nova oferta
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar oferta</strong>, no canto de baixo.</p>
+              - tipo: figura
+                imagem: produto-recorrente/4
+                formato: jpg
+                alt: Botão Criar oferta no canto de baixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 90.6
+                    largura: 9.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Importante:</strong> o <strong>Tipo de cobrança</strong> não muda depois que a oferta é criada.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O novo plano aparece na lista de ofertas, com o seu próprio link. <a href="guia:produtos/ofertas#gerenciar">Veja como divulgar uma oferta</a>.</p>
+  - id: teste
+    rotulo: Outra tarefa
+    titulo: Dê um período de teste grátis
+    nota: O comprador entra no conteúdo e só paga quando o teste acaba. Faça isso numa oferta recorrente nova ou numa que já existe.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a oferta recorrente
+            onde: Produtos › produto › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Ofertas</strong>, clique em <strong>Criar oferta</strong>. Para mudar um plano que já existe, clique no <strong>⋯</strong> dele e em <strong>Editar</strong>.</p>
+          - titulo: Ligue <strong>Habilitar período de teste</strong>
+            onde: Oferta › Detalhes
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Detalhes</strong>, abaixo de <strong>Cobrar a cada</strong>, ligue a chave <strong>Habilitar período de teste</strong>.</p>
+              - tipo: figura
+                imagem: produto-recorrente/5
+                formato: jpg
+                alt: Aba Detalhes com Habilitar período de teste ligado, 7 dias e a prévia com Teste gratuito de 7 dias
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 45.4
+                    largura: 37.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Habilitar período de teste</strong>.
+          - titulo: Digite quantos dias dura o teste
+            onde: Oferta › Detalhes
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Qual a duração (no máximo 365 dias)?</strong>, digite o número de dias. A prévia mostra o selo do teste e a data da primeira cobrança.</p>
+              - tipo: figura
+                imagem: produto-recorrente/5
+                formato: jpg
+                alt: Campo da duração com 7 dias e a prévia com o selo do teste e a data da primeira cobrança
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.5
+                    topo: 45.6
+                    largura: 18
+                    altura: 15.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 56.2
+                    largura: 37.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "Prévia: <strong>Teste gratuito de 7 dias</strong> e <strong>Primeira cobrança em</strong>."
+                  - letra: B
+                    html: Duração do teste, de 1 a 365 dias.
+          - titulo: Salve a oferta
+            onde: Oferta
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar oferta</strong>. Numa oferta que já existe, o botão se chama <strong>Salvar alterações</strong>.</p>
+              - tipo: figura
+                imagem: produto-recorrente/5
+                formato: jpg
+                alt: Botão Criar oferta no canto de baixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 90.6
+                    largura: 9.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong> (ou <strong>Salvar alterações</strong>).
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quem assinar essa oferta tem os dias de teste grátis. Em <strong>Vendas › Assinaturas</strong>, a assinatura aparece como <strong>Teste gratuito</strong> até a primeira cobrança.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde vejo quem assinou?
+            html: <p>Em <strong>Vendas › Assinaturas</strong>. <a href="guia:vendas/assinaturas">Veja como gerenciar as assinaturas</a>. As vendas de cada cobrança ficam em <a href="guia:vendas/historico-vendas">Vendas</a>, no filtro <strong>Recorrentes</strong>.</p>
+          - pergunta: Posso transformar uma venda única em assinatura?
+            html: <p>Não. O tipo de cobrança não muda depois de criado. Crie uma oferta nova com <strong>Recorrente</strong>.</p>
+          - pergunta: Posso limitar o número de cobranças ou mudar o valor de um ciclo?
+            html: <p>Sim, em <strong>Personalizar cobranças</strong>, abaixo do período de teste. <a href="guia:produtos/parcelamento-inteligente">Veja como criar um link com parcelamento inteligente</a>.</p>
+          - pergunta: Quando o comprador perde o acesso?
+            html: <p>O acesso dura enquanto a assinatura está em dia. Na lista de produtos, a coluna <strong>Acesso</strong> mostra <strong>Enquanto assinar</strong>.</p>
+relacionados:
+  - produtos/ofertas
+  - produtos/parcelamento-inteligente
+  - vendas/assinaturas
+  - vendas/historico-vendas

@@ -1,0 +1,437 @@
+slug: plataformas/webhooks
+area: plataformas
+idioma: pt
+titulo: Como criar um webhook
+resumo: "Um webhook avisa outro sistema na hora em que algo acontece na sua plataforma. Por exemplo: um aluno concluiu uma aula."
+resumo_busca: "Crie um webhook em Ferramentas › Webhooks: nome, URL, eventos e token de segurança. Veja o histórico de envios, edite, desligue ou apague."
+palavras_chave:
+  - webhook
+  - webhooks
+  - criar webhook
+  - integração
+  - automação
+  - eventos
+  - URL
+  - endpoint
+  - token de segurança
+  - histórico de webhook
+  - ver payload
+  - payload
+  - conclusão de aula
+  - certificado
+  - quiz
+  - notificação em tempo real
+fatos:
+  - <b>10</b> eventos para escolher
+  - Um <b>Token de segurança</b> para cada webhook
+  - <b>Histórico</b> de cada envio
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um webhook. Ele manda os dados para outro sistema sempre que acontece o que você escolher. Depois, vai ver o histórico de envios.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma área de membros. <a href="guia:plataformas/area-de-membros">Veja como usar a Área de membros</a>.
+          - O endereço (<strong>URL</strong>) do sistema que vai receber os dados. Quem cuida desse sistema passa esse endereço para você.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Webhooks</strong>
+            onde: Plataformas › Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, abra a aba <strong>Ferramentas</strong>. Clique no cartão <strong>Webhooks</strong>.</p>
+              - tipo: figura
+                imagem: ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Webhooks destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.62
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Webhooks</strong>.
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar novo webhook</strong>.</p>
+              - tipo: figura
+                imagem: webhooks/1
+                formato: jpg
+                alt: Página Webhooks com o botão Criar webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.12
+                    topo: 45.6
+                    largura: 10.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Criar webhook</strong>.
+          - titulo: Digite o <strong>Nome do webhook</strong>
+            onde: Webhooks › Criar webhook
+            blocos:
+              - tipo: texto
+                html: "<p>Use um nome que lembre o que ele faz. Por exemplo: <em>Aula concluída</em>. Só você vê esse nome.</p>"
+              - tipo: figura
+                imagem: webhooks/2
+                formato: jpg
+                alt: Janela Criar novo webhook com nome e URL de exemplo preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.25
+                    topo: 34.2
+                    largura: 45.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do webhook</strong>.
+          - titulo: Cole o endereço em <strong>URL</strong>
+            onde: Webhooks › Criar webhook
+            blocos:
+              - tipo: texto
+                html: <p>Cole o endereço do sistema que vai receber os dados. Ele começa com <strong>https://</strong>.</p>
+              - tipo: figura
+                imagem: webhooks/2
+                formato: jpg
+                alt: Janela Criar novo webhook com nome e URL de exemplo preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.25
+                    topo: 44.8
+                    largura: 45.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>URL</strong>: para onde os dados vão."
+          - titulo: Escolha os <strong>Eventos</strong>
+            onde: Webhooks › Criar webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Eventos</strong> e escolha quando o webhook deve mandar os dados. Você pode escolher mais de um. Role a lista para ver todos.</p>
+              - tipo: tabela
+                cabecalho:
+                  - Evento
+                  - Quando é enviado
+                linhas:
+                  - - <strong>Curso criado</strong>
+                    - Você criou um curso novo.
+                  - - <strong>Módulo criado</strong>
+                    - Você criou um módulo novo.
+                  - - <strong>Conclusão de aula</strong>
+                    - Um aluno concluiu uma aula.
+                  - - <strong>Aula publicada</strong>
+                    - Você criou ou publicou uma aula.
+                  - - <strong>7 Dias sem acessar</strong>
+                    - Um aluno ficou 7 dias sem entrar na plataforma.
+                  - - <strong>Emissão de certificado</strong>
+                    - Um aluno recebeu um certificado.
+                  - - <strong>Aluno finalizou o quiz</strong>
+                    - Um aluno terminou uma avaliação.
+                  - - <strong>Aluno aprovado</strong>
+                    - Um aluno atingiu a nota mínima de uma avaliação.
+                  - - <strong>Aluno reprovado</strong>
+                    - Um aluno não atingiu a nota mínima de uma avaliação.
+                  - - <strong>Assinatura criada</strong>
+                    - Uma assinatura foi criada.
+              - tipo: figura
+                imagem: webhooks/3
+                formato: jpg
+                alt: Lista de eventos aberta, com Curso criado, Módulo criado, Conclusão de aula e Aula publicada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.25
+                    topo: 55.6
+                    largura: 45.88
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 29.25
+                    topo: 61.8
+                    largura: 45.88
+                    altura: 38
+                legenda:
+                  - letra: A
+                    html: <strong>Eventos</strong>.
+                  - letra: B
+                    html: A lista de eventos, separada em grupos.
+          - titulo: Copie o <strong>Token de segurança</strong>
+            onde: Webhooks › Criar webhook
+            blocos:
+              - tipo: texto
+                html: <p>O token já vem pronto. Clique no ícone de copiar e entregue o código a quem cuida do outro sistema. Com ele, o sistema confere que os dados vieram da sua plataforma.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p>Não mostre o token para mais ninguém.</p>
+              - tipo: figura
+                imagem: webhooks/4
+                formato: jpg
+                alt: Janela Criar novo webhook com o evento Conclusão de aula escolhido e o token escondido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.25
+                    topo: 67.2
+                    largura: 45.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 71
+                    topo: 67.2
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Token de segurança</strong>.
+                  - letra: B
+                    html: O ícone de copiar.
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: Webhooks › Criar webhook
+            blocos:
+              - tipo: texto
+                html: <p>Confira os eventos escolhidos e clique em <strong>Criar webhook</strong>, no fim da janela.</p>
+              - tipo: figura
+                imagem: webhooks/4
+                formato: jpg
+                alt: Janela Criar novo webhook com o evento Conclusão de aula escolhido e o token escondido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.75
+                    topo: 56.8
+                    largura: 11.38
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 76.6
+                    largura: 10.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O evento escolhido. Clique no <strong>x</strong> para tirar.
+                  - letra: B
+                    html: <strong>Criar webhook</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu webhook aparece na lista. A partir de agora, ele avisa o outro sistema a cada evento escolhido.</p>
+  - id: historico
+    rotulo: Outra tarefa
+    titulo: Ver o histórico de envios
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Veja cada envio de um webhook e o que o outro sistema respondeu.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ver histórico</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Na lista de <strong>Webhooks</strong>, clique em <strong>Ver histórico</strong> na linha do webhook.</p>
+              - tipo: figura
+                imagem: webhooks/1
+                formato: jpg
+                alt: Página Webhooks com o botão Criar webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.75
+                    topo: 58.8
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ver histórico</strong>.
+          - titulo: Confira os envios
+            onde: Webhooks › Ver histórico
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um envio, com a data, o evento e o <strong>RETORNO</strong>. Um retorno em vermelho, como <strong>400 Error</strong>, quer dizer que o outro sistema não aceitou os dados.</p>
+              - tipo: figura
+                imagem: webhooks/5
+                formato: jpg
+                alt: Histórico de interações de um webhook com a lista de envios (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 37.4
+                    largura: 91.62
+                    altura: 9
+                  - letra: B
+                    esquerda: 41.75
+                    topo: 55.2
+                    largura: 8.12
+                    altura: 4.6
+                  - letra: C
+                    esquerda: 87.12
+                    topo: 54.2
+                    largura: 9.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Eventos do webhook</strong>: os eventos que ele envia."
+                  - letra: B
+                    html: "<strong>RETORNO</strong>: a resposta do outro sistema."
+                  - letra: C
+                    html: "<strong>Ver payload</strong>: mostra os dados enviados."
+          - titulo: Clique em <strong>Ver payload</strong>
+            onde: Webhooks › Ver histórico
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Detalhes do payload</strong>, com os dados exatos desse envio. Quem cuida do outro sistema pode usar isso para achar um erro.</p>
+              - tipo: figura
+                imagem: webhooks/6
+                formato: jpg
+                alt: Janela Detalhes do payload com os dados enviados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.25
+                    topo: 10
+                    largura: 53.88
+                    altura: 13.4
+                  - letra: B
+                    esquerda: 28.38
+                    topo: 25.4
+                    largura: 48.25
+                    altura: 57.8
+                  - letra: C
+                    esquerda: 70.25
+                    topo: 87
+                    largura: 7
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O webhook e o evento desse envio.
+                  - letra: B
+                    html: Os dados enviados.
+                  - letra: C
+                    html: <strong>Fechar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que cada webhook enviou e se deu certo.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Editar, desligar ou apagar
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na lista de <strong>Webhooks</strong>, cada linha tem botões para mudar o webhook.</p>
+      - tipo: passos
+        itens:
+          - titulo: Para editar, clique no lápis
+            onde: Plataformas › Área de membros › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Editar webhook</strong>, igual à de criar. Mude o que quiser e clique em <strong>Salvar alterações</strong>.</p>
+              - tipo: figura
+                imagem: webhooks/1
+                formato: jpg
+                alt: Página Webhooks com o botão Criar webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.5
+                    topo: 58.8
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O lápis (<strong>Editar</strong>).
+          - titulo: Para desligar, clique no botão de <strong>STATUS</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Azul quer dizer ligado. Cinza quer dizer desligado. Clique de novo para ligar.</p>
+              - tipo: figura
+                imagem: webhooks/1
+                formato: jpg
+                alt: Página Webhooks com o botão Criar webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.75
+                    topo: 60.2
+                    largura: 3.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>STATUS</strong>.
+          - titulo: Para apagar, clique na lixeira
+            onde: Plataformas › Área de membros › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Apague só o webhook que você não usa mais. Se quiser só pausar, desligue o <strong>STATUS</strong>.</p>
+              - tipo: figura
+                imagem: webhooks/1
+                formato: jpg
+                alt: Página Webhooks com o botão Criar webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.62
+                    topo: 58.8
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A lixeira (<strong>Apagar</strong>).
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu webhook está do jeito que você quer.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é um webhook?
+            html: <p>É um aviso automático. Quando algo acontece na sua plataforma, ela manda os dados para o endereço que você escolheu.</p>
+          - pergunta: Preciso saber programar?
+            html: <p>Você não. Mas o sistema que recebe os dados precisa estar pronto para isso. Quem cuida dele encontra os detalhes técnicos no link <strong>Aprenda o que é um webhook e como configurar</strong>, na página Webhooks.</p>
+          - pergunta: Os alunos veem os webhooks?
+            html: <p>Não. O webhook só manda dados para o endereço (<strong>URL</strong>) que você escolher.</p>
+          - pergunta: O histórico mostra erro. O que eu faço?
+            html: <p>Mande o <strong>Ver payload</strong> e o <strong>RETORNO</strong> para quem cuida do outro sistema. Confira também se a <strong>URL</strong> está certa.</p>
+relacionados:
+  - plataformas/ferramentas
+  - plataformas/integracoes
+  - plataformas/tokens
+  - vendas/webhooks-checkout

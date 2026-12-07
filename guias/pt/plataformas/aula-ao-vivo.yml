@@ -1,0 +1,234 @@
+slug: plataformas/aula-ao-vivo
+area: plataformas
+idioma: pt
+titulo: Como fazer uma aula ao vivo pelo YouTube
+resumo: Mostre uma live do YouTube dentro de uma aula e coloque o chat da live para os alunos conversarem.
+resumo_busca: Aula ao vivo com o link da live do YouTube (formato URL) e o chat da live no texto da aula, pelo Código-fonte.
+palavras_chave:
+  - aula ao vivo
+  - live
+  - transmissão ao vivo
+  - YouTube
+  - chat da live
+  - live chat
+  - embed
+  - código-fonte
+  - Panda
+fatos:
+  - A live é feita <b>no YouTube</b>
+  - Formato <b>URL</b>, link com <b>https://</b>
+  - "Chat: código no <b>Código-fonte</b>"
+  - Para escrever no chat, o aluno entra <b>no YouTube</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma aula que mostra uma live do YouTube. Depois, veja como colocar o chat da live na mesma aula.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso com pelo menos um módulo. <a href="guia:plataformas/criar-modulo">Veja como criar um módulo</a>.
+          - Uma live criada no YouTube, agendada ou já ao vivo. A transmissão é feita no YouTube, não na TheMembers.
+          - Faz a live na Panda, no Vimeo ou em outro serviço? Use o código de incorporação dele. <a href="guia:plataformas/aula-pdf-link-embed#embed">Veja como criar uma aula de embed</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Nova aula</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo › Curso
+            blocos:
+              - tipo: texto
+                html: <p>Abra o curso na aba <strong>Conteúdo</strong>. Na aba <strong>Módulos</strong>, clique em <strong>Nova aula</strong> no módulo que vai receber a aula.</p>
+              - tipo: figura
+                imagem: criar-aula/1
+                formato: jpg
+                alt: Página do curso na aba Módulos com o botão Nova aula em cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 51
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova aula</strong> do módulo.
+          - titulo: Digite o nome da aula
+            onde: Crie sua nova aula › Nome da aula
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome da aula</strong>, digite um nome que o aluno entenda. Por exemplo: “Aula ao vivo – Semana 1”.</p>"
+              - tipo: figura
+                imagem: aula-ao-vivo/1
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome preenchido, Vídeo e URL marcados e um link de live do YouTube de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 37.6
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome da aula</strong>.
+          - titulo: Escolha <strong>Vídeo</strong> e <strong>URL</strong>
+            onde: Crie sua nova aula › Vídeo › URL
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Vídeo</strong>. Depois, clique em <strong>URL</strong>.</p>
+              - tipo: figura
+                imagem: aula-ao-vivo/1
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome preenchido, Vídeo e URL marcados e um link de live do YouTube de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 51
+                    largura: 22.12
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 37.5
+                    topo: 59.6
+                    largura: 29.38
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Vídeo</strong>.
+                  - letra: B
+                    html: <strong>URL</strong>.
+          - titulo: Cole o link da live
+            onde: Vídeo › URL
+            blocos:
+              - tipo: texto
+                html: <p>No YouTube, abra a live e clique em <strong>Compartilhar</strong>. Copie o link e cole no campo. Ele começa com <strong>https://</strong>.</p>
+              - tipo: figura
+                imagem: aula-ao-vivo/1
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome preenchido, Vídeo e URL marcados e um link de live do YouTube de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 71.6
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo do link da live.
+      - tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> O aluno assiste à live dentro da aula. Agora siga do passo 8 ao 13 de <a href="guia:plataformas/criar-aula#passo-a-passo">Como criar uma aula</a>: descrição, materiais, <strong>Próximo</strong>, banner e <strong>Enviar</strong>. Quer o chat da live? Faça a tarefa abaixo antes de clicar em <strong>Próximo</strong>.</p>'
+  - id: chat
+    rotulo: Outra tarefa
+    titulo: Mostrar o chat da live na aula
+    nota: O chat do YouTube aparece no texto da aula. Faça isso na mesma tela, antes de clicar em <strong>Próximo</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Copie o ID da live
+            onde: YouTube › link da live
+            blocos:
+              - tipo: texto
+                html: <p>O ID é o código no fim do link da live. Em <strong>https://www.youtube.com/live/abc123xyz00</strong>, o ID é <strong>abc123xyz00</strong>. Em links com <strong>watch?v=</strong>, é o que vem depois de <strong>v=</strong>.</p>
+          - titulo: Monte o código do chat
+            onde: Bloco de notas
+            blocos:
+              - tipo: texto
+                html: <p>Copie o código abaixo. Troque <strong>ID_DA_LIVE</strong> pelo ID da live. Troque <strong>ENDERECO_DA_PLATAFORMA</strong> pelo endereço da sua área de membros, sem <strong>https://</strong>.</p>
+              - tipo: texto
+                html: <p><code>&lt;iframe src="https://www.youtube.com/live_chat?v=ID_DA_LIVE&amp;embed_domain=ENDERECO_DA_PLATAFORMA" width="400" height="600"&gt;&lt;/iframe&gt;</code></p>
+              - tipo: texto
+                html: '<p>Exemplo de endereço: <strong>suaplataforma.themembers.com.br</strong>. Se a plataforma tem domínio próprio, use o domínio. <a href="guia:plataformas/ver-como-aluno">Veja onde achar o endereço</a>.</p>'
+          - titulo: Clique em <strong>Ferramentas</strong> e em <strong>Código-fonte</strong>
+            onde: Crie sua nova aula › Descrição da aula › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Descrição da aula</strong>. No editor, clique em <strong>Ferramentas</strong> e depois em <strong>Código-fonte</strong>.</p>
+              - tipo: figura
+                imagem: aula-ao-vivo/2
+                formato: jpg
+                alt: Editor da Descrição da aula com o menu Ferramentas aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.88
+                    topo: 13.8
+                    largura: 8.5
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 33.88
+                    topo: 17.6
+                    largura: 18.88
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Menu <strong>Ferramentas</strong>.
+                  - letra: B
+                    html: <strong>Código-fonte</strong>.
+          - titulo: Cole o código e clique em <strong>Aplicar</strong>
+            onde: Descrição da aula › Código-fonte
+            blocos:
+              - tipo: texto
+                html: <p>Cole o código do chat. Clique em <strong>Aplicar</strong>.</p>
+              - tipo: figura
+                imagem: aula-ao-vivo/3
+                formato: jpg
+                alt: Janela Código-fonte com o código do chat da live de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.38
+                    topo: 25.8
+                    largura: 85.62
+                    altura: 56
+                  - letra: B
+                    esquerda: 88.62
+                    topo: 81.2
+                    largura: 6.38
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Área do <strong>Código-fonte</strong>.
+                  - letra: B
+                    html: Botão <strong>Aplicar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O chat da live aparece no texto da aula. Termine a aula com <strong>Próximo</strong>, banner e <strong>Enviar</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O aluno não consegue escrever no chat. Por quê?
+            html: <p>Essas regras são do YouTube. O aluno precisa entrar em uma conta do YouTube que tenha um canal. Se o chat é só para inscritos, ele precisa se inscrever no seu canal.</p>
+          - pergunta: O chat não aparece. O que confiro?
+            html: <p>Confira o ID da live e o endereço no código. O endereço precisa ser o mesmo que o aluno usa para entrar na plataforma, sem <strong>https://</strong>.</p>
+          - pergunta: Minha live é na Panda, no Vimeo ou em outro serviço. E agora?
+            html: <p>Copie o código de incorporação (embed) da live nesse serviço. Depois siga <a href="guia:plataformas/aula-pdf-link-embed#embed">Criar uma aula de embed</a>, ou cole o código no texto da aula pelo <strong>Código-fonte</strong>.</p>
+relacionados:
+  - plataformas/multidescricao
+  - plataformas/aula-pdf-link-embed
+  - plataformas/criar-aula
+  - plataformas/ver-como-aluno

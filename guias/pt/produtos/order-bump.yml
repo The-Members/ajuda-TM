@@ -1,0 +1,359 @@
+slug: produtos/order-bump
+area: produtos
+idioma: pt
+titulo: Como oferecer um order bump no checkout
+resumo: Mostre uma oferta extra na página de pagamento. O comprador marca uma caixa e leva os dois na mesma compra.
+resumo_busca: Na oferta, abra Estratégias › Novo order bump, escolha a oferta extra, ajuste os textos e adicione. Até 5 por oferta.
+palavras_chave:
+  - order bump
+  - orderbump
+  - order bumps
+  - oferta extra
+  - produto adicional
+  - adicional no checkout
+  - vender mais
+  - aumentar o ticket
+  - compra com um clique
+  - estratégias
+  - novo order bump
+  - adicionar order bump
+  - call to action
+  - excluir order bump
+  - ordem do order bump
+fatos:
+  - Até <b>5</b> order bumps por oferta
+  - Título de até <b>191</b> caracteres
+  - Descrição de até <b>500</b> caracteres
+  - Na edição, salva <b>na hora</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai colocar uma oferta extra na página de pagamento de outra oferta. Esse extra é o <strong>order bump</strong>: uma caixa que o comprador marca para levar os dois juntos.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com a oferta principal. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Outro produto com a oferta que vai ser o extra. <a href="guia:produtos/ofertas">Veja como criar e editar ofertas</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Adicione um order bump
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu da oferta principal
+            onde: Menu › Produtos › produto › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Abra o produto na aba <strong>Ofertas</strong>. Na linha da oferta que vai mostrar o extra, clique nos três pontos.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/5
+                formato: jpg
+                alt: Lista de ofertas do produto com o menu de três pontos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.88
+                    topo: 77.8
+                    largura: 3.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O menu da oferta (três pontos).
+          - titulo: Clique em <strong>Editar</strong>
+            onde: Ofertas › ⋯ › Editar
+            blocos:
+              - tipo: texto
+                html: <p>A tela <strong>Editar oferta</strong> abre.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/6
+                formato: jpg
+                alt: Menu da oferta aberto com Editar, Duplicar, Ver vendas desta oferta e Copiar ID
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.38
+                    topo: 52
+                    largura: 17.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Você também pode adicionar o order bump ao criar uma oferta nova, na tela <strong>Criar nova oferta</strong>.</p>
+          - titulo: Clique na aba <strong>Estratégias</strong>
+            onde: Editar oferta › Estratégias
+            blocos:
+              - tipo: texto
+                html: <p>A aba mostra <strong>Order bump</strong> no topo.</p>
+              - tipo: figura
+                imagem: order-bump/1
+                formato: jpg
+                alt: Tela Editar oferta na aba Estratégias, com o botão Novo order bump
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.12
+                    topo: 49.4
+                    largura: 8
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Estratégias</strong>.
+          - titulo: Clique em <strong>Novo order bump</strong>
+            onde: Editar oferta › Estratégias › Order bump
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Adicionar order bump</strong> abre.</p>
+              - tipo: figura
+                imagem: order-bump/1
+                formato: jpg
+                alt: Botão Novo order bump na aba Estratégias
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 66.4
+                    largura: 37.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Novo order bump</strong>.
+          - titulo: Escolha a oferta extra
+            onde: Adicionar order bump › Oferta
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione uma oferta</strong>. A lista mostra suas ofertas, com o nome do produto em cima. Clique na oferta que vai ser o extra.</p>
+              - tipo: figura
+                imagem: order-bump/2
+                formato: jpg
+                alt: Janela Adicionar order bump com a lista de ofertas aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 39.2
+                    largura: 49.62
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 27.5
+                    topo: 45.4
+                    largura: 49.38
+                    altura: 44.8
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Oferta</strong>. Digite no topo da lista para buscar.
+                  - letra: B
+                    html: A lista de ofertas. Clique em <strong>Carregar mais 20</strong> para ver mais.
+          - titulo: Confira a prévia
+            onde: Adicionar order bump › Veja como vai ser apresentado
+            blocos:
+              - tipo: texto
+                html: <p>A janela já preenche os textos com o nome da oferta. Em <strong>Veja como vai ser apresentado</strong>, você vê a caixa como o comprador vai ver.</p>
+              - tipo: figura
+                imagem: order-bump/3
+                formato: jpg
+                alt: Oferta Ebook de receitas escolhida e a prévia da caixa do order bump com o preço
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 28.6
+                    largura: 49.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 39.6
+                    largura: 49.62
+                    altura: 21.2
+                legenda:
+                  - letra: A
+                    html: A oferta escolhida.
+                  - letra: B
+                    html: "A prévia: a frase da caixa, o título, a descrição e o preço."
+              - tipo: aviso
+                estilo: info
+                html: <p>O preço do extra aparece nas mesmas parcelas do cartão da oferta principal.</p>
+          - titulo: Clique em <strong>Personalizar</strong>
+            onde: Adicionar order bump › Personalizar
+            blocos:
+              - tipo: texto
+                html: <p>Os campos de texto aparecem.</p>
+              - tipo: figura
+                imagem: order-bump/3
+                formato: jpg
+                alt: Seção Personalizar aberta, com o campo Call to action
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.5
+                    topo: 61.4
+                    largura: 49.38
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: <strong>Personalizar</strong>.
+          - titulo: Ajuste os textos
+            onde: Adicionar order bump › Personalizar
+            blocos:
+              - tipo: texto
+                html: <p>Mude os textos se quiser. Cada linha da <strong>Descrição</strong> vira um item da lista na caixa.</p>
+              - tipo: figura
+                imagem: order-bump/4
+                formato: jpg
+                alt: Campos Call to action, Título e Descrição preenchidos e o botão Adicionar order bump
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.38
+                    topo: 47.6
+                    largura: 47.62
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28.38
+                    topo: 58.6
+                    largura: 47.62
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 28.38
+                    topo: 69.6
+                    largura: 47.62
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Call to action</strong>: a frase ao lado da caixa de marcar. Até 350 caracteres."
+                  - letra: B
+                    html: "<strong>Título</strong>: obrigatório. Até 191 caracteres."
+                  - letra: C
+                    html: "<strong>Descrição</strong>: opcional. Até 500 caracteres."
+          - titulo: Clique em <strong>Adicionar order bump</strong>
+            onde: Adicionar order bump
+            blocos:
+              - tipo: texto
+                html: <p>O order bump entra na lista da aba <strong>Estratégias</strong>.</p>
+              - tipo: figura
+                imagem: order-bump/4
+                formato: jpg
+                alt: Botão Adicionar order bump no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.5
+                    topo: 86.8
+                    largura: 14.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar order bump</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> na tela <strong>Editar oferta</strong>, o order bump é salvo na hora, sem precisar de <strong>Salvar alterações</strong>. Numa oferta nova, ele é salvo quando você clica em <strong>Criar oferta</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O order bump aparece na página de pagamento da oferta. O comprador marca a caixa e leva o extra na mesma compra.</p>
+  - id: gerenciar
+    rotulo: Outra tarefa
+    titulo: Mude a ordem, edite ou exclua um order bump
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Os order bumps ficam na lista da aba <strong>Estratégias</strong>, na ordem em que aparecem no checkout.</p>
+      - tipo: passos
+        itens:
+          - titulo: Veja a lista
+            onde: Editar oferta › Estratégias › Order bump
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra a <strong>Ordem</strong> e a <strong>Oferta</strong> de cada order bump.</p>
+              - tipo: figura
+                imagem: order-bump/5
+                formato: jpg
+                alt: Lista de order bumps com dois itens, o botão Adicionar e o menu aberto com Editar e Excluir (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 66.6
+                    largura: 37.88
+                    altura: 21.8
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 75
+                    largura: 2.25
+                    altura: 3.6
+                  - letra: C
+                    esquerda: 36
+                    topo: 57.4
+                    largura: 7.75
+                    altura: 4.2
+                  - letra: D
+                    esquerda: 28.25
+                    topo: 79
+                    largura: 11
+                    altura: 10.8
+                legenda:
+                  - letra: A
+                    html: A lista de order bumps.
+                  - letra: B
+                    html: Segure aqui e arraste para mudar a ordem. A nova ordem é salva na hora.
+                  - letra: C
+                    html: "<strong>Adicionar</strong>: mais um order bump. Some quando a oferta tem 5."
+                  - letra: D
+                    html: O menu do order bump, com <strong>Editar</strong> e <strong>Excluir</strong>.
+          - titulo: Edite um order bump
+            onde: Order bump › ⋯ › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos três pontos e em <strong>Editar</strong>. A janela <strong>Editar order bump</strong> abre, com os mesmos campos. Mude o que quiser e clique em <strong>Salvar</strong>.</p>
+          - titulo: Exclua um order bump
+            onde: Order bump › ⋯ › Excluir
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos três pontos e em <strong>Excluir</strong>. Na janela <strong>Excluir order bump?</strong>, clique em <strong>Excluir order bump</strong>. Para desistir, clique em <strong>Voltar</strong>.</p>
+              - tipo: aviso
+                estilo: warn
+                html: "<p>Excluir é na hora: o order bump sai do checkout da oferta.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua lista de order bumps está do jeito que você quer.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quantos order bumps uma oferta pode ter?
+            html: <p>Até 5. Com 5 na lista, o botão <strong>Adicionar</strong> some.</p>
+          - pergunta: Em quantas parcelas o comprador paga o order bump?
+            html: <p>Nas mesmas parcelas do cartão da oferta principal, definidas na aba <strong>Pagamentos</strong>. <a href="guia:produtos/parcelamento-juros">Veja como configurar o parcelamento</a>.</p>
+          - pergunta: Qual a diferença entre order bump e Instant Bump?
+            html: <p>O order bump é uma caixa na página de pagamento. O <a href="guia:produtos/instant-bump"><strong>Instant Bump</strong></a>, logo abaixo na mesma aba, abre uma janela quando o comprador clica em comprar. Uma oferta usada em um não aparece para escolher no outro.</p>
+          - pergunta: Por que a prévia da oferta à direita não mostra o order bump?
+            html: <p>A prévia ao lado do formulário é só ilustrativa. Para conferir, abra o link de pagamento da oferta.</p>
+relacionados:
+  - produtos/instant-bump
+  - produtos/ofertas
+  - produtos/parcelamento-juros
+  - produtos/checkout-pagamento

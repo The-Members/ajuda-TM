@@ -1,0 +1,451 @@
+slug: plataformas/theplayer-videos
+area: plataformas
+idioma: pt
+titulo: Como gerenciar seus vídeos no ThePlayer
+resumo: Encontre e assista um vídeo, envie vídeos novos e acompanhe o consumo de espaço e tráfego da sua plataforma.
+resumo_busca: "No ThePlayer: busque e assista vídeos, envie arquivos novos, veja o consumo e o histórico do mês e saiba como mudar de plano ou cancelar."
+palavras_chave:
+  - vídeos
+  - theplayer
+  - enviar vídeo
+  - upload
+  - assistir
+  - sem aula
+  - processamento
+  - consumo
+  - faturas
+  - armazenamento
+  - tráfego
+  - histórico
+  - plano
+  - cancelar
+  - cancelamento
+fatos:
+  - Até <b>10 GB</b> por arquivo
+  - <b>Sem aula</b> mostra vídeos que não estão em nenhuma aula
+  - Tráfego <b>renova todo mês</b>
+  - Cancelamento <b>por e-mail</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai achar um vídeo na lista do ThePlayer e assistir. Depois, se precisar, envia vídeos novos e confere quanto espaço e tráfego já usou.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O ThePlayer aberto. <a href="guia:plataformas/videos">Veja como abrir o ThePlayer</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Encontrar e assistir um vídeo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Vídeos
+            onde: ThePlayer › Vídeos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Vídeos</strong>, no alto da página.</p>
+              - tipo: figura
+                imagem: theplayer-videos/1
+                formato: jpg
+                alt: Aba Vídeos do ThePlayer com filtros, busca e a lista de vídeos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.25
+                    topo: 22.6
+                    largura: 4.75
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Vídeos</strong>.
+          - titulo: Filtre pela situação
+            onde: ThePlayer › Vídeos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em um filtro. O número ao lado mostra quantos vídeos há em cada um.</p>
+              - tipo: figura
+                imagem: theplayer-videos/1
+                formato: jpg
+                alt: Filtros Todos, Prontos, Em processamento, Com problema e Sem aula (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 44.4
+                    largura: 43
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Todos</strong>, <strong>Prontos</strong>, <strong>Em processamento</strong>, <strong>Com problema</strong> e <strong>Sem aula</strong> (vídeos que não estão em nenhuma aula).
+          - titulo: Busque pelo nome
+            onde: ThePlayer › Vídeos › Busca
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome do arquivo em <strong>Busca</strong>. Se quiser, escolha um <strong>Status</strong>.</p>
+              - tipo: figura
+                imagem: theplayer-videos/1
+                formato: jpg
+                alt: Campo Busca e lista Status acima da lista de vídeos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.88
+                    topo: 43.4
+                    largura: 23.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 78
+                    topo: 43.4
+                    largura: 16
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Busca</strong>: o nome do vídeo."
+                  - letra: B
+                    html: "<strong>Status</strong>: por exemplo <strong>Pronto</strong>, <strong>Processando</strong> ou <strong>Erro</strong>."
+          - titulo: Confira o vídeo na lista
+            onde: ThePlayer › Vídeos › Lista
+            blocos:
+              - tipo: texto
+                html: <p>Veja se o vídeo está pronto e em quantas aulas ele aparece.</p>
+              - tipo: figura
+                imagem: theplayer-videos/1
+                formato: jpg
+                alt: Colunas Status e Aulas na primeira linha da lista de vídeos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.5
+                    topo: 50.4
+                    largura: 10.88
+                    altura: 14.6
+                  - letra: B
+                    esquerda: 48.38
+                    topo: 50.4
+                    largura: 9.25
+                    altura: 14.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Status</strong>: <strong>Pronto</strong> quer dizer que o aluno já pode assistir."
+                  - letra: B
+                    html: "<strong>Aulas</strong>: em quantas aulas o vídeo está. <strong>Nenhuma</strong> quer dizer que ele não está em aula."
+          - titulo: Clique em Assistir
+            onde: ThePlayer › Vídeos › Assistir
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do vídeo, clique em <strong>Assistir</strong>.</p>
+              - tipo: figura
+                imagem: theplayer-videos/1
+                formato: jpg
+                alt: Botões Assistir e Excluir na linha de um vídeo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.38
+                    topo: 57.4
+                    largura: 6.12
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Assistir</strong>.
+          - titulo: Assista e feche
+            onde: ThePlayer › Vídeos › Assistir
+            blocos:
+              - tipo: texto
+                html: <p>O vídeo abre em uma janela. Para voltar à lista, clique em <strong>Fechar</strong>.</p>
+              - tipo: figura
+                imagem: theplayer-videos/3
+                formato: jpg
+                alt: Janela do vídeo aberta com o nome do arquivo e o botão Fechar (imagem do vídeo desfocada)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.88
+                    topo: 19
+                    largura: 12.12
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 80.62
+                    topo: 18.8
+                    largura: 5.88
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Nome do vídeo.
+                  - letra: B
+                    html: Botão <strong>Fechar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você achou o vídeo e conferiu se ele está pronto para os alunos.</p>
+  - id: enviar
+    rotulo: Outra tarefa
+    titulo: Enviar vídeos
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Enviar vídeos
+            onde: ThePlayer › Vídeos › Enviar vídeos
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no canto direito, acima da lista.</p>
+              - tipo: figura
+                imagem: theplayer-videos/1
+                formato: jpg
+                alt: Botão Enviar vídeos acima da lista de vídeos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 31.8
+                    largura: 12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Enviar vídeos</strong>.
+          - titulo: Escolha os arquivos
+            onde: ThePlayer › Vídeos › Enviar vídeos
+            blocos:
+              - tipo: texto
+                html: <p>Arraste os vídeos para a área tracejada, ou clique nela para escolher no computador.</p>
+              - tipo: figura
+                imagem: theplayer-videos/2
+                formato: jpg
+                alt: Janela Enviar vídeos com a área para arrastar arquivos, a Fila de envio e o botão Concluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 17.6
+                    largura: 42.12
+                    altura: 21.4
+                  - letra: B
+                    esquerda: 56.5
+                    topo: 39.8
+                    largura: 42.12
+                    altura: 13.8
+                  - letra: C
+                    esquerda: 56.5
+                    topo: 54.6
+                    largura: 42.12
+                    altura: 13.4
+                legenda:
+                  - letra: A
+                    html: Área para arrastar ou escolher os vídeos. Aceita MP4, MKV, WEBM, FLV, AVI, MOV, MPEG ou MPG, até 10 GB por arquivo.
+                  - letra: B
+                    html: "<strong>Fila de envio</strong>: mostra os arquivos subindo."
+                  - letra: C
+                    html: Depois do envio, o vídeo é convertido. Isso leva alguns minutos.
+          - titulo: Clique em Concluir
+            onde: ThePlayer › Vídeos › Enviar vídeos
+            blocos:
+              - tipo: texto
+                html: <p>Você pode continuar usando o painel. Os envios continuam mesmo se você fechar a janela.</p>
+              - tipo: figura
+                imagem: theplayer-videos/2
+                formato: jpg
+                alt: Botões Fechar e Concluir no fim da janela Enviar vídeos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91
+                    topo: 92.2
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Concluir</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O vídeo aparece na lista. Quando o <strong>Status</strong> mostrar <strong>Pronto</strong>, ele já pode entrar em uma aula.</p>
+  - id: consumo
+    rotulo: Outra tarefa
+    titulo: Ver o consumo e as faturas
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra Consumo e faturas
+            onde: ThePlayer › Consumo e faturas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Consumo e faturas</strong>, no alto da página.</p>
+              - tipo: figura
+                imagem: theplayer-videos/4
+                formato: jpg
+                alt: Aba Consumo e faturas com os blocos Armazenamento e Tráfego do mês e o Histórico
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24
+                    topo: 22.6
+                    largura: 10.88
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Consumo e faturas</strong>.
+          - titulo: Confira o mês atual
+            onde: ThePlayer › Consumo e faturas › Mês atual
+            blocos:
+              - tipo: texto
+                html: <p>As barras mostram quanto do seu limite já foi usado.</p>
+              - tipo: figura
+                imagem: theplayer-videos/4
+                formato: jpg
+                alt: Blocos Armazenamento e Tráfego do mês com o uso e o limite
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 41.4
+                    largura: 41.62
+                    altura: 23.8
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 41.4
+                    largura: 41.62
+                    altura: 23.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Armazenamento</strong>: espaço ocupado pelos seus vídeos."
+                  - letra: B
+                    html: "<strong>Tráfego</strong> do mês: quanto os alunos assistiram. Renova no dia 1º."
+          - titulo: Veja o histórico
+            onde: ThePlayer › Consumo e faturas › Histórico
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um mês, com o espaço e o tráfego usados.</p>
+              - tipo: figura
+                imagem: theplayer-videos/4
+                formato: jpg
+                alt: Tabela Histórico com as colunas Mês, Armazenamento, Tráfego e Situação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 67.6
+                    largura: 10
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 70.12
+                    topo: 82.4
+                    largura: 23.75
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Histórico</strong>: o consumo de cada mês."
+                  - letra: B
+                    html: "<strong>Situação</strong>: <strong>Em andamento</strong> no mês atual e <strong>Fechada</strong> nos meses que já acabaram."
+          - titulo: Veja os meses anteriores
+            onde: ThePlayer › Consumo e faturas › Histórico
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o fim da tabela e clique em <strong>Next »</strong>. Para voltar, clique em <strong>« Previous</strong>.</p>
+              - tipo: figura
+                imagem: theplayer-videos/5
+                formato: jpg
+                alt: Fim da tabela Histórico com os botões Previous e Next
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.75
+                    topo: 78.6
+                    largura: 8.75
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 85.88
+                    topo: 78.6
+                    largura: 6.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: "<strong>« Previous</strong>: meses mais recentes."
+                  - letra: B
+                    html: "<strong>Next »</strong>: meses mais antigos."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quanto espaço e tráfego usou neste mês e nos anteriores.</p>
+  - id: plano
+    rotulo: Outra tarefa
+    titulo: Mudar de plano ou cancelar
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Precisa de mais espaço? Fale com o time
+            onde: ThePlayer › Consumo e faturas
+            blocos:
+              - tipo: texto
+                html: <p>Não há botão para mudar de plano no painel. Fale com o time TheMembers, como diz o aviso no fim da página.</p>
+              - tipo: figura
+                imagem: theplayer-videos/5
+                formato: jpg
+                alt: Aviso Precisa de mais espaço ou tráfego? no fim da aba Consumo e faturas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 87.4
+                    largura: 83.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: Aviso <strong>Precisa de mais espaço ou tráfego?</strong>
+          - titulo: Para cancelar, envie um e-mail
+            onde: Seu e-mail › atendimento@themembers.com.br
+            blocos:
+              - tipo: texto
+                html: <p>O dono ou administrador da conta envia o pedido para <strong>atendimento@themembers.com.br</strong>, com:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - Nome do administrador.
+                  - E-mail do administrador (o mesmo da compra e do login no painel).
+                  - Link da página de login da plataforma.
+                  - Motivo do cancelamento.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O time responde por e-mail em até 1 dia útil.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Enviei um vídeo e ele não está pronto. E agora?
+            html: <p>A conversão leva alguns minutos. Use o filtro <strong>Em processamento</strong> para acompanhar. Se ele aparecer em <strong>Com problema</strong>, envie o arquivo de novo.</p>
+          - pergunta: Como coloco o vídeo em uma aula?
+            html: <p>Pelo curso, na Área de membros, ao criar ou editar a aula. A coluna <strong>Aulas</strong> passa a contar essa aula.</p>
+          - pergunta: Posso apagar um vídeo?
+            html: <p>Sim, pelo botão <strong>Excluir</strong> na linha do vídeo. Antes, veja na coluna <strong>Aulas</strong> se ele não está em uma aula.</p>
+relacionados:
+  - plataformas/videos
+  - plataformas/criar-aula
+  - plataformas/criar-curso
+  - plataformas/area-de-membros

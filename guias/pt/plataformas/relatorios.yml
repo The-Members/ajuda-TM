@@ -1,0 +1,411 @@
+slug: plataformas/relatorios
+area: plataformas
+idioma: pt
+titulo: Como encontrar e baixar um relatório
+resumo: Abra qualquer relatório da Central de Relatórios, filtre pelo período que quiser e baixe o arquivo. Depois salve os filtros como modelo e receba o relatório por e-mail.
+resumo_busca: "Em Relatórios: busque um relatório, filtre, baixe o arquivo, salve um modelo e agende o envio por e-mail."
+palavras_chave:
+  - relatórios
+  - relatório
+  - central de relatórios
+  - exportar relatório
+  - baixar relatório
+  - catálogo
+  - modelos salvos
+  - salvar modelo
+  - envio automático
+  - agendar envio
+  - relatório por e-mail
+  - arquivos gerados
+  - colunas
+  - planilha
+  - csv
+fatos:
+  - <b>16</b> relatórios em <b>4</b> categorias
+  - Resultado na tela <b>antes de baixar</b>
+  - Arquivo disponível por <b>7 dias</b>
+  - Até <b>20</b> envios automáticos ativos
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai escolher um relatório, ver o resultado na tela e baixar o arquivo com todas as linhas. Também dá para guardar os filtros e receber o relatório por e-mail.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Relatórios</strong>
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua plataforma e clique em <strong>Relatórios</strong>. A <strong>Central de Relatórios</strong> abre no <strong>Catálogo</strong>.</p>
+              - tipo: figura
+                imagem: relatorios/1
+                formato: jpg
+                alt: Central de Relatórios com as seções Catálogo, Modelos salvos e Envio automático
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 23
+                    largura: 6
+                    altura: 7
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 42.4
+                    largura: 27.62
+                    altura: 7.8
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Relatórios</strong>.
+                  - letra: B
+                    html: As seções <strong>Catálogo</strong>, <strong>Modelos salvos</strong> e <strong>Envio automático</strong>.
+          - titulo: Encontre o relatório
+            onde: Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: "<p>Digite o nome em <strong>Buscar relatório</strong>. Ou clique em uma categoria: <strong>Consumo</strong>, <strong>Avaliações</strong>, <strong>Alunos</strong> ou <strong>Comunidade</strong>.</p>"
+              - tipo: figura
+                imagem: relatorios/1
+                formato: jpg
+                alt: Busca de relatório e as categorias Todos, Consumo, Avaliações, Alunos e Comunidade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 58.6
+                    largura: 33.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 60.75
+                    topo: 58.4
+                    largura: 37.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Buscar relatório</strong>: procura pelo nome."
+                  - letra: B
+                    html: "As categorias: mostram só os relatórios daquele tipo."
+          - titulo: Clique em <strong>Abrir</strong>
+            onde: Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: <p>Cada cartão diz o que o relatório mostra. Clique em <strong>Abrir</strong> no relatório que você quer. No exemplo, <strong>Alunos e matrículas</strong>.</p>
+              - tipo: figura
+                imagem: exportar-alunos/1
+                formato: jpg
+                alt: Cartão do relatório Alunos e matrículas com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "O cartão do relatório: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período e clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Relatório › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Clique em um atalho, como <strong>30 dias</strong>, ou escolha as datas. Ajuste os outros filtros, se quiser, e clique em <strong>Aplicar filtros</strong>. A tabela mostra o resultado.</p>
+              - tipo: figura
+                imagem: exportar-alunos/2
+                formato: jpg
+                alt: Filtros do relatório com o Período e o botão Aplicar filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 23.4
+                    largura: 22.75
+                    altura: 19.8
+                  - letra: B
+                    esquerda: 8
+                    topo: 90
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Período</strong>: os atalhos e as datas."
+                  - letra: B
+                    html: "<strong>Aplicar filtros</strong>: atualiza a tabela."
+              - tipo: aviso
+                estilo: info
+                html: <p>Os atalhos de período atualizam na hora. Os outros filtros só valem depois de <strong>Aplicar filtros</strong>.</p>
+          - titulo: Clique em <strong>Baixar</strong>
+            onde: Relatórios › Relatório
+            blocos:
+              - tipo: texto
+                html: <p>A tela mostra 50 linhas por página. O arquivo traz todas as linhas.</p>
+              - tipo: figura
+                imagem: exportar-alunos/2
+                formato: jpg
+                alt: Botão Baixar acima da tabela do relatório (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 11.6
+                    largura: 8.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Baixar</strong>: pede o arquivo."
+          - titulo: Em <strong>Arquivos gerados</strong>, clique em <strong>Baixar</strong>
+            onde: Relatórios › Relatório › Arquivos gerados
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até o fim. Espere a situação mudar para <strong>Pronto</strong> e clique em <strong>Baixar</strong> na linha do arquivo.</p>
+              - tipo: figura
+                imagem: exportar-alunos/3
+                formato: jpg
+                alt: Lista Arquivos gerados com um arquivo Pronto e o botão Baixar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.75
+                    topo: 86.4
+                    largura: 8.25
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 89.12
+                    topo: 88.2
+                    largura: 7.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Pronto</strong>: o arquivo está pronto."
+                  - letra: B
+                    html: "<strong>Baixar</strong>: salva o arquivo no seu computador."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O relatório está no seu computador. O link do arquivo vale por 7 dias.</p>
+  - id: colunas
+    rotulo: Outra tarefa
+    titulo: Escolher as colunas
+    nota: Deixe na tela só as colunas que importam.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Colunas</strong>
+            onde: Relatórios › Relatório
+            blocos:
+              - tipo: texto
+                html: <p>No relatório aberto, clique em <strong>Colunas</strong>. A lista <strong>Colunas na tela</strong> abre.</p>
+              - tipo: figura
+                imagem: relatorios/2
+                formato: jpg
+                alt: Lista Colunas na tela aberta no relatório Alunos e matrículas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 45.4
+                    largura: 9.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 72.5
+                    topo: 50.8
+                    largura: 17.25
+                    altura: 41.6
+                legenda:
+                  - letra: A
+                    html: <strong>Colunas</strong>.
+                  - letra: B
+                    html: "<strong>Colunas na tela</strong>: as colunas marcadas aparecem na tabela."
+          - titulo: Marque ou desmarque as colunas
+            onde: Relatórios › Relatório › Colunas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em uma coluna para tirar ou pôr de volta. Para ordenar, clique no título da coluna na tabela.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tabela mostra só as colunas escolhidas.</p>
+  - id: modelo
+    rotulo: Outra tarefa
+    titulo: Salvar um modelo
+    nota: Guarde os filtros, a ordem e as colunas para abrir o relatório do mesmo jeito depois.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Salvar modelo</strong>
+            onde: Relatórios › Relatório
+            blocos:
+              - tipo: texto
+                html: "<p>Primeiro deixe o relatório como quer: período, filtros e colunas. Depois clique em <strong>Salvar modelo</strong>.</p>"
+              - tipo: figura
+                imagem: relatorios/2
+                formato: jpg
+                alt: Botões Modelos e Salvar modelo acima da tabela do relatório (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.25
+                    topo: 45.4
+                    largura: 9.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 67.62
+                    topo: 45.4
+                    largura: 12.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Modelos</strong>: abre um modelo já salvo."
+                  - letra: B
+                    html: <strong>Salvar modelo</strong>.
+          - titulo: Dê um nome e clique em <strong>Salvar</strong>
+            onde: Relatórios › Relatório › Salvar modelo
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>Nome do modelo</strong>. Para a equipe também usar, ligue <strong>Compartilhar com a equipe</strong>. Depois clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: relatorios/3
+                formato: jpg
+                alt: Janela Salvar modelo com o nome do modelo e a opção Compartilhar com a equipe
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.12
+                    topo: 48
+                    largura: 32.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 36.12
+                    topo: 55.6
+                    largura: 32.12
+                    altura: 10
+                  - letra: C
+                    esquerda: 61.75
+                    topo: 66.6
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome do modelo</strong>. Exemplo: Matrículas do mês."
+                  - letra: B
+                    html: "<strong>Compartilhar com a equipe</strong>: desligado, só você vê o modelo."
+                  - letra: C
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O modelo aparece em <strong>Modelos salvos</strong> e no botão <strong>Modelos</strong> do relatório.</p>
+  - id: envio-automatico
+    rotulo: Outra tarefa
+    titulo: Receber o relatório por e-mail
+    nota: Agende um modelo para chegar sozinho por e-mail, no dia e horário que você escolher.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Modelos salvos</strong>
+            onde: Relatórios › Modelos salvos
+            blocos:
+              - tipo: texto
+                html: <p>Na <strong>Central de Relatórios</strong>, clique em <strong>Modelos salvos</strong>. Você precisa de um modelo salvo antes. <a href="#modelo">Veja como salvar um modelo</a>.</p>
+              - tipo: figura
+                imagem: relatorios/4
+                formato: jpg
+                alt: Central de Relatórios com as seções Modelos salvos e Envio automático
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.38
+                    topo: 42.4
+                    largura: 9.12
+                    altura: 7.8
+                legenda:
+                  - letra: A
+                    html: <strong>Modelos salvos</strong>.
+          - titulo: No modelo, clique em <strong>Agendar envio</strong>
+            onde: Relatórios › Modelos salvos
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Agendar envio</strong> abre.</p>
+          - titulo: Escolha quando enviar
+            onde: Modelos salvos › Agendar envio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Quando enviar</strong>, escolha <strong>Todo dia</strong>, <strong>Toda semana</strong> ou <strong>Todo mês</strong>. Depois escolha o <strong>Horário</strong> (horário de Brasília).</p>
+          - titulo: Escolha o período do relatório
+            onde: Modelos salvos › Agendar envio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Período do relatório</strong>, escolha, por exemplo, <strong>Últimos 7 dias</strong> ou <strong>Mês passado</strong>. O período conta a partir do dia do envio.</p>
+          - titulo: Marque quem recebe e clique em <strong>Agendar</strong>
+            onde: Modelos salvos › Agendar envio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Quem recebe</strong>, marque as pessoas da equipe. Se ninguém for marcado, o e-mail vai só para você. Depois clique em <strong>Agendar</strong>.</p>
+          - titulo: Confira em <strong>Envio automático</strong>
+            onde: Relatórios › Envio automático
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Envio automático</strong>. O envio aparece na lista, com o próximo envio.</p>
+              - tipo: figura
+                imagem: relatorios/4
+                formato: jpg
+                alt: Seção Envio automático com o contador de envios ativos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 23.75
+                    topo: 42.4
+                    largura: 10.25
+                    altura: 7.8
+                  - letra: B
+                    esquerda: 89.75
+                    topo: 62.4
+                    largura: 8.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Envio automático</strong>.
+                  - letra: B
+                    html: Quantos envios estão ativos. O limite é 20.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O relatório chega por e-mail com um link para baixar. O link vale por 7 dias.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Fiz algo agora e não aparece no relatório. Por quê?
+            html: <p>Os números se atualizam a cada poucos minutos. Espere um pouco e abra o relatório de novo.</p>
+          - pergunta: Posso baixar mais de 2 anos?
+            html: <p>Sim. A tela mostra até 2 anos, mas o arquivo aceita períodos maiores. Escolha as datas e clique em <strong>Baixar</strong>.</p>
+          - pergunta: O arquivo sumiu de Arquivos gerados. E agora?
+            html: <p>O link vale por 7 dias. Depois disso, abra o relatório e clique em <strong>Baixar</strong> de novo.</p>
+          - pergunta: Como baixo a lista de todos os alunos?
+            html: <p>Use o relatório <strong>Alunos e matrículas</strong>. Veja o guia <a href="guia:plataformas/exportar-alunos">Como exportar a base de alunos</a>.</p>
+          - pergunta: Onde vejo os posts da comunidade e as aulas mais curtidas?
+            html: <p>Nos relatórios <strong>Posts da comunidade</strong>, <strong>Aulas mais e menos curtidas</strong>, <strong>Alunos mais engajados</strong> e <strong>Gamificação</strong>. <a href="guia:plataformas/relatorios-engajamento">Veja como acompanhar a comunidade e o engajamento</a>.</p>
+          - pergunta: Como vejo quanto cada aluno concluiu e quem acessou?
+            html: <p>Nos relatórios <strong>Progresso por curso</strong>, <strong>Consumo de um aluno</strong>, <strong>Alunos e matrículas</strong> e <strong>Acessos à plataforma</strong>. <a href="guia:plataformas/consumo-matriculas-acessos">Veja como ver o consumo, as matrículas e os acessos dos alunos</a>.</p>
+relacionados:
+  - plataformas/exportar-alunos
+  - primeiros-passos/metricas
+  - plataformas/relatorios-avaliacoes-certificados-convites
+  - plataformas/avaliacoes

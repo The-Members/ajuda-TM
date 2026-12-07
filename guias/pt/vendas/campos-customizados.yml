@@ -1,0 +1,477 @@
+slug: vendas/campos-customizados
+area: vendas
+idioma: pt
+titulo: Como criar campos customizados no checkout
+resumo: Faça perguntas extras a quem compra, como “Por onde nos conheceu?”. O comprador responde no próprio checkout, antes de pagar.
+resumo_busca: "Crie perguntas extras no checkout (texto ou lista de opções), escolha o template na oferta e acompanhe a análise: Vendas › Ferramentas › Campos customizados."
+palavras_chave:
+  - campos customizados
+  - campo customizado
+  - campos personalizados
+  - perguntas no checkout
+  - pergunta extra
+  - formulário do checkout
+  - template de campos
+  - seleção
+  - cnpj
+  - cpf
+  - pesquisa de origem
+  - ferramentas
+fatos:
+  - <b>12</b> passos
+  - Campos de <b>Texto</b> ou <b>Seleção</b>
+  - Formato <b>CPF, CNPJ ou E-mail</b>
+  - Vale na oferta só depois de <b>Aprovado</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai montar um <strong>template</strong>: um grupo de perguntas extras para o checkout. Depois, vai escolher esse template na oferta onde as perguntas devem aparecer.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso ao checkout da TheMembers, no menu <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja as ferramentas do checkout</a>.
+          - Um produto com pelo menos uma oferta, para usar o template. <a href="guia:produtos/ofertas">Veja como criar uma oferta</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar. As telas usam dados de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Ferramentas</strong>
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Depois, clique na aba <strong>Ferramentas</strong>.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas aberta, com os cartões Nome na fatura, Checkout Builder e Campos customizados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.4
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 61
+                    topo: 23.4
+                    largura: 9.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong>, no menu à esquerda.
+                  - letra: B
+                    html: A aba <strong>Ferramentas</strong>.
+          - titulo: Clique em <strong>Configurar</strong> no cartão <strong>Campos customizados</strong>
+            onde: Menu › Vendas › Ferramentas › Campos customizados
+            blocos:
+              - tipo: texto
+                html: <p>Abre a lista dos seus templates de campos customizados.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas com o botão Configurar do cartão Campos customizados em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83
+                    topo: 71.4
+                    largura: 9
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Configurar</strong>, no cartão <strong>Campos customizados</strong>.
+          - titulo: Clique em <strong>Novo campo customizado</strong>
+            onde: Ferramentas › Campos Customizados
+            blocos:
+              - tipo: texto
+                html: <p>Abre a tela de criação. À esquerda ficam as perguntas; à direita, a prévia do checkout.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/4
+                formato: jpg
+                alt: Página Campos Customizados com o botão Novo campo customizado e a lista de templates (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.12
+                    topo: 59.2
+                    largura: 18.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo campo customizado</strong>: cria um template novo."
+          - titulo: Dê um nome ao template
+            onde: Campos Customizados › Novo campo customizado
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome em <strong>Nome do template</strong>. Só você vê esse nome. Ele serve para achar o template na oferta.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/1
+                formato: jpg
+                alt: Tela Novo campo customizado com o nome do template, o nome do campo e a lista Tipo aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 21
+                    largura: 26.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome do template</strong>. Exemplo: “Pesquisa de origem”."
+          - titulo: Escreva a pergunta e escolha o <strong>Tipo</strong>
+            onde: Novo campo customizado › Campo 1
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do campo</strong>, digite a pergunta. Em <strong>Tipo</strong>, escolha <strong>Texto</strong> (o comprador escreve a resposta) ou <strong>Seleção</strong> (o comprador escolhe uma opção da lista).</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/1
+                formato: jpg
+                alt: Campo 1 com a pergunta Por onde nos conheceu? e a lista Tipo aberta com Texto e Seleção
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 43.2
+                    largura: 22.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 7.5
+                    topo: 54.2
+                    largura: 22.88
+                    altura: 15.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome do campo</strong>: a pergunta que o comprador vê."
+                  - letra: B
+                    html: "<strong>Tipo</strong>: <strong>Texto</strong> ou <strong>Seleção</strong>."
+          - titulo: Preencha o <strong>Texto de apoio</strong> e as <strong>Opções</strong>
+            onde: Novo campo customizado › Campo 1
+            blocos:
+              - tipo: texto
+                html: <p>O <strong>Texto de apoio</strong> aparece dentro do campo, antes da resposta. Ele é obrigatório. Num campo de <strong>Seleção</strong>, digite cada opção em <strong>Opções</strong> e aperte <strong>Enter</strong> para abrir a próxima.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/2
+                formato: jpg
+                alt: Campo de Seleção com o texto de apoio, três opções e Campo obrigatório ligado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 35.6
+                    largura: 22.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.5
+                    topo: 46.6
+                    largura: 22.88
+                    altura: 26.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Texto de apoio</strong>. Exemplo: “Escolha uma opção”."
+                  - letra: B
+                    html: "<strong>Opções</strong>: uma por linha. O <strong>×</strong> apaga a opção."
+          - titulo: Ligue <strong>Campo obrigatório</strong>, se a resposta for necessária
+            onde: Novo campo customizado › Campo 1
+            blocos:
+              - tipo: texto
+                html: <p>Ligado, o comprador só compra depois de responder. Desligado, a pergunta aparece com “(opcional)”.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/2
+                formato: jpg
+                alt: Chave Campo obrigatório ligada e o botão Adicionar campo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 73.6
+                    largura: 22.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Campo obrigatório</strong>.
+          - titulo: Clique em <strong>Adicionar campo</strong> para outra pergunta
+            onde: Novo campo customizado › Campos
+            blocos:
+              - tipo: texto
+                html: <p>Abre um campo novo logo abaixo. Preencha como nos passos anteriores. A lixeira vermelha ao lado do nome do campo apaga a pergunta.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/2
+                formato: jpg
+                alt: Botão Adicionar campo abaixo do primeiro campo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 79.2
+                    largura: 26.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar campo</strong>.
+          - titulo: Num campo de <strong>Texto</strong>, escolha o <strong>Formato</strong>
+            onde: Novo campo customizado › Campo 2
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>CNPJ</strong>, <strong>CPF</strong> ou <strong>E-mail</strong> para o checkout conferir a resposta antes do pagamento. Para resposta livre, deixe <strong>Nenhum</strong>.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/3
+                formato: jpg
+                alt: "Segundo campo, do tipo Texto, com a lista Formato aberta: Nenhum, CNPJ, CPF e E-mail (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 66
+                    largura: 22.88
+                    altura: 23
+                legenda:
+                  - letra: A
+                    html: "<strong>Formato</strong>: <strong>Nenhum</strong>, <strong>CNPJ</strong>, <strong>CPF</strong> ou <strong>E-mail</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> o <strong>Formato</strong> só existe no tipo <strong>Texto</strong>. Num campo de <strong>Seleção</strong>, ele dá lugar às <strong>Opções</strong>.</p>
+          - titulo: Confira a prévia
+            onde: Novo campo customizado › Prévia
+            blocos:
+              - tipo: texto
+                html: <p>À direita, as perguntas aparecem no checkout de exemplo, depois dos dados do comprador. Os botões no alto mostram a prévia no celular ou no computador.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/4
+                formato: jpg
+                alt: Prévia do checkout com as duas perguntas novas, a segunda marcada como opcional (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.62
+                    topo: 9
+                    largura: 6.62
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 41
+                    topo: 46.8
+                    largura: 49.75
+                    altura: 19.6
+                legenda:
+                  - letra: A
+                    html: Prévia no celular ou no computador.
+                  - letra: B
+                    html: As suas perguntas, como o comprador vai ver.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Novo campo customizado
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a mensagem <strong>Os campos customizados foram criados</strong>, e o template entra na lista. Se faltar algo, o campo mostra o erro em vermelho.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/4
+                formato: jpg
+                alt: Botão Salvar no canto inferior direito da tela de criação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.25
+                    topo: 90.6
+                    largura: 7.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>. <strong>Sair</strong> fecha sem salvar.
+          - titulo: Acompanhe o <strong>Status</strong>
+            onde: Ferramentas › Campos Customizados
+            blocos:
+              - tipo: texto
+                html: <p>Todo template passa por uma análise automática. Ele começa <strong>Pendente</strong> e muda para <strong>Aprovado</strong> ou <strong>Rejeitado</strong>, em geral em segundos.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/4
+                formato: jpg
+                alt: Lista de templates com a coluna Status mostrando Aprovado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 70.5
+                    topo: 75
+                    largura: 6.62
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Status</strong>: <strong>Pendente</strong>, <strong>Aprovado</strong> ou <strong>Rejeitado</strong>."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> se o template for <strong>Rejeitado</strong>, quem o criou recebe um e-mail com cada pergunta recusada e o motivo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu template está criado. Agora escolha-o na oferta para as perguntas aparecerem no checkout.</p>
+  - id: usar-na-oferta
+    rotulo: Outra tarefa
+    titulo: Use o template em uma oferta
+    nota: Cada oferta tem a sua escolha. O mesmo template pode ser usado em várias ofertas.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a oferta e clique na aba <strong>Templates</strong>
+            onde: Menu › Produtos › Produto › Ofertas › Editar oferta › Templates
+            blocos:
+              - tipo: texto
+                html: <p>No menu <strong>Produtos</strong>, abra o produto, vá em <strong>Ofertas</strong> e clique no nome da oferta. Na janela <strong>Editar oferta</strong>, clique em <strong>Templates</strong>.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/6
+                formato: jpg
+                alt: Janela Editar oferta na aba Templates, com a lista Selecionar template de campo customizado aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.75
+                    topo: 49.4
+                    largura: 8
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Templates</strong>.
+          - titulo: Escolha o template em <strong>Selecionar template de campo customizado</strong>
+            onde: Editar oferta › Templates
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo e escolha o template pelo nome. A prévia à direita passa a mostrar as perguntas.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/6
+                formato: jpg
+                alt: Lista Selecionar template de campo customizado aberta com dois templates (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.12
+                    topo: 69.2
+                    largura: 37.25
+                    altura: 23.6
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar template de campo customizado</strong>, com os seus templates.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta
+            blocos:
+              - tipo: texto
+                html: <p><strong>Cancelar</strong> fecha a janela sem mudar a oferta.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/6
+                formato: jpg
+                alt: Botão Salvar alterações no canto inferior direito da janela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> um template <strong>Pendente</strong> pode ser escolhido, mas as perguntas só aparecem no checkout depois que ele for <strong>Aprovado</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O checkout dessa oferta já mostra as suas perguntas.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Exclua um template
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na lixeira do template
+            onde: Ferramentas › Campos Customizados
+            blocos:
+              - tipo: texto
+                html: <p>A lixeira vermelha fica no fim da linha do template.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/4
+                formato: jpg
+                alt: Lista de templates com as lixeiras vermelhas no fim de cada linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.5
+                    topo: 74.6
+                    largura: 3.25
+                    altura: 12
+                legenda:
+                  - letra: A
+                    html: A lixeira de cada template.
+          - titulo: Clique em <strong>Excluir</strong>
+            onde: Campos Customizados › Excluir campos customizados
+            blocos:
+              - tipo: texto
+                html: <p>A janela avisa que a exclusão é permanente. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-campos-customizados/5
+                formato: jpg
+                alt: Janela Excluir campos customizados com os botões Cancelar e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.5
+                    topo: 61.6
+                    largura: 7.62
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 60.75
+                    topo: 61.6
+                    largura: 6.38
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: mantém o template."
+                  - letra: B
+                    html: "<strong>Excluir</strong>: apaga o template."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O template saiu da lista. As respostas de compras antigas continuam guardadas nos pedidos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde vejo as respostas dos compradores?
+            html: <p>As respostas ficam guardadas no pedido e seguem no webhook de vendas do checkout. Elas ainda não aparecem no painel. Para recebê-las, use um webhook em <strong>Vendas › Ferramentas › Webhooks</strong>. <a href="guia:vendas/webhooks-checkout">Veja como criar um webhook no checkout</a>.</p>
+          - pergunta: Que perguntas são recusadas na análise?
+            html: <p>Perguntas que pedem dados de cartão, senhas ou códigos, dados bancários ou chave Pix, documentos como RG e CNH, ou dados sensíveis (saúde, religião, política, orientação sexual, dados de crianças). Também são recusadas perguntas que fingem vir de um banco ou da plataforma, que pedem pagamento por fora do checkout, ou que têm ofensas, links ou código.</p>
+          - pergunta: Posso editar um template depois de salvar?
+            html: <p>Não. A lista só tem a lixeira. Crie um template novo com as mudanças, escolha-o nas ofertas e depois exclua o antigo.</p>
+          - pergunta: Preciso pedir nome, e-mail ou celular?
+            html: <p>Não. O checkout já pede nome completo, e-mail, documento e celular. Use os campos customizados só para o que falta.</p>
+relacionados:
+  - vendas/ferramentas
+  - vendas/webhooks-checkout
+  - vendas/checkout-builder
+  - produtos/ofertas

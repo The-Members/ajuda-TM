@@ -1,0 +1,196 @@
+slug: vendas/chargeback
+area: vendas
+idioma: pt
+titulo: Como acompanhar e responder a um chargeback
+resumo: Veja as compras contestadas no banco ou no cartão, o prazo de cada uma, e envie as suas provas.
+resumo_busca: Em Vendas › Chargeback, veja as contestações das suas vendas, o prazo para responder e envie as provas de que a venda foi legítima.
+palavras_chave:
+  - chargeback
+  - chargebacks
+  - contestação
+  - contestar
+  - disputa
+  - estorno
+  - estorno no cartão
+  - banco
+  - evidências
+  - provas
+  - dossiê
+  - responder à contestação
+  - enviar resposta
+  - data limite de resposta
+  - valor em disputa
+  - evidências pendentes
+fatos:
+  - Responda até a <b>Data limite de resposta</b>
+  - Até <b>10 arquivos</b> de <b>10MB</b> cada
+  - PDF, imagens e vídeos
+  - "<b>5</b> status: de <b>Evidências pendentes</b> a <b>Ganhou</b>"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Chargeback é quando o comprador contesta a compra direto no banco ou no cartão, sem pedir reembolso a você.</p> <p>Você vai ver esses chargebacks, o prazo de cada um, e enviar provas de que a venda foi legítima.</p>
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Veja os chargebacks
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Chargeback</strong>
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Chargeback</strong>.</p>
+              - tipo: figura
+                imagem: chargeback/1
+                formato: jpg
+                alt: Aba Chargeback com a lista vazia e as colunas Email, ID do pedido, Valor em disputa, Data limite de resposta e Status
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 78.5
+                    topo: 23.4
+                    largura: 9.5
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Chargeback</strong>.
+          - titulo: Confira a lista
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é uma venda contestada. Ela mostra o <strong>Email</strong> do comprador, o <strong>ID do pedido</strong>, o <strong>Valor em disputa</strong>, a <strong>Data limite de resposta</strong> e o <strong>Status</strong>.</p>
+              - tipo: figura
+                imagem: chargeback/1
+                formato: jpg
+                alt: Aba Chargeback com a lista vazia e as colunas Email, ID do pedido, Valor em disputa, Data limite de resposta e Status
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13
+                    topo: 41.6
+                    largura: 78.38
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 62.25
+                    topo: 41.6
+                    largura: 10
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: As colunas da lista.
+                  - letra: B
+                    html: "<strong>Data limite de resposta</strong>: o último dia para enviar as suas provas."
+              - tipo: aviso
+                estilo: info
+                html: <p>Sem chargebacks, a lista mostra <strong>Suas solicitações de chargeback irão aparecer aqui</strong>.</p>
+          - titulo: Veja o <strong>Status</strong>
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p>O status diz em que ponto está cada contestação:</p>
+              - tipo: estados
+                itens:
+                  - estilo: warn
+                    titulo: Esperando você
+                    itens:
+                      - "<strong>Evidências pendentes</strong>: envie as suas provas."
+                  - estilo: neutro
+                    titulo: Em análise
+                    itens:
+                      - "<strong>Submetido</strong>: suas provas foram enviadas."
+                  - estilo: ok
+                    titulo: A seu favor
+                    itens:
+                      - "<strong>Ganhou</strong>: você venceu a contestação."
+                  - estilo: bad
+                    titulo: Contra você
+                    itens:
+                      - "<strong>Perdeu</strong>: a contestação foi decidida contra você."
+                      - "<strong>Expirado</strong>: o prazo acabou sem resposta."
+          - titulo: Clique no chargeback
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: "<p>Clique na linha. Abre um painel à direita, <strong>Chargeback #</strong> e o número.</p>"
+              - tipo: texto
+                html: <p>No topo, você vê a <strong>Transação</strong> e o <strong>Email</strong> do comprador. Em <strong>Detalhes</strong>, você vê o <strong>Status</strong>, a <strong>Data limite de resposta</strong>, o <strong>Valor em disputa</strong> e as <strong>Evidências</strong> já enviadas.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Para ver a compra completa, clique em <strong>Ver transação</strong>. O pedido abre na aba <strong>Vendas</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você já sabe quais vendas foram contestadas e até quando pode responder.</p>
+  - id: responder
+    rotulo: Responder
+    titulo: Responda a um chargeback
+    nota: null
+    blocos:
+      - tipo: aviso
+        estilo: info
+        html: "<p><strong>Antes de começar:</strong> junte as suas provas, de preferência em um único PDF. As mais fortes mostram que o comprador usou o produto: progresso nas aulas, acessos, presença em mentorias. Também ajudam o e-mail de compra, a nota fiscal e as conversas com o comprador.</p>"
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Responder à Contestação</strong>
+            onde: "Menu › Vendas › Chargeback › Chargeback #"
+            blocos:
+              - tipo: texto
+                html: <p>No painel do chargeback, clique em <strong>Responder à Contestação</strong>, no canto de baixo. Abre uma janela com o mesmo nome.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>O botão só funciona quando o status é <strong>Evidências pendentes</strong>.</p>
+          - titulo: Preencha o <strong>Nome</strong>
+            onde: Responder à Contestação
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome de quem está enviando a resposta. Use só letras, com pelo menos 3.</p>
+          - titulo: Anexe as provas
+            onde: Responder à Contestação › Evidências
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Anexar evidência</strong> e escolha os arquivos. Você também pode arrastar os arquivos para essa área.</p>
+              - tipo: texto
+                html: "<p>Envie até 10 arquivos, de até 10MB cada: <strong>.pdf</strong>, <strong>.png</strong>, <strong>.jpg</strong> ou vídeo (<strong>.mp4</strong>, <strong>.mov</strong> e outros). Para tirar um arquivo, clique em <strong>Remover</strong>.</p>"
+          - titulo: Marque a declaração
+            onde: Responder à Contestação
+            blocos:
+              - tipo: texto
+                html: <p>Leia e marque a caixa <strong>Declaro estar ciente que as informações são legítimas e de boa fé…</strong>.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> a contestação de um chargeback pode gerar custos durante o processo.</p>
+          - titulo: Clique em <strong>Enviar resposta</strong>
+            onde: Responder à Contestação
+            blocos:
+              - tipo: texto
+                html: <p>Confira o nome e os arquivos. Depois, clique em <strong>Enviar resposta</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Resposta enviada com sucesso!</strong>. Suas provas vão para análise e o status muda quando sair o resultado.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como sei que tenho um chargeback?
+            html: <p>O painel mostra uma faixa amarela <strong>Chargebacks em aberto</strong>. Clique em <strong>Clique aqui para ser redirecionado.</strong> para abrir a aba <strong>Chargeback</strong>.</p>
+          - pergunta: E se eu não responder até a data limite?
+            html: <p>O status muda para <strong>Expirado</strong> e você não pode mais enviar provas. Responda assim que o chargeback aparecer.</p>
+          - pergunta: Posso enviar mais provas depois?
+            html: <p>Não. Depois do envio, o status vira <strong>Submetido</strong> e o botão <strong>Responder à Contestação</strong> fica cinza. Envie todas as provas de uma vez.</p>
+          - pergunta: Chargeback é o mesmo que reembolso?
+            html: <p>Não. No reembolso, o comprador pede o dinheiro a você. No chargeback, ele contesta a compra no banco ou no cartão. <a href="guia:vendas/reembolsos">Veja como acompanhar os pedidos de reembolso</a>.</p>
+relacionados:
+  - vendas/reembolsos
+  - vendas/historico-vendas
+  - vendas/assinaturas

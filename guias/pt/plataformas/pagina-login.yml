@@ -1,0 +1,470 @@
+slug: plataformas/pagina-login
+area: plataformas
+idioma: pt
+titulo: Como personalizar a página de login e abrir a vitrine
+resumo: Escolha o modelo da página de login, o texto, o botão extra, as imagens de fundo e para onde o aluno vai depois de entrar. Depois, abra a vitrine para quem ainda não entrou.
+resumo_busca: Em Edição › Página de login escolha o Template, a Posição, o título, o botão personalizado, as imagens de fundo e o redirecionamento e clique em Salvar; em Aparência ligue a Vitrine aberta.
+palavras_chave:
+  - página de login
+  - login
+  - tela de login
+  - personalizar login
+  - caixa de login
+  - template
+  - degradê
+  - monocromático
+  - glassmorphism
+  - efeito vidro
+  - posição
+  - título de apresentação
+  - botão personalizado
+  - link externo
+  - link mágico
+  - link por e-mail
+  - imagem de fundo
+  - opacidade
+  - redirecionar
+  - após login
+  - direcionamento
+  - vitrine aberta
+  - showcase
+  - vitrine sem login
+  - edição
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição</b>
+  - <b>3</b> templates e <b>3</b> posições da caixa de login
+  - "Fundo: <b>1920 x 1080</b> (computador) e <b>1080 x 1920</b> (celular)"
+  - Só vale depois de <b>Salvar</b>; a <b>Vitrine aberta</b> vale na hora
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai deixar a página de login com a cara da sua marca e escolher a página que o aluno vê depois de entrar. Depois você vê como mostrar a vitrine para quem ainda não entrou.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - "As imagens de fundo, se quiser usar: uma de 1920 x 1080 para computador e uma de 1080 x 1920 para celular."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Tudo nesta tela só vale depois que você clicar em <strong>Salvar</strong>, no fim.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Página de login</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Página de login
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 44.6
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Página de login</strong>.
+          - titulo: Escolha o <strong>Template</strong>
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: "<p>Abra a lista e escolha o modelo da caixa de login: <strong>Degradê</strong>, <strong>Monocromático</strong> ou <strong>Glassmophirsm: Efeito-vidro</strong>. A <strong>Pré-visualização</strong> mostra como fica.</p>"
+              - tipo: figura
+                imagem: pagina-login/1
+                formato: jpg
+                alt: Página de login com Template, Posição, Pré-visualização e Título de apresentação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 21.4
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Template</strong>.
+          - titulo: Escolha a <strong>Posição</strong>
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Esquerda</strong>, <strong>Centro</strong> ou <strong>Direita</strong> para mudar o lugar da caixa de login.</p>
+              - tipo: figura
+                imagem: pagina-login/1
+                formato: jpg
+                alt: Página de login com os botões Esquerda, Centro e Direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 31
+                    largura: 35
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Esquerda</strong>, <strong>Centro</strong> e <strong>Direita</strong>.
+          - titulo: Escreva o <strong>Título de apresentação</strong>
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: "<p>É o texto acima dos campos de login. Por exemplo: “Bem-vindo! Acesse sua plataforma”.</p>"
+              - tipo: figura
+                imagem: pagina-login/1
+                formato: jpg
+                alt: Campo Título de apresentação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 80.2
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Título de apresentação</strong>.
+          - titulo: Ligue o botão personalizado
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave <strong>Ativar botão personalizado?</strong> para mostrar um botão extra na página de login. Use para um link de inscrição, de convite ou de contato.</p>
+              - tipo: figura
+                imagem: pagina-login/2
+                formato: jpg
+                alt: Página de login com as chaves Ativar botão personalizado e Ativar login por link enviado no e-mail (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 39.8
+                    largura: 4.5
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Ativar botão personalizado?</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Se o seu aplicativo estiver em implantação ou em aprovação, deixe essa chave desligada.</p>
+          - titulo: Preencha o nome e o link do botão
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Escreva o texto do botão em <strong>Título do botão personalizado</strong>. Cole o link completo, com <code>https://</code>, em <strong>URL do botão personalizado</strong>.</p>
+              - tipo: figura
+                imagem: pagina-login/2
+                formato: jpg
+                alt: Campos Título do botão personalizado e URL do botão personalizado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 54.2
+                    largura: 35
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 63.8
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Título do botão personalizado</strong>.
+                  - letra: B
+                    html: <strong>URL do botão personalizado</strong>.
+          - titulo: Escolha se o aluno entra sem senha
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: "<p>Ligue <strong>Ativar login por link enviado no e-mail?</strong> para mostrar um botão de acessar sem senha: o aluno recebe um link no e-mail. Deixe desligada para pedir sempre a senha.</p>"
+              - tipo: figura
+                imagem: pagina-login/2
+                formato: jpg
+                alt: Chave Ativar login por link enviado no e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 45.2
+                    largura: 4.5
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Ativar login por link enviado no e-mail?</strong>.
+          - titulo: Coloque as imagens de fundo
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Clique em cada quadro e escolha a imagem no seu computador. Ajuste o recorte e confirme. Para trocar, clique no <strong>x</strong> do quadro e escolha outra.</p>
+              - tipo: figura
+                imagem: pagina-login/3
+                formato: jpg
+                alt: Quadros Imagem de fundo para desktop e Imagem de fundo para mobile
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 5.6
+                    largura: 35
+                    altura: 33.8
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 44.4
+                    largura: 17.75
+                    altura: 53
+                legenda:
+                  - letra: A
+                    html: "<strong>Imagem de fundo para desktop</strong>: 1920 x 1080."
+                  - letra: B
+                    html: "<strong>Imagem de fundo para mobile</strong>: 1080 x 1920."
+          - titulo: Ajuste a <strong>Opacidade</strong>
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Volte um pouco para cima e arraste a bolinha de 0 a 100. Os quadros das imagens mostram como fica.</p>
+              - tipo: figura
+                imagem: pagina-login/2
+                formato: jpg
+                alt: Controle Opacidade de 0 a 100
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 75
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Opacidade</strong>.
+          - titulo: Ligue o redirecionamento
+            onde: Edição › Página de login › Avançado
+            blocos:
+              - tipo: texto
+                html: <p>Role até <strong>Avançado</strong> e ligue <strong>Redirecionar personalizado após login</strong>.</p>
+              - tipo: figura
+                imagem: pagina-login/4
+                formato: jpg
+                alt: Seção Avançado com a chave Redirecionar personalizado após login e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 57.4
+                    largura: 35
+                    altura: 8
+                  - letra: B
+                    esquerda: 92.75
+                    topo: 68.8
+                    largura: 4.62
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: <strong>Avançado</strong>.
+                  - letra: B
+                    html: Chave <strong>Redirecionar personalizado após login</strong>.
+          - titulo: Escolha a primeira página do aluno
+            onde: Edição › Página de login › Avançado
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Selecionar página</strong>, escolha onde o aluno cai depois de entrar: <strong>Homepage</strong>, <strong>Feed da Comunidade</strong> ou <strong>Mentoria</strong>.</p>"
+              - tipo: figura
+                imagem: pagina-login/4
+                formato: jpg
+                alt: Lista Selecionar página com a opção Homepage
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.88
+                    topo: 80.2
+                    largura: 32.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Selecionar página</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a mensagem <strong>Configurações salvas com sucesso!</strong>.</p>
+              - tipo: figura
+                imagem: pagina-login/4
+                formato: jpg
+                alt: Botão Salvar no fim da Página de login
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.88
+                    topo: 91.2
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>.
+          - titulo: Confira a página de login
+            onde: Plataforma do aluno › Login
+            blocos:
+              - tipo: texto
+                html: <p>Saia da sua conta e abra o endereço da plataforma. O botão personalizado fica ao lado do idioma, no alto.</p>
+              - tipo: figura
+                imagem: ver-como-aluno/4
+                formato: jpg
+                alt: Página de login com o botão personalizado ao lado do idioma e o título de apresentação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.5
+                    topo: 3.2
+                    largura: 13.38
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 73.25
+                    topo: 33.6
+                    largura: 18.38
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Botão personalizado.
+                  - letra: B
+                    html: <strong>Título de apresentação</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A página de login está com a cara da sua plataforma.</p>
+  - id: vitrine-aberta
+    rotulo: Outra tarefa
+    titulo: Abrir a vitrine para visitantes
+    nota: Com a vitrine aberta, quem ainda não entrou vê os banners e os carrosséis antes da página de login.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Aparência</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>No menu de edição, clique em <strong>Aparência</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Aparência
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 18
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Aparência</strong>.
+          - titulo: Ligue a <strong>Vitrine aberta</strong>
+            onde: Edição › Aparência › Vitrine aberta
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave <strong>Vitrine aberta</strong>. Ela fica azul quando está ligada.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/3
+                formato: jpg
+                alt: Aparência com a chave Vitrine aberta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 28.8
+                    largura: 14.12
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Vitrine aberta</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>A chave vale na hora. Você não precisa clicar em <strong>Salvar</strong>.</p>
+          - titulo: Veja a vitrine aberta
+            onde: Plataforma do aluno › Vitrine
+            blocos:
+              - tipo: texto
+                html: "<p>Saia da sua conta e abra o endereço da plataforma com <code>/showcase</code> no fim. Por exemplo: <code>suaplataforma.themembers.com.br/showcase</code>. Para entrar, o aluno clica em <strong>Entrar</strong>.</p>"
+              - tipo: figura
+                imagem: ver-como-aluno/3
+                formato: jpg
+                alt: Vitrine da plataforma aberta para visitantes, com o link Entrar no alto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.75
+                    topo: 2.8
+                    largura: 4.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Entrar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Visitantes veem a sua vitrine antes de entrar.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: As mudanças não apareceram na página de login. Por quê?
+            html: <p>Elas só valem depois de <strong>Salvar</strong>. Se você sair da tela antes, perde o que mudou.</p>
+          - pergunta: O botão personalizado é obrigatório?
+            html: <p>Não. Com a chave <strong>Ativar botão personalizado?</strong> desligada, a página de login não mostra o botão.</p>
+          - pergunta: Como volto a mostrar a página de login primeiro?
+            html: <p>Em <strong>Edição › Aparência</strong>, desligue a chave <strong>Vitrine aberta</strong>.</p>
+          - pergunta: Posso usar o botão para o link de convite?
+            html: <p>Sim. Copie o link do convite e cole em <strong>URL do botão personalizado</strong>. <a href="guia:plataformas/convites">Veja como criar um convite</a>.</p>
+relacionados:
+  - plataformas/aparencia
+  - plataformas/vitrine-menu-cabecalho-rodape
+  - plataformas/funil-anuncios
+  - plataformas/convites

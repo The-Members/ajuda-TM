@@ -1,0 +1,297 @@
+slug: plataformas/grupos-mensagem
+area: plataformas
+idioma: pt
+titulo: Como criar uma mensagem automática no grupo
+resumo: "Deixe o grupo enviar mensagens sozinho: boas-vindas, aviso de aula ou um recado. Você escreve o texto, escolhe quando sai e para quais grupos."
+resumo_busca: Crie uma mensagem que o grupo envia sozinho, a partir de um modelo ou do zero.
+palavras_chave:
+  - grupos
+  - whatsapp
+  - mensagem automática
+  - boas-vindas
+  - aviso de aula
+  - resumo semanal
+  - agendar mensagem
+  - toda semana
+  - nova mensagem
+  - modelo
+fatos:
+  - <b>3</b> modelos prontos
+  - <b>5</b> jeitos de escolher quando enviar
+  - Grupos novos <b>também recebem</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma mensagem que o grupo envia sozinho. Pode começar de um modelo pronto ou do zero.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um grupo criado em Grupos. <a href="guia:plataformas/grupos">Veja como preparar seu grupo</a>.
+          - Um número de WhatsApp conectado. <a href="guia:plataformas/grupos-numero">Veja como conectar o número</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Mensagens
+            onde: Grupos › Mensagens
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Grupos</strong>. Depois, clique na aba <strong>Mensagens</strong>.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/1
+                formato: jpg
+                alt: Aba Mensagens de Grupos com três modelos prontos e o botão Criar do zero
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.38
+                    topo: 25.4
+                    largura: 7.25
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mensagens</strong>.
+          - titulo: Escolha um modelo ou comece do zero
+            onde: Grupos › Mensagens
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Usar modelo</strong> no modelo que você quer. Para escrever tudo, clique em <strong>Criar do zero</strong>.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/1
+                formato: jpg
+                alt: Modelos Boas-vindas a quem entra, Aviso de aula ao vivo e Resumo semanal com IA, cada um com o botão Usar modelo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 49.6
+                    largura: 69.62
+                    altura: 37.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 88.6
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "Os três modelos: <strong>Boas-vindas a quem entra</strong>, <strong>Aviso de aula ao vivo</strong> e <strong>Resumo semanal com IA</strong>. Cada um tem <strong>Usar modelo</strong>."
+                  - letra: B
+                    html: "<strong>Criar do zero</strong>: abre a mensagem vazia."
+              - tipo: aviso
+                estilo: info
+                html: <p>O modelo já vem com um texto e um horário. Você muda tudo antes de salvar.</p>
+          - titulo: Escreva o texto
+            onde: Grupos › Mensagens › Nova mensagem › O que enviar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>O que enviar</strong>, digite ou ajuste o texto. Ao lado, veja como ele aparece no grupo.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/2
+                formato: jpg
+                alt: Janela Nova mensagem com o texto de boas-vindas e a prévia no celular
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.38
+                    topo: 30
+                    largura: 55.38
+                    altura: 19.8
+                  - letra: B
+                    esquerda: 11.38
+                    topo: 49.8
+                    largura: 16.38
+                    altura: 4.6
+                  - letra: C
+                    esquerda: 70.12
+                    topo: 25.4
+                    largura: 20.5
+                    altura: 58
+                legenda:
+                  - letra: A
+                    html: "<strong>O que enviar</strong>: o texto da mensagem."
+                  - letra: B
+                    html: "<strong>Melhorar o texto com IA</strong>: a IA reescreve o seu texto. É opcional."
+                  - letra: C
+                    html: "<strong>Assim aparece no grupo</strong>: a prévia da mensagem."
+          - titulo: Escolha quando enviar
+            onde: Grupos › Mensagens › Nova mensagem › Quando
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Quando</strong>, clique em uma das opções. Leia a dica que aparece embaixo.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/2
+                formato: jpg
+                alt: Opções de Quando, com Quando alguém entra marcada e a dica embaixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.38
+                    topo: 61.2
+                    largura: 44.5
+                    altura: 12.6
+                  - letra: B
+                    esquerda: 11.38
+                    topo: 73.8
+                    largura: 55.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: As cinco opções de <strong>Quando</strong>. A escolhida fica preta.
+                  - letra: B
+                    html: A dica da opção escolhida.
+              - tipo: tabela
+                cabecalho:
+                  - Opção
+                  - Quando a mensagem sai
+                linhas:
+                  - - <strong>Agora</strong>
+                    - Logo depois que você salvar.
+                  - - <strong>Em uma data</strong>
+                    - Uma vez, no dia e na hora que você escolher.
+                  - - <strong>Toda semana</strong>
+                    - Todo dia da semana escolhido, no mesmo horário.
+                  - - <strong>Quando alguém entra</strong>
+                    - Quando pessoas entram. Quem entrou nos últimos 10 minutos recebe uma mensagem só, com os nomes.
+                  - - <strong>Quando um grupo abre</strong>
+                    - Como a primeira mensagem de cada grupo novo. Bom lugar para as regras.
+              - tipo: aviso
+                estilo: info
+                html: <p>Em <strong>Quando alguém entra</strong>, escreva <code>{nomes}</code> no texto para escolher onde os nomes aparecem.</p>
+          - titulo: "Em uma data: escolha o dia e a hora"
+            onde: Grupos › Mensagens › Nova mensagem › Quando › Em uma data
+            blocos:
+              - tipo: texto
+                html: <p>Se você escolheu <strong>Em uma data</strong>, preencha <strong>Dia e hora</strong>.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/3
+                formato: jpg
+                alt: Opção Em uma data marcada, com o campo Dia e hora preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18
+                    topo: 61.2
+                    largura: 11.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 11.38
+                    topo: 74
+                    largura: 21.38
+                    altura: 9.4
+                legenda:
+                  - letra: A
+                    html: <strong>Em uma data</strong>.
+                  - letra: B
+                    html: <strong>Dia e hora</strong> do envio.
+          - titulo: "Toda semana: escolha o dia e o horário"
+            onde: Grupos › Mensagens › Nova mensagem › Quando › Toda semana
+            blocos:
+              - tipo: texto
+                html: <p>Se você escolheu <strong>Toda semana</strong>, escolha o dia da semana e o horário.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/4
+                formato: jpg
+                alt: Opção Toda semana marcada, com o dia da semana e o horário
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.88
+                    topo: 61.2
+                    largura: 11.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 11.38
+                    topo: 73.6
+                    largura: 23.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Toda semana</strong>.
+                  - letra: B
+                    html: <strong>Toda</strong> (dia da semana) <strong>às</strong> (horário).
+          - titulo: Escolha os grupos
+            onde: Grupos › Mensagens › Nova mensagem › Para quais grupos
+            blocos:
+              - tipo: texto
+                html: <p>Desça a janela. Em <strong>Para quais grupos</strong>, marque as turmas que vão receber a mensagem.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/5
+                formato: jpg
+                alt: Seção Para quais grupos com uma turma marcada e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.5
+                    topo: 71.8
+                    largura: 55.25
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: As turmas e quantos grupos cada uma tem. Os grupos que abrirem depois também recebem.
+          - titulo: Clique em Salvar
+            onde: Grupos › Mensagens › Nova mensagem
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>. Para sair sem salvar, clique em <strong>Voltar</strong>.</p>
+              - tipo: figura
+                imagem: grupos-mensagem/5
+                formato: jpg
+                alt: Botões Voltar e Salvar no rodapé da janela Nova mensagem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 89
+                    largura: 6.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 89.5
+                    topo: 89
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Voltar</strong>: sai sem salvar."
+                  - letra: B
+                    html: "<strong>Salvar</strong>: guarda a mensagem."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua mensagem está salva. O grupo envia sozinho no momento que você escolheu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem entrar em vários minutos recebe várias mensagens?
+            html: <p>Não. Em <strong>Quando alguém entra</strong>, quem entrou nos últimos 10 minutos recebe uma mensagem só, com os nomes.</p>
+          - pergunta: Como funciona o Resumo semanal com IA?
+            html: <p>A IA lê a semana do grupo e escreve um resumo. Você aprova antes de enviar.</p>
+          - pergunta: Um grupo criado depois recebe a mensagem?
+            html: <p>Sim. Os grupos que abrirem depois nas turmas marcadas também recebem.</p>
+relacionados:
+  - plataformas/grupos-numero
+  - plataformas/grupos-abas
+  - plataformas/grupos

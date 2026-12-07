@@ -1,0 +1,330 @@
+slug: produtos/parcelamento-juros
+area: produtos
+idioma: pt
+titulo: Como configurar o parcelamento, os juros e o repasse de taxa
+resumo: Escolha em quantas vezes o comprador pode pagar no cartão. Ofereça parcelas sem juros, se quiser, e veja quanto você recebe em cada uma.
+resumo_busca: "Em Editar oferta › Pagamentos: número de parcelas, parcelas sem juros (Sem juros ou valores personalizados?), valor de cada parcela, valor líquido e Repassar taxa para o comprador."
+palavras_chave:
+  - parcelamento
+  - parcelas
+  - parcelar
+  - número de parcelas
+  - juros
+  - sem juros
+  - parcelamento sem juros
+  - assumir os juros
+  - arcar com os custos de parcelamento
+  - customização de parcelamento
+  - parcelamento personalizado
+  - valor da parcela
+  - valor líquido
+  - pago pelo aluno
+  - repassar taxa
+  - repasse de taxa
+  - taxa de processamento
+  - acréscimo
+  - cartão
+  - 12x
+  - 6x sem juros
+fatos:
+  - <b>6</b> passos
+  - Por padrão, o <b>comprador</b> paga os juros
+  - "Sem juros: de <b>2</b> até o número de parcelas"
+  - Nada muda antes de <b>Salvar alterações</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai escolher em quantas vezes o comprador pode pagar no cartão. Depois, vai oferecer algumas parcelas sem juros e conferir quanto recebe.</p> <p>No fim, você vê como passar a taxa de processamento para o comprador.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Quem paga o quê
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Padrão
+            html: <p>O comprador paga os juros das parcelas. Você paga a taxa de processamento da venda.</p>
+          - titulo: Sem juros
+            html: <p>Você paga os juros de algumas parcelas. O comprador paga só o valor da parcela.</p>
+          - titulo: Repassar taxa
+            html: <p>O comprador paga também a taxa de processamento, somada ao preço.</p>
+      - tipo: texto
+        html: "<p>Exemplo: uma oferta de R$ 500,00 em até 6x sem juros. O comprador paga 6x de R$ 83,33. Você recebe menos em 6x do que à vista.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com o checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Uma oferta nesse produto. Todo produto já vem com a <strong>OFERTA BASE</strong>. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a oferta e clique em <strong>Pagamentos</strong>
+            onde: Menu › Produtos › Editar › Ofertas › nome da oferta › Pagamentos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Ofertas</strong> do produto, clique no nome da oferta. A tela <strong>Editar oferta</strong> abre.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/1
+                formato: jpg
+                alt: Tela Editar oferta na aba Pagamentos, com Repassar taxa para o comprador, Cartão e Número de parcelas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.5
+                    topo: 49.4
+                    largura: 8
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 78.2
+                    largura: 37.88
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Pagamentos</strong>.
+                  - letra: B
+                    html: <strong>Número de parcelas</strong>, embaixo de <strong>Cartão</strong>.
+          - titulo: Escolha o <strong>Número de parcelas</strong>
+            onde: Editar oferta › Pagamentos › Cartão
+            blocos:
+              - tipo: texto
+                html: <p>É o máximo de vezes que o comprador pode parcelar no cartão. Por padrão, ele paga os juros de cada parcela.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/2
+                formato: jpg
+                alt: Lista do Número de parcelas aberta, de 1x a 12x, com 12x marcado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 33.2
+                    largura: 38
+                    altura: 49.6
+                legenda:
+                  - letra: A
+                    html: Clique no número. Com <strong>1x</strong>, o cartão aceita só pagamento à vista.
+          - titulo: Ligue <strong>Sem juros ou valores personalizados?</strong>
+            onde: Editar oferta › Pagamentos › Cartão
+            blocos:
+              - tipo: texto
+                html: <p>Ligue só se você quiser pagar os juros de algumas parcelas. A chave fica logo abaixo do <strong>Número de parcelas</strong>.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/3
+                formato: jpg
+                alt: Chave Sem juros ou valores personalizados? ligada, com o campo Até quantas parcelas? e a tabela de parcelas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 29.2
+                    largura: 24.62
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: A chave <strong>Sem juros ou valores personalizados?</strong>. Ela só liga com mais de 1 parcela.
+          - titulo: Escolha <strong>Até quantas parcelas?</strong>
+            onde: Editar oferta › Pagamentos › Cartão
+            blocos:
+              - tipo: texto
+                html: <p>Até esse número, o comprador paga sem juros. Acima dele, volta a pagar os juros.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/3
+                formato: jpg
+                alt: "Campo Até quantas parcelas? com 6 parcelas e o cabeçalho da tabela: Parcelas, Pago pelo aluno e Valor líquido"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 33.4
+                    largura: 37.88
+                    altura: 10.4
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 44.4
+                    largura: 37.75
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Até quantas parcelas?</strong>: de <strong>2 parcelas</strong> até o <strong>Número de parcelas</strong>. Aqui, 6."
+                  - letra: B
+                    html: A tabela aparece com todas as parcelas.
+          - titulo: Confira os valores na tabela
+            onde: Editar oferta › Pagamentos › Cartão › tabela de parcelas
+            blocos:
+              - tipo: texto
+                html: <p>Role a coluna da esquerda até a tabela. Para mudar o valor de uma parcela sem juros, digite outro valor no campo dela. Os totais mudam sozinhos.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/4
+                formato: jpg
+                alt: "Tabela de parcelas: de 1x a 6x com campos de valor e R$ 500,00 pagos pelo aluno; 7x com juros"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.62
+                    topo: 17.8
+                    largura: 13.12
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 29.75
+                    topo: 17.8
+                    largura: 13.88
+                    altura: 7.6
+                  - letra: C
+                    esquerda: 7.12
+                    topo: 27.8
+                    largura: 10.25
+                    altura: 51.2
+                  - letra: D
+                    esquerda: 5.88
+                    topo: 78.4
+                    largura: 37.75
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Pago pelo aluno</strong>: o total que o comprador paga."
+                  - letra: B
+                    html: "<strong>Valor líquido</strong>: quanto você deve receber, já sem as taxas."
+                  - letra: C
+                    html: O valor de cada parcela sem juros. Você pode digitar outro.
+                  - letra: D
+                    html: Acima do limite (aqui, <strong>7x de</strong>), o comprador paga com juros.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> quanto mais parcelas sem juros, menor o seu <strong>Valor líquido</strong>.</p>
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Nada muda no checkout antes de salvar. <strong>Cancelar</strong> fecha sem salvar.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/4
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O checkout mostra as parcelas que você escolheu. Nas parcelas sem juros, o comprador paga só o valor da tabela.</p>
+  - id: repassar
+    rotulo: Outra tarefa
+    titulo: Repassar a taxa para o comprador
+    nota: O comprador paga o preço da oferta mais o custo de processamento do pagamento.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Ligue <strong>Repassar taxa para o comprador</strong>
+            onde: Editar oferta › Pagamentos
+            blocos:
+              - tipo: texto
+                html: <p>A chave fica no topo da aba <strong>Pagamentos</strong>.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/1
+                formato: jpg
+                alt: Chave Repassar taxa para o comprador desligada, no topo da aba Pagamentos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.25
+                    topo: 57.2
+                    largura: 4.5
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: A chave <strong>Repassar taxa para o comprador</strong>. Desligada, a taxa fica com você.
+          - titulo: Confira a simulação
+            onde: Editar oferta › Pagamentos › Repassar taxa para o comprador
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra os valores à vista em cada forma de pagamento.</p>
+              - tipo: figura
+                imagem: parcelamento-juros/5
+                formato: jpg
+                alt: Repassar taxa para o comprador ligada, com a simulação para Cartão (à vista), Pix e Boleto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 28.4
+                    largura: 37.88
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 39.6
+                    largura: 37.75
+                    altura: 23
+                legenda:
+                  - letra: A
+                    html: A chave ligada.
+                  - letra: B
+                    html: <strong>Processamento do pagamento</strong>, o que o <strong>Comprador paga</strong> e o <strong>Preço da oferta</strong>, em cada forma de pagamento.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: figura
+                imagem: parcelamento-juros/5
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé, com a simulação do repasse na tela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O comprador paga o preço da oferta mais o processamento do pagamento.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Mudei o preço da oferta. O que acontece com as parcelas?
+            html: <p>A tela pergunta <strong>Quer mesmo alterar o preço da oferta?</strong>. Se você clicar em <strong>Sim, quero alterar</strong>, os valores das parcelas sem juros voltam ao padrão. Confira a tabela de novo antes de salvar.</p>
+          - pergunta: Posso parcelar uma assinatura?
+            html: <p>Sim. Numa oferta recorrente, o <strong>Número de parcelas</strong> começa nos meses do ciclo. Em <strong>Parcelamento na renovação</strong>, escolha <strong>À vista</strong> ou <strong>Mesmo parcelamento da compra</strong>. <a href="guia:produtos/produto-recorrente">Veja como vender por assinatura</a>.</p>
+          - pergunta: Por que não consigo ligar o sem juros numa assinatura?
+            html: <p>Cada produto aceita só um jeito de personalizar a cobrança. Se o ciclo personalizado de <strong>Personalizar cobranças</strong> estiver ligado, desligue-o primeiro. O guia <strong>Parcelamento inteligente</strong> ainda vai sair.</p>
+          - pergunta: Onde vejo os juros de uma venda?
+            html: <p>No resumo da venda, em Vendas. Os juros do parcelamento aparecem lá só quando existem. <a href="guia:vendas/detalhes-pedido">Veja os detalhes de uma venda</a>.</p>
+relacionados:
+  - produtos/checkout-pagamento
+  - produtos/ofertas
+  - produtos/produto-recorrente
+  - vendas/detalhes-pedido

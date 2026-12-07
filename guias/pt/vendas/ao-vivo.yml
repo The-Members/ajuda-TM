@@ -1,0 +1,659 @@
+slug: vendas/ao-vivo
+area: vendas
+idioma: pt
+titulo: Como acompanhar suas vendas ao vivo
+resumo: Veja em tempo real quem visita o seu checkout, quem paga e de onde vem cada venda, num mapa.
+resumo_busca: Em Vendas › Ao vivo, veja os números de hoje e o mapa das visitas e vendas. Defina metas, ajuste o som, use o Modo TV e veja suas conquistas.
+palavras_chave:
+  - ao vivo
+  - tempo real
+  - mapa
+  - vendas hoje
+  - visitantes
+  - conversão
+  - comportamento no checkout
+  - metas
+  - meta de vendas
+  - meta diária
+  - modo tv
+  - telão
+  - ocultar valores
+  - som de venda
+  - conquistas
+  - medalhas
+  - passaporte
+  - themembers rewards
+  - checkout
+  - pix
+fatos:
+  - Atualiza <b>em tempo real</b>
+  - Números de <b>hoje</b>
+  - <b>Modo TV</b> para mostrar num telão
+  - Metas <b>diárias</b> ou por período
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a tela <strong>Ao vivo</strong> e ler os números de hoje e o mapa. Depois, vai mudar o mapa, definir metas, ajustar o som, usar o <strong>Modo TV</strong> e ver suas conquistas.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto à venda com o checkout da TheMembers. Sem visitas nem vendas, os números ficam em zero. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Vendas</strong> no menu
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>É o ícone de recibo, no grupo <strong>Vender</strong> do menu da esquerda. A tela <strong>Checkout</strong> abre.</p>
+              - tipo: figura
+                imagem: ao-vivo/1
+                formato: jpg
+                alt: Tela Checkout aberta na aba Vendas, com o ícone Vendas destacado no menu da esquerda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.4
+                    largura: 3.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong> no menu.
+          - titulo: Clique na aba <strong>Ao vivo</strong>
+            onde: Vendas › Ao vivo
+            blocos:
+              - tipo: texto
+                html: <p>É a primeira aba, acima da lista de vendas.</p>
+              - tipo: figura
+                imagem: ao-vivo/1
+                formato: jpg
+                alt: Abas da tela Checkout, com a aba Ao vivo destacada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 23.8
+                    largura: 7.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Ao vivo</strong>.
+          - titulo: Veja os números de hoje
+            onde: Ao vivo › painel da esquerda
+            blocos:
+              - tipo: texto
+                html: <p>O painel da esquerda mostra o seu checkout hoje. Os números mudam sozinhos.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: "Tela Ao vivo com o painel de números de hoje: visitantes, vendas, pedidos, conversão e comportamento no checkout"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14
+                    topo: 12
+                    largura: 14.25
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 6.12
+                    topo: 24
+                    largura: 24.38
+                    altura: 15.4
+                  - letra: C
+                    esquerda: 6.12
+                    topo: 38.6
+                    largura: 24.38
+                    altura: 17.8
+                  - letra: D
+                    esquerda: 6.12
+                    topo: 55.2
+                    largura: 24.38
+                    altura: 13.6
+                  - letra: E
+                    esquerda: 6.12
+                    topo: 67.8
+                    largura: 24.38
+                    altura: 24
+                legenda:
+                  - letra: A
+                    html: "<strong>Atualizando em tempo real</strong>: a tela está ao vivo."
+                  - letra: B
+                    html: "<strong>Visitantes agora</strong>: pessoas no checkout nos últimos 5 minutos."
+                  - letra: C
+                    html: "<strong>Vendas hoje · líquido</strong>: quanto você vendeu hoje."
+                  - letra: D
+                    html: "<strong>Pedidos</strong> de hoje e <strong>Conversão</strong>: quantas visitas viraram venda."
+                  - letra: E
+                    html: "<strong>Comportamento no checkout</strong>: quantos estão vendo a página, preenchendo, pagando ou com Pix aguardando."
+          - titulo: Veja o mapa e o painel <strong>Agora</strong>
+            onde: Ao vivo › mapa
+            blocos:
+              - tipo: texto
+                html: <p>Cada visita ou venda acende um ponto no mapa. O painel <strong>Agora</strong> lista o que acabou de acontecer.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Tela Ao vivo com o mapa do Brasil no centro e o painel Agora à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.75
+                    topo: 28.2
+                    largura: 43.5
+                    altura: 63.6
+                  - letra: B
+                    esquerda: 73.88
+                    topo: 23.6
+                    largura: 24.5
+                    altura: 68
+                legenda:
+                  - letra: A
+                    html: "Mapa: as visitas, os Pix e as vendas de hoje, por estado."
+                  - letra: B
+                    html: "<strong>Agora</strong>: as últimas vendas e Pix. <strong>Ocultar clientes</strong> esconde os nomes."
+              - tipo: aviso
+                estilo: info
+                html: <p>Sem visitas, o painel mostra <strong>Seu mapa está ligado.</strong> Abra o seu checkout em outra aba e veja um ponto acender.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você acompanha as vendas do dia enquanto elas acontecem.</p>
+  - id: mapa
+    rotulo: Outra tarefa
+    titulo: Mudar a visão do mapa
+    nota: Faça isso no topo e no mapa da tela <strong>Ao vivo</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Globo</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>O mapa troca do país para o mundo inteiro.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Topo da tela Ao vivo com a lista de países e os botões Brasil e Globo destacados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.38
+                    topo: 17.4
+                    largura: 11
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 45
+                    topo: 17.4
+                    largura: 10.75
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: "<strong>País do mapa</strong>: o país que aparece no mapa (Brasil, Portugal, Estados Unidos…)."
+                  - letra: B
+                    html: <strong>Brasil</strong> mostra o mapa do país. <strong>Globo</strong> mostra o mundo.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> trocar o país na lista salva a escolha na sua conta.</p>
+          - titulo: Veja as visitas e vendas no mundo
+            onde: Ao vivo › Globo
+            blocos:
+              - tipo: texto
+                html: <p>O globo mostra os pontos de outros países. Clique em <strong>Brasil</strong> para voltar.</p>
+              - tipo: figura
+                imagem: ao-vivo/3
+                formato: jpg
+                alt: Tela Ao vivo com o mapa em forma de globo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49.88
+                    topo: 17.8
+                    largura: 5.88
+                    altura: 5
+                  - letra: B
+                    esquerda: 33
+                    topo: 28.8
+                    largura: 37.75
+                    altura: 61.6
+                legenda:
+                  - letra: A
+                    html: <strong>Globo</strong> escolhido.
+                  - letra: B
+                    html: O globo com os pontos de cada país.
+          - titulo: Filtre os pontos do mapa
+            onde: Ao vivo › mapa
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Visitantes</strong>, <strong>Pix</strong> ou <strong>Vendas</strong> para ver só esse tipo de ponto. <strong>Tudo</strong> mostra todos.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Mapa da tela Ao vivo com os filtros e os botões de zoom destacados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40.62
+                    topo: 23.6
+                    largura: 23.12
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 68.75
+                    topo: 80.8
+                    largura: 3.5
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: "Filtros: <strong>Tudo</strong>, <strong>Visitantes</strong>, <strong>Pix</strong> e <strong>Vendas</strong>."
+                  - letra: B
+                    html: "<strong>+</strong> e <strong>−</strong>: aproximar e afastar o mapa."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O mapa mostra o que você quer ver.</p>
+  - id: metas
+    rotulo: Outra tarefa
+    titulo: Definir uma meta de vendas
+    nota: A meta mostra quanto falta para o valor que você quer vender.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Definir metas</strong>
+            onde: Ao vivo › Vendas hoje
+            blocos:
+              - tipo: texto
+                html: <p>O link fica ao lado de <strong>Vendas hoje</strong>. O painel <strong>Metas de vendas</strong> abre à direita.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Tela Ao vivo com o link Definir metas destacado no painel de números
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.38
+                    topo: 40.4
+                    largura: 6.62
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: <strong>Definir metas</strong>.
+          - titulo: Escolha a regra da meta diária
+            onde: Metas de vendas › Diária
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Regra</strong>, escolha como a meta de cada dia é definida. Clique em <strong>Salvar metas</strong>.</p>
+              - tipo: figura
+                imagem: ao-vivo/4
+                formato: jpg
+                alt: Painel Metas de vendas na aba Diária, com as regras Automática e Por dia da semana
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.62
+                    topo: 15.8
+                    largura: 5.62
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 67.38
+                    topo: 26.8
+                    largura: 31
+                    altura: 27.8
+                  - letra: C
+                    esquerda: 67.38
+                    topo: 70.4
+                    largura: 31
+                    altura: 13.6
+                  - letra: D
+                    esquerda: 67.38
+                    topo: 90.2
+                    largura: 31
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "Aba <strong>Diária</strong>: uma meta para cada dia."
+                  - letra: B
+                    html: "<strong>Automática</strong>: média das últimas 4 semanas no mesmo dia, mais 10%. <strong>Por dia da semana</strong>: você digita o valor de cada dia."
+                  - letra: C
+                    html: "<strong>Ajuste só de hoje</strong>: <strong>Mais leve</strong>, <strong>Sugerida</strong> ou <strong>Ousada</strong>. Vale até meia-noite."
+                  - letra: D
+                    html: <strong>Salvar metas</strong>.
+          - titulo: Para uma meta do mês ou de uma campanha, clique em <strong>Nova meta</strong>
+            onde: Metas de vendas › Por período
+            blocos:
+              - tipo: texto
+                html: <p>Antes, clique na aba <strong>Por período</strong>. Você pode ter várias metas ao mesmo tempo.</p>
+              - tipo: figura
+                imagem: ao-vivo/5
+                formato: jpg
+                alt: Painel Metas de vendas na aba Por período, com o botão Nova meta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 72.25
+                    topo: 15.8
+                    largura: 8.25
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 67.38
+                    topo: 28.8
+                    largura: 31
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Por período</strong>.
+                  - letra: B
+                    html: <strong>Nova meta</strong>.
+          - titulo: Escolha o tipo de meta
+            onde: Nova meta › Passo 1 de 4
+            blocos:
+              - tipo: texto
+                html: "<p>Depois, responda às perguntas: o período, quanto quer vender e um nome, se quiser. No fim, clique em <strong>Salvar meta</strong>.</p>"
+              - tipo: figura
+                imagem: ao-vivo/6
+                formato: jpg
+                alt: Primeiro passo da nova meta, com a pergunta Que tipo de meta? e as opções
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.38
+                    topo: 39
+                    largura: 31
+                    altura: 30.2
+                legenda:
+                  - letra: A
+                    html: <strong>Mensal</strong>, <strong>Anual</strong> ou <strong>Período personalizado</strong> (você escolhe o início e o fim).
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A meta aparece no painel de números, com quanto você já vendeu.</p>
+  - id: som
+    rotulo: Outra tarefa
+    titulo: Ajustar o som das vendas
+    nota: A tela toca um som a cada venda, Pix ou conquista.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Som ativo</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>As opções de som abrem. Clique em <strong>Ouvir</strong> para escutar cada som.</p>
+              - tipo: figura
+                imagem: ao-vivo/7
+                formato: jpg
+                alt: Opções de som abertas abaixo do botão Som ativo, com volume, modo foco e a lista de sons
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 55.38
+                    topo: 17.4
+                    largura: 11
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 46.25
+                    topo: 24.2
+                    largura: 18.88
+                    altura: 4
+                  - letra: C
+                    esquerda: 46.25
+                    topo: 28.2
+                    largura: 18.88
+                    altura: 10
+                  - letra: D
+                    esquerda: 46.25
+                    topo: 38
+                    largura: 18.88
+                    altura: 29.2
+                  - letra: E
+                    esquerda: 46.25
+                    topo: 67
+                    largura: 6.5
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Som ativo</strong>. Se o som estiver desligado, o botão diz <strong>Ativar som</strong>.
+                  - letra: B
+                    html: <strong>Volume</strong>.
+                  - letra: C
+                    html: "<strong>Modo foco</strong>: toca só venda, meta e Rewards. <strong>Som de visita</strong>: toca também a cada visita."
+                  - letra: D
+                    html: "<strong>Sons</strong>: cada tipo de som, <strong>Ligado</strong> ou <strong>Desligado</strong>."
+                  - letra: E
+                    html: <strong>Desligar som</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O som só começa depois do seu primeiro clique ou tecla na página. As escolhas ficam salvas neste navegador.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você ouve as vendas do jeito que preferir.</p>
+  - id: modo-tv
+    rotulo: Outra tarefa
+    titulo: Mostrar a tela numa TV
+    nota: Use o <strong>Modo TV</strong> para deixar o Ao vivo num telão da equipe.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ocultar valores</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>Os valores em reais viram pontinhos. Use numa TV em lugar público. Para voltar, clique em <strong>Mostrar valores</strong>.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Topo da tela Ao vivo com o botão Ocultar valores destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66
+                    topo: 17.4
+                    largura: 11.25
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: <strong>Ocultar valores</strong>.
+          - titulo: Clique em <strong>Modo TV</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>A tela abre em tela cheia, só com os números, o mapa e o painel <strong>Agora</strong>.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Topo da tela Ao vivo com o botão Modo TV destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.88
+                    topo: 17.4
+                    largura: 8.5
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: <strong>Modo TV</strong>.
+          - titulo: Para sair, aperte <strong>Esc</strong>
+            onde: Modo TV
+            blocos:
+              - tipo: texto
+                html: <p>Ou clique em <strong>Sair do Modo TV</strong>.</p>
+              - tipo: figura
+                imagem: ao-vivo/8
+                formato: jpg
+                alt: Tela Ao vivo no Modo TV, com os valores ocultos e o botão Sair do Modo TV
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.75
+                    topo: 9.6
+                    largura: 14.62
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 37.6
+                    largura: 28.88
+                    altura: 23.4
+                legenda:
+                  - letra: A
+                    html: <strong>Sair do Modo TV</strong> (Esc).
+                  - letra: B
+                    html: "Valores ocultos: <strong>R$ •••</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua equipe acompanha as vendas na TV.</p>
+  - id: conquistas
+    rotulo: Outra tarefa
+    titulo: Ver suas conquistas e o TheMembers Rewards
+    nota: Recordes, medalhas e o programa de prêmios por faturamento.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Conquistas</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>A tela de conquistas abre.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Topo da tela Ao vivo com o botão Conquistas destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.88
+                    topo: 17.4
+                    largura: 7.88
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: <strong>Conquistas</strong>.
+          - titulo: Veja seus recordes e medalhas
+            onde: Conquistas › Jornada de valores
+            blocos:
+              - tipo: texto
+                html: <p>Troque de aba para ver os países (<strong>Passaporte</strong>) e os estados (<strong>Brasil</strong>) com venda. Clique em <strong>✕</strong> para fechar.</p>
+              - tipo: figura
+                imagem: ao-vivo/9
+                formato: jpg
+                alt: Tela Conquistas na aba Jornada de valores, com recordes e medalhas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.75
+                    topo: 20
+                    largura: 22.75
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 14.5
+                    topo: 26.4
+                    largura: 75.38
+                    altura: 18
+                  - letra: C
+                    esquerda: 14.5
+                    topo: 45
+                    largura: 75.38
+                    altura: 21.8
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Jornada de valores</strong>, <strong>Passaporte</strong> e <strong>Brasil</strong>.
+                  - letra: B
+                    html: <strong>Maior venda do dia</strong>, <strong>do mês</strong> e <strong>da história</strong>.
+                  - letra: C
+                    html: Medalhas por faturamento líquido em um único dia, de R$ 1 mil a R$ 1 milhão.
+          - titulo: Clique em <strong>TheMembers Rewards</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>O selo mostra quanto falta para a próxima fase.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Topo da tela Ao vivo com o selo TheMembers Rewards destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.12
+                    topo: 17.4
+                    largura: 21.12
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: <strong>TheMembers Rewards</strong>.
+          - titulo: Veja as fases e os prêmios
+            onde: TheMembers Rewards
+            blocos:
+              - tipo: texto
+                html: <p>São cinco fases. Ao bater o faturamento de uma fase, você é qualificado para o kit dela.</p>
+              - tipo: figura
+                imagem: ao-vivo/10
+                formato: jpg
+                alt: Tela TheMembers Rewards com o faturamento, os prêmios da próxima fase e as cinco fases
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.88
+                    topo: 12.2
+                    largura: 29.12
+                    altura: 66.6
+                  - letra: B
+                    esquerda: 40.75
+                    topo: 35.2
+                    largura: 58.5
+                    altura: 48.6
+                legenda:
+                  - letra: A
+                    html: Seu faturamento, quanto falta e os prêmios da próxima fase.
+                  - letra: B
+                    html: "As cinco fases: <strong>TheAdventure</strong>, <strong>TheChallenge</strong>, <strong>TheMastermind</strong>, <strong>TheLegacy</strong> e <strong>TheMastermind Black</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quais conquistas já tem e qual é a próxima.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Os números são de qual período?
+            html: <p>De hoje. <strong>Visitantes agora</strong> conta só os últimos 5 minutos. Para ver outros dias, use a aba <strong>Vendas</strong>. <a href="guia:vendas/historico-vendas">Veja como acompanhar suas vendas</a>.</p>
+          - pergunta: A tela diz <strong>Ao vivo pausado</strong>. O que eu faço?
+            html: "<p>Nada. Os números voltam sozinhos. Às vezes a tela diz <strong>Atualizando a cada 15 s</strong>: os números chegam, só que mais devagar.</p>"
+          - pergunta: Saí da tela. Perco as vendas desse tempo?
+            html: <p>Não. Fora da tela por mais de 2 minutos, as vendas e conquistas ficam guardadas por 7 dias. Quando você volta, elas aparecem em <strong>Enquanto você estava fora</strong>.</p>
+          - pergunta: Não vejo a aba <strong>Ao vivo</strong>. Por quê?
+            html: <p>O Ao vivo chega aos poucos para todas as contas. Enquanto isso, suas vendas continuam na aba <strong>Vendas</strong>.</p>
+relacionados:
+  - vendas/historico-vendas
+  - vendas/assinaturas
+  - primeiros-passos/metricas
+  - primeiros-passos/inicio

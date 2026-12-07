@@ -1,0 +1,332 @@
+slug: plataformas/adicionar-alunos
+area: plataformas
+idioma: pt
+titulo: Como adicionar alunos
+resumo: Cadastre um aluno na sua Área de membros e libere um produto para ele. Ou dê um produto novo a quem já é aluno.
+resumo_busca: Adicione um aluno em Alunos › Novo, com nome, e-mail e produto, ou libere um produto novo para um aluno já cadastrado.
+palavras_chave:
+  - adicionar aluno
+  - novo aluno
+  - cadastrar aluno
+  - matricular
+  - liberar acesso
+  - dar acesso
+  - produto do aluno
+  - produtos do aluno
+  - adicionar produto ao aluno
+  - data de ativação
+  - senha do aluno
+  - alunos
+fatos:
+  - "<b>2</b> campos obrigatórios: nome e e-mail"
+  - O aluno recebe a <b>senha por e-mail</b>
+  - Vários alunos? Use <b>Importar de CSV</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai cadastrar um aluno pela aba <strong>Alunos</strong>. Ele recebe acesso ao produto que você escolher.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Um produto que dá acesso a esta plataforma. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>. <a href="guia:primeiros-passos/organizacao">Entenda como produto e plataforma se ligam</a>.
+          - O nome e o e-mail do aluno.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Alunos</strong>
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/1
+                formato: jpg
+                alt: Aba Alunos da Área de membros com a lista de alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.5
+                    topo: 23.6
+                    largura: 6
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+          - titulo: Clique em <strong>Novo</strong>
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique no botão <strong>Novo</strong>, no alto da lista.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/1
+                formato: jpg
+                alt: Aba Alunos com o botão Novo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.12
+                    topo: 36.6
+                    largura: 7.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo</strong>.
+          - titulo: Digite o nome e o e-mail
+            onde: Alunos › Novo › Adicionar Aluno
+            blocos:
+              - tipo: texto
+                html: <p>Na janela <strong>Adicionar Aluno</strong>, preencha <strong>Nome do aluno</strong> e <strong>Email</strong>. Esses dois são obrigatórios.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/2
+                formato: jpg
+                alt: Janela Adicionar Aluno com os campos Nome do aluno e Email
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 31.6
+                    largura: 24.62
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 41.8
+                    largura: 49.62
+                    altura: 9.8
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do aluno</strong>.
+                  - letra: B
+                    html: "<strong>Email</strong>: o aluno entra com ele."
+          - titulo: Preencha CPF e telefone, se quiser
+            onde: Alunos › Novo › Adicionar Aluno
+            blocos:
+              - tipo: texto
+                html: <p><strong>CPF</strong> e <strong>Telefone</strong> são opcionais. Pode deixar em branco.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/2
+                formato: jpg
+                alt: Janela Adicionar Aluno com os campos CPF e Telefone
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.25
+                    topo: 31.6
+                    largura: 24.75
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 52
+                    largura: 24.62
+                    altura: 9.8
+                legenda:
+                  - letra: A
+                    html: <strong>CPF</strong> (opcional).
+                  - letra: B
+                    html: <strong>Telefone</strong> (opcional).
+          - titulo: Confira a data de ativação
+            onde: Alunos › Novo › Adicionar Aluno
+            blocos:
+              - tipo: texto
+                html: <p><strong>Data de ativação</strong> já vem com a data de hoje. Troque só se precisar.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/2
+                formato: jpg
+                alt: Janela Adicionar Aluno com o campo Data de ativação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.25
+                    topo: 52
+                    largura: 24.75
+                    altura: 9.8
+                legenda:
+                  - letra: A
+                    html: <strong>Data de ativação</strong>.
+          - titulo: Escolha o produto
+            onde: Alunos › Novo › Adicionar Aluno
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione o produto do aluno</strong> e escolha o produto que ele vai receber.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/2
+                formato: jpg
+                alt: Janela Adicionar Aluno com a lista Selecione o produto do aluno
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 71.2
+                    largura: 49.62
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Selecione o produto do aluno</strong>.
+          - titulo: Clique em <strong>Adicionar</strong>
+            onde: Alunos › Novo › Adicionar Aluno
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar</strong>. O aluno recebe um e-mail com a senha.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/2
+                formato: jpg
+                alt: Janela Adicionar Aluno com o botão Adicionar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 79.6
+                    largura: 8.5
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Senha:</strong> se você tem uma senha padrão configurada, o aluno recebe essa senha. Se não, recebe uma senha aleatória. <a href="guia:plataformas/primeiro-acesso">Veja como criar uma senha padrão</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno está cadastrado e já pode entrar na plataforma com o produto escolhido.</p>
+  - id: aluno-cadastrado
+    rotulo: Outro caso
+    titulo: Aluno já cadastrado
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Para dar um produto novo a quem já é aluno, abra o perfil dele.</p>
+      - tipo: passos
+        itens:
+          - titulo: Busque o aluno
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Alunos</strong>, digite o nome, o e-mail ou o CPF na busca.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/1
+                formato: jpg
+                alt: Aba Alunos com o campo de busca (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 52.2
+                    largura: 63.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo de busca.
+          - titulo: Clique na engrenagem
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do aluno, clique na engrenagem (<strong>Gerenciar</strong>). O perfil dele abre.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/1
+                formato: jpg
+                alt: Lista de alunos com a engrenagem Gerenciar do primeiro aluno (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.25
+                    topo: 66.8
+                    largura: 3.62
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Engrenagem <strong>Gerenciar</strong>.
+          - titulo: Abra <strong>Produtos do aluno</strong>
+            onde: Alunos › Gerenciar › Produtos do aluno
+            blocos:
+              - tipo: texto
+                html: <p>No perfil, clique na aba <strong>Produtos do aluno</strong>.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/3
+                formato: jpg
+                alt: Perfil do aluno na aba Produtos do aluno (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24.62
+                    topo: 61.6
+                    largura: 16.5
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Produtos do aluno</strong>.
+          - titulo: Escolha o produto novo
+            onde: Alunos › Gerenciar › Produtos do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Clique na seta da lista <strong>Produtos que o usuário possui</strong> e escolha o produto.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/3
+                formato: jpg
+                alt: Lista Produtos que o usuário possui com os produtos do aluno (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 73.8
+                    largura: 83.88
+                    altura: 10.2
+                  - letra: B
+                    esquerda: 91.62
+                    topo: 75.2
+                    largura: 4.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Produtos que o aluno já tem.
+                  - letra: B
+                    html: Seta que abre a lista de produtos.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Cuidado com o X.</strong> O <strong>x</strong> ao lado de um produto tira esse produto do aluno.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O produto novo aparece na lista do aluno.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso adicionar vários alunos de uma vez?
+            html: <p>Sim. Use o botão <strong>Importar de CSV</strong>, ao lado de <strong>Novo</strong>. <a href="guia:plataformas/importar-alunos-csv">Veja como importar alunos de um CSV</a>.</p>
+          - pergunta: O aluno não recebeu o e-mail. E agora?
+            html: <p>Confira se o e-mail está certo no perfil do aluno. O guia sobre reenviar o acesso está em produção.</p>
+          - pergunta: Como tirar o acesso só por um tempo?
+            html: <p>Use a tabela <strong>Assinaturas</strong>, no perfil do aluno. <a href="guia:plataformas/gerenciar-aluno#inscricao">Veja como editar a inscrição de um aluno</a>.</p>
+          - pergunta: Como separo os alunos em turmas?
+            html: <p>Crie um produto para cada turma e escolha o produto da turma ao adicionar o aluno. <a href="guia:plataformas/turmas">Veja como separar os alunos em turmas</a>.</p>
+relacionados:
+  - plataformas/importar-alunos-csv
+  - plataformas/menu-alunos
+  - plataformas/convites
+  - primeiros-passos/organizacao

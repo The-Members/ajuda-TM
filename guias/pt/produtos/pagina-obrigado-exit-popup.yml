@@ -1,0 +1,331 @@
+slug: produtos/pagina-obrigado-exit-popup
+area: produtos
+idioma: pt
+titulo: Como configurar a página de obrigado e o exit pop-up
+resumo: Mande o comprador para a sua página depois da compra. E mostre uma oferta de última chance quando ele tentar sair do checkout.
+resumo_busca: "Em Editar oferta › Estratégias: ligue a Página de obrigado e informe o link; ligue o Exit pop-up, escolha a oferta, a imagem ou o vídeo, o título, a mensagem e os botões."
+palavras_chave:
+  - página de obrigado
+  - página de agradecimento
+  - obrigado
+  - agradecimento
+  - thank you page
+  - redirecionar
+  - redirecionamento
+  - depois da compra
+  - link
+  - upsell
+  - upselling
+  - exit pop-up
+  - exit popup
+  - pop-up de saída
+  - popup
+  - última chance
+  - sair do checkout
+  - abandono
+  - estratégias
+  - oferta
+fatos:
+  - Os dois ficam na aba <b>Estratégias</b> da oferta
+  - "Link da página: até <b>250</b> caracteres"
+  - "Título do pop-up: de <b>5</b> a <b>150</b> caracteres"
+  - Nada muda antes de <b>Salvar alterações</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai ligar a <strong>Página de obrigado</strong> de uma oferta. Depois da compra, o comprador vai para o link que você escolher.</p> <p>No fim, você vê como ligar o <strong>Exit pop-up</strong>: uma janela de última chance quando o comprador tenta sair do checkout.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma oferta num produto com o checkout da TheMembers. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.
+          - "Para a página de obrigado: o link de uma página sua, já publicada. Por exemplo, uma página de agradecimento ou de outra oferta."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a oferta e clique em <strong>Estratégias</strong>
+            onde: Menu › Produtos › Editar › Ofertas › nome da oferta › Estratégias
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Ofertas</strong> do produto, clique no nome da oferta. A tela <strong>Editar oferta</strong> abre.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/1
+                formato: jpg
+                alt: "Tela Editar oferta com a aba Estratégias aberta: Order bump e Instant Bump"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 23.75
+                    topo: 43.2
+                    largura: 8
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Estratégias</strong>. Role a coluna da esquerda até <strong>Página de obrigado</strong>.
+          - titulo: Ligue a <strong>Página de obrigado</strong>
+            onde: Editar oferta › Estratégias › Página de obrigado
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave ao lado do título. Ela fica azul.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/2
+                formato: jpg
+                alt: Página de obrigado ligada, com o link https://www.seusite.com.br/obrigado no campo Informe o link
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.88
+                    topo: 13.4
+                    largura: 4.5
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: A chave <strong>Página de obrigado</strong>, ligada.
+          - titulo: Cole o link em <strong>Informe o link</strong>
+            onde: Editar oferta › Estratégias › Página de obrigado › Informe o link
+            blocos:
+              - tipo: texto
+                html: <p>Use o endereço completo, começando com <code>https://</code>. O link pode ter até 250 caracteres.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/2
+                formato: jpg
+                alt: Campo Informe o link com o endereço da página de obrigado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 1.5
+                    topo: 27
+                    largura: 37.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Informe o link</strong>: aqui, um exemplo. Use o link da sua página."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> abra o link numa aba nova antes de salvar, para conferir se a página abre.</p>
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Nada muda no checkout antes de salvar. <strong>Cancelar</strong> fecha sem salvar.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/2
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Depois da compra nessa oferta, o comprador vai para a sua página de obrigado.</p>
+  - id: exit-popup
+    rotulo: Outra tarefa
+    titulo: Ligar o exit pop-up
+    nota: Uma janela de última chance, com outra oferta, quando o comprador tenta sair do checkout.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Ligue o <strong>Exit pop-up</strong>
+            onde: Editar oferta › Estratégias › Exit pop-up
+            blocos:
+              - tipo: texto
+                html: <p>A chave fica logo abaixo da <strong>Página de obrigado</strong>. Ligada, a prévia à direita já mostra a janela.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/3
+                formato: jpg
+                alt: Exit pop-up ligado, com a lista de ofertas aberta embaixo de Oferta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.88
+                    topo: 13.2
+                    largura: 4.5
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: A chave <strong>Exit pop-up</strong>, ligada.
+          - titulo: Escolha a <strong>Oferta</strong>
+            onde: Editar oferta › Estratégias › Exit pop-up › Oferta
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione uma oferta</strong> e escolha a oferta que a janela vai mostrar. Use <strong>Buscar...</strong> para achar pelo nome.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/3
+                formato: jpg
+                alt: Lista de ofertas aberta, com a busca e as ofertas de cada produto (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 1.5
+                    topo: 26.8
+                    largura: 37.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 1.5
+                    topo: 32.8
+                    largura: 38
+                    altura: 49.6
+                legenda:
+                  - letra: A
+                    html: <strong>Selecione uma oferta</strong>.
+                  - letra: B
+                    html: As ofertas, com o nome do produto, a oferta e o preço. <strong>Carregar mais 20</strong> mostra mais.
+          - titulo: Escolha o <strong>Conteúdo</strong> e preencha a janela
+            onde: Editar oferta › Estratégias › Exit pop-up
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Conteúdo</strong>, escolha <strong>Imagem + Texto</strong> ou <strong>Vídeo do YouTube</strong>. Depois, envie a imagem (ou cole o link do vídeo), escreva o título e a mensagem.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/4
+                formato: jpg
+                alt: Exit pop-up com a oferta escolhida, Conteúdo Imagem + Texto, título e mensagem preenchidos, e a janela na prévia (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 1.5
+                    topo: 26.8
+                    largura: 37.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 1.5
+                    topo: 38.2
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 1.5
+                    topo: 46.2
+                    largura: 37.88
+                    altura: 16.6
+                  - letra: D
+                    esquerda: 1.5
+                    topo: 67.2
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: E
+                    esquerda: 1.5
+                    topo: 78.8
+                    largura: 37.88
+                    altura: 11.6
+                  - letra: F
+                    esquerda: 52.88
+                    topo: 33.2
+                    largura: 35
+                    altura: 55.8
+                legenda:
+                  - letra: A
+                    html: A oferta escolhida.
+                  - letra: B
+                    html: "<strong>Conteúdo</strong>: <strong>Imagem + Texto</strong> ou <strong>Vídeo do YouTube</strong>."
+                  - letra: C
+                    html: "<strong>Imagem da oferta</strong>: clique na seta para enviar. Aceita JPG, JPEG, PNG e SVG."
+                  - letra: D
+                    html: "<strong>Título da oferta</strong>: de 5 a 150 caracteres."
+                  - letra: E
+                    html: "<strong>Mensagem</strong>: de 10 a 250 caracteres."
+                  - letra: F
+                    html: A prévia mostra a janela como o comprador vai ver.
+          - titulo: Personalize os botões
+            onde: Editar oferta › Estratégias › Exit pop-up
+            blocos:
+              - tipo: texto
+                html: <p>Role a coluna da esquerda até os botões. Escreva o texto de cada um e escolha a cor do botão de aceitar.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/5
+                formato: jpg
+                alt: Campos dos botões de aceitar e de recusa, a cor do botão e a prévia com os dois botões
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 1.5
+                    topo: 41.4
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 1.5
+                    topo: 52.4
+                    largura: 37.88
+                    altura: 11.2
+                  - letra: C
+                    esquerda: 1.5
+                    topo: 68
+                    largura: 37.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Personalize o botão de aceitar</strong>: de 3 a 25 caracteres."
+                  - letra: B
+                    html: "<strong>Escolha a cor do botão</strong>: a cor do botão de aceitar."
+                  - letra: C
+                    html: "<strong>Personalize o botão de recusa</strong>: de 3 a 25 caracteres."
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Nada muda no checkout antes de salvar.</p>
+              - tipo: figura
+                imagem: pagina-obrigado-exit-popup/5
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé, com a janela do exit pop-up na prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> se a oferta usa um template e você mudou o visual, pode abrir a janela <strong>Salvar template personalizado</strong>. <a href="guia:produtos/ofertas">Veja como ela funciona</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quando o comprador tentar sair do checkout dessa oferta, a janela de última chance aparece.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Antes, a página de obrigado ficava em Pagamentos. Mudou?
+            html: <p>Sim. Agora ela fica na aba <strong>Estratégias</strong> de cada oferta. Assim, cada oferta pode ter a sua página.</p>
+          - pergunta: O exit pop-up da oferta é o mesmo do Checkout Builder?
+            html: <p>É a mesma janela. No <a href="guia:vendas/checkout-builder">Checkout Builder</a>, ela fica no template e vale para as ofertas que usam esse template. Na aba <strong>Estratégias</strong>, você ajusta só esta oferta.</p>
+          - pergunta: Como desligar?
+            html: <p>Desligue a chave <strong>Página de obrigado</strong> ou <strong>Exit pop-up</strong> e clique em <strong>Salvar alterações</strong>.</p>
+relacionados:
+  - produtos/instant-bump
+  - produtos/ofertas
+  - vendas/checkout-builder
+  - produtos/checkout-pagamento

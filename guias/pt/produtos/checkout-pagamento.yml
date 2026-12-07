@@ -1,0 +1,333 @@
+slug: produtos/checkout-pagamento
+area: produtos
+idioma: pt
+titulo: Como escolher as formas de pagamento e ver o seu checkout
+resumo: "Escolha como o comprador pode pagar a sua oferta: cartão, Pix, boleto ou dois cartões. Depois abra o link e veja o checkout como o comprador vê."
+resumo_busca: "Em Produto › Ofertas › Editar oferta › Pagamentos: cartão, Pix e boleto com vencimento, pagamento com dois cartões, salvar, copiar o link e conferir cada forma de pagamento no checkout."
+palavras_chave:
+  - checkout
+  - formas de pagamento
+  - meios de pagamento
+  - cartão
+  - cartão de crédito
+  - pix
+  - boleto
+  - vencimento
+  - vencimento do pix
+  - vencimento do boleto
+  - dois cartões
+  - 2 cartões
+  - pagamento misto
+  - link de pagamento
+  - link do checkout
+  - página de pagamento
+  - ver o checkout
+  - carrinho
+  - checkout.thebank
+fatos:
+  - <b>9</b> passos
+  - O <b>Cartão</b> fica sempre ligado
+  - Pix vence em <b>minutos ou horas</b>, boleto em <b>dias úteis</b>
+  - "Dois cartões: a taxa vale para <b>cada</b> cartão"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai escolher as formas de pagamento de uma oferta: cartão, Pix, boleto e dois cartões. O <strong>checkout</strong> é a página onde o comprador paga.</p> <p>No fim, você abre o link da oferta e confere cada forma de pagamento.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com o checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Uma oferta nesse produto. Todo produto já vem com a <strong>OFERTA BASE</strong>. <a href="guia:produtos/ofertas">Veja como criar uma oferta</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no nome da oferta
+            onde: Menu › Produtos › Editar › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Abra o produto na aba <strong>Ofertas</strong>. A coluna <strong>Pagamento</strong> mostra as formas de pagamento de cada oferta.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/1
+                formato: jpg
+                alt: Aba Ofertas do produto com a lista de ofertas e a coluna Pagamento (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 19.25
+                    topo: 75.4
+                    largura: 9.5
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 50.38
+                    topo: 73
+                    largura: 10.38
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: O nome da oferta. Clique para abrir <strong>Editar oferta</strong>.
+                  - letra: B
+                    html: "<strong>Pagamento</strong>: ícones de cartão, Pix e boleto, e o número máximo de parcelas (<strong>Até 12x</strong>)."
+          - titulo: Clique na aba <strong>Pagamentos</strong>
+            onde: Editar oferta › Pagamentos
+            blocos:
+              - tipo: texto
+                html: <p>O <strong>Cartão</strong> fica sempre ligado. Não dá para desligar.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/2
+                formato: jpg
+                alt: Tela Editar oferta na aba Pagamentos, com a opção Cartão e a prévia do checkout à direita (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.5
+                    topo: 49.4
+                    largura: 8
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 72
+                    largura: 37.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Pagamentos</strong>.
+                  - letra: B
+                    html: "<strong>Cartão</strong>: sempre ligado. Embaixo fica o <strong>Número de parcelas</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> parcelas sem juros e <strong>Repassar taxa para o comprador</strong> ficam na mesma aba. <a href="guia:produtos/parcelamento-juros">Veja como configurar o parcelamento e os juros</a>.</p>
+          - titulo: Ligue ou desligue o <strong>Pix</strong> e o <strong>Boleto</strong>
+            onde: Editar oferta › Pagamentos
+            blocos:
+              - tipo: texto
+                html: <p>Role a coluna da esquerda. Use a chave de cada um. Depois escolha em quanto tempo o pagamento vence.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/3
+                formato: jpg
+                alt: Opções Pix e Boleto ligadas, com os campos de vencimento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 30
+                    largura: 37.88
+                    altura: 16.8
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 49.2
+                    largura: 37.88
+                    altura: 16.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Pix</strong>: em <strong>Vencimento</strong>, digite o número e escolha <strong>minutos</strong> ou <strong>horas</strong>."
+                  - letra: B
+                    html: "<strong>Boleto</strong>: em <strong>Vencimento (em dias úteis)</strong>, digite quantos dias úteis o boleto vale."
+          - titulo: Ligue <strong>Dois cartões</strong>, se quiser
+            onde: Editar oferta › Pagamentos › Pagamento Misto
+            blocos:
+              - tipo: texto
+                html: <p>Assim o comprador pode dividir o valor entre dois cartões de crédito. A taxa do checkout é cobrada sobre cada um dos dois pagamentos.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/4
+                formato: jpg
+                alt: Chave Dois cartões ligada, com o aviso Pagamento com dois cartões ativo e a opção Pagar com 2 cartões na prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 52
+                    largura: 37.88
+                    altura: 16
+                  - letra: B
+                    esquerda: 54.12
+                    topo: 66.6
+                    largura: 14.75
+                    altura: 4.4
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 73.4
+                    largura: 37.88
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: O aviso <strong>Pagamento com dois cartões ativo</strong>.
+                  - letra: B
+                    html: Na prévia, o comprador ganha a opção <strong>Pagar com 2 cartões</strong>.
+                  - letra: C
+                    html: A chave <strong>Dois cartões</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Nada muda no checkout antes de salvar. <strong>Cancelar</strong> fecha sem salvar.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/4
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+          - titulo: Copie o link da oferta
+            onde: Produto › Ofertas › coluna Ações
+            blocos:
+              - tipo: texto
+                html: <p>Clique no link da oferta. Ele é copiado. Cole numa aba nova do navegador para abrir o checkout.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/1
+                formato: jpg
+                alt: Link da oferta na coluna Ações da lista de ofertas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 78.25
+                    topo: 74
+                    largura: 11
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O link da oferta, no endereço <strong>checkout.thebank.com.br</strong>.
+          - titulo: Confira o checkout com <strong>Cartão</strong>
+            onde: Link da oferta (checkout.thebank.com.br)
+            blocos:
+              - tipo: texto
+                html: <p>É isto que o comprador vê. O <strong>Cartão</strong> já vem escolhido, com os campos do cartão e as parcelas.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/6
+                formato: jpg
+                alt: Checkout da oferta aberto no navegador, com o produto, o país, os dados do comprador e as opções Cartão e Pix (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.75
+                    topo: 3
+                    largura: 34.25
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 49.88
+                    topo: 3
+                    largura: 15.12
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 14.75
+                    topo: 68.2
+                    largura: 50.25
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: O nome do produto e o preço.
+                  - letra: B
+                    html: O país do comprador.
+                  - letra: C
+                    html: As formas de pagamento da oferta.
+          - titulo: Clique em <strong>Pix</strong>
+            onde: Link da oferta › Pix
+            blocos:
+              - tipo: texto
+                html: "<p>Não clique em <strong>Gerar Pix</strong>: isso cria um pedido de verdade.</p>"
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/7
+                formato: jpg
+                alt: Checkout com a opção Pix escolhida e o botão Gerar Pix
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40
+                    topo: 28.8
+                    largura: 24.75
+                    altura: 8
+                  - letra: B
+                    esquerda: 15
+                    topo: 35.6
+                    largura: 49.75
+                    altura: 16.6
+                  - letra: C
+                    esquerda: 14.75
+                    topo: 63
+                    largura: 50.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: A opção <strong>Pix</strong>.
+                  - letra: B
+                    html: O que o comprador lê sobre o Pix.
+                  - letra: C
+                    html: "<strong>Gerar Pix</strong>: o comprador clica aqui para receber o código e pagar no app do banco."
+          - titulo: Veja o <strong>Boleto</strong> na prévia
+            onde: Editar oferta › prévia do checkout
+            blocos:
+              - tipo: texto
+                html: <p>A prévia à direita da tela <strong>Editar oferta</strong> mostra o checkout. Clique em <strong>Boleto</strong> nela para ver o que o comprador vê.</p>
+              - tipo: figura
+                imagem: produtos-checkout-pagamento/5
+                formato: jpg
+                alt: Prévia do checkout com a opção Boleto escolhida e o campo CEP
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 72.38
+                    topo: 40.8
+                    largura: 10.5
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 54.12
+                    topo: 50.4
+                    largura: 16.75
+                    altura: 33.6
+                legenda:
+                  - letra: A
+                    html: A opção <strong>Boleto</strong>.
+                  - letra: B
+                    html: O comprador vê o prazo do boleto e informa o endereço, a partir do <strong>CEP</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A oferta aceita as formas de pagamento que você escolheu. Quem abrir o link vê essas opções no checkout.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como o comprador paga com dois cartões?
+            html: <p>No checkout, com <strong>Cartão</strong> escolhido, ele liga <strong>Pagar com 2 cartões</strong>. Depois preenche os dois cartões e escolhe as parcelas. Os dois cartões precisam ser diferentes.</p>
+          - pergunta: Cada oferta tem as suas formas de pagamento?
+            html: <p>Sim. Elas ficam na aba <strong>Pagamentos</strong> de cada oferta. Para uma promoção só no Pix, por exemplo, crie outra oferta e deixe só o Pix e o cartão.</p>
+          - pergunta: Posso trocar o checkout de um produto que já existe?
+            html: <p>Não. Cada produto tem um checkout só, escolhido quando ele é criado. Em <a href="guia:produtos/configuracoes-produto">Configurações do produto</a> o campo <strong>Checkout</strong> não pode ser alterado. Para usar o checkout da TheMembers, crie um produto novo.</p>
+          - pergunta: Em que idioma o checkout abre?
+            html: <p>No idioma do navegador de quem abre o link. O comprador pode trocar o país no seletor do topo do formulário.</p>
+relacionados:
+  - produtos/parcelamento-juros
+  - produtos/ofertas
+  - vendas/checkout-builder
+  - vendas/cupons

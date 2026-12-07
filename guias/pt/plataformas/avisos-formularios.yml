@@ -1,0 +1,262 @@
+slug: plataformas/avisos-formularios
+area: plataformas
+idioma: pt
+titulo: Como mostrar avisos, comunicados e formulários para os alunos
+resumo: Escolha o melhor lugar da plataforma para dar um recado aos alunos, e coloque um formulário do Google dentro de uma aula.
+resumo_busca: Mostre avisos e lançamentos no banner principal, num pop-up de Anúncios de upselling, num canal da comunidade, num HTML personalizado ou numa aula com carrossel. Para formulários, cole o código do Google Forms no Embed da aula.
+palavras_chave:
+  - aviso
+  - avisos
+  - comunicado
+  - lançamento
+  - comercial
+  - anúncio
+  - recado
+  - lembrete
+  - pop-up
+  - popup
+  - formulário
+  - google forms
+  - forms
+  - embed
+  - incorporar
+fatos:
+  - <b>5</b> lugares para um aviso
+  - Formulário em <b>3</b> passos
+  - O pop-up tem botão para o aluno <b>fechar</b>
+  - Respostas ficam no <b>Google Forms</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai escolher onde o aluno vê um aviso, um lançamento ou um comercial. Depois, vai colocar um formulário dentro de uma aula.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono, para os itens de <strong>Edição</strong>. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - Um curso com pelo menos um módulo, para a aula de avisos e para o formulário. <a href="guia:plataformas/criar-modulo">Veja como criar um módulo</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Escolha um ou mais lugares. Cada passo mostra onde ele fica e leva ao guia completo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Para um destaque fixo, crie um <strong>banner</strong>
+            onde: Edição › Banner principal
+            blocos:
+              - tipo: texto
+                html: <p>O banner fica no topo da vitrine, com texto, imagem ou vídeo e um botão. Clique em <strong>Novo banner</strong>. <a href="guia:plataformas/banners-principais">Veja como criar um banner</a>.</p>
+              - tipo: figura
+                imagem: banners-principais/2
+                formato: jpg
+                alt: Painel Banner principal com o botão Novo banner
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 57.4
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo banner</strong>.
+          - titulo: Para um recado rápido, crie um <strong>pop-up</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling
+            blocos:
+              - tipo: texto
+                html: <p>O anúncio abre numa janela na plataforma do aluno. Com <strong>Habilitar botão para recusar</strong>, o aluno pode fechar. Clique em <strong>Novo anúncio</strong>. Veja o passo a passo em <a href="guia:plataformas/anuncios-upselling">Como criar um anúncio de upselling</a>.</p>
+              - tipo: figura
+                imagem: ferramentas/2
+                formato: jpg
+                alt: Página Anúncios de upselling com o botão Novo anúncio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.62
+                    topo: 47.6
+                    largura: 10.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo anúncio</strong>.
+          - titulo: Para um mural de avisos, crie um <strong>canal</strong> na comunidade
+            onde: Comunidade › + › Adicionar canal
+            blocos:
+              - tipo: texto
+                html: <p>Crie um canal como "Avisos". Clique no <strong>+</strong> do grupo e em <strong>Adicionar canal</strong>. <a href="guia:plataformas/comunidade#canal">Veja como criar um canal</a>.</p>
+              - tipo: figura
+                imagem: comunidade/5
+                formato: jpg
+                alt: Comunidade com o menu do + aberto e a opção Adicionar canal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.62
+                    topo: 32
+                    largura: 14.12
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar canal</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> num canal só de avisos, desligue <strong>Publicações</strong> para os alunos. <a href="guia:plataformas/moderar-comunidade#limitar">Veja como limitar o que os alunos fazem</a>.</p>
+          - titulo: Para outros formatos, use o <strong>HTML personalizado</strong>
+            onde: Edição › HTML personalizado
+            blocos:
+              - tipo: texto
+                html: <p>Cole um código pronto, como uma faixa de aviso ou um pop-up, e escolha a página onde ele aparece. Clique em <strong>Novo</strong>. <a href="guia:plataformas/html-personalizado">Veja como adicionar um HTML personalizado</a>.</p>
+              - tipo: figura
+                imagem: html-personalizado/2
+                formato: jpg
+                alt: HTML personalizado sem nenhum código e o botão Novo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 32.4
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo</strong>.
+          - titulo: Para um aviso com vídeo ou texto longo, crie uma <strong>aula</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo › Curso
+            blocos:
+              - tipo: texto
+                html: <p>Crie uma aula só com o aviso, como "Novidades do mês". Clique em <strong>Nova aula</strong>. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.</p>
+              - tipo: figura
+                imagem: criar-aula/1
+                formato: jpg
+                alt: Página do curso com o botão Nova aula em cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 51
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova aula</strong> do módulo.
+          - titulo: Mostre essa aula num <strong>carrossel</strong>
+            onde: Edição › Vitrine › Carrosséis
+            blocos:
+              - tipo: texto
+                html: <p>Para o aluno achar a aula logo na vitrine, crie um carrossel com <strong>Apenas aulas</strong> e escolha a aula de avisos. Clique em <strong>Novo carrossel</strong>. <a href="guia:plataformas/carrosseis">Veja como criar um carrossel</a>.</p>
+              - tipo: figura
+                imagem: carrosseis/3
+                formato: jpg
+                alt: Seção Carrosséis da Vitrine com o botão Novo carrossel
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 26
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo carrossel</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu aviso aparece para os alunos no lugar que você escolheu.</p>
+  - id: formulario
+    rotulo: Outra tarefa
+    titulo: Colocar um formulário numa aula
+    nota: Mostre um formulário do Google, como uma pesquisa ou uma inscrição, dentro de uma aula.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Copie o código do formulário
+            onde: Google Forms › Enviar
+            blocos:
+              - tipo: texto
+                html: <p>No Google Forms, abra o formulário e clique em <strong>Enviar</strong>. Clique no ícone <strong>&lt; &gt;</strong> e em <strong>Copiar</strong>.</p>
+          - titulo: Escolha <strong>Vídeo</strong> e <strong>Embed</strong>
+            onde: Crie sua nova aula › Vídeo › Embed
+            blocos:
+              - tipo: texto
+                html: <p>Comece uma aula nova, como no passo 5. Dê um nome à aula. Na aba <strong>Vídeo</strong>, clique em <strong>Embed</strong>.</p>
+              - tipo: figura
+                imagem: avisos-formularios/1
+                formato: jpg
+                alt: Tela Crie sua nova aula com Vídeo e Embed marcados e o código de um formulário do Google de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 51
+                    largura: 22.12
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 66.5
+                    topo: 59.6
+                    largura: 29.5
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Vídeo</strong>.
+                  - letra: B
+                    html: <strong>Embed</strong>.
+          - titulo: Cole o código
+            onde: Vídeo › Embed › Insira o código do embed
+            blocos:
+              - tipo: texto
+                html: <p>Cole o código em <strong>Insira o código do embed</strong>. Ele começa com <strong>&lt;iframe</strong>.</p>
+              - tipo: figura
+                imagem: avisos-formularios/1
+                formato: jpg
+                alt: Campo Insira o código do embed com o código de um formulário do Google de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 76.4
+                    largura: 87.62
+                    altura: 19.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Insira o código do embed</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> para o formulário ficar no meio do texto da aula, use o <a href="guia:plataformas/aula-pdf-link-embed#embed-no-texto">Código-fonte da descrição</a>. Para ele aparecer em outras páginas, use o <a href="guia:plataformas/html-personalizado">HTML personalizado</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Agora termine a aula: siga do passo 8 ao 13 de <a href="guia:plataformas/criar-aula#passo-a-passo">Como criar uma aula</a>. O aluno responde o formulário dentro da aula.</p>'
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual lugar devo escolher?
+            html: <p>Para algo que fica muito tempo, use o banner. Para um lembrete rápido, o pop-up. Para conversa e vários avisos, um canal na comunidade.</p>
+          - pergunta: O aluno pode fechar o aviso?
+            html: <p>No pop-up, sim, se <strong>Habilitar botão para recusar</strong> estiver ligado. O banner, o canal e a aula ficam na plataforma até você tirar.</p>
+          - pergunta: Onde vejo as respostas do formulário?
+            html: <p>No próprio Google Forms, na aba <strong>Respostas</strong>. A TheMembers só mostra o formulário na aula.</p>
+relacionados:
+  - plataformas/banners-principais
+  - plataformas/aula-pdf-link-embed
+  - plataformas/html-personalizado
+  - plataformas/comunidade

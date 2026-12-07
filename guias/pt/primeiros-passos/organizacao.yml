@@ -1,0 +1,261 @@
+slug: primeiros-passos/organizacao
+area: primeiros-passos
+idioma: pt
+titulo: "Como a TheMembers se organiza: plataforma, conteúdo e produto"
+resumo: "Três partes fazem o seu curso chegar ao aluno: a plataforma, o conteúdo e o produto. Veja onde fica cada uma."
+resumo_busca: A diferença entre plataforma, conteúdo e produto, e como o produto libera o curso para o aluno.
+palavras_chave:
+  - estrutura
+  - organização
+  - plataforma
+  - conteúdo
+  - produto
+  - diferença
+  - curso
+  - entregável
+  - entregáveis
+  - oferta
+  - vitrine
+  - carrossel
+  - área de membros
+  - dashboard
+  - painel
+  - ambiente
+fatos:
+  - "<b>3</b> partes: plataforma, conteúdo e produto"
+  - Crie o <b>conteúdo primeiro</b>, depois o produto
+  - O aluno só vê o curso que o <b>produto entrega</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai entender as 3 partes da TheMembers. Depois vai ver onde cada uma fica no painel.</p>
+  - id: tres-partes
+    rotulo: Entenda
+    titulo: As 3 partes
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Plataforma
+            html: <p>O site onde o seu aluno entra e estuda. Ela tem um endereço próprio.</p>
+          - titulo: Conteúdo
+            html: "<p>Os seus cursos, com módulos e aulas: vídeos, textos e arquivos.</p>"
+          - titulo: Produto
+            html: <p>O que você vende. Ele tem preço e link de pagamento, e diz qual conteúdo o aluno recebe.</p>
+      - tipo: sequencia
+        itens:
+          - <strong>Crie o conteúdo.</strong> Monte o curso dentro da plataforma.
+          - <strong>Crie o produto.</strong> Escolha o curso que ele entrega.
+          - <strong>O aluno compra o produto.</strong> Ele recebe o acesso e vê o curso na plataforma.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Importante:</strong> um curso que não está em nenhum produto não chega a nenhum aluno.</p>
+  - id: passo-a-passo
+    rotulo: Onde fica cada parte
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a sua plataforma
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Plataformas</strong> no menu. A <strong>Área de membros</strong> é a sua plataforma. Clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: organizacao/1
+                formato: jpg
+                alt: Tela Plataformas com o cartão Área de membros e o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.12
+                    topo: 27.4
+                    largura: 46
+                    altura: 29
+                  - letra: B
+                    esquerda: 8.12
+                    topo: 46.4
+                    largura: 6.5
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Área de membros</strong>: a sua plataforma, com os seus cursos."
+                  - letra: B
+                    html: "<strong>Abrir</strong>: entra na Área de membros."
+          - titulo: Veja o seu conteúdo
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>A aba <strong>Conteúdo</strong> mostra os seus cursos. Para criar um, clique em <strong>Novo curso</strong>. Veja <a href="guia:plataformas/criar-curso">como criar um curso</a>.</p>
+              - tipo: figura
+                imagem: organizacao/2
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com o endereço da plataforma, o cartão Novo curso e um curso (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 16.2
+                    largura: 19.5
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 61.12
+                    topo: 40.4
+                    largura: 21.5
+                    altura: 4.6
+                  - letra: C
+                    esquerda: 6.38
+                    topo: 56
+                    largura: 30
+                    altura: 39.2
+                  - letra: D
+                    esquerda: 37.12
+                    topo: 56
+                    largura: 30
+                    altura: 39.2
+                legenda:
+                  - letra: A
+                    html: O endereço da sua plataforma. É por ele que o aluno entra.
+                  - letra: B
+                    html: "<strong>Como colocar o conteúdo na vitrine?</strong>: a vitrine é a página inicial que o aluno vê."
+                  - letra: C
+                    html: "<strong>Novo curso</strong>: cria um curso."
+                  - letra: D
+                    html: Um curso pronto, com módulos, aulas e alunos.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> coloque o curso na vitrine. Assim o aluno encontra o curso ao entrar. <a href="guia:plataformas/vitrine-cursos">Veja como colocar cursos na vitrine</a>.</p>
+          - titulo: Veja os seus produtos
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Produtos</strong> no menu. Cada produto tem uma ou mais <strong>Ofertas</strong>, com preço e forma de pagamento.</p>
+              - tipo: figura
+                imagem: organizacao/3
+                formato: jpg
+                alt: Tela Produtos com o botão Criar produto, a coluna Ofertas e o botão Editar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 35.6
+                    largura: 10.25
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 35.75
+                    topo: 51.6
+                    largura: 11
+                    altura: 13.6
+                  - letra: C
+                    esquerda: 81.62
+                    topo: 68
+                    largura: 6
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar produto</strong>: começa um produto novo."
+                  - letra: B
+                    html: "<strong>Ofertas</strong>: quantas ofertas o produto tem e o preço."
+                  - letra: C
+                    html: "<strong>Editar</strong>: abre o produto."
+          - titulo: Veja o que o produto entrega
+            onde: Menu › Produtos › Editar › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Entregáveis</strong>. Ali ficam a plataforma e os cursos que o comprador recebe. <a href="guia:produtos/entregaveis">Veja como escolher o conteúdo que o produto entrega</a>.</p>
+              - tipo: figura
+                imagem: organizacao/4
+                formato: jpg
+                alt: Aba Entregáveis de um produto com a plataforma, um curso e a opção de liberação do curso (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.25
+                    topo: 5.4
+                    largura: 8.75
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 10.5
+                    topo: 60.6
+                    largura: 83.38
+                    altura: 11
+                  - letra: C
+                    esquerda: 10.5
+                    topo: 80
+                    largura: 30.62
+                    altura: 10.8
+                  - letra: D
+                    esquerda: 50
+                    topo: 81.8
+                    largura: 22.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Entregáveis</strong>: o que o comprador recebe."
+                  - letra: B
+                    html: A plataforma ligada ao produto. <strong>+ Curso</strong> adiciona um curso dela.
+                  - letra: C
+                    html: Um curso que o produto entrega.
+                  - letra: D
+                    html: "Quando o curso abre: <strong>Liberado</strong>, <strong>Bloqueado</strong>, <strong>Data de lançamento</strong> ou <strong>Dias após a compra</strong>."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> sem curso nos <strong>Entregáveis</strong>, o comprador não recebe nenhum curso.</p>
+          - titulo: Veja a plataforma como o aluno vê
+            onde: Barra superior › nome da conta › Acessar plataforma
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta e depois em <strong>Acessar plataforma</strong>. A plataforma abre em outra aba.</p>
+              - tipo: figura
+                imagem: organizacao/5
+                formato: jpg
+                alt: Menu da conta aberto com a opção Acessar plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.25
+                    topo: 0.4
+                    largura: 11
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 80.25
+                    topo: 27.4
+                    largura: 18
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "O nome da sua conta: abre o menu."
+                  - letra: B
+                    html: "<strong>Acessar plataforma</strong>: abre a plataforma do aluno."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde fica a plataforma, o conteúdo e o produto.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre conteúdo e produto?
+            html: <p>O conteúdo é o que o aluno estuda. O produto é o que você vende. O produto diz qual conteúdo o comprador recebe.</p>
+          - pergunta: O que crio primeiro?
+            html: <p>Crie o curso primeiro. Depois crie o produto e escolha o curso nos <strong>Entregáveis</strong>.</p>
+          - pergunta: O aluno comprou, mas não vê o curso. Por quê?
+            html: <p>Veja se o curso está nos <strong>Entregáveis</strong> do produto e se está liberado. Depois veja se o curso está na <a href="guia:plataformas/vitrine-cursos">vitrine</a>.</p>
+relacionados:
+  - primeiros-passos/metricas
+  - primeiros-passos/antes-de-lancar
+  - plataformas/criar-curso
+  - produtos/lista-produtos

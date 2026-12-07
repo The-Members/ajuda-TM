@@ -1,0 +1,359 @@
+slug: vendas/reembolsos
+area: vendas
+idioma: pt
+titulo: Como acompanhar e responder aos pedidos de reembolso
+resumo: Veja quem pediu o dinheiro de volta, quando o reembolso acontece, e cancele ou faça o reembolso na hora.
+resumo_busca: Em Vendas › Reembolsos, veja os pedidos de reembolso, a data em que o dinheiro volta ao comprador, e cancele ou reembolse uma venda.
+palavras_chave:
+  - reembolso
+  - reembolsos
+  - pedido de reembolso
+  - solicitação de reembolso
+  - devolução
+  - devolver dinheiro
+  - estorno
+  - estornar
+  - garantia
+  - dias de garantia
+  - cancelar reembolso
+  - desistir do reembolso
+  - reembolso parcial
+  - motivo do reembolso
+  - reembolsada
+  - reembolso automático
+fatos:
+  - Reembolso <b>automático</b> na data de <b>Reembolsa em</b>
+  - "Garantia da oferta: no mínimo <b>7 dias</b>"
+  - Estorno confirmado em até <b>48 horas</b>
+  - Devolução parcial a partir de <b>R$ 1,00</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ver os pedidos de reembolso dos seus compradores e quando cada reembolso acontece. Depois, você pode cancelar um reembolso ou reembolsar a venda na hora.</p>
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Veja os pedidos de reembolso
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Reembolsos</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Reembolsos</strong>.</p>
+              - tipo: figura
+                imagem: reembolsos/1
+                formato: jpg
+                alt: "Aba Reembolsos com a lista de pedidos: cliente, data do reembolso, status e valor (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.88
+                    topo: 23.4
+                    largura: 9.62
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Reembolsos</strong>.
+          - titulo: Confira os pedidos
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um pedido de reembolso. Ela mostra o <strong>Cliente</strong>, a data em <strong>Reembolsa em:</strong>, o <strong>Status</strong> e o <strong>Valor</strong>.</p>
+              - tipo: figura
+                imagem: reembolsos/1
+                formato: jpg
+                alt: "Aba Reembolsos com a lista de pedidos: cliente, data do reembolso, status e valor (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13
+                    topo: 47.6
+                    largura: 78.38
+                    altura: 8.2
+                  - letra: B
+                    esquerda: 54.38
+                    topo: 49.4
+                    largura: 8.25
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: Um pedido de reembolso.
+                  - letra: B
+                    html: "<strong>Status</strong> do pedido. Exemplo: <strong>Reembolso solicitado</strong> ou <strong>Reembolsada</strong>."
+          - titulo: Veja quando o dinheiro volta
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Passe o mouse no <strong>i</strong> ao lado de <strong>Reembolsa em:</strong>. Essa é a data programada do reembolso.</p>
+              - tipo: figura
+                imagem: reembolsos/2
+                formato: jpg
+                alt: Aviso “Data programada do Reembolso” sobre a coluna Reembolsa em (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.75
+                    topo: 38.8
+                    largura: 19.25
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Data programada do Reembolso</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Se você não fizer nada, o reembolso acontece sozinho nessa data.</p>
+          - titulo: Clique no pedido
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha do pedido. Um painel abre à direita.</p>
+              - tipo: figura
+                imagem: reembolsos/1
+                formato: jpg
+                alt: "Aba Reembolsos com a lista de pedidos: cliente, data do reembolso, status e valor (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13
+                    topo: 47.6
+                    largura: 78.38
+                    altura: 8.2
+                legenda:
+                  - letra: A
+                    html: Clique na linha do pedido.
+          - titulo: Confira os detalhes
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>O painel mostra o <strong>Status</strong>, a data em <strong>Reembolso automático em</strong>, a oferta comprada e o <strong>Total</strong>.</p>
+              - tipo: figura
+                imagem: reembolsos/3
+                formato: jpg
+                alt: Painel do pedido com status, data do reembolso automático, oferta, total e os botões Cancelar reembolso e Reembolsar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.38
+                    topo: 22.2
+                    largura: 35.25
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 32
+                    largura: 35.25
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 63.38
+                    topo: 41
+                    largura: 35.25
+                    altura: 24.2
+                legenda:
+                  - letra: A
+                    html: <strong>Status</strong> do pedido.
+                  - letra: B
+                    html: "<strong>Reembolso automático em</strong>: dia e hora do reembolso."
+                  - letra: C
+                    html: <strong>Oferta</strong>, <strong>Taxas de parcelamento</strong> e <strong>Total</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você já sabe quem pediu reembolso e quando o dinheiro volta. Para mudar isso, siga as seções abaixo.</p>
+  - id: cancelar
+    rotulo: Cancelar
+    titulo: Cancele um reembolso
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Cancelar reembolso</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>No painel do pedido, clique em <strong>Cancelar reembolso</strong>, no canto de baixo.</p>
+              - tipo: figura
+                imagem: reembolsos/3
+                formato: jpg
+                alt: Painel do pedido com status, data do reembolso automático, oferta, total e os botões Cancelar reembolso e Reembolsar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.62
+                    topo: 90.8
+                    largura: 15.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Cancelar reembolso</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O botão só funciona quando o status é <strong>Reembolso solicitado</strong>. No exemplo, ele está cinza porque o pedido já foi <strong>Reembolsada</strong>.</p>
+          - titulo: Clique em <strong>Confirmar</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Desistir do reembolso?</strong>. Clique em <strong>Confirmar</strong>. Para voltar sem mudar nada, clique em <strong>Manter reembolso</strong>.</p>
+              - tipo: figura
+                imagem: reembolsos/4
+                formato: jpg
+                alt: Janela Desistir do reembolso? com os botões Manter reembolso e Confirmar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.88
+                    topo: 55.4
+                    largura: 13.25
+                    altura: 8.2
+                  - letra: B
+                    esquerda: 54.38
+                    topo: 55.4
+                    largura: 13.5
+                    altura: 8.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Manter reembolso</strong>: fecha a janela sem mudar nada."
+                  - letra: B
+                    html: "<strong>Confirmar</strong>: cancela o reembolso."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> ao confirmar, o pedido de devolução para na hora.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O reembolso foi cancelado. Aparece a mensagem <strong>Solicitação de reembolso interrompida.</strong></p>
+  - id: reembolsar
+    rotulo: Reembolsar
+    titulo: Reembolse a venda agora
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Reembolsar</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>No painel do pedido, clique em <strong>Reembolsar</strong>, no canto de baixo. Abre a janela <strong>Reembolsar venda</strong>.</p>
+              - tipo: figura
+                imagem: reembolsos/3
+                formato: jpg
+                alt: Painel do pedido com status, data do reembolso automático, oferta, total e os botões Cancelar reembolso e Reembolsar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.38
+                    topo: 90.8
+                    largura: 11.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Reembolsar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O botão fica cinza quando a venda não pode mais ser reembolsada. Ele também aparece no pedido, na aba <strong>Vendas</strong>.</p>
+          - titulo: Digite o <strong>Valor a devolver</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Para devolver só uma parte, digite o valor. O mínimo é <strong>R$ 1,00</strong> e o máximo é o valor da venda. Se deixar em branco, o comprador recebe o valor todo.</p>
+              - tipo: figura
+                imagem: reembolsos/5
+                formato: jpg
+                alt: Janela Reembolsar venda com os campos Valor a devolver e Motivo do reembolso e os botões Cancelar e Confirmar reembolso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.12
+                    topo: 39.8
+                    largura: 32.12
+                    altura: 11.8
+                legenda:
+                  - letra: A
+                    html: <strong>Valor a devolver</strong>.
+          - titulo: Escolha o <strong>Motivo do reembolso</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: "<p>Clique em <strong>Selecione um motivo</strong> e escolha: <strong>Insatisfação com o conteúdo</strong>, <strong>Arrependimento da compra</strong>, <strong>Dificuldade de acesso ao conteúdo</strong>, <strong>Não se recorda dessa compra</strong> ou <strong>Outro</strong>. Em <strong>Outro</strong>, escreva o motivo em <strong>Especifique o motivo (obrigatório)</strong>.</p>"
+              - tipo: figura
+                imagem: reembolsos/5
+                formato: jpg
+                alt: Janela Reembolsar venda com os campos Valor a devolver e Motivo do reembolso e os botões Cancelar e Confirmar reembolso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.12
+                    topo: 57.6
+                    largura: 32.12
+                    altura: 11.8
+                legenda:
+                  - letra: A
+                    html: <strong>Motivo do reembolso</strong>.
+          - titulo: Clique em <strong>Confirmar reembolso</strong>
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Confira o valor e o motivo. Depois, clique em <strong>Confirmar reembolso</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: reembolsos/5
+                formato: jpg
+                alt: Janela Reembolsar venda com os campos Valor a devolver e Motivo do reembolso e os botões Cancelar e Confirmar reembolso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.25
+                    topo: 76.2
+                    largura: 7.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 53.88
+                    topo: 76.2
+                    largura: 14
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: fecha a janela."
+                  - letra: B
+                    html: <strong>Confirmar reembolso</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> depois de confirmar, não dá para desfazer o reembolso.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O reembolso começou. Em até 48 horas o estorno é confirmado e o status da venda muda.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Até quando o comprador pode pedir reembolso?
+            html: <p>Durante os <strong>Dias de garantia</strong> da oferta. O mínimo é 7 dias. Você define esse prazo ao criar a oferta. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.</p>
+          - pergunta: A lista diz “Suas solicitações de reembolso irão aparecer aqui”. O que fazer?
+            html: <p>Nada. Ainda não há pedidos de reembolso. Eles aparecem aqui quando um comprador pede o dinheiro de volta.</p>
+          - pergunta: Por que os botões do painel estão cinza?
+            html: <p><strong>Cancelar reembolso</strong> só funciona com o status <strong>Reembolso solicitado</strong>. <strong>Reembolsar</strong> fica cinza quando a venda não pode mais ser reembolsada, por exemplo, se já foi reembolsada.</p>
+          - pergunta: Reembolso é o mesmo que chargeback?
+            html: <p>Não. No reembolso, o comprador pede o dinheiro a você. No chargeback, ele contesta a compra no banco ou no cartão. <a href="guia:vendas/chargeback">Veja como acompanhar e responder a um chargeback</a>.</p>
+          - pergunta: O comprador quer cancelar a compra. O que faço?
+            html: <p>Ele pede a você, e você reembolsa a venda ou cancela a assinatura. Veja <a href="guia:vendas/cancelamento-comprador">Como atender um pedido de cancelamento do comprador</a>.</p>
+relacionados:
+  - vendas/chargeback
+  - vendas/detalhes-pedido
+  - vendas/historico-vendas
+  - vendas/assinaturas

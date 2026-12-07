@@ -1,0 +1,244 @@
+slug: vendas/recovery-ai
+area: vendas
+idioma: pt
+titulo: Como recuperar vendas pelo WhatsApp com o Recovery AI
+resumo: Ligue a IA que fala com quem abandonou o carrinho ou teve o pagamento recusado. Ela conversa pelo WhatsApp e leva o cliente até a compra.
+resumo_busca: "Ligue o Recovery AI em Vendas › Ferramentas: a IA chama pelo WhatsApp quem abandonou o carrinho ou teve o pagamento recusado. Veja também as vendas recuperadas e como desligar."
+palavras_chave:
+  - recovery ai
+  - recoveryai
+  - recuperar vendas
+  - recuperação de vendas
+  - carrinho abandonado
+  - pagamento recusado
+  - whatsapp
+  - inteligência artificial
+  - ia
+  - recuperada com ia
+  - ferramentas
+  - checkout
+fatos:
+  - Liga com <b>1 clique</b>
+  - Age em <b>carrinho abandonado</b> e <b>pagamento recusado</b>
+  - Conversa pelo <b>WhatsApp</b>
+  - Vendas recuperadas ganham a etiqueta <b>Recuperada com IA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar o <strong>Recovery AI</strong>, a IA que tenta recuperar vendas perdidas pelo WhatsApp. Depois, vai ver as vendas que ela recuperou.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso ao checkout da TheMembers, no menu <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja as ferramentas do checkout</a>.
+          - Um produto à venda, com uma boa descrição. A IA responde às dúvidas com as informações do produto. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Ferramentas</strong>
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Depois, clique na aba <strong>Ferramentas</strong>.</p>
+              - tipo: figura
+                imagem: vendas-recovery-ai/1
+                formato: jpg
+                alt: Aba Ferramentas aberta em Vendas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.4
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 61
+                    topo: 23.4
+                    largura: 9.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong>, no menu à esquerda.
+                  - letra: B
+                    html: A aba <strong>Ferramentas</strong>.
+          - titulo: Leia o que a IA faz
+            onde: Ferramentas › Recovery AI
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até o cartão <strong>Recovery AI</strong>. Passe o mouse no <strong>ⓘ</strong>, ao lado do botão.</p>
+              - tipo: figura
+                imagem: vendas-recovery-ai/2
+                formato: jpg
+                alt: Explicação do Recovery AI aberta sobre o cartão
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.62
+                    topo: 12.8
+                    largura: 31
+                    altura: 50.8
+                  - letra: B
+                    esquerda: 82.88
+                    topo: 62.4
+                    largura: 2.25
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: "A explicação: a IA chama pelo WhatsApp quem abandonou o carrinho ou teve o pagamento recusado. Depois, conversa até a compra."
+                  - letra: B
+                    html: O <strong>ⓘ</strong>.
+          - titulo: Clique em <strong>Ativar</strong>
+            onde: Ferramentas › Recovery AI
+            blocos:
+              - tipo: texto
+                html: <p>O cartão mostra <strong>Desativado</strong> enquanto a IA está desligada.</p>
+              - tipo: figura
+                imagem: vendas-recovery-ai/3
+                formato: jpg
+                alt: Cartão Recovery AI desligado, com o status Desativado e o botão Ativar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.5
+                    topo: 39.4
+                    largura: 7.38
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 85.38
+                    topo: 60.8
+                    largura: 6.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: O status <strong>Desativado</strong>.
+                  - letra: B
+                    html: "<strong>Ativar</strong>: liga a IA."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o clique vale na hora, sem pedir confirmação.</p>
+          - titulo: Confira o status <strong>Ativado</strong>
+            onde: Ferramentas › Recovery AI
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a mensagem <strong>A Recovery AI foi ativada</strong>. O cartão passa a mostrar <strong>Ativado</strong>.</p>
+              - tipo: figura
+                imagem: vendas-recovery-ai/4
+                formato: jpg
+                alt: Cartão Recovery AI ligado, com o status Ativado e o botão Desativar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.75
+                    topo: 39.4
+                    largura: 7.25
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: O status <strong>Ativado</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Recovery AI está ligado. Ele age sozinho nos próximos carrinhos abandonados e pagamentos recusados.</p>
+  - id: vendas-recuperadas
+    rotulo: Outra tarefa
+    titulo: Veja as vendas recuperadas pela IA
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Procure a etiqueta <strong>Recuperada com IA</strong>
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Vendas</strong> e role até <strong>Histórico de pedidos</strong>. A etiqueta aparece na coluna <strong>Status</strong>, abaixo de <strong>Paga</strong>.</p>
+              - tipo: figura
+                imagem: vendas-recovery-ai/5
+                formato: jpg
+                alt: Histórico de pedidos com uma venda Paga e a etiqueta Recuperada com IA (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.38
+                    topo: 77
+                    largura: 13.25
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 31.62
+                    topo: 87.4
+                    largura: 10.75
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: A coluna <strong>Status</strong>.
+                  - letra: B
+                    html: "<strong>Recuperada com IA</strong>: a venda foi paga por um link que a IA mandou no WhatsApp."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe quais vendas a IA recuperou. <a href="guia:vendas/historico-vendas">Veja como filtrar e exportar as vendas</a>.</p>
+  - id: desativar
+    rotulo: Outra tarefa
+    titulo: Desligue o Recovery AI
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Desativar</strong>
+            onde: Ferramentas › Recovery AI
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Recovery AI</strong>, clique em <strong>Desativar</strong>. Aparece a mensagem <strong>A Recovery AI foi desativada</strong>.</p>
+              - tipo: figura
+                imagem: vendas-recovery-ai/4
+                formato: jpg
+                alt: Cartão Recovery AI ligado, com o botão Desativar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.62
+                    topo: 60.8
+                    largura: 8.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Desativar</strong>: desliga a IA na hora, sem pedir confirmação."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O status volta para <strong>Desativado</strong>. A IA para de chamar os clientes. Ligue de novo quando quiser.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso escrever as mensagens?
+            html: <p>Não. A IA manda a primeira mensagem e responde sozinha, com as informações do produto. Por isso, deixe a descrição do produto completa.</p>
+          - pergunta: Por qual WhatsApp a mensagem sai?
+            html: <p>Pelo canal oficial do WhatsApp usado pela IA. Não há número para conectar nesta tela.</p>
+          - pergunta: Apareceu o botão Tentar novamente. E agora?
+            html: <p>O cartão não conseguiu carregar o status da IA. Clique em <strong>Tentar novamente</strong>. Se continuar, fale com o suporte.</p>
+          - pergunta: Por que o cartão diz beta?
+            html: <p>O Recovery AI ainda está em fase de testes. Ele pode mudar com o tempo.</p>
+relacionados:
+  - vendas/chaves-api
+  - vendas/historico-vendas
+  - vendas/ferramentas
+  - vendas/activecampaign-utmify

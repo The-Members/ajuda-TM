@@ -1,0 +1,170 @@
+slug: plataformas/revisar-tarefas
+area: plataformas
+idioma: pt
+titulo: Como ver as tarefas enviadas pelos alunos
+resumo: A fila Tarefas a revisar mostra as respostas dos alunos que esperam a sua revisão, de todas as mentorias.
+resumo_busca: "A fila Tarefas a revisar: filtros por mentoria, tarefa e status."
+palavras_chave:
+  - tarefas
+  - tarefa
+  - revisar
+  - rever
+  - envios
+  - submissões
+  - fila
+  - aprovar
+  - recusar
+  - mentoria
+  - entregável
+  - insights
+fatos:
+  - Uma fila para <b>toda a organização</b>
+  - "<b>3</b> filtros: mentoria, tarefa e status"
+  - "<b>Enviada (pendente)</b>: espera a sua revisão"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a fila de tarefas e filtrar os envios por mentoria, tarefa e status.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma mentoria com pelo menos uma tarefa. <a href="guia:plataformas/entregaveis-mentoria#criar-tarefa">Veja como criar uma tarefa</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a fila de tarefas
+            onde: Mentorias › Insights › Tarefas a rever
+            blocos:
+              - tipo: texto
+                html: <p>No bloco <strong>Tarefas a rever</strong>, clique em <strong>Ir para a fila</strong>.</p>
+              - tipo: figura
+                imagem: mentorias/1
+                formato: jpg
+                alt: Tela Insights com o bloco Tarefas a rever e o link Ir para a fila
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53
+                    topo: 77.8
+                    largura: 7.75
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: <strong>Ir para a fila</strong>. O número acima mostra quantos envios esperam revisão.
+          - titulo: Escolha a mentoria
+            onde: Mentorias › Tarefas a revisar › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Mentoria</strong>, escolha o programa. Depois, clique em <strong>Aplicar</strong>.</p>
+              - tipo: figura
+                imagem: revisar-tarefas/1
+                formato: jpg
+                alt: Tela Tarefas a revisar com os filtros Mentoria, Tarefa (entregável) e Status, e a lista vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 47.6
+                    largura: 21.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 74.25
+                    topo: 47.6
+                    largura: 7
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Mentoria</strong>. <strong>Todas</strong> mostra os envios de todos os programas.
+                  - letra: B
+                    html: Botão <strong>Aplicar</strong>.
+          - titulo: Escolha a tarefa e o status
+            onde: Mentorias › Tarefas a revisar › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Escolha a <strong>Tarefa (entregável)</strong> e o <strong>Status</strong>. Clique em <strong>Aplicar</strong>.</p>
+              - tipo: figura
+                imagem: revisar-tarefas/2
+                formato: jpg
+                alt: "Filtros com uma mentoria escolhida: Tarefa (entregável) liberado, Status e Aplicar (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.38
+                    topo: 47.6
+                    largura: 21.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 47.6
+                    largura: 21.62
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 74.25
+                    topo: 47.6
+                    largura: 7
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Tarefa (entregável)</strong>. <strong>Todas</strong> mostra todas as tarefas da mentoria.
+                  - letra: B
+                    html: "<strong>Status</strong>: <strong>Enviada (pendente)</strong>, <strong>Aprovada</strong>, <strong>Recusada</strong> ou <strong>Todos</strong>."
+                  - letra: C
+                    html: Botão <strong>Aplicar</strong>.
+          - titulo: Veja os envios
+            onde: Mentorias › Tarefas a revisar › lista
+            blocos:
+              - tipo: texto
+                html: <p>Cada envio aparece em uma linha, com a mentoria, a tarefa, o aluno e o status.</p>
+              - tipo: figura
+                imagem: revisar-tarefas/2
+                formato: jpg
+                alt: Lista de envios com as colunas Mentoria, Tarefa, Aluno, Status e Ação (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 57.8
+                    largura: 91.62
+                    altura: 13.8
+                legenda:
+                  - letra: A
+                    html: A lista. <strong>Nada na fila.</strong> quer dizer que nenhum envio combina com os filtros.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde ficam as tarefas que os alunos enviaram.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O campo Tarefa (entregável) está cinza. Por quê?
+            html: <p>Primeiro escolha uma mentoria que tenha tarefas e clique em <strong>Aplicar</strong>. Depois o campo libera.</p>
+          - pergunta: Como volto a ver todos os envios?
+            html: <p>Clique em <strong>Limpar</strong>, ao lado de <strong>Aplicar</strong>.</p>
+          - pergunta: Uma tarefa pode ser aprovada sem a minha revisão?
+            html: <p>Sim. Na tarefa, em <strong>Como a tarefa é concluída?</strong>, escolha <strong>Aprovar automaticamente ao enviar</strong>. <a href="guia:plataformas/entregaveis-mentoria#criar-tarefa">Veja como criar uma tarefa</a>.</p>
+relacionados:
+  - plataformas/entregaveis-mentoria
+  - plataformas/mentorias
+  - plataformas/alunos-mentoria
+  - plataformas/formularios-mentoria

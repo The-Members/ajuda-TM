@@ -1,0 +1,294 @@
+slug: plataformas/criar-modulo
+area: plataformas
+idioma: pt
+titulo: Como criar um módulo
+resumo: Crie um módulo dentro de um curso. Você só precisa de um nome e de um banner.
+resumo_busca: "Crie um módulo na página do curso › Criar Módulo: nome, banners, descrição, formato e upsell."
+palavras_chave:
+  - criar módulo
+  - novo módulo
+  - módulo
+  - curso
+  - conteúdo
+  - banner
+  - banner padrão
+  - formato de exibição
+  - ordem vertical
+  - ordem cronológica
+  - upsell
+  - submódulo
+  - capítulo
+fatos:
+  - Nome com <b>3</b> letras ou mais
+  - Banner horizontal de <b>1440x730px</b>
+  - Sem imagem? Use um <b>banner padrão</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um módulo dentro de um curso. O módulo agrupa as aulas do curso, como um capítulo.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso criado. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+          - Uma imagem para o banner horizontal, de 1440x730px. Se não tiver, use um banner padrão (passo 7).
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o curso
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong>, clique no curso que vai receber o módulo.</p>
+              - tipo: figura
+                imagem: criar-modulo/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com a lista de cursos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.25
+                    topo: 56
+                    largura: 29.88
+                    altura: 39.4
+                legenda:
+                  - letra: A
+                    html: O curso.
+          - titulo: Clique em <strong>Criar Módulo</strong>
+            onde: Conteúdo › Curso › Módulos
+            blocos:
+              - tipo: texto
+                html: <p>A página do curso abre na aba <strong>Módulos</strong>. Clique em <strong>Criar Módulo</strong>, no canto de cima.</p>
+              - tipo: figura
+                imagem: criar-modulo/2
+                formato: jpg
+                alt: Página do curso na aba Módulos com o botão Criar Módulo e a lista de módulos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87
+                    topo: 14.4
+                    largura: 11
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar Módulo</strong>.
+          - titulo: Digite o nome do módulo
+            onde: Criação de módulo › Nome do módulo
+            blocos:
+              - tipo: texto
+                html: <p>Escreva o nome em <strong>Nome do módulo</strong>. Use pelo menos 3 letras. O aluno vai ver esse nome.</p>
+              - tipo: figura
+                imagem: criar-modulo/3
+                formato: jpg
+                alt: Tela Criação de módulo com o nome Introdução digitado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 45.2
+                    largura: 87.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do módulo</strong>.
+          - titulo: Clique em <strong>Exibir opções avançadas</strong>
+            onde: Criação de módulo › Exibir opções avançadas
+            blocos:
+              - tipo: texto
+                html: <p>O banner fica nas opções avançadas. Clique em <strong>Exibir opções avançadas</strong> para abrir.</p>
+              - tipo: figura
+                imagem: criar-modulo/3
+                formato: jpg
+                alt: Tela Criação de módulo com a opção Exibir opções avançadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 52.6
+                    largura: 87.62
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Exibir opções avançadas</strong>.
+          - titulo: Escreva uma descrição (opcional)
+            onde: Exibir opções avançadas › Descrição do módulo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição do módulo</strong>, conte em uma frase o que o aluno vai aprender.</p>
+              - tipo: figura
+                imagem: criar-modulo/4
+                formato: jpg
+                alt: Opções avançadas com o campo Descrição do módulo preenchido e os banners vazios
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 14
+                    largura: 87.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Descrição do módulo</strong>.
+          - titulo: Envie o banner horizontal
+            onde: Exibir opções avançadas › Banner Horizontal
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>clique aqui</strong> no <strong>Banner Horizontal</strong> e escolha a imagem. Ele é obrigatório. O <strong>Banner Vertical</strong> e os outros são opcionais.</p>
+              - tipo: figura
+                imagem: criar-modulo/4
+                formato: jpg
+                alt: Opções avançadas com os quadros Banner Vertical e Banner Horizontal
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 25
+                    largura: 11.88
+                    altura: 25.2
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 54
+                    largura: 27.5
+                    altura: 25.4
+                legenda:
+                  - letra: A
+                    html: <strong>Banner Vertical</strong> (opcional), 300x580px.
+                  - letra: B
+                    html: <strong>Banner Horizontal</strong> (obrigatório), 1440x730px.
+          - titulo: Sem imagem? Escolha um banner padrão
+            onde: Exibir opções avançadas › Selecionar um banner padrão
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Selecionar um banner padrão</strong>, clique em uma cor. Ela preenche os quatro banners de uma vez.</p>
+              - tipo: figura
+                imagem: criar-modulo/5
+                formato: jpg
+                alt: Opções avançadas com a cor laranja escolhida e os banners Quadrado e Circular preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 13.2
+                    largura: 12.62
+                    altura: 20.4
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 39.8
+                    largura: 12.62
+                    altura: 20.4
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 64
+                    largura: 37.88
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Banner Quadrado</strong>, já com a cor.
+                  - letra: B
+                    html: <strong>Banner Circular</strong>, já com a cor.
+                  - letra: C
+                    html: Cores de <strong>Selecionar um banner padrão</strong>.
+          - titulo: Escolha o formato de exibição
+            onde: Exibir opções avançadas › Formato de exibição
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Formato de exibição</strong>, clique em <strong>Ordem vertical</strong> ou <strong>Ordem cronológica</strong>. O quadro abaixo mostra um exemplo.</p>
+              - tipo: figura
+                imagem: criar-modulo/6
+                formato: jpg
+                alt: Opções avançadas com o Formato de exibição, o Upsell e o botão Criar módulo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 24.2
+                    largura: 40.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ordem vertical</strong> e <strong>Ordem cronológica</strong>.
+          - titulo: Preencha o upsell (opcional)
+            onde: Exibir opções avançadas › Upsell
+            blocos:
+              - tipo: texto
+                html: <p>Quer um botão de venda no módulo? Escreva o texto em <strong>Texto do botão de upsell</strong> e o endereço em <strong>Link do upsell</strong>.</p>
+              - tipo: figura
+                imagem: criar-modulo/6
+                formato: jpg
+                alt: Opções avançadas com os campos de Upsell
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 56.4
+                    largura: 87.62
+                    altura: 20.4
+                legenda:
+                  - letra: A
+                    html: <strong>Texto do botão de upsell</strong> e <strong>Link do upsell</strong>.
+          - titulo: Clique em <strong>Criar módulo</strong>
+            onde: Criação de módulo › Criar módulo
+            blocos:
+              - tipo: texto
+                html: <p>Confira os dados e clique em <strong>Criar módulo</strong>.</p>
+              - tipo: figura
+                imagem: criar-modulo/6
+                formato: jpg
+                alt: Fim do formulário com o botão Criar módulo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 82.2
+                    largura: 20.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar módulo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu módulo está criado. O painel volta para a página do curso, com o módulo na lista. Agora crie as aulas dele no botão <strong>Nova aula</strong>. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso preencher tudo?
+            html: <p>Não. Só o <strong>Nome do módulo</strong> e o <strong>Banner Horizontal</strong> são obrigatórios. Um banner padrão também vale. Sem banner, aparece <strong>Campo obrigatório</strong>.</p>
+          - pergunta: Qual formato de exibição devo escolher?
+            html: <p><strong>Ordem vertical</strong> mostra a lista um item abaixo do outro. <strong>Ordem cronológica</strong> mostra em uma linha do tempo. Veja o exemplo no quadro abaixo dos botões.</p>
+          - pergunta: O módulo entra no produto que vende o curso?
+            html: <p>Sim. Se um produto já entrega o curso, o módulo novo é adicionado a ele sozinho.</p>
+          - pergunta: Posso criar um submódulo?
+            html: <p>Não. A TheMembers organiza o conteúdo em curso, módulo e aula. Para dividir mais, crie outro módulo.</p>
+relacionados:
+  - plataformas/criar-aula
+  - plataformas/criar-curso
+  - primeiros-passos/organizacao
+  - plataformas/conteudo-gratuito-botao-compra

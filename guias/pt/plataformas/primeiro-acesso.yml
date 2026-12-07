@@ -1,0 +1,372 @@
+slug: plataformas/primeiro-acesso
+area: plataformas
+idioma: pt
+titulo: Como configurar o primeiro acesso e a senha padrão
+resumo: Crie uma senha igual para os alunos novos e mande um link no e-mail de boas-vindas que entra na plataforma sem senha.
+resumo_busca: "Em Configurações: crie a senha padrão dos alunos novos e ligue o acesso direto pelo e-mail de boas-vindas."
+palavras_chave:
+  - senha padrão
+  - senha universal
+  - senha dos alunos
+  - primeiro acesso
+  - acesso direto
+  - link de acesso direto
+  - login sem senha
+  - entrar sem senha
+  - acesso único
+  - tempo de expiração
+  - e-mail de boas-vindas
+  - dados dinâmicos
+  - configurações
+fatos:
+  - <b>1</b> senha para todos os alunos novos
+  - "Acesso direto: link <b>sem senha</b> no e-mail"
+  - O link vale por <b>horas, dias, semanas ou meses</b>
+  - "<b>Acesso único</b>: o link funciona uma vez"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar uma senha que todos os alunos novos usam para entrar. Depois, vai ligar o acesso direto: um link no e-mail de boas-vindas que leva o aluno para dentro da plataforma, sem digitar a senha. As duas coisas ficam em <strong>Configurações</strong>, e você pode usar só uma delas.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Crie a senha padrão
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/1
+                formato: jpg
+                alt: Configurações aberta em Senha padrão, com o campo da senha escondido e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 23
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Senha padrão</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Senha padrão</strong>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/1
+                formato: jpg
+                alt: Configurações aberta em Senha padrão, com o campo da senha escondido e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 62
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Senha padrão</strong> do menu.
+          - titulo: Digite a senha
+            onde: Área de membros › Configurações › Senha padrão
+            blocos:
+              - tipo: texto
+                html: <p>No campo, digite a senha que os alunos novos vão usar. Clique no olho, no fim do campo, para ver o que digitou.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/1
+                formato: jpg
+                alt: Configurações aberta em Senha padrão, com o campo da senha escondido e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 52.8
+                    largura: 67.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo da senha padrão.
+              - tipo: aviso
+                estilo: info
+                html: <p>Escolha uma senha fácil de digitar. Ela vai no e-mail de acesso de cada aluno novo.</p>
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Área de membros › Configurações › Senha padrão
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/1
+                formato: jpg
+                alt: Configurações aberta em Senha padrão, com o campo da senha escondido e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 60.2
+                    largura: 6.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A senha padrão está salva. Os alunos que você cadastrar a partir de agora entram com ela.</p>
+  - id: acesso-direto
+    rotulo: Outra tarefa
+    titulo: Ligue o acesso direto
+    nota: Com o acesso direto, o e-mail de boas-vindas leva um link que já entra na plataforma.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Primeiro acesso</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Ainda em <strong>Configurações</strong>, clique em <strong>Primeiro acesso</strong> no menu à esquerda.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/2
+                formato: jpg
+                alt: Configurações aberta em Primeiro acesso, com Permitir acesso direto ligado, 2 em Tempo de expiração e Dias em Período (exemplo, não salvo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 67.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Primeiro acesso</strong> do menu.
+          - titulo: Ligue <strong>Permitir acesso direto</strong>
+            onde: Área de membros › Configurações › Primeiro acesso
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave <strong>Permitir acesso direto</strong>. Os campos abaixo dela são liberados.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/2
+                formato: jpg
+                alt: Configurações aberta em Primeiro acesso, com Permitir acesso direto ligado, 2 em Tempo de expiração e Dias em Período (exemplo, não salvo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 53.8
+                    largura: 15.25
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Permitir acesso direto</strong>.
+          - titulo: Digite o <strong>Tempo de expiração</strong>
+            onde: Área de membros › Configurações › Primeiro acesso
+            blocos:
+              - tipo: texto
+                html: <p>Digite por quanto tempo o link funciona. Por exemplo, <strong>2</strong>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/2
+                formato: jpg
+                alt: Configurações aberta em Primeiro acesso, com Permitir acesso direto ligado, 2 em Tempo de expiração e Dias em Período (exemplo, não salvo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 63
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Tempo de expiração</strong>.
+          - titulo: Escolha o <strong>Período</strong>
+            onde: Área de membros › Configurações › Primeiro acesso
+            blocos:
+              - tipo: texto
+                html: <p>Escolha horas, dias, semanas ou meses. No exemplo, <strong>2</strong> e <strong>Dias</strong> fazem o link valer por 2 dias.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/2
+                formato: jpg
+                alt: Configurações aberta em Primeiro acesso, com Permitir acesso direto ligado, 2 em Tempo de expiração e Dias em Período (exemplo, não salvo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 51.62
+                    topo: 63
+                    largura: 18
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Período</strong>.
+          - titulo: Ligue <strong>Acesso único</strong>, se quiser
+            onde: Área de membros › Configurações › Primeiro acesso
+            blocos:
+              - tipo: texto
+                html: <p>Ligue a chave <strong>Acesso único</strong> para o link funcionar uma vez só. Se não, deixe desligada.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/2
+                formato: jpg
+                alt: Configurações aberta em Primeiro acesso, com Permitir acesso direto ligado, 2 em Tempo de expiração e Dias em Período (exemplo, não salvo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 69.4
+                    largura: 11
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Acesso único</strong>.
+          - titulo: Clique em <strong>Atualizar</strong>
+            onde: Área de membros › Configurações › Primeiro acesso
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Atualizar</strong> para salvar.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/2
+                formato: jpg
+                alt: Configurações aberta em Primeiro acesso, com Permitir acesso direto ligado, 2 em Tempo de expiração e Dias em Período (exemplo, não salvo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 75.4
+                    largura: 8
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Atualizar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Os valores só ficam salvos quando você clica em <strong>Atualizar</strong>.</p>
+          - titulo: Clique em <strong>Email de boas-vindas</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Email de boas-vindas</strong>. É o e-mail que o aluno recebe ao ser cadastrado. <a href="guia:plataformas/email-boas-vindas">Veja como personalizar esse e-mail</a>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/1
+                formato: jpg
+                alt: Configurações aberta em Senha padrão, com o campo da senha escondido e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 56.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Email de boas-vindas</strong> do menu.
+          - titulo: Abra <strong>Dados dinâmicos</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Conteúdo do e-mail</strong>, clique no texto onde o link deve aparecer. Depois, clique em <strong>Dados dinâmicos</strong>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/3
+                formato: jpg
+                alt: Email de boas-vindas com o menu Dados dinâmicos aberto e a opção Link de acesso direto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 40.2
+                    largura: 11.62
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Menu <strong>Dados dinâmicos</strong>.
+          - titulo: Clique em <strong>Link de acesso direto</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Link de acesso direto</strong>. O link entra no texto do e-mail.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/3
+                formato: jpg
+                alt: Email de boas-vindas com o menu Dados dinâmicos aberto e a opção Link de acesso direto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 73.6
+                    largura: 22.75
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Opção <strong>Link de acesso direto</strong>.
+          - titulo: Clique em <strong>Salvar template</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o fim da página e clique em <strong>Salvar template</strong>.</p>
+              - tipo: figura
+                imagem: primeiro-acesso/4
+                formato: jpg
+                alt: Fim da página Email de boas-vindas, com os botões Salvar template e Excluir template
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 86.6
+                    largura: 11.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar template</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Cuidado para não clicar em <strong>Excluir template</strong>, ao lado.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O acesso direto está ligado. Os alunos novos recebem no e-mail de boas-vindas um link que entra direto na plataforma.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem usa a senha padrão?
+            html: <p>Os alunos cadastrados depois que você salva a senha. Quem já tinha uma senha na TheMembers continua com a dele.</p>
+          - pergunta: E se o aluno trocar a senha?
+            html: <p>Ele passa a usar a senha nova. A senha padrão deixa de valer para ele.</p>
+          - pergunta: Como apagar a senha padrão?
+            html: <p>Apague o texto do campo e clique em <strong>Salvar</strong>. Os alunos novos voltam a receber uma senha aleatória.</p>
+          - pergunta: Como desligar o acesso direto?
+            html: <p>Desligue a chave <strong>Permitir acesso direto</strong>. Essa mudança é salva na hora, sem clicar em <strong>Atualizar</strong>.</p>
+relacionados:
+  - plataformas/acesso-aluno
+  - plataformas/adicionar-alunos
+  - plataformas/dominio
+  - plataformas/area-de-membros

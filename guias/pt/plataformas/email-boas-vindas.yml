@@ -1,0 +1,484 @@
+slug: plataformas/email-boas-vindas
+area: plataformas
+idioma: pt
+titulo: Como personalizar o e-mail de boas-vindas
+resumo: Mude o assunto e o texto do e-mail que o aluno recebe ao ser cadastrado, use o seu e-mail como remetente e confira se o e-mail chegou.
+resumo_busca: "Em Configurações: edite o e-mail de boas-vindas, troque o remetente e entenda o status de cada envio nos Logs de e-mail."
+palavras_chave:
+  - e-mail de boas-vindas
+  - email de boas-vindas
+  - e-mail de acesso
+  - e-mail transacional
+  - assunto
+  - remetente
+  - e-mail do remetente
+  - personalizar remetente
+  - confirmar e-mail
+  - dados dinâmicos
+  - pré-visualização
+  - salvar template
+  - logs de e-mail
+  - status do e-mail
+  - e-mail rejeitado
+  - e-mail não chegou
+  - spam
+  - noreply
+fatos:
+  - <b>8</b> dados dinâmicos para o texto
+  - <b>Link para renovação de senha</b> é obrigatório
+  - Remetente próprio desliga os <b>Logs de e-mail</b>
+  - <b>7</b> status de envio
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O e-mail de boas-vindas é o primeiro e-mail que o aluno recebe. Ele leva os dados para entrar na plataforma. Você vai mudar o assunto e o texto, trocar quem envia o e-mail e ver se ele chegou ao aluno.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Edite o e-mail de boas-vindas
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/1
+                formato: jpg
+                alt: Configurações aberta em Email de boas-vindas, com os campos Assunto e E-mail do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 23
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Email de boas-vindas</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Email de boas-vindas</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/1
+                formato: jpg
+                alt: Configurações aberta em Email de boas-vindas, com os campos Assunto e E-mail do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 56.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Email de boas-vindas</strong> do menu.
+          - titulo: Digite o <strong>Assunto</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: "<p>No campo <strong>Assunto</strong>, digite o título do e-mail. Exemplo: “Seu acesso chegou!”.</p>"
+              - tipo: figura
+                imagem: email-boas-vindas/1
+                formato: jpg
+                alt: Configurações aberta em Email de boas-vindas, com os campos Assunto e E-mail do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 58.4
+                    largura: 66.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Assunto</strong>.
+          - titulo: Escreva o texto
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Desça até <strong>Conteúdo do e-mail</strong>. Escreva o texto como num editor comum.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/2
+                formato: jpg
+                alt: Editor do Conteúdo do e-mail, com o menu Arquivo, o botão Dados dinâmicos e o texto do e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.75
+                    topo: 47.2
+                    largura: 65.25
+                    altura: 28.6
+                legenda:
+                  - letra: A
+                    html: Texto do e-mail.
+          - titulo: Clique em <strong>Dados dinâmicos</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Clique no ponto do texto onde o dado deve entrar. Depois, clique em <strong>Dados dinâmicos</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/2
+                formato: jpg
+                alt: Editor do Conteúdo do e-mail, com o menu Arquivo, o botão Dados dinâmicos e o texto do e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 42.8
+                    largura: 11.62
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Dados dinâmicos</strong>.
+          - titulo: Escolha o dado
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: "<p>Clique no dado que quer usar. Exemplo: <strong>Link para renovação de senha</strong>. No e-mail, ele vira o dado de cada aluno.</p>"
+              - tipo: figura
+                imagem: email-boas-vindas/3
+                formato: jpg
+                alt: Menu Dados dinâmicos aberto, com a opção Link para renovação de senha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 69.6
+                    largura: 22.75
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Opção <strong>Link para renovação de senha</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>O e-mail só é salvo com o dado <strong>Link para renovação de senha</strong> no texto. Não apague esse dado.</p>
+          - titulo: Clique em <strong>Arquivo</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Para ver como o e-mail fica, clique em <strong>Arquivo</strong>, no topo do editor.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/4
+                formato: jpg
+                alt: Menu Arquivo aberto, com a opção Pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30
+                    topo: 36.8
+                    largura: 6.12
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: Menu <strong>Arquivo</strong>.
+          - titulo: Clique em <strong>Pré-visualização</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Pré-visualização</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/4
+                formato: jpg
+                alt: Menu Arquivo aberto, com a opção Pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30
+                    topo: 45.2
+                    largura: 19
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Opção <strong>Pré-visualização</strong>.
+          - titulo: Confira e clique em <strong>Fechar</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Leia o e-mail na janela. Depois, clique em <strong>Fechar</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/5
+                formato: jpg
+                alt: Janela Pré-visualização com o e-mail de boas-vindas e o botão Fechar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.5
+                    topo: 83.2
+                    largura: 6.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Fechar</strong>.
+          - titulo: Clique em <strong>Salvar template</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o fim da página e clique em <strong>Salvar template</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/6
+                formato: jpg
+                alt: Fim da página Email de boas-vindas, com os botões Salvar template e Excluir template
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 86.6
+                    largura: 11.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar template</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Cuidado para não clicar em <strong>Excluir template</strong>, ao lado.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O e-mail de boas-vindas está salvo. Os alunos novos recebem o texto que você escreveu.</p>
+  - id: remetente
+    rotulo: Outra tarefa
+    titulo: Use o seu e-mail como remetente
+    nota: O remetente é quem aparece enviando o e-mail. O padrão é noreply@themembers.com.br.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no lápis
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>E-mail do remetente</strong>, clique no lápis ao lado do campo.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/1
+                formato: jpg
+                alt: Configurações aberta em Email de boas-vindas, com os campos Assunto e E-mail do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45
+                    topo: 69
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lápis de <strong>E-mail do remetente</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Com o seu e-mail como remetente, os <strong>Logs de e-mail</strong> param de funcionar.</p>
+          - titulo: Digite o seu e-mail
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: "<p>Apague o e-mail do campo e digite o seu. Exemplo: contato@escola.com.</p>"
+              - tipo: figura
+                imagem: email-boas-vindas/7
+                formato: jpg
+                alt: Campo E-mail do remetente liberado, com um e-mail de exemplo e o botão Confirmar e-mail (não confirmado)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 69
+                    largura: 16.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>E-mail do remetente</strong>.
+          - titulo: Clique em <strong>Confirmar e-mail</strong>
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: "<p>Clique em <strong>Confirmar e-mail</strong>. Uma janela pede para confirmar a troca: clique em <strong>Sim, resetar</strong>.</p>"
+              - tipo: figura
+                imagem: email-boas-vindas/7
+                formato: jpg
+                alt: Campo E-mail do remetente liberado, com um e-mail de exemplo e o botão Confirmar e-mail (não confirmado)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45
+                    topo: 69
+                    largura: 12.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Confirmar e-mail</strong>.
+          - titulo: Abra o e-mail de confirmação
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Na caixa de entrada do e-mail que você digitou, abra o e-mail de confirmação. Clique no link dele.</p>
+          - titulo: Atualize a página
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Volte ao painel e atualize a página. O e-mail confirmado aparece com um sinal verde no campo.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Não achou o e-mail de confirmação? Olhe a caixa de spam.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os e-mails da plataforma saem com o seu endereço. Enquanto ele não for confirmado, saem com noreply@themembers.com.br.</p>
+  - id: status
+    rotulo: Outra tarefa
+    titulo: Veja se o e-mail chegou
+    nota: Os Logs de e-mail mostram cada e-mail enviado e o que aconteceu com ele.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Alunos</strong>
+            onde: Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/8
+                formato: jpg
+                alt: Tela Logs de e-mail, com a busca por E-MAIL e DATA e a coluna STATUS
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+          - titulo: Clique em <strong>Logs de e-mail</strong>
+            onde: Área de membros › Alunos › Logs de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Logs de e-mail</strong>.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/8
+                formato: jpg
+                alt: Tela Logs de e-mail, com a busca por E-MAIL e DATA e a coluna STATUS
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 73
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Logs de e-mail</strong> do menu.
+          - titulo: Digite o e-mail do aluno
+            onde: Área de membros › Alunos › Logs de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>No campo <strong>E-MAIL</strong>, digite o e-mail do aluno.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/8
+                formato: jpg
+                alt: Tela Logs de e-mail, com a busca por E-MAIL e DATA e a coluna STATUS
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33
+                    topo: 62.4
+                    largura: 40.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Busca por <strong>E-MAIL</strong>.
+          - titulo: Leia o <strong>STATUS</strong>
+            onde: Área de membros › Alunos › Logs de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Na coluna <strong>STATUS</strong>, veja o que aconteceu com cada e-mail. A tabela abaixo explica cada um.</p>
+              - tipo: figura
+                imagem: email-boas-vindas/8
+                formato: jpg
+                alt: Tela Logs de e-mail, com a busca por E-MAIL e DATA e a coluna STATUS
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.25
+                    topo: 63.8
+                    largura: 4.5
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>STATUS</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>A lista está vazia? Se você usa o seu e-mail como remetente, os envios não aparecem aqui. <a href="guia:plataformas/acesso-aluno#logs">Veja mais sobre os Logs de e-mail</a>.</p>
+      - tipo: tabela
+        cabecalho:
+          - Status
+          - O que quer dizer
+        linhas:
+          - - <strong>E-mail enviado</strong>
+            - A plataforma enviou o e-mail.
+          - - <strong>Email entregue</strong>
+            - O e-mail chegou ao provedor do aluno.
+          - - <strong>E-mail aberto</strong>
+            - O aluno abriu o e-mail.
+          - - <strong>O link foi clicado</strong>
+            - O aluno clicou em um link do e-mail.
+          - - <strong>Atraso na entrega</strong>
+            - A entrega está demorando. O envio é refeito sozinho.
+          - - <strong>E-mail rejeitado</strong>
+            - O provedor do aluno recusou o e-mail. Veja abaixo o que fazer.
+          - - <strong>Marcado como spam</strong>
+            - O aluno marcou o e-mail como spam.
+      - tipo: texto
+        html: '<h3>E-mail rejeitado: o que fazer</h3> <ul><li>Confira se o e-mail do aluno está certo. Um e-mail digitado errado é rejeitado. <a href="guia:plataformas/acesso-aluno#email-errado">Veja como corrigir um e-mail errado</a>.</li><li>Peça ao aluno para olhar a caixa de spam e salvar o remetente nos contatos dele.</li><li>Se a caixa do aluno está cheia, ele precisa liberar espaço. Reenviar não resolve.</li><li>Revise o texto do e-mail. Muitos links e botões fazem o e-mail parecer spam.</li></ul>'
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe se o e-mail chegou ao aluno e o que fazer quando não chegou.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quais dados dinâmicos posso usar?
+            html: <p><strong>Nome de usuário</strong>, <strong>Link da plataforma</strong>, <strong>Nome da plataforma</strong>, <strong>Logo da plataforma</strong>, <strong>Cor padrão da plataforma</strong>, <strong>Link de acesso direto</strong>, <strong>Link para renovação de senha</strong> e <strong>Link mágico</strong>.</p>
+          - pergunta: Como volto para o e-mail da TheMembers?
+            html: <p>Em <strong>E-mail do remetente</strong>, clique na lixeira. Na janela, clique em <strong>Sim, resetar</strong>. O remetente volta a ser noreply@themembers.com.br e os <strong>Logs de e-mail</strong> voltam a funcionar.</p>
+          - pergunta: Por que aparece “O seu e-mail de remetente não está verificado”?
+            html: <p>O seu e-mail ainda não foi confirmado. Clique na lixeira e cadastre o e-mail de novo para receber outro e-mail de confirmação.</p>
+          - pergunta: Como mando um link que entra sem senha?
+            html: <p>Use o dado <strong>Link de acesso direto</strong>. <a href="guia:plataformas/primeiro-acesso#acesso-direto">Veja como ligar o acesso direto</a>.</p>
+relacionados:
+  - plataformas/primeiro-acesso
+  - plataformas/acesso-aluno
+  - plataformas/menu-alunos
+  - plataformas/idiomas

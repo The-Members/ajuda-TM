@@ -1,0 +1,274 @@
+slug: plataformas/importar-alunos-csv
+area: plataformas
+idioma: pt
+titulo: Como importar alunos de um CSV
+resumo: Adicione muitos alunos de uma vez com uma planilha. Cada aluno já entra com o produto que você indicar.
+resumo_busca: Monte uma planilha CSV com nome, sobrenome, e-mail, produto e data, e envie em Alunos › Importar de CSV.
+palavras_chave:
+  - importar alunos
+  - importar csv
+  - planilha
+  - csv
+  - alunos em massa
+  - vários alunos
+  - migração
+  - migrar alunos
+  - base de alunos
+  - product_id
+  - id do produto
+  - accession_date
+  - importação
+fatos:
+  - Até <b>10.000</b> alunos por arquivo
+  - <b>5</b> colunas no cabeçalho
+  - Data no formato <b>ANO-MÊS-DIA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai montar uma planilha com os seus alunos e enviar pela aba <strong>Alunos</strong>. Serve também para trazer alunos de outra plataforma.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - O produto que os alunos vão receber. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>. <a href="guia:primeiros-passos/organizacao">Entenda como produto e plataforma se ligam</a>.
+          - Uma planilha (Excel ou Google Planilhas) com nome, sobrenome e e-mail de cada aluno.
+          - O seu token de integração atualizado. A janela de importação avisa que, sem ele, o envio dos convites falha. <a href="guia:plataformas/tokens#token-legado">Veja como atualizar o token</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Alunos</strong>
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/1
+                formato: jpg
+                alt: Aba Alunos da Área de membros com a lista de alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13
+                    topo: 23
+                    largura: 4.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+          - titulo: Clique em <strong>Importar de CSV</strong>
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique no botão <strong>Importar de CSV</strong>, ao lado de <strong>Novo</strong>. A janela <strong>Novos alunos</strong> abre.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/1
+                formato: jpg
+                alt: Aba Alunos com o botão Importar de CSV (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.88
+                    topo: 36.6
+                    largura: 11.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Importar de CSV</strong>.
+          - titulo: Leia as regras
+            onde: Alunos › Importar de CSV › Novos alunos
+            blocos:
+              - tipo: texto
+                html: <p>Leia as regras da janela <strong>Novos alunos</strong>. Elas dizem como a planilha deve ser.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/2
+                formato: jpg
+                alt: Janela Novos alunos com as regras do arquivo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.62
+                    topo: 26
+                    largura: 77.12
+                    altura: 12.6
+                  - letra: B
+                    esquerda: 13.62
+                    topo: 38.4
+                    largura: 77.12
+                    altura: 7
+                  - letra: C
+                    esquerda: 13.62
+                    topo: 45.2
+                    largura: 77.12
+                    altura: 4.2
+                  - letra: D
+                    esquerda: 13.62
+                    topo: 49.4
+                    largura: 77.12
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: A primeira linha é o cabeçalho. Até <strong>10.000</strong> alunos por arquivo.
+                  - letra: B
+                    html: O <strong>product_id</strong> é o código do produto (passo 6).
+                  - letra: C
+                    html: A data vai como <strong>ANO-MÊS-DIA</strong>, com hífen.
+                  - letra: D
+                    html: Atualize o token antes de enviar.
+          - titulo: Monte a planilha
+            onde: Na sua planilha
+            blocos:
+              - tipo: texto
+                html: <p>Na primeira linha, escreva os 5 nomes de coluna igual ao exemplo. Depois, um aluno por linha.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/2
+                formato: jpg
+                alt: Janela Novos alunos com a tabela de exemplo das colunas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.62
+                    topo: 61.8
+                    largura: 77.12
+                    altura: 21.2
+                legenda:
+                  - letra: A
+                    html: Exemplo de planilha.
+              - tipo: tabela
+                cabecalho:
+                  - Coluna
+                  - O que colocar
+                linhas:
+                  - - <code>name</code>
+                    - Nome do aluno.
+                  - - <code>last_name</code>
+                    - Sobrenome do aluno.
+                  - - <code>email</code>
+                    - E-mail do aluno. Ele entra na plataforma com este e-mail.
+                  - - <code>product_id</code>
+                    - Código do produto que o aluno vai receber.
+                  - - <code>accession_date</code>
+                    - Data de ativação, como <code>2026-12-01</code>.
+          - titulo: Abra <strong>Produtos</strong> em outra aba
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Para achar o <strong>product_id</strong>, abra o menu <strong>Produtos</strong> em outra aba do navegador.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/4
+                formato: jpg
+                alt: Página Produtos com a lista de produtos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.5
+                    topo: 31.2
+                    largura: 3.5
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Menu <strong>Produtos</strong>.
+          - titulo: Clique em <strong>Editar</strong>
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do produto, clique em <strong>Editar</strong>.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/4
+                formato: jpg
+                alt: Lista de produtos com o botão Editar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 58.8
+                    largura: 6
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Copie o código do produto
+            onde: Menu › Produtos › Editar
+            blocos:
+              - tipo: texto
+                html: <p>No endereço da página, copie o código que vem depois de <code>/produto/edit/</code>. Cole na coluna <strong>product_id</strong>.</p>
+              - tipo: aviso
+                estilo: info
+                html: "<p>Exemplo: <code>dashboard.themembers.com.br/produto/edit/<strong>1fe0f04f-5676-4334-9bce-8ca27b2ce3bd</strong></code>. O código tem 36 caracteres, com 4 hífens.</p>"
+          - titulo: Salve como CSV
+            onde: Na sua planilha
+            blocos:
+              - tipo: texto
+                html: <p>Salve a planilha no formato <strong>CSV UTF-8</strong>, separado por vírgulas.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>No Excel:</strong> Salvar como › CSV UTF-8. <strong>No Google Planilhas:</strong> Arquivo › Fazer download › CSV.</p>
+          - titulo: Envie o arquivo
+            onde: Alunos › Importar de CSV › Novos alunos
+            blocos:
+              - tipo: texto
+                html: <p>Volte à janela <strong>Novos alunos</strong>. Arraste o arquivo para a área tracejada ou clique em <strong>clique aqui</strong> e escolha o arquivo.</p>
+              - tipo: figura
+                imagem: importar-alunos-csv/3
+                formato: jpg
+                alt: Janela Novos alunos com a área para enviar o arquivo CSV
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.62
+                    topo: 60
+                    largura: 77.12
+                    altura: 26.6
+                  - letra: B
+                    esquerda: 55.5
+                    topo: 70
+                    largura: 6.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Área <strong>Arraste o arquivo CSV</strong>.
+                  - letra: B
+                    html: "<strong>clique aqui</strong>: escolhe o arquivo no computador."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os alunos da planilha são adicionados à plataforma, cada um com o produto indicado.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Tenho mais de 10.000 alunos. E agora?
+            html: <p>Divida a planilha em arquivos de até 10.000 alunos e envie um de cada vez.</p>
+          - pergunta: Cada aluno pode receber um produto diferente?
+            html: <p>Sim. Cada linha tem o seu <strong>product_id</strong>, como no exemplo da janela.</p>
+          - pergunta: Posso dar um produto novo a quem já é aluno?
+            html: <p>Sim. Coloque o e-mail do aluno e o <strong>product_id</strong> do produto novo.</p>
+          - pergunta: Qual formato de data devo usar?
+            html: "<p>Sempre <strong>ANO-MÊS-DIA</strong>, com hífen: <code>2026-12-01</code>. <code>01/12/2026</code> não funciona.</p>"
+relacionados:
+  - plataformas/dominio
+  - plataformas/adicionar-alunos
+  - plataformas/area-de-membros
+  - primeiros-passos/organizacao

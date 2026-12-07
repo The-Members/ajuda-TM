@@ -1,0 +1,560 @@
+slug: plataformas/anuncios-upselling
+area: plataformas
+idioma: pt
+titulo: Como criar um anúncio de upselling
+resumo: Mostre uma oferta ou um aviso numa janela, dentro da plataforma do aluno. Escolha o texto, o botão, onde ele aparece e para quem.
+resumo_busca: "Crie um anúncio em Ferramentas › Anúncios de upselling: nome, botão, recusa, mídia, onde e quando aparece, produtos, pré-visualização. Depois acompanhe os resultados."
+palavras_chave:
+  - upselling
+  - upsell
+  - anúncio
+  - anúncios
+  - pop-up
+  - popup
+  - janela
+  - banner
+  - aviso
+  - comunicado
+  - oferta
+  - botão de compra
+  - CTA
+  - recusa
+  - conversão
+  - inativar anúncio
+  - excluir anúncio
+fatos:
+  - Aparece numa <b>janela</b> para o aluno
+  - "<b>4</b> lugares: Homepage, Aula, comunidade e canais"
+  - Veja <b>envios</b>, <b>cliques</b> e <b>conversão</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um <strong>anúncio</strong>: uma janela que aparece para o aluno dentro da plataforma. Ela pode oferecer outro produto seu ou dar um aviso.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma área de membros. Veja como abrir a aba <a href="guia:plataformas/ferramentas">Ferramentas</a>.
+          - O link da sua página de vendas ou do checkout da oferta. O guia <strong>Criar uma oferta</strong> ainda vai sair.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Novo anúncio</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling
+            blocos:
+              - tipo: texto
+                html: <p>Na página <strong>Anúncios de upselling</strong>, clique em <strong>Novo anúncio</strong>.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/1
+                formato: jpg
+                alt: Página Anúncios de upselling com o botão Novo anúncio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.62
+                    topo: 47.6
+                    largura: 10.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo anúncio</strong>.
+          - titulo: Dê um nome ao anúncio
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do anúncio</strong>, digite um nome. Ele aparece na sua lista de anúncios.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/2
+                formato: jpg
+                alt: Formulário Novo anúncio preenchido com textos de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 45.6
+                    largura: 40.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do anúncio</strong>.
+          - titulo: Preencha o botão do anúncio
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Texto do CTA</strong>, escreva o texto do botão. Por exemplo: Compre agora. Em <strong>Link do CTA</strong>, cole o link da sua página de vendas.</p>"
+              - tipo: figura
+                imagem: anuncios-upselling/2
+                formato: jpg
+                alt: Campos Texto do CTA e Link do CTA preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 56.2
+                    largura: 40.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 66.8
+                    largura: 40.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Texto do CTA</strong>: o texto do botão."
+                  - letra: B
+                    html: "<strong>Link do CTA</strong>: para onde o botão leva."
+          - titulo: Escreva o texto de recusa
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Texto de recusa</strong>, escreva o texto do botão para dispensar o anúncio. Por exemplo: Agora não.</p>"
+              - tipo: figura
+                imagem: anuncios-upselling/2
+                formato: jpg
+                alt: Campo Texto de recusa preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 77.4
+                    largura: 40.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Texto de recusa</strong>.
+          - titulo: Ligue o botão de recusa
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Habilitar botão para recusar</strong>. Assim o aluno pode dizer não ao anúncio.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/2
+                formato: jpg
+                alt: Opção Habilitar botão para recusar ligada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 89.4
+                    largura: 40.88
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Habilitar botão para recusar</strong>.
+          - titulo: Escolha o que acontece ao recusar
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Ao recusar</strong>, deixe <strong>Fechar</strong>. Ou escolha <strong>Abrir outro anúncio</strong> e, em <strong>Escolher anúncio</strong>, o próximo anúncio. Veja <a href="guia:plataformas/funil-anuncios">Como criar um funil de anúncios</a>.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Campo Ao recusar com a opção Fechar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 10.8
+                    largura: 40.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Ao recusar</strong>: <strong>Fechar</strong> ou <strong>Abrir outro anúncio</strong>."
+          - titulo: Escolha o que o anúncio mostra
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Recursos visuais disponíveis</strong>, ligue ou desligue <strong>Habilitar chamada (CTA)</strong> e <strong>Mídia</strong>. Com <strong>Mídia</strong> ligada, escolha <strong>Imagem</strong> ou <strong>Embed</strong>. Com <strong>Embed</strong>, cole o código em <strong>Código do embed</strong>.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: "Recursos visuais disponíveis: chamada, mídia, Imagem e Embed"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 22.8
+                    largura: 40.88
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 28.8
+                    largura: 40.88
+                    altura: 4.4
+                  - letra: C
+                    esquerda: 8.62
+                    topo: 34.6
+                    largura: 20.62
+                    altura: 8.6
+                  - letra: D
+                    esquerda: 28.88
+                    topo: 34.6
+                    largura: 20.62
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Habilitar chamada (CTA)</strong>: mostra o botão."
+                  - letra: B
+                    html: "<strong>Mídia</strong>: mostra uma imagem ou um vídeo."
+                  - letra: C
+                    html: <strong>Imagem</strong>.
+                  - letra: D
+                    html: "<strong>Embed</strong>: um vídeo ou conteúdo de outro site."
+          - titulo: Escolha onde o anúncio aparece
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Exibir anúncio em</strong> e escolha um ou mais lugares. Com <strong>Aula</strong>, escolha as aulas em <strong>Aula do anúncio</strong>. Com <strong>Canais da comunidade</strong>, escolha os canais.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/4
+                formato: jpg
+                alt: "Lista Exibir anúncio em aberta: Homepage, Aula, Toda a comunidade e Canais da comunidade"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 51.4
+                    largura: 40.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 57.4
+                    largura: 40.88
+                    altura: 21.4
+                legenda:
+                  - letra: A
+                    html: <strong>Exibir anúncio em</strong>.
+                  - letra: B
+                    html: <strong>Homepage</strong>, <strong>Aula</strong>, <strong>Toda a comunidade</strong> ou <strong>Canais da comunidade</strong>.
+          - titulo: Escolha quando ele aparece
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Aparecer depois de</strong>, digite quantos segundos esperar. Em <strong>Frequência do anúncio</strong>, escolha <strong>Somente uma vez</strong> ou <strong>Sempre</strong>.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Campos Aparecer depois de e Frequência do anúncio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 61.4
+                    largura: 20.38
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 29.25
+                    topo: 61.4
+                    largura: 20.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Aparecer depois de</strong>, em segundos.
+                  - letra: B
+                    html: <strong>Frequência do anúncio</strong>.
+          - titulo: Escolha quem vê o anúncio
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Todos os alunos</strong> ou, em <strong>Filtrar para alunos dos seguintes produtos</strong>, marque os produtos. Só os alunos desses produtos veem o anúncio.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Campo Filtrar para alunos dos seguintes produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 72.2
+                    largura: 40.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Filtrar para alunos dos seguintes produtos</strong>.
+          - titulo: Escreva a chamada e adicione a imagem
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Personalize o seu anúncio</strong>, escreva a <strong>Chamada do anúncio</strong>. Ela fica no topo da janela. Depois, clique na área da <strong>Imagem do anúncio</strong> e escolha a imagem. Use uma imagem de 400 x 200 px.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/2
+                formato: jpg
+                alt: Campos Chamada do anúncio e Imagem do anúncio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.12
+                    topo: 48
+                    largura: 38.38
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 57.75
+                    topo: 59.8
+                    largura: 32.25
+                    altura: 26.6
+                legenda:
+                  - letra: A
+                    html: <strong>Chamada do anúncio</strong>.
+                  - letra: B
+                    html: "<strong>Imagem do anúncio</strong>: arraste o arquivo ou clique aqui."
+          - titulo: Escreva o título
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Título do anúncio</strong>, escreva o título. Ele fica em destaque, embaixo da imagem.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/2
+                formato: jpg
+                alt: Campo Título do anúncio preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.12
+                    topo: 91
+                    largura: 38.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Título do anúncio</strong>.
+          - titulo: Escreva a descrição
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição do anúncio</strong>, explique a oferta em poucas linhas.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Campo Descrição do anúncio preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.12
+                    topo: 13
+                    largura: 38.38
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição do anúncio</strong>.
+          - titulo: Escolha as cores
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Cor primária</strong> (a cor do botão e do topo) e em <strong>Cor de fundo</strong> para escolher as cores.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Cor primária e Cor de fundo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.88
+                    topo: 27.8
+                    largura: 9.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 65.25
+                    topo: 27.8
+                    largura: 10.12
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cor primária</strong>.
+                  - letra: B
+                    html: <strong>Cor de fundo</strong>.
+          - titulo: Clique em <strong>Pré-visualizar</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Pré-visualizar</strong> para ver o anúncio antes de criar.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Botão Pré-visualizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.62
+                    topo: 27.6
+                    largura: 11.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Pré-visualizar</strong>.
+          - titulo: Confira o anúncio
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>A janela mostra o anúncio como o aluno vai ver. Feche no <strong>x</strong> para voltar e ajustar.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/5
+                formato: jpg
+                alt: Pré-visualização do anúncio com chamada, título, descrição, botão e botão de recusa (texto de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 23.6
+                    largura: 41
+                    altura: 59
+                legenda:
+                  - letra: A
+                    html: "O anúncio: chamada, imagem, título, descrição, botão e recusa."
+          - titulo: Clique em <strong>Criar anúncio</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling › Novo anúncio
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Deixar o anúncio ativo</strong> ligado para ele aparecer já. Depois, clique em <strong>Criar anúncio</strong>.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/3
+                formato: jpg
+                alt: Opção Deixar o anúncio ativo e botão Criar anúncio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 79.6
+                    largura: 40.88
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 85.6
+                    largura: 40.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Deixar o anúncio ativo</strong>.
+                  - letra: B
+                    html: <strong>Criar anúncio</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu anúncio está criado e aparece para os alunos no lugar que você escolheu.</p>
+  - id: acompanhar
+    rotulo: Outra tarefa
+    titulo: Acompanhar e editar seus anúncios
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na lista de anúncios, veja os resultados de cada um e mude o que precisar.</p>
+      - tipo: passos
+        itens:
+          - titulo: Veja os resultados
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra um anúncio. Confira as colunas.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/1
+                formato: jpg
+                alt: Lista de anúncios com as colunas Enviados, Cliques no CTA, Conversão e Status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24.5
+                    topo: 55.6
+                    largura: 15.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 38.62
+                    topo: 55.6
+                    largura: 16
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 53.62
+                    topo: 55.6
+                    largura: 13.12
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 77.88
+                    topo: 55.6
+                    largura: 12.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>ENVIADOS</strong>: quantos alunos receberam o anúncio."
+                  - letra: B
+                    html: "<strong>CLIQUES NO CTA</strong>: quantos alunos clicaram no botão."
+                  - letra: C
+                    html: "<strong>CONVERSÃO</strong>: a parte dos alunos que clicou."
+                  - letra: D
+                    html: "<strong>STATUS</strong>: <strong>ATIVO</strong> ou <strong>INATIVO</strong>."
+          - titulo: Abra o menu do anúncio
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos <strong>três pontinhos</strong> da linha. Escolha <strong>Editar anúncio</strong>, <strong>Inativar anúncio</strong> ou <strong>Excluir anúncio</strong>.</p>
+              - tipo: figura
+                imagem: anuncios-upselling/6
+                formato: jpg
+                alt: Menu do anúncio aberto com Editar anúncio, Inativar anúncio e Excluir anúncio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 72.38
+                    topo: 62.4
+                    largura: 15.12
+                    altura: 17.8
+                  - letra: B
+                    esquerda: 90.25
+                    topo: 62.4
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar anúncio</strong>, <strong>Inativar anúncio</strong> e <strong>Excluir anúncio</strong>.
+                  - letra: B
+                    html: Os <strong>três pontinhos</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe como cada anúncio está indo e como mudá-lo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é upselling?
+            html: <p>É oferecer outro produto seu a quem já é aluno. O anúncio também serve para avisos e lançamentos.</p>
+          - pergunta: Qual a diferença entre inativar e excluir?
+            html: <p><strong>Inativar anúncio</strong> tira o anúncio do ar, mas ele fica na lista. <strong>Excluir anúncio</strong> apaga o anúncio.</p>
+          - pergunta: Os números contam alunos ou visualizações?
+            html: <p>Alunos. Se um aluno vê o anúncio 10 vezes e clica uma vez, conta 1 envio e 1 clique.</p>
+          - pergunta: Em que ordem aparecem vários anúncios na mesma página?
+            html: <p>Primeiro o que tem o menor tempo em <strong>Aparecer depois de</strong>. Se o tempo for igual, o mais antigo. O tempo do próximo conta depois que o aluno fecha o anterior.</p>
+relacionados:
+  - plataformas/funil-anuncios
+  - plataformas/ferramentas
+  - plataformas/avisos-formularios
+  - plataformas/conteudo-gratuito-botao-compra

@@ -1,0 +1,434 @@
+slug: produtos/entregaveis
+area: produtos
+idioma: pt
+titulo: Como escolher o conteúdo que o produto entrega
+resumo: Coloque cursos, módulos e aulas no produto. Quem comprar recebe o acesso, na hora ou no dia que você escolher.
+resumo_busca: "Na aba Entregáveis: adicione a plataforma e os cursos, escolha quando cada um é liberado e remova o que não faz mais parte do produto."
+palavras_chave:
+  - entregáveis
+  - entregável
+  - entregavel
+  - entregaveis
+  - conteúdo do produto
+  - liberar curso
+  - liberação
+  - liberado
+  - bloqueado
+  - data de lançamento
+  - dias após a compra
+  - conteúdo programado
+  - drip
+  - gotejamento
+  - prazo de liberação
+  - nova plataforma
+  - criar entregável
+  - + curso
+  - + módulo
+  - + aula
+  - edição avançada
+  - módulos futuros
+  - excluir entregável
+  - remover curso do produto
+fatos:
+  - "<b>4</b> formas de liberar: na hora, bloqueado, numa data ou dias após a compra"
+  - Vale para <b>curso, módulo e aula</b>
+  - Na lista, as mudanças <b>salvam na hora</b>
+  - Quem já comprou <b>também recebe</b> o que você adicionar
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai dizer ao produto quais cursos ele entrega. Quem comprar o produto recebe esses cursos na área de membros.</p> <p>Depois, veja como mudar quando cada conteúdo é liberado e como remover um conteúdo do produto.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto criado. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Um curso na sua plataforma. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o produto
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Produtos</strong> no menu. Na linha do produto, clique em <strong>Editar</strong>.</p>
+              - tipo: figura
+                imagem: lista-produtos/1
+                formato: jpg
+                alt: Lista de produtos com o botão Editar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 59
+                    largura: 6
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Clique em <strong>Entregáveis</strong>
+            onde: Produtos › Produto › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam a plataforma e os cursos que o produto entrega.</p>
+              - tipo: figura
+                imagem: entregaveis/1
+                formato: jpg
+                alt: Página do produto com a aba Entregáveis aberta (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.75
+                    topo: 23.4
+                    largura: 9.25
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Entregáveis</strong>.
+          - titulo: Clique em <strong>Nova plataforma</strong>
+            onde: Entregáveis › Nova plataforma
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até o aviso <strong>Parece que você não tem nenhum entregável</strong>. A janela <strong>Criar entregável</strong> se abre.</p>
+              - tipo: figura
+                imagem: entregaveis/2
+                formato: jpg
+                alt: Aba Entregáveis sem conteúdo, com o botão Nova plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.25
+                    topo: 49.8
+                    largura: 11.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova plataforma</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O produto já tem uma plataforma? Clique em <strong>+ Curso</strong>, na linha da plataforma, e vá para o passo 6.</p>
+          - titulo: Clique em <strong>Selecione</strong> ao lado da plataforma
+            onde: Criar entregável › Selecione uma plataforma
+            blocos:
+              - tipo: texto
+                html: <p>O botão muda para <strong>Selecionado</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis/3
+                formato: jpg
+                alt: Janela Criar entregável com a plataforma School Music selecionada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 53.8
+                    largura: 40.88
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: A plataforma e o botão <strong>Selecionado</strong>.
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Criar entregável › Próximo
+            blocos:
+              - tipo: figura
+                imagem: entregaveis/3
+                formato: jpg
+                alt: Janela Criar entregável com a plataforma School Music selecionada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.38
+                    topo: 67.8
+                    largura: 18.38
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+          - titulo: Escolha os cursos
+            onde: Criar entregável › Selecione os conteúdos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione os conteúdos</strong> e escolha um curso. Repita para cada curso que o produto entrega.</p>
+              - tipo: figura
+                imagem: entregaveis/4
+                formato: jpg
+                alt: Janela Criar entregável com um curso escolhido, o status Liberado e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 23.5
+                    topo: 44.2
+                    largura: 57.38
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Selecione os conteúdos que serão entregues para os alunos</strong>.
+          - titulo: Escolha quando o curso é liberado
+            onde: Criar entregável › Selecionados
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do curso, abra a lista e escolha uma opção:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "<strong>Liberado</strong>: o aluno assiste logo depois da compra."
+                  - "<strong>Bloqueado</strong>: o curso aparece com cadeado."
+                  - "<strong>Data de lançamento</strong>: o curso abre no dia que você escolher."
+                  - "<strong>Dias após a compra</strong>: o curso abre alguns dias depois da compra."
+              - tipo: figura
+                imagem: entregaveis/4
+                formato: jpg
+                alt: Janela Criar entregável com um curso escolhido, o status Liberado e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40
+                    topo: 63.6
+                    largura: 36.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista de liberação, com <strong>Liberado</strong>.
+          - titulo: Digite os dias ou a data
+            onde: Criar entregável › Selecionados
+            blocos:
+              - tipo: texto
+                html: <p>Com <strong>Dias após a compra</strong>, digite quantos dias o aluno espera. Com <strong>Data de lançamento</strong>, escolha o dia no calendário. Com <strong>Liberado</strong> ou <strong>Bloqueado</strong>, pule este passo.</p>
+              - tipo: figura
+                imagem: entregaveis/5
+                formato: jpg
+                alt: Janela Criar entregável com Dias após a compra escolhido e o campo de dias vazio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40
+                    topo: 63.6
+                    largura: 23.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 63.75
+                    topo: 63.6
+                    largura: 12.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Dias após a compra</strong>.
+                  - letra: B
+                    html: Número de dias.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Criar entregável › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>O curso entra no produto com todos os módulos.</p>
+              - tipo: figura
+                imagem: entregaveis/4
+                formato: jpg
+                alt: Janela Criar entregável com um curso escolhido, o status Liberado e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.75
+                    topo: 63.6
+                    largura: 4.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 75
+                    largura: 20.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>⋯</strong> › <strong>Edição avançada</strong>: para escolher a liberação de cada módulo antes de salvar (opcional)."
+                  - letra: B
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O curso está no produto. Quem comprar recebe o acesso, e quem já comprou também.</p>
+  - id: mudar
+    rotulo: Outra tarefa
+    titulo: Mudar a liberação ou adicionar módulos
+    nota: Abra os Entregáveis do produto, como nos passos 1 e 2. Clique no <strong>+</strong> da plataforma e no <strong>+</strong> do curso para ver os módulos.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Troque a liberação do curso ou do módulo
+            onde: Entregáveis › Cursos › Módulos
+            blocos:
+              - tipo: texto
+                html: <p>Abra a lista na linha do curso ou do módulo e escolha a nova opção.</p>
+              - tipo: figura
+                imagem: entregaveis/6
+                formato: jpg
+                alt: Entregáveis com a plataforma, um curso Bloqueado e seus módulos Liberados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50
+                    topo: 48.2
+                    largura: 22.38
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 51.38
+                    topo: 74
+                    largura: 32.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Liberação do curso.
+                  - letra: B
+                    html: Liberação de um módulo.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> aqui a mudança salva na hora, sem botão de salvar.</p>
+          - titulo: Clique em <strong>+ Módulo</strong> ou <strong>+ Aula</strong>
+            onde: Entregáveis › Cursos › + Módulo
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o módulo ou a aula que falta e clique em <strong>Salvar</strong>. A lista só mostra o que ainda não está no produto.</p>
+              - tipo: figura
+                imagem: entregaveis/6
+                formato: jpg
+                alt: Entregáveis com a plataforma, um curso Bloqueado e seus módulos Liberados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 48.2
+                    largura: 7.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 83.38
+                    topo: 74
+                    largura: 6.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>+ Módulo</strong>, na linha do curso.
+                  - letra: B
+                    html: <strong>+ Aula</strong>, na linha do módulo.
+          - titulo: Ligue <strong>Incluir módulos futuros automaticamente</strong>
+            onde: Entregáveis › Cursos
+            blocos:
+              - tipo: texto
+                html: <p>Os módulos novos do curso entram no produto sozinhos. A chave liga sozinha quando todos os módulos estão no produto.</p>
+              - tipo: figura
+                imagem: entregaveis/6
+                formato: jpg
+                alt: Entregáveis com a plataforma, um curso Bloqueado e seus módulos Liberados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 56.8
+                    largura: 81.62
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: <strong>Incluir módulos futuros automaticamente</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O produto entrega o conteúdo do jeito que você escolheu.</p>
+  - id: remover
+    rotulo: Outra tarefa
+    titulo: Remover um conteúdo
+    nota: Tire do produto um curso, um módulo ou uma aula.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na lixeira
+            onde: Entregáveis › Cursos
+            blocos:
+              - tipo: texto
+                html: <p>A lixeira fica no fim da linha do curso, do módulo ou da aula.</p>
+              - tipo: figura
+                imagem: entregaveis/6
+                formato: jpg
+                alt: Entregáveis com a plataforma, um curso Bloqueado e seus módulos Liberados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.25
+                    topo: 48.8
+                    largura: 3.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Lixeira do curso.
+          - titulo: Clique em <strong>Excluir</strong>
+            onde: Você tem certeza que quer excluir este entregável?
+            blocos:
+              - tipo: texto
+                html: <p>Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis/7
+                formato: jpg
+                alt: Janela Você tem certeza que quer excluir este entregável? com os botões Cancelar e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.88
+                    topo: 60.2
+                    largura: 16.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 50
+                    topo: 60.2
+                    largura: 16.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cancelar</strong>.
+                  - letra: B
+                    html: <strong>Excluir</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o aluno perde o acesso a esse conteúdo. Para devolver, adicione o conteúdo de novo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O conteúdo saiu do produto.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem já comprou recebe o curso que eu adicionei?
+            html: <p>Sim. O que você adiciona nos <strong>Entregáveis</strong> vale para todos os alunos que têm o produto.</p>
+          - pergunta: Como coloco um botão de compra no curso <strong>Bloqueado</strong>?
+            html: <p>Clique em <strong>+ Upsell</strong>, na linha do curso bloqueado. <a href="guia:plataformas/conteudo-gratuito-botao-compra#botao-compra">Veja como mostrar um botão de compra</a>.</p>
+          - pergunta: Preciso clicar em salvar no fim da página?
+            html: <p>Não. Só as janelas têm o botão <strong>Salvar</strong>. As mudanças feitas direto na lista salvam na hora.</p>
+          - pergunta: Para que serve a seção <strong>Grupos</strong>, abaixo dos Entregáveis?
+            html: <p>Ela coloca quem compra num grupo de WhatsApp ou Telegram. O guia <strong>Grupos do produto</strong> ainda vai sair.</p>
+relacionados:
+  - produtos/mentorias-produto
+  - produtos/criar-produto
+  - plataformas/conteudo-gratuito-botao-compra
+  - primeiros-passos/organizacao

@@ -1,0 +1,368 @@
+slug: vendas/detalhes-pedido
+area: vendas
+idioma: pt
+titulo: Como ver os detalhes de um pedido
+resumo: Abra um pedido e veja o status, o valor que fica com você, quem comprou, o histórico do pagamento e de onde veio a venda.
+resumo_busca: Em Vendas › Vendas, clique em um pedido para ver os detalhes, o comprador, o histórico, as UTMs e, nas assinaturas, a cobrança.
+palavras_chave:
+  - pedido
+  - detalhes do pedido
+  - venda
+  - detalhes da venda
+  - visualizar venda
+  - comprador
+  - dados do comprador
+  - cliente
+  - histórico
+  - linha do tempo
+  - webhook
+  - utm
+  - origem da venda
+  - cobrança
+  - assinatura
+  - taxas
+  - valor líquido
+  - sua parte
+  - reembolsar
+  - data de expiração
+  - motivo da recusa
+fatos:
+  - "<b>4</b> abas: Detalhes, Comprador, Histórico e UTMs"
+  - "<b>Venda #</b>: compra única. <b>Cobrança #</b>: assinatura"
+  - "<b>Total</b>: o valor que fica com você"
+  - Horários no fuso do <b>seu dispositivo</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai abrir um pedido da lista de vendas. Lá, você vê tudo sobre a compra: status, valores, comprador, histórico e origem.</p>"
+  - id: antes
+    rotulo: Preparação
+    titulo: Antes de começar
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Pelo menos uma venda no seu checkout. Para achar um pedido mais antigo, mude o período ou use a busca. <a href="guia:vendas/historico-vendas">Veja como filtrar e buscar suas vendas</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o <strong>Histórico de pedidos</strong>
+            onde: Menu › Vendas › Vendas › Histórico de pedidos
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Na aba <strong>Vendas</strong>, desça até <strong>Histórico de pedidos</strong>. A aba <strong>Vendas únicas</strong> já vem aberta.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/1
+                formato: jpg
+                alt: Histórico de pedidos com as abas Vendas únicas e Recorrentes e um pedido na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 62.4
+                    largura: 18.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas únicas</strong> e <strong>Recorrentes</strong>.
+          - titulo: Clique no pedido
+            onde: Vendas › Vendas › Histórico de pedidos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em qualquer ponto da linha do pedido. Um painel abre à direita.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/1
+                formato: jpg
+                alt: Histórico de pedidos com um pedido na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 83.6
+                    largura: 81.12
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: Linha do pedido. Clique nela para abrir os detalhes.
+          - titulo: Confira os <strong>Detalhes</strong>
+            onde: "Vendas › Venda # › Detalhes"
+            blocos:
+              - tipo: texto
+                html: <p>O painel abre na aba <strong>Detalhes</strong>. Veja o <strong>Status</strong>, a <strong>Forma de Pagamento</strong> e as datas de criação, aprovação e cancelamento.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/2
+                formato: jpg
+                alt: "Painel Venda # na aba Detalhes, com status, forma de pagamento, datas, oferta e valores (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.38
+                    topo: 8
+                    largura: 25.25
+                    altura: 8
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 17.8
+                    largura: 26.5
+                    altura: 7
+                  - letra: C
+                    esquerda: 63.38
+                    topo: 26.2
+                    largura: 35.25
+                    altura: 22.8
+                legenda:
+                  - letra: A
+                    html: Número do pedido e e-mail do comprador.
+                  - letra: B
+                    html: Abas <strong>Detalhes</strong>, <strong>Comprador</strong>, <strong>Histórico</strong> e <strong>UTMs</strong>.
+                  - letra: C
+                    html: <strong>Status</strong>, <strong>Forma de Pagamento</strong>, <strong>Data de criação</strong>, <strong>Data de aprovação</strong> e <strong>Data de cancelamento</strong>.
+          - titulo: Veja quanto fica com você
+            onde: "Vendas › Venda # › Detalhes"
+            blocos:
+              - tipo: texto
+                html: <p>Desça até a tabela. Ela mostra cada <strong>Oferta</strong> comprada, a <strong>Expiração</strong> do acesso e o <strong>Valor</strong>. Abaixo, veja as taxas e o <strong>Total</strong>.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/2
+                formato: jpg
+                alt: Tabela de ofertas e resumo de valores do pedido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.38
+                    topo: 51.4
+                    largura: 35.25
+                    altura: 14.2
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 64
+                    largura: 35.25
+                    altura: 19.4
+                legenda:
+                  - letra: A
+                    html: Ofertas compradas, com a data em que o acesso expira e o valor.
+                  - letra: B
+                    html: "Resumo: <strong>Ofertas</strong>, <strong>Taxas pagas pelo vendedor</strong> e <strong>Total</strong>, o valor que fica com você."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> se a venda teve cupom, o código aparece embaixo da oferta. Coprodução, comissão de afiliado e parcelamento aparecem no resumo só quando existem.</p>
+          - titulo: Veja quem comprou
+            onde: "Vendas › Venda # › Comprador"
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Comprador</strong>. Você vê o nome, o e-mail, o documento, o celular e o endereço IP de quem comprou.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/3
+                formato: jpg
+                alt: Aba Comprador com nome, e-mail, documento, celular e endereço IP (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.88
+                    topo: 18.2
+                    largura: 8.75
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 26.2
+                    largura: 35.25
+                    altura: 22.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Comprador</strong>.
+                  - letra: B
+                    html: <strong>Nome completo</strong>, <strong>E-mail</strong>, <strong>Documento</strong>, <strong>Celular</strong> e <strong>Endereço IP</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> clique no número do celular para abrir uma conversa no WhatsApp com o comprador.</p>
+          - titulo: Acompanhe o <strong>Histórico</strong>
+            onde: "Vendas › Venda # › Histórico"
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Histórico</strong>. Ela mostra, por data, cada passo do pagamento e cada aviso enviado para outros sistemas (webhooks). O mais recente fica em cima.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/4
+                formato: jpg
+                alt: "Aba Histórico com a linha do tempo do pedido: envios de webhook e mudanças de status (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.62
+                    topo: 18.2
+                    largura: 7.25
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 85.75
+                    topo: 52.2
+                    largura: 6.38
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Histórico</strong>.
+                  - letra: B
+                    html: "<strong>Ver detalhes</strong>: aparece quando você passa o mouse sobre um envio de webhook."
+          - titulo: Abra um envio
+            onde: "Vendas › Venda # › Histórico › Ver detalhes"
+            blocos:
+              - tipo: texto
+                html: <p>Passe o mouse sobre um envio e clique em <strong>Ver detalhes</strong>. A janela <strong>Detalhes do webhook</strong> mostra para onde o aviso foi e a resposta. Para fechar, clique em <strong>Fechar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/5
+                formato: jpg
+                alt: Janela Detalhes do webhook com ID, cURL, Enviado em e Retorno
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.62
+                    topo: 34.2
+                    largura: 13.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 33.62
+                    topo: 42.2
+                    largura: 37.12
+                    altura: 21.6
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Detalhes</strong> e <strong>Payload</strong> (os dados enviados).
+                  - letra: B
+                    html: <strong>ID</strong>, <strong>cURL</strong> (o endereço), <strong>Enviado em</strong> e <strong>Retorno</strong>. <strong>200 - OK</strong> quer dizer que o envio deu certo.
+          - titulo: Veja de onde veio a venda
+            onde: "Vendas › Venda # › UTMs"
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>UTMs</strong>. Ela mostra as etiquetas do link que o comprador usou, como a campanha ou a rede social.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/6
+                formato: jpg
+                alt: Aba UTMs com uma UTM e o seu valor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 18.2
+                    largura: 5.75
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 26.2
+                    largura: 35.25
+                    altura: 13.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>UTMs</strong>.
+                  - letra: B
+                    html: Cada UTM e o seu <strong>Valor</strong>. Sem UTM no link, aparece <strong>Nenhum UTM encontrado</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você viu tudo sobre o pedido. Para fechar o painel, clique no <strong>X</strong> no topo ou fora dele.</p>
+  - id: cobranca
+    rotulo: Outra tarefa
+    titulo: Ver a cobrança de uma assinatura
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Cada pagamento de uma assinatura é uma cobrança. Ela abre no mesmo painel, com as mesmas abas.</p>
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Recorrentes</strong>
+            onde: Vendas › Vendas › Histórico de pedidos › Recorrentes
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Histórico de pedidos</strong>, clique em <strong>Recorrentes</strong>. Se a lista estiver vazia, aumente o período no topo da tela.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/1
+                formato: jpg
+                alt: Histórico de pedidos com as abas Vendas únicas e Recorrentes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 62.4
+                    largura: 18.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Recorrentes</strong>, ao lado de <strong>Vendas únicas</strong>.
+          - titulo: Clique na cobrança
+            onde: "Vendas › Recorrentes › Cobrança #"
+            blocos:
+              - tipo: texto
+                html: "<p>Clique na linha da cobrança. O painel abre com o título <strong>Cobrança #</strong> e o código da assinatura.</p>"
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/7
+                formato: jpg
+                alt: "Painel Cobrança # na aba Detalhes, com o link Ver assinatura (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.38
+                    topo: 8
+                    largura: 16.88
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: "<strong>Cobrança #</strong> e o código da assinatura."
+          - titulo: Abra a assinatura
+            onde: "Vendas › Cobrança # › Detalhes › Ver assinatura"
+            blocos:
+              - tipo: texto
+                html: <p>Embaixo da oferta, clique em <strong>Ver assinatura</strong>. A aba <strong>Assinaturas</strong> abre com essa assinatura.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/7
+                formato: jpg
+                alt: "Painel Cobrança # com o link Ver assinatura embaixo da oferta (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.38
+                    topo: 59.6
+                    largura: 10.38
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: <strong>Ver assinatura</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você está na assinatura do comprador. <a href="guia:vendas/assinaturas">Veja como gerenciar as assinaturas</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde fica o botão para reembolsar?
+            html: <p>O botão <strong>Reembolsar</strong> aparece no fim da aba <strong>Detalhes</strong>, só em vendas únicas pagas que ainda podem ser reembolsadas. <a href="guia:vendas/reembolsos#reembolsar">Veja como reembolsar uma venda</a>.</p>
+          - pergunta: Posso mudar a data de expiração do acesso?
+            html: <p>Sim, quando a oferta tem data de expiração. Na coluna <strong>Expiração</strong>, clique na data. Na janela <strong>Alterar data de expiração</strong>, escolha a data em <strong>Selecione uma nova data</strong> e clique em <strong>Salvar alteração</strong>. Sem data, a coluna mostra <strong>-</strong>.</p>
+          - pergunta: Por que algumas vendas têm a aba Endereço?
+            html: <p>A aba <strong>Endereço</strong> só aparece quando o comprador informou um endereço de cobrança na compra.</p>
+          - pergunta: Como sei por que um pagamento foi recusado?
+            html: <p>Em vendas recusadas, a aba <strong>Detalhes</strong> mostra a linha <strong>Motivo da recusa</strong>, logo abaixo do <strong>Status</strong>.</p>
+relacionados:
+  - vendas/assinaturas
+  - vendas/reembolsos
+  - vendas/historico-vendas
+  - vendas/activecampaign-utmify

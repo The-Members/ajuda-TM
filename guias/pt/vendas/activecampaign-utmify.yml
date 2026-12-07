@@ -1,0 +1,549 @@
+slug: vendas/activecampaign-utmify
+area: vendas
+idioma: pt
+titulo: Como integrar o checkout com o ActiveCampaign e a UTMify
+resumo: Envie os compradores para as suas listas do ActiveCampaign e veja na UTMify de onde vem cada venda. Tudo se liga na aba Ferramentas.
+resumo_busca: "Ligue o ActiveCampaign (chave e URL de API) e crie regras de envio, ligue a UTMify com o token, veja as UTMs de uma venda e remova uma integração: Vendas › Ferramentas."
+palavras_chave:
+  - activecampaign
+  - active campaign
+  - utmify
+  - utm
+  - utms
+  - regras utm
+  - rastreamento
+  - origem da venda
+  - e-mail marketing
+  - listas
+  - tags
+  - integração
+  - integrar
+  - api key
+  - token
+  - ferramentas
+fatos:
+  - "<b>2</b> integrações prontas: ActiveCampaign e UTMify"
+  - Só eventos <b>novos</b> são enviados
+  - UTMs aparecem na aba <b>UTMs</b> da venda
+  - <b>Remover integração</b> apaga as regras do ActiveCampaign
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar o checkout ao <strong>ActiveCampaign</strong>, para colocar cada comprador nas suas listas e tags, e à <strong>UTMify</strong>, para ver de onde vêm as suas vendas.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso ao checkout da TheMembers, no menu <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja as ferramentas do checkout</a>.
+          - "Para o ActiveCampaign: uma conta no ActiveCampaign, com as listas e tags que você quer usar."
+          - "Para a UTMify: uma conta na UTMify."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ligue o ActiveCampaign
+    nota: O destaque laranja mostra onde olhar ou clicar. As telas usam dados de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Ferramentas</strong>
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Depois, clique na aba <strong>Ferramentas</strong>.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas aberta no menu Vendas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.4
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 61
+                    topo: 23.4
+                    largura: 9.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong>, no menu à esquerda.
+                  - letra: B
+                    html: A aba <strong>Ferramentas</strong>.
+          - titulo: Copie a chave e a URL de API no ActiveCampaign
+            onde: ActiveCampaign › Configurações › Desenvolvedor
+            blocos:
+              - tipo: texto
+                html: <p>Em outra aba, entre na sua conta do ActiveCampaign. Clique em <strong>Configurações</strong> e depois em <strong>Desenvolvedor</strong>. Copie a <strong>URL</strong> e a <strong>Chave</strong> da API.</p>
+          - titulo: Clique em <strong>Integrar</strong> no cartão <strong>ActiveCampaign</strong>
+            onde: Vendas › Ferramentas › ActiveCampaign
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o cartão <strong>ActiveCampaign</strong>. Abre a janela <strong>Integre com ActiveCampaign</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/1
+                formato: jpg
+                alt: Cartões ActiveCampaign e UTMify com o botão Integrar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.12
+                    topo: 57.4
+                    largura: 7.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Integrar</strong>, no cartão <strong>ActiveCampaign</strong>.
+          - titulo: Cole a chave e a URL
+            onde: Ferramentas › Integre com ActiveCampaign
+            blocos:
+              - tipo: texto
+                html: <p>Cole a chave em <strong>Chave de API</strong> e a URL em <strong>URL de API</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/2
+                formato: jpg
+                alt: Janela Integre com ActiveCampaign com os campos Chave de API e URL de API
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 33.2
+                    largura: 27.12
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 43.2
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Chave de API</strong>: a chave copiada do ActiveCampaign."
+                  - letra: B
+                    html: "<strong>URL de API</strong>: a URL copiada do ActiveCampaign."
+          - titulo: Clique em <strong>Ativar integração</strong>
+            onde: Ferramentas › Integre com ActiveCampaign
+            blocos:
+              - tipo: texto
+                html: <p>O checkout testa os dados com o ActiveCampaign. Se algo estiver errado, o campo mostra o erro.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/2
+                formato: jpg
+                alt: Botão Ativar integração na janela Integre com ActiveCampaign
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.75
+                    topo: 64.8
+                    largura: 13.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar integração</strong>.
+          - titulo: Confira o cartão
+            onde: Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>O cartão <strong>ActiveCampaign</strong> passa a mostrar <strong>Ativada</strong>, com os botões <strong>Configurar</strong> e <strong>Remover integração</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/3
+                formato: jpg
+                alt: Cartões ActiveCampaign e UTMify ligados, com o selo Ativada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 36.4
+                    largura: 7.25
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: "O selo <strong>Ativada</strong>: a integração está ligada."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O ActiveCampaign está ligado. Agora crie uma regra para dizer o que enviar.</p>
+  - id: criar-regra
+    rotulo: Outra tarefa
+    titulo: Crie uma regra de envio
+    nota: A regra diz quais compras vão para quais listas e tags do ActiveCampaign. Sem regra, nada é enviado.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> no cartão <strong>ActiveCampaign</strong>
+            onde: Vendas › Ferramentas › ActiveCampaign
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página das regras do ActiveCampaign.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/3
+                formato: jpg
+                alt: Botão Configurar no cartão ActiveCampaign ligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 57.4
+                    largura: 9
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Configurar</strong>: abre as regras."
+          - titulo: Clique em <strong>Adicionar regra</strong>
+            onde: Ferramentas › ActiveCampaign
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra as regras que você já criou. Abre a janela <strong>Criar nova regra</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/4
+                formato: jpg
+                alt: Página ActiveCampaign com o botão Adicionar regra e a tabela de regras vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.62
+                    topo: 58.2
+                    largura: 13
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 11.75
+                    topo: 65.8
+                    largura: 80.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar regra</strong>.
+                  - letra: B
+                    html: As colunas <strong>Regra</strong>, <strong>Produtos</strong>, <strong>Lista</strong>, <strong>Eventos</strong> e <strong>Tags</strong> de cada regra.
+          - titulo: Dê um nome e escolha os <strong>Produtos</strong>
+            onde: ActiveCampaign › Criar nova regra
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome da regra</strong>, digite um nome que só você vê, com até 100 caracteres. Em <strong>Produtos</strong>, marque os produtos da regra, ou <strong>Todos</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/5
+                formato: jpg
+                alt: Janela Criar nova regra com os campos Nome da regra e Produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 23.2
+                    largura: 27.12
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 34
+                    largura: 27.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome da regra</strong>. Exemplo: “Compradores aprovados”."
+                  - letra: B
+                    html: <strong>Produtos</strong>.
+          - titulo: Escolha os <strong>Eventos</strong>
+            onde: ActiveCampaign › Criar nova regra
+            blocos:
+              - tipo: texto
+                html: "<p>Marque quando o comprador deve ir para o ActiveCampaign. Os eventos vêm em grupos: <strong>Pedido</strong>, <strong>Transacional</strong> e <strong>Outros</strong>, com <strong>Abandono de carrinho</strong>.</p>"
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/6
+                formato: jpg
+                alt: Lista Eventos aberta com os grupos Pedido e Transacional
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 44.8
+                    largura: 27.12
+                    altura: 7
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 56.4
+                    largura: 27
+                    altura: 39.2
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Eventos</strong>.
+                  - letra: B
+                    html: Os eventos. <strong>Todos</strong> marca todos de uma vez.
+          - titulo: Escolha as listas, a ação e as tags
+            onde: ActiveCampaign › Criar nova regra
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Listas do Active</strong> e <strong>Tags</strong>, o checkout mostra as listas e tags da sua conta do ActiveCampaign. Em <strong>Ações</strong>, escolha <strong>Adicionar</strong> ou <strong>Remover</strong> o comprador delas.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/5
+                formato: jpg
+                alt: Campos Listas do Active, Ações e Tags na janela Criar nova regra
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 55.4
+                    largura: 27.12
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 66.2
+                    largura: 27.12
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 71.5
+                    topo: 77
+                    largura: 27.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Listas do Active</strong>.
+                  - letra: B
+                    html: "<strong>Ações</strong>: <strong>Adicionar</strong> ou <strong>Remover</strong>."
+                  - letra: C
+                    html: <strong>Tags</strong>.
+          - titulo: Clique em <strong>Criar regra</strong>
+            onde: ActiveCampaign › Criar nova regra
+            blocos:
+              - tipo: texto
+                html: <p>A regra entra na tabela da página do ActiveCampaign.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/5
+                formato: jpg
+                alt: Botão Criar regra na janela Criar nova regra
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.88
+                    topo: 85
+                    largura: 8.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar regra</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A cada novo evento escolhido, o comprador vai para as listas e tags da regra no ActiveCampaign.</p>
+  - id: utmify
+    rotulo: Outra tarefa
+    titulo: Ligue a UTMify
+    nota: A UTMify mostra quais campanhas e anúncios trazem as suas vendas.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Copie o token na UTMify
+            onde: UTMify › Integrações › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Em outra aba, entre na sua conta da UTMify. Vá em <strong>Integrações</strong> › <strong>Webhooks</strong> › <strong>Adicionar Credenciais</strong>, dê um nome e copie o <strong>API Token</strong>.</p>
+          - titulo: Clique em <strong>Integrar</strong> no cartão <strong>UTMify</strong>
+            onde: Vendas › Ferramentas › UTMify
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Integre com UTMify</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/1
+                formato: jpg
+                alt: Cartão UTMify com o botão Integrar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.75
+                    topo: 57.4
+                    largura: 7.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Integrar</strong>, no cartão <strong>UTMify</strong>.
+          - titulo: Cole o token
+            onde: Ferramentas › Integre com UTMify
+            blocos:
+              - tipo: texto
+                html: <p>Cole o token no campo <strong>Token</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/7
+                formato: jpg
+                alt: Janela Integre com UTMify com o campo Token
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 23.2
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Token</strong>: o token copiado da UTMify."
+          - titulo: Clique em <strong>Ativar integração</strong>
+            onde: Ferramentas › Integre com UTMify
+            blocos:
+              - tipo: texto
+                html: <p>O cartão <strong>UTMify</strong> passa a mostrar <strong>Ativada</strong> e o botão <strong>Remover integração</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/7
+                formato: jpg
+                alt: Botão Ativar integração na janela Integre com UTMify
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.75
+                    topo: 44.8
+                    largura: 13.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar integração</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cada pedido criado ou atualizado é enviado para a UTMify.</p>
+  - id: utms
+    rotulo: Outra tarefa
+    titulo: Veja as UTMs de uma venda
+    nota: O checkout guarda sozinho as UTMs do link de compra. Não há nada para ligar.
+    blocos:
+      - tipo: aviso
+        estilo: info
+        html: "<p>UTMs são etiquetas no fim do link, depois do <strong>?</strong> e separadas por <strong>&amp;</strong>. Exemplo: <code>…?utm_source=instagram&amp;utm_campaign=black-friday</code>. Use-as no link que leva ao checkout, em anúncios, páginas e lives. O checkout guarda até 30 UTMs por venda.</p>"
+      - tipo: passos
+        itens:
+          - titulo: Abra a venda
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Vendas</strong>, clique na venda em <strong>Histórico de pedidos</strong>. <a href="guia:vendas/historico-vendas">Veja como achar uma venda</a>.</p>
+          - titulo: Clique na aba <strong>UTMs</strong>
+            onde: "Vendas › Venda # › UTMs"
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra cada UTM do link de compra e o seu <strong>Valor</strong>. Se o link não tinha UTMs, aparece <strong>Nenhum UTM encontrado</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/8
+                formato: jpg
+                alt: Detalhes de uma venda na aba UTMs, com uma UTM e o seu valor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 18.2
+                    largura: 5.75
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 26.2
+                    largura: 35.25
+                    altura: 13.8
+                legenda:
+                  - letra: A
+                    html: A aba <strong>UTMs</strong>.
+                  - letra: B
+                    html: Cada UTM e o seu <strong>Valor</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>Se houver uma página no meio do caminho, ela precisa repassar as UTMs para o link do checkout. Sem UTMs no link, nada é guardado.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê de qual campanha, anúncio ou canal veio essa venda.</p>
+  - id: remover
+    rotulo: Outra tarefa
+    titulo: Remova uma integração
+    nota: Use quando quiser parar de enviar dados ou trocar de conta.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Remover integração</strong> no cartão
+            onde: Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Use o botão do cartão <strong>ActiveCampaign</strong> ou do cartão <strong>UTMify</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/3
+                formato: jpg
+                alt: Botões Remover integração nos cartões ActiveCampaign e UTMify
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.62
+                    topo: 57.4
+                    largura: 13.38
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 50.88
+                    topo: 57.4
+                    largura: 13.38
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Remover integração</strong> do ActiveCampaign.
+                  - letra: B
+                    html: <strong>Remover integração</strong> da UTMify.
+          - titulo: Confirme em <strong>Remover integração</strong>
+            onde: Ferramentas › Remover Integração
+            blocos:
+              - tipo: texto
+                html: <p>No ActiveCampaign, todas as regras também são apagadas, para sempre. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-activecampaign-utmify/9
+                formato: jpg
+                alt: Janela Remover Integração com os botões Cancelar e Remover integração
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.88
+                    topo: 61.4
+                    largura: 8
+                    altura: 7
+                  - letra: B
+                    esquerda: 54.5
+                    topo: 61.4
+                    largura: 13.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: mantém a integração."
+                  - letra: B
+                    html: "<strong>Remover integração</strong>: desliga."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O cartão volta a mostrar <strong>Integrar</strong>, e o checkout para de enviar dados.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: As vendas antigas vão para o ActiveCampaign?
+            html: <p>Não. Só os eventos que acontecem depois de você ligar a integração e criar a regra são enviados. Cada venda é enviada na hora, uma a uma.</p>
+          - pergunta: O campo Listas do Active ou Tags só mostra “Todos”. O que faço?
+            html: <p>O checkout lê as listas e tags da sua conta do ActiveCampaign. Crie as listas e tags lá primeiro e abra a regra de novo. O checkout não importa contatos do ActiveCampaign.</p>
+          - pergunta: As UTMs de uma assinatura aparecem em todas as cobranças?
+            html: <p>Não. Só o primeiro pagamento passa pelo checkout e guarda as UTMs. As renovações automáticas não têm UTMs.</p>
+          - pergunta: Como recebo as UTMs em outro sistema?
+            html: <p>As UTMs seguem nos webhooks de pedido e de abandono de carrinho. <a href="guia:vendas/webhooks-checkout">Veja como criar um webhook no checkout</a>.</p>
+relacionados:
+  - vendas/ferramentas
+  - vendas/integrar-crm
+  - vendas/webhooks-checkout
+  - vendas/recovery-ai

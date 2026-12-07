@@ -1,0 +1,682 @@
+slug: vendas/checkout-builder
+area: vendas
+idioma: pt
+titulo: Como criar um template de checkout
+resumo: "Um template muda a aparência da sua página de pagamento: cores, imagens, timer e pop-up de saída. Crie o seu e aplique nas ofertas."
+resumo_busca: "Em Vendas › Ferramentas › Checkout Builder: crie um template de checkout (tema, cores, logo, imagens, links, timer e exit pop-up), salve, aplique nas ofertas, edite ou exclua."
+palavras_chave:
+  - checkout builder
+  - template
+  - modelo
+  - personalizar checkout
+  - página de pagamento
+  - página de venda
+  - aparência
+  - cor
+  - logo
+  - banner
+  - imagem lateral
+  - selo de garantia
+  - rodapé
+  - vídeo
+  - termos de uso
+  - suporte
+  - timer
+  - contador
+  - urgência
+  - exit pop-up
+  - pop-up de saída
+  - última chance
+  - aplicar template
+  - ofertas
+fatos:
+  - Imagens em <b>JPG, JPEG, PNG ou SVG</b>, até <b>2 MB</b>
+  - Logo quadrada de <b>150 x 150px</b>
+  - Prévia em <b>Desktop</b> e <b>Celular</b>
+  - Um template vale para <b>várias ofertas</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um <strong>template</strong>, um modelo de visual para a página de pagamento. Depois, vai aplicar esse modelo às suas ofertas.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com pelo menos uma oferta. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - As imagens que quiser usar, em JPG, JPEG, PNG ou SVG, com até 2 MB cada.
+          - Saber onde fica a aba <strong>Ferramentas</strong>. <a href="guia:vendas/ferramentas">Veja as Ferramentas do checkout</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Criar um template
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o <strong>Checkout Builder</strong>
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Vendas</strong> e na aba <strong>Ferramentas</strong>. No cartão <strong>Checkout Builder</strong>, clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: checkout-builder/1
+                formato: jpg
+                alt: Página Checkout Builder com a lista de templates e as ofertas de cada um (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.75
+                    topo: 68.8
+                    largura: 25.88
+                    altura: 31.2
+                legenda:
+                  - letra: A
+                    html: A lista dos seus templates, com as ofertas que usam cada um.
+          - titulo: Clique em <strong>Novo template</strong>
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: <p>O editor abre em tela cheia. À esquerda ficam as opções. À direita, a prévia mostra como o checkout vai ficar.</p>
+              - tipo: figura
+                imagem: checkout-builder/1
+                formato: jpg
+                alt: Página Checkout Builder com o botão Novo template (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo template</strong>: abre o editor."
+          - titulo: Escolha o tema e a cor de fundo
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tema</strong>, clique no sol para o tema claro ou na lua para o escuro. Em <strong>Cor de fundo</strong>, clique na bolinha e escolha a cor.</p>
+              - tipo: figura
+                imagem: checkout-builder/2
+                formato: jpg
+                alt: Editor do template com Tema, Cor de fundo, Imagem da logo e Alinhar logo à esquerda e a prévia do checkout à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 17.6
+                    largura: 26.12
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 29
+                    largura: 26.12
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Tema</strong>: claro ou escuro."
+                  - letra: B
+                    html: "<strong>Cor de fundo</strong>: a cor atrás do formulário."
+          - titulo: Envie a logo
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Imagem da logo</strong>, clique na seta e escolha o arquivo. Use uma imagem quadrada, de 150 x 150px. Em <strong>Alinhar logo</strong>, escolha à esquerda ou no centro.</p>
+              - tipo: figura
+                imagem: checkout-builder/2
+                formato: jpg
+                alt: Editor do template com os campos Imagem da logo e Alinhar logo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 41
+                    largura: 26.12
+                    altura: 20.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 62.6
+                    largura: 26.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Imagem da logo</strong>: clique na seta para enviar."
+                  - letra: B
+                    html: "<strong>Alinhar logo</strong>: à esquerda ou no centro."
+          - titulo: Adicione o banner e a imagem lateral
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Role as opções para baixo. Em <strong>Imagem do banner</strong>, envie a imagem do topo da página. Em <strong>Imagem lateral</strong>, envie a imagem que fica ao lado do formulário de compra.</p>
+              - tipo: figura
+                imagem: checkout-builder/3
+                formato: jpg
+                alt: Opções Imagem do banner e Imagem lateral, cada uma com espaço para Desktop e Celular
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18
+                    largura: 26.12
+                    altura: 29.4
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 48.4
+                    largura: 26.12
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Imagem do banner</strong>: <strong>Desktop</strong> 938 x 415px. <strong>Celular</strong> é opcional (720 x 400px)."
+                  - letra: B
+                    html: "<strong>Imagem lateral</strong>: <strong>Desktop</strong> com 400px de largura. <strong>Celular</strong> é opcional (720px)."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> sem a imagem de <strong>Celular</strong>, o checkout usa a imagem do desktop.</p>
+          - titulo: Adicione o selo, o rodapé e o vídeo
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Continue rolando. Envie o <strong>Selo de garantia</strong> e a <strong>Imagem do rodapé</strong>. Se quiser um vídeo no topo da página, cole o link em <strong>Vídeo do YouTube</strong>.</p>
+              - tipo: figura
+                imagem: checkout-builder/4
+                formato: jpg
+                alt: Opções Selo de garantia, Imagem do rodapé e Vídeo do YouTube
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18
+                    largura: 26.12
+                    altura: 18.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 37.6
+                    largura: 26.12
+                    altura: 29.4
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 67.8
+                    largura: 26.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Selo de garantia</strong>: aparece no fim do formulário. Tamanho: 678 x 100px."
+                  - letra: B
+                    html: "<strong>Imagem do rodapé</strong>: fica no fim da página. <strong>Desktop</strong> 678 x 200px, <strong>Celular</strong> 720 x 300px."
+                  - letra: C
+                    html: "<strong>Vídeo do YouTube</strong>: cole o link do vídeo."
+          - titulo: Informe os termos de uso e o suporte
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Termos de uso</strong>, cole o link da sua página de termos. Em <strong>Suporte</strong>, informe um link ou um e-mail para o comprador falar com você.</p>
+              - tipo: figura
+                imagem: checkout-builder/5
+                formato: jpg
+                alt: Campos Termos de uso e Suporte, com o timer ligado logo abaixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18
+                    largura: 26.12
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 29.6
+                    largura: 26.12
+                    altura: 13.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Termos de uso</strong>: o link dos seus termos."
+                  - letra: B
+                    html: "<strong>Suporte</strong>: um link ou um e-mail."
+          - titulo: Ligue o timer
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>O timer mostra uma contagem regressiva no topo do checkout. Clique na chave <strong>Timer</strong>. Escolha <strong>Duração</strong> (um tempo para cada visita) ou <strong>Data e hora de término</strong> (um prazo fixo). Depois, preencha o tempo.</p>
+              - tipo: figura
+                imagem: checkout-builder/5
+                formato: jpg
+                alt: Timer ligado, com as opções Duração e Data e hora de término, os campos de tempo e o timer na prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 43.4
+                    largura: 26.12
+                    altura: 9
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 51.6
+                    largura: 26.12
+                    altura: 7
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 59.6
+                    largura: 26.12
+                    altura: 10.8
+                  - letra: D
+                    esquerda: 38.12
+                    topo: 28
+                    largura: 55.38
+                    altura: 15.6
+                legenda:
+                  - letra: A
+                    html: A chave <strong>Timer</strong> liga a contagem.
+                  - letra: B
+                    html: <strong>Duração</strong> ou <strong>Data e hora de término</strong>.
+                  - letra: C
+                    html: <strong>Horas</strong>, <strong>Minutos</strong> e <strong>Segundos</strong> da contagem.
+                  - letra: D
+                    html: A prévia mostra o timer no topo.
+          - titulo: Escolha o que acontece quando o tempo acabar
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Role até <strong>Quando o tempo acabar</strong> e marque uma opção. Para conferir, ligue <strong>Ver como fica quando o tempo acabar</strong>. Isso muda só a prévia.</p>
+              - tipo: figura
+                imagem: checkout-builder/6
+                formato: jpg
+                alt: Opções de Quando o tempo acabar e a chave Ver como fica quando o tempo acabar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18
+                    largura: 26.12
+                    altura: 54
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 71.8
+                    largura: 23.38
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Quando o tempo acabar</strong>: as 5 opções."
+                  - letra: B
+                    html: "<strong>Ver como fica quando o tempo acabar</strong>: testa na prévia."
+              - tipo: tabela
+                cabecalho:
+                  - Opção
+                  - O que o comprador vê
+                linhas:
+                  - - <strong>Recomeçar a cada visita (padrão)</strong>
+                    - A contagem volta ao início sempre que ele abre a página.
+                  - - <strong>Manter o timer zerado</strong>
+                    - O timer mostra 00:00:00 e a compra continua liberada.
+                  - - <strong>Esconder o timer</strong>
+                    - O timer some e a compra continua liberada.
+                  - - <strong>Mostrar uma mensagem</strong>
+                    - Sua mensagem aparece no lugar do timer. A compra continua liberada.
+                  - - <strong>Bloquear a compra</strong>
+                    - O botão de compra fica cinza. Ele leva ao <strong>Link de redirecionamento</strong> que você informar, como uma lista de espera.
+          - titulo: Mude as cores e o texto do timer
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Cor do timer</strong> e <strong>Cor do texto do timer</strong>, clique na bolinha e escolha a cor. Em <strong>Texto exibido no timer</strong>, escreva a mensagem ao lado da contagem.</p>
+              - tipo: figura
+                imagem: checkout-builder/7
+                formato: jpg
+                alt: Campos Cor do timer, Cor do texto do timer e Texto exibido no timer, com a faixa do timer na prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18
+                    largura: 26.12
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 30
+                    largura: 26.12
+                    altura: 11.2
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 42
+                    largura: 26.12
+                    altura: 18.2
+                  - letra: D
+                    esquerda: 38.12
+                    topo: 28
+                    largura: 55.38
+                    altura: 15.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Cor do timer</strong>: a cor da faixa."
+                  - letra: B
+                    html: <strong>Cor do texto do timer</strong>.
+                  - letra: C
+                    html: "<strong>Texto exibido no timer</strong>: de 10 a 250 caracteres."
+                  - letra: D
+                    html: A faixa do timer na prévia.
+          - titulo: Ligue o exit pop-up
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>O exit pop-up é uma janela de última chance. Ela abre quando o comprador tenta sair do checkout. Clique na chave <strong>Exit pop-up</strong>. Escolha a <strong>Oferta</strong> e o <strong>Conteúdo</strong>. Depois, envie a imagem e escreva o título.</p>
+              - tipo: figura
+                imagem: checkout-builder/8
+                formato: jpg
+                alt: Exit pop-up ligado, com os campos Oferta, Conteúdo, Imagem da oferta e Título da oferta, e a janela de última chance na prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18
+                    largura: 26.12
+                    altura: 9.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 28
+                    largura: 26.12
+                    altura: 10.6
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 39.6
+                    largura: 26.12
+                    altura: 10.6
+                  - letra: D
+                    esquerda: 5.88
+                    topo: 51
+                    largura: 26.12
+                    altura: 16.6
+                  - letra: E
+                    esquerda: 5.88
+                    topo: 68.6
+                    largura: 26.12
+                    altura: 10.6
+                  - letra: F
+                    esquerda: 48.12
+                    topo: 30
+                    largura: 35.38
+                    altura: 56.8
+                legenda:
+                  - letra: A
+                    html: A chave <strong>Exit pop-up</strong> liga a janela.
+                  - letra: B
+                    html: "<strong>Oferta</strong>: a oferta que a janela mostra."
+                  - letra: C
+                    html: "<strong>Conteúdo</strong>: <strong>Imagem + Texto</strong> ou <strong>Vídeo do YouTube</strong>."
+                  - letra: D
+                    html: "<strong>Imagem da oferta</strong>: clique na seta para enviar."
+                  - letra: E
+                    html: "<strong>Título da oferta</strong>: de 5 a 150 caracteres."
+                  - letra: F
+                    html: A prévia mostra a janela.
+          - titulo: Escreva a mensagem e os botões
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Mensagem</strong>, escreva o convite para o comprador ficar. Depois, escreva o texto dos dois botões e escolha a cor do botão de aceitar.</p>
+              - tipo: figura
+                imagem: checkout-builder/9
+                formato: jpg
+                alt: Campos Mensagem, botão de aceitar, cor do botão e botão de recusa, com a janela na prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 26.8
+                    largura: 26.12
+                    altura: 18.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 45.8
+                    largura: 26.12
+                    altura: 13.6
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 60.4
+                    largura: 26.12
+                    altura: 11
+                  - letra: D
+                    esquerda: 5.88
+                    topo: 72.4
+                    largura: 26.12
+                    altura: 13.6
+                  - letra: E
+                    esquerda: 49.88
+                    topo: 77.2
+                    largura: 32
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Mensagem</strong>: de 10 a 250 caracteres."
+                  - letra: B
+                    html: "<strong>Personalize o botão de aceitar</strong>: até 25 caracteres."
+                  - letra: C
+                    html: <strong>Escolha a cor do botão</strong>.
+                  - letra: D
+                    html: "<strong>Personalize o botão de recusa</strong>: até 25 caracteres."
+                  - letra: E
+                    html: A janela na prévia, com os dois botões.
+          - titulo: Veja como fica no celular
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>No alto, à direita, clique no ícone do celular. Para voltar, clique no ícone do computador. Tudo o que você muda vale para os dois.</p>
+              - tipo: figura
+                imagem: checkout-builder/10
+                formato: jpg
+                alt: Editor do template com a prévia no formato de celular
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.62
+                    topo: 9
+                    largura: 6.62
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 48.75
+                    topo: 20
+                    largura: 34.12
+                    altura: 69
+                legenda:
+                  - letra: A
+                    html: Celular ou computador.
+                  - letra: B
+                    html: A prévia no celular.
+          - titulo: Salve o template
+            onde: Menu › Vendas › Ferramentas › Checkout Builder › Novo template
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar template</strong>. Na janela <strong>Salvar e publicar template</strong>, digite o <strong>Nome do template</strong> e marque as ofertas que vão usar esse visual. Clique em <strong>Salvar</strong>. Na janela <strong>Salvar alterações</strong>, clique em <strong>Salvar</strong> de novo.</p>
+              - tipo: figura
+                imagem: checkout-builder/2
+                formato: jpg
+                alt: Rodapé do editor com os botões Sair e Salvar template
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.38
+                    topo: 90.6
+                    largura: 7.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 87.25
+                    topo: 90.6
+                    largura: 11.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Sair</strong>: fecha o editor sem salvar."
+                  - letra: B
+                    html: "<strong>Salvar template</strong>: dá nome e salva."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> se você clicar em <strong>Sair</strong>, o editor pergunta <strong>Sair sem salvar?</strong>. Ao confirmar, tudo o que você fez se perde.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu template está salvo e aparece na lista do <strong>Checkout Builder</strong>. As ofertas que você marcou já usam esse visual.</p>
+  - id: aplicar
+    rotulo: Outra tarefa
+    titulo: Aplique o template às ofertas
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Selecionar ofertas</strong>
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: <p>Na lista, ache o template e clique em <strong>Selecionar ofertas</strong>, na mesma linha.</p>
+              - tipo: figura
+                imagem: checkout-builder/1
+                formato: jpg
+                alt: Lista de templates com o link Selecionar ofertas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.12
+                    topo: 69.8
+                    largura: 12.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Selecionar ofertas</strong>: escolhe quem usa este template."
+          - titulo: Marque as ofertas
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: <p>Marque um produto para escolher todas as ofertas dele, ou marque só uma oferta. Para usar o template em tudo, ligue <strong>Aplicar a todas as ofertas</strong>.</p>
+              - tipo: figura
+                imagem: checkout-builder/11
+                formato: jpg
+                alt: Janela Selecionar ofertas para aplicar template, com a lista de produtos e ofertas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30
+                    topo: 20.4
+                    largura: 18.5
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 30.25
+                    topo: 25.8
+                    largura: 16.62
+                    altura: 7
+                  - letra: C
+                    esquerda: 30.75
+                    topo: 34.4
+                    largura: 21
+                    altura: 9.6
+                  - letra: D
+                    esquerda: 62.12
+                    topo: 84
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Aplicar a todas as ofertas</strong>.
+                  - letra: B
+                    html: Busque um produto ou uma oferta pelo nome.
+                  - letra: C
+                    html: Um produto e, embaixo, a oferta dele.
+                  - letra: D
+                    html: <strong>Salvar alterações</strong>.
+          - titulo: Salve e confirme
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar alterações</strong>. Na janela <strong>Aplicar template</strong>, clique em <strong>Aplicar template</strong>.</p>
+              - tipo: figura
+                imagem: checkout-builder/11
+                formato: jpg
+                alt: Janela Selecionar ofertas com o botão Salvar alterações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.12
+                    topo: 84
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Salvar alterações</strong>: abre a confirmação."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> as ofertas marcadas deixam o template que usavam antes e passam a usar este.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As ofertas que você marcou já abrem com o novo visual.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Edite ou exclua um template
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Use o lápis ou a lixeira
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: "<p>Na linha do template, clique no lápis para editar. O editor abre como <strong>Editar template</strong>: mude o que quiser e salve como no passo 14. Para apagar, clique na lixeira e depois em <strong>Excluir template</strong>.</p>"
+              - tipo: figura
+                imagem: checkout-builder/1
+                formato: jpg
+                alt: Lista de templates com o lápis e a lixeira em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.88
+                    topo: 68.8
+                    largura: 11.75
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: O lápis edita e a lixeira exclui o template.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> um template excluído não pode mais ser usado nas suas ofertas.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O template foi atualizado, ou saiu da lista se você o excluiu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O checkout real muda enquanto eu edito?
+            html: <p>Não. A prévia usa valores de exemplo, e nada muda até você salvar o template.</p>
+          - pergunta: Posso usar um template em várias ofertas?
+            html: <p>Sim. Marque quantas ofertas quiser ao salvar, ou ligue <strong>Aplicar a todas as ofertas</strong>.</p>
+          - pergunta: Qual o tamanho máximo das imagens?
+            html: <p>Até 2 MB por imagem, em JPG, JPEG, PNG ou SVG. Uma imagem maior não é aceita.</p>
+          - pergunta: O timer bloqueia a compra quando acaba?
+            html: <p>Só se você escolher <strong>Bloquear a compra</strong>. Nas outras opções, a compra continua liberada.</p>
+relacionados:
+  - vendas/ferramentas
+  - produtos/templates-oferta
+  - vendas/campos-customizados
+  - produtos/ofertas

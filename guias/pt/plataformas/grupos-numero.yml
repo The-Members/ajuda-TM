@@ -1,0 +1,387 @@
+slug: plataformas/grupos-numero
+area: plataformas
+idioma: pt
+titulo: Como conectar ou trocar o número do WhatsApp
+resumo: O número do WhatsApp é quem cuida dos seus grupos. Veja como reconectar um número que caiu, conectar um número reserva e trocar um número banido.
+resumo_busca: Reconecte um número que caiu, conecte um número reserva ou troque um número banido.
+palavras_chave:
+  - grupos
+  - whatsapp
+  - número
+  - conectar
+  - reconectar
+  - código qr
+  - qr code
+  - caiu
+  - desconectado
+  - banido
+  - trocar número
+  - número reserva
+  - aquecimento
+  - aparelhos conectados
+fatos:
+  - Conecta lendo um <b>código QR</b> no celular
+  - O código se renova a cada <b>30 segundos</b>
+  - O número <b>reserva</b> assume se o principal cair
+  - Número novo pode <b>aquecer 7 dias</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conectar o WhatsApp do celular aos seus grupos, lendo um código na tela. Serve para reconectar, conectar um reserva ou trocar de número.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um grupo criado em Grupos. <a href="guia:plataformas/grupos">Veja como preparar seu grupo</a>.
+          - O celular com o WhatsApp do número, na sua mão.
+      - tipo: aviso
+        estilo: info
+        html: <p>Use um número só para os grupos. Pode ser um chip novo.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Reconectar um número
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Números
+            onde: Grupos › Números
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Grupos</strong>. Depois, clique na aba <strong>Números</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/1
+                formato: jpg
+                alt: Aba Números de Grupos com o aviso O número principal desconectou
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.12
+                    topo: 22.4
+                    largura: 6.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 32.4
+                    largura: 60.38
+                    altura: 38.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Números</strong>.
+                  - letra: B
+                    html: O aviso <strong>O número principal desconectou</strong>. Enquanto ele estiver fora, ninguém entra nem sai dos grupos.
+          - titulo: Clique em Reconectar com QR
+            onde: Grupos › Números
+            blocos:
+              - tipo: texto
+                html: <p>No aviso, clique em <strong>Reconectar com QR</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/1
+                formato: jpg
+                alt: Botão Reconectar com QR no aviso da aba Números
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 60.8
+                    largura: 13.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Reconectar com QR</strong>: conecta o mesmo número de novo."
+              - tipo: aviso
+                estilo: info
+                html: <p>Sem aviso? Desça a página e clique em <strong>Reconectar</strong> ao lado do número que <strong>Caiu</strong>.</p>
+          - titulo: Abra Aparelhos conectados no celular
+            onde: Grupos › Números › Reconectar número
+            blocos:
+              - tipo: texto
+                html: <p>Pegue o mesmo celular de antes. No WhatsApp, toque em <strong>Configurações › Aparelhos conectados › Conectar um aparelho</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/2
+                formato: jpg
+                alt: Janela Reconectar número com os três passos para o celular e o espaço do código
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.25
+                    topo: 39.2
+                    largura: 26.5
+                    altura: 22.8
+                legenda:
+                  - letra: A
+                    html: Os passos para fazer no celular.
+          - titulo: Aponte a câmera para o código
+            onde: Grupos › Números › Reconectar número
+            blocos:
+              - tipo: texto
+                html: <p>Aponte a câmera do celular para o código na tela. Espere aparecer <strong>Conectado</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/2
+                formato: jpg
+                alt: Espaço do código QR na janela Reconectar número
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 57.5
+                    topo: 39.2
+                    largura: 17.25
+                    altura: 27.6
+                legenda:
+                  - letra: A
+                    html: Aqui aparece o código. Ele se renova a cada 30 segundos. Se vencer, clique em <strong>Gerar outro código</strong>.
+          - titulo: Clique em Concluir
+            onde: Grupos › Números › Reconectar número
+            blocos:
+              - tipo: texto
+                html: <p>Depois de conectar, clique em <strong>Concluir</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/2
+                formato: jpg
+                alt: Botão Concluir no rodapé da janela Reconectar número
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.38
+                    topo: 89
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Concluir</strong>: volta para a aba <strong>Números</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu número está conectado de novo. A fila dos grupos volta a andar.</p>
+  - id: numero-reserva
+    rotulo: Outra tarefa
+    titulo: Conectar o número reserva
+    nota: O número reserva fica de prontidão e assume os grupos sozinho se o principal cair.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Conectar no Número reserva
+            onde: Grupos › Números › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Desça a aba <strong>Números</strong>. Em <strong>Número reserva</strong>, clique em <strong>Conectar</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/3
+                formato: jpg
+                alt: Lista de números do WhatsApp com o Número reserva e o botão Conectar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 79.2
+                    largura: 21.25
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 56.88
+                    topo: 79.2
+                    largura: 8.25
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Número reserva</strong>: assume sozinho se o principal cair."
+                  - letra: B
+                    html: "<strong>Conectar</strong>: abre a janela com o código."
+          - titulo: Leia o código com o celular do reserva
+            onde: Grupos › Números › Conectar número
+            blocos:
+              - tipo: texto
+                html: <p>No celular do número reserva, toque em <strong>Configurações › Aparelhos conectados › Conectar um aparelho</strong>. Aponte a câmera para o código.</p>
+              - tipo: figura
+                imagem: grupos-numero/4
+                formato: jpg
+                alt: Janela Conectar número com o título Conecte o número reserva e o espaço do código
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26
+                    topo: 25.6
+                    largura: 52.25
+                    altura: 9.2
+                  - letra: B
+                    esquerda: 57.5
+                    topo: 39.2
+                    largura: 17.25
+                    altura: 27.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Conecte o número reserva</strong>: confirma que é o reserva."
+                  - letra: B
+                    html: Aqui aparece o código para ler com a câmera.
+          - titulo: Diga se o número é novo
+            onde: Grupos › Números › Conectar número › Esse número é novo?
+            blocos:
+              - tipo: texto
+                html: <p>Depois de conectar, aparece <strong>Esse número é novo?</strong>. Escolha uma opção.</p>
+              - tipo: figura
+                imagem: grupos-numero/5
+                formato: jpg
+                alt: Pergunta Esse número é novo? com três opções e o botão Concluir (número de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26
+                    topo: 43.2
+                    largura: 52.38
+                    altura: 40.4
+                legenda:
+                  - letra: A
+                    html: As três opções. A escolha é salva na hora.
+              - tipo: tabela
+                cabecalho:
+                  - Opção
+                  - O que acontece
+                linhas:
+                  - - <strong>Número novo, usar agora</strong>
+                    - Cria os grupos na hora. Nos primeiros 7 dias, envia menos e vai subindo.
+                  - - <strong>Número novo, aquecer antes (mais seguro)</strong>
+                    - Só cria grupos depois de 7 dias. Quem comprar antes recebe o link e entra quando o grupo abrir.
+                  - - <strong>Este número já é usado há meses</strong>
+                    - Sem aquecimento. Trabalha no ritmo normal desde o primeiro dia.
+          - titulo: Clique em Concluir
+            onde: Grupos › Números › Conectar número
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Concluir</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/5
+                formato: jpg
+                alt: Botão Concluir no rodapé da janela Conectar número
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.38
+                    topo: 89
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Concluir</strong>: volta para a aba <strong>Números</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu número reserva está conectado. Se o principal cair, ele assume os grupos.</p>
+  - id: trocar-numero
+    rotulo: Outra tarefa
+    titulo: Trocar um número banido
+    nota: Se o WhatsApp baniu o número, conecte um número novo no lugar dele.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Foi banido? Trocar por outro número
+            onde: Grupos › Números
+            blocos:
+              - tipo: texto
+                html: <p>No aviso, clique em <strong>Foi banido? Trocar por outro número</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/1
+                formato: jpg
+                alt: Link Foi banido? Trocar por outro número no aviso da aba Números
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.12
+                    topo: 61.6
+                    largura: 22.12
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Foi banido? Trocar por outro número</strong>: abre a janela <strong>Trocar número</strong>."
+          - titulo: Leia o código com o celular do número novo
+            onde: Grupos › Números › Trocar número
+            blocos:
+              - tipo: texto
+                html: <p>No celular do número novo, toque em <strong>Configurações › Aparelhos conectados › Conectar um aparelho</strong>. Aponte a câmera para o código.</p>
+              - tipo: figura
+                imagem: grupos-numero/6
+                formato: jpg
+                alt: Janela Trocar número com o título Conecte o número novo e o espaço do código
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 15.4
+                    largura: 18.12
+                    altura: 3.8
+                  - letra: B
+                    esquerda: 57.5
+                    topo: 42
+                    largura: 17.25
+                    altura: 27.6
+                legenda:
+                  - letra: A
+                    html: O número que vai sair.
+                  - letra: B
+                    html: Aqui aparece o código para ler com a câmera.
+              - tipo: aviso
+                estilo: info
+                html: <p>O número novo vira admin em todos os grupos do antigo, no ritmo seguro, e assume no lugar dele.</p>
+          - titulo: Diga se o número é novo e conclua
+            onde: Grupos › Números › Trocar número › Esse número é novo?
+            blocos:
+              - tipo: texto
+                html: <p>Escolha uma opção em <strong>Esse número é novo?</strong>. Depois, clique em <strong>Concluir</strong>.</p>
+              - tipo: figura
+                imagem: grupos-numero/5
+                formato: jpg
+                alt: Pergunta Esse número é novo? com três opções e o botão Concluir (número de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26
+                    topo: 43.2
+                    largura: 52.38
+                    altura: 40.4
+                  - letra: B
+                    esquerda: 88.38
+                    topo: 89
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: As mesmas três opções do <a href="#numero-reserva">número reserva</a>.
+                  - letra: B
+                    html: "<strong>Concluir</strong>: volta para a aba <strong>Números</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O número novo está conectado e assume os grupos do antigo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que acontece com os grupos enquanto o número está fora?
+            html: "<p>Ninguém entra nem sai dos grupos. Nada se perde: a fila espera o número voltar.</p>"
+          - pergunta: O código sumiu ou deu erro. E agora?
+            html: <p>O código se renova a cada 30 segundos. Clique em <strong>Gerar outro código</strong> ou em <strong>Tentar de novo</strong>.</p>
+          - pergunta: Posso mudar a escolha de número novo depois?
+            html: <p>Sim. Dá para mudar depois na aba <strong>Números</strong>.</p>
+relacionados:
+  - plataformas/grupos-mensagem
+  - plataformas/grupos-abas
+  - plataformas/grupos

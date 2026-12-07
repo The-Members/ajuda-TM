@@ -1,0 +1,329 @@
+slug: plataformas/notificacoes-lembrete
+area: plataformas
+idioma: pt
+titulo: Como o aluno cria um lembrete de estudo e acompanha as notificações
+resumo: Veja como o aluno é avisado na plataforma e como ele cria um lembrete de estudo por e-mail. Use este guia para testar ou para orientar seus alunos.
+resumo_busca: Onde o aluno recebe avisos (sino, e-mail, celular, pop-up), como ele cria um lembrete de estudo e como ele lê as notificações no sino.
+palavras_chave:
+  - notificação
+  - notificações
+  - lembrete
+  - lembrete de estudo
+  - meta de estudo
+  - relógio
+  - sino
+  - sininho
+  - aviso
+  - e-mail
+  - push
+  - agenda
+  - Google Agenda
+  - Outlook
+  - Apple
+fatos:
+  - Lembrete em <b>2</b> etapas
+  - "<b>4</b> frequências: uma vez, diária, semanal ou mensal"
+  - O aviso chega por <b>e-mail</b>, minutos ou horas antes
+  - Respostas da equipe aparecem no <b>sino</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai entender por onde o aluno recebe avisos. Depois vai ver como ele cria um lembrete de estudo e lê as notificações.</p>
+  - id: como-avisa
+    rotulo: Entenda
+    titulo: Como o aluno é avisado
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: No sino
+            html: <p>Respostas às dúvidas e aos comentários nas aulas. Também curtidas, comentários e posts novos da comunidade.</p>
+          - titulo: Por e-mail
+            html: <p>Os lembretes de estudo. E, se o aluno ativar, os avisos da comunidade.</p>
+          - titulo: No celular
+            html: <p>Notificações no aplicativo, só para quem tem aplicativo próprio. Elas ficam em <a href="guia:plataformas/ferramentas">Ferramentas › Notificação de app</a>.</p>
+          - titulo: Na vitrine
+            html: <p>Anúncios em janela (upselling), que você cria em <a href="guia:plataformas/anuncios-upselling">Ferramentas › Anúncios de upselling</a>.</p>
+      - tipo: sequencia
+        itens:
+          - <strong>O aluno deixa uma dúvida ou um comentário.</strong> Ele escreve dentro de uma aula.
+          - <strong>Você responde no painel.</strong> Em <a href="guia:plataformas/duvidas">Alunos › Dúvidas</a> ou em <a href="guia:plataformas/comentarios">Alunos › Comentários</a>.
+          - <strong>O sino do aluno mostra a resposta.</strong> Um número vermelho aparece no sino, no topo da plataforma.
+      - tipo: aviso
+        estilo: info
+        html: "<p>Os avisos da comunidade são escolhidos pelo aluno: menu do perfil › <strong>Notificações</strong>, com uma coluna <strong>Plataforma</strong> e outra <strong>E-mail</strong>.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Estar na sua plataforma, como aluno ou com a sua conta. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a sua plataforma</a>.
+          - Ter pelo menos um curso liberado para essa conta, para escolher no lembrete.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar. Estes são os passos que o aluno faz.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no <strong>relógio</strong>
+            onde: Plataforma do aluno › Topo
+            blocos:
+              - tipo: texto
+                html: <p>Ele fica no topo da plataforma, ao lado da lupa e do sino.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/1
+                formato: jpg
+                alt: Topo da plataforma do aluno com o relógio do lembrete de estudo destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.75
+                    topo: 2.8
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O relógio abre o lembrete de estudo.
+          - titulo: Digite um <strong>Título</strong>
+            onde: Criar um lembrete de estudo › Etapa 1 de 2
+            blocos:
+              - tipo: texto
+                html: <p>O campo já vem com "Hora de estudar.". Troque se quiser.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/2
+                formato: jpg
+                alt: Janela Criar um lembrete de estudo, etapa 1, com o campo Título destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.12
+                    topo: 26
+                    largura: 49.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Título</strong> do lembrete.
+          - titulo: Marque os cursos em <strong>Selecione os cursos para estudar</strong>
+            onde: Criar um lembrete de estudo › Etapa 1 de 2
+            blocos:
+              - tipo: texto
+                html: <p>Esta escolha é opcional. A lista mostra só os cursos liberados para o aluno.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/2
+                formato: jpg
+                alt: Etapa 1 do lembrete com a lista de cursos destacada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.12
+                    topo: 37.8
+                    largura: 14.12
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Cursos do lembrete.
+          - titulo: Clique em <strong>Continuar</strong>
+            onde: Criar um lembrete de estudo › Etapa 1 de 2
+            blocos:
+              - tipo: figura
+                imagem: notificacoes-lembrete/2
+                formato: jpg
+                alt: Etapa 1 do lembrete com o botão Continuar destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.75
+                    topo: 45.8
+                    largura: 9.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Continuar</strong> leva para a etapa 2.
+          - titulo: Escolha a <strong>Frequência de aviso</strong>
+            onde: Criar um lembrete de estudo › Etapa 2 de 2
+            blocos:
+              - tipo: texto
+                html: <p><strong>Uma vez</strong>, <strong>Diariamente</strong>, <strong>Semanalmente</strong> ou <strong>Mensalmente</strong>. Em <strong>Semanalmente</strong>, marque os dias da semana. Em <strong>Uma vez</strong> e <strong>Mensalmente</strong>, escolha a data.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/3
+                formato: jpg
+                alt: Etapa 2 do lembrete com a frequência Semanalmente e os dias da semana destacados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.12
+                    topo: 26
+                    largura: 43.62
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 25.12
+                    topo: 32
+                    largura: 47.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Frequência de aviso</strong>.
+                  - letra: B
+                    html: Dias da semana, em <strong>Semanalmente</strong>.
+          - titulo: Escolha o <strong>Horário</strong>
+            onde: Criar um lembrete de estudo › Etapa 2 de 2
+            blocos:
+              - tipo: texto
+                html: <p>É a hora em que o aluno quer estudar.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/3
+                formato: jpg
+                alt: Etapa 2 do lembrete com o campo Horário destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.12
+                    topo: 44.2
+                    largura: 10.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Horário</strong> do estudo.
+          - titulo: Escolha quando chega o e-mail em <strong>Notificação por e-mail</strong>
+            onde: Criar um lembrete de estudo › Etapa 2 de 2
+            blocos:
+              - tipo: texto
+                html: <p>Digite o número e escolha minutos ou horas antes do horário.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/3
+                formato: jpg
+                alt: Etapa 2 do lembrete com Notificação por e-mail destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.12
+                    topo: 55.8
+                    largura: 18.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Antecedência do e-mail.
+          - titulo: Clique em <strong>Criar lembrete</strong>
+            onde: Criar um lembrete de estudo › Etapa 2 de 2
+            blocos:
+              - tipo: texto
+                html: <p>Confira o resumo em <strong>Detalhes do lembrete</strong> antes.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/3
+                formato: jpg
+                alt: Etapa 2 do lembrete com o botão Criar lembrete destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 82
+                    largura: 11.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Criar lembrete</strong> salva o lembrete.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A janela mostra <strong>Lembrete criado com sucesso!</strong>. Em <strong>Adicione à sua agenda</strong>, o aluno pode levar o lembrete para o <strong>Google</strong>, a <strong>Apple</strong> ou o <strong>Outlook</strong>.</p>
+      - tipo: aviso
+        estilo: info
+        html: "<p>No Google, uma página da agenda abre para salvar o evento. Apple e Outlook baixam um arquivo: o aluno abre esse arquivo para adicionar à agenda.</p>"
+  - id: sino
+    rotulo: Outra tarefa
+    titulo: Ver as notificações no sino
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no <strong>sino</strong>
+            onde: Plataforma do aluno › Topo
+            blocos:
+              - tipo: texto
+                html: <p>Um número vermelho mostra quantas notificações não foram lidas.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/4
+                formato: jpg
+                alt: Topo da plataforma com o sino de notificações destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 70.12
+                    topo: 2.8
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O sino abre o painel <strong>Notificações</strong>.
+          - titulo: Leia as notificações
+            onde: Plataforma do aluno › Topo › Notificações
+            blocos:
+              - tipo: texto
+                html: <p>A mais nova aparece primeiro.</p>
+              - tipo: figura
+                imagem: notificacoes-lembrete/4
+                formato: jpg
+                alt: Painel Notificações aberto com uma notificação e os botões para marcar como lida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 12.4
+                    largura: 16.5
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 37.12
+                    topo: 21.4
+                    largura: 35.12
+                    altura: 11.4
+                  - letra: C
+                    esquerda: 61.25
+                    topo: 28
+                    largura: 10.38
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: <strong>Marcar todas como lidas</strong> limpa o número do sino.
+                  - letra: B
+                    html: Uma notificação.
+                  - letra: C
+                    html: <strong>Marcar como lida</strong> marca só esta.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno viu as notificações. As lidas saem do número do sino.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso criar o lembrete pelo aluno?
+            html: <p>Não. O lembrete é criado pelo próprio aluno, na plataforma, com a conta dele. O painel não tem essa opção.</p>
+          - pergunta: Como o aluno recebe o lembrete?
+            html: <p>Por e-mail, no tempo escolhido em <strong>Notificação por e-mail</strong>. Se ele adicionar à agenda, a agenda também avisa.</p>
+          - pergunta: Onde o aluno escolhe os avisos da comunidade?
+            html: <p>No menu do perfil, em <strong>Notificações</strong>. Ele liga ou desliga cada aviso na coluna <strong>Plataforma</strong> (sino) ou <strong>E-mail</strong>.</p>
+relacionados:
+  - plataformas/avisos-formularios
+  - plataformas/duvidas
+  - plataformas/comentarios
+  - plataformas/ferramentas

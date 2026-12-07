@@ -1,0 +1,554 @@
+slug: plataformas/reuniao-individual
+area: plataformas
+idioma: pt
+titulo: Como criar uma reunião individual
+resumo: Abra horários para cada aluno marcar uma sessão com um mentor. Você define os dias, a duração e as regras.
+resumo_busca: "Crie a reunião individual de um programa de mentoria: horários, regras de reserva e mentores."
+palavras_chave:
+  - reunião individual
+  - sessão individual
+  - disponibilidade
+  - agendamento de horários
+  - horários
+  - reserva
+  - mentoria
+  - entregável
+  - mentor
+  - no-show
+  - limite por aluno
+  - salvar
+fatos:
+  - "<b>2</b> etapas: horários e configurações"
+  - "Cada horário: <b>15 a 120 min</b>"
+  - O aluno escolhe <b>mentor e horário</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar uma reunião individual: horários abertos em que cada aluno escolhe o mentor e marca uma sessão.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria criado. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - O Google Calendar ou o Zoom conectado em <strong>Integrações</strong>, para o link da reunião. <a href="guia:plataformas/conectar-google-calendar">Veja como conectar o Google Calendar</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a reunião individual
+            onde: Mentorias › programa › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Reunião individual</strong>, clique em <strong>Criar reunião individual</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/1
+                formato: jpg
+                alt: Aba Entregáveis com o botão Criar reunião individual (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 55.38
+                    topo: 75.4
+                    largura: 14.88
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Criar reunião individual</strong> abre a página <strong>Agendamento de horários</strong>.
+          - titulo: Dê um título à reunião
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar título</strong> e digite o nome. É o nome que os alunos veem.</p>
+              - tipo: figura
+                imagem: reuniao-individual/2
+                formato: jpg
+                alt: Página Agendamento de horários com o título preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 20.4
+                    largura: 28.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O título. Ele aparece no topo da página.
+          - titulo: Escolha a duração
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Duração dos horários</strong>, escolha quanto dura cada horário.</p>
+              - tipo: figura
+                imagem: reuniao-individual/2
+                formato: jpg
+                alt: Campo Duração dos horários com 30 min
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 35
+                    largura: 28.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: De <strong>15 min</strong> a <strong>120 min</strong>. Começa em <strong>30 min</strong>.
+          - titulo: Escolha os dias e horários
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Disponibilidade geral</strong>, ajuste as faixas de cada dia em que você atende.</p>
+              - tipo: figura
+                imagem: reuniao-individual/2
+                formato: jpg
+                alt: Lista dos dias da semana com as faixas de segunda a sexta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 61
+                    largura: 13.38
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 24.25
+                    topo: 61
+                    largura: 3.75
+                    altura: 6.2
+                  - letra: C
+                    esquerda: 27
+                    topo: 61
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: D
+                    esquerda: 29.88
+                    topo: 61
+                    largura: 3.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Início e fim da faixa. Clique para trocar o horário.
+                  - letra: B
+                    html: "<strong>Remover período</strong>: tira a faixa."
+                  - letra: C
+                    html: "⊕ <strong>Adicionar período</strong>: adiciona outra faixa no dia."
+                  - letra: D
+                    html: "<strong>Copiar para os outros dias</strong>: repete as faixas em todos os dias."
+              - tipo: aviso
+                estilo: info
+                html: <p>A página já começa com segunda a sexta, das 09:00 às 12:00 e das 14:00 às 18:00. Num dia com <strong>Sem horários</strong>, clique em ⊕ para abrir o dia.</p>
+          - titulo: Confira a semana
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>À direita, veja os horários da semana. Use <strong>‹</strong> e <strong>›</strong> para mudar de semana.</p>
+              - tipo: figura
+                imagem: reuniao-individual/2
+                formato: jpg
+                alt: Prévia da semana com as faixas divididas em horários de 30 min
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 47.88
+                    topo: 38.8
+                    largura: 9.38
+                    altura: 22.6
+                legenda:
+                  - letra: A
+                    html: Uma faixa dividida em horários. O aluno reserva um horário.
+              - tipo: aviso
+                estilo: info
+                html: "<p>A duração divide cada faixa em horários. Exemplo: de 09:00 a 12:00 com 30 min dá seis horários.</p>"
+          - titulo: Escolha a repetição
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>Abra a lista de repetição e escolha <strong>Não se repete</strong>, <strong>Repetir semanalmente</strong> ou <strong>Personalizar…</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-individual/2
+                formato: jpg
+                alt: Lista de repetição com Repetir semanalmente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 49.6
+                    largura: 28.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A repetição dos horários. Começa em <strong>Repetir semanalmente</strong>.
+          - titulo: Personalize a repetição (opcional)
+            onde: Agendamento de horários › Personalizar…
+            blocos:
+              - tipo: texto
+                html: <p>Se escolheu <strong>Personalizar…</strong>, preencha a janela e clique em <strong>Concluir</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-individual/3
+                formato: jpg
+                alt: Janela Recorrência personalizada com Repetir a cada, Início e Termina em
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44
+                    topo: 35.8
+                    largura: 6
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 35.75
+                    topo: 46.8
+                    largura: 32.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 35.75
+                    topo: 57.8
+                    largura: 32.88
+                    altura: 10.2
+                  - letra: D
+                    esquerda: 61
+                    topo: 69.4
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Repetir a cada</strong>: quantas semanas entre uma vez e outra."
+                  - letra: B
+                    html: "<strong>Início</strong>: a data da primeira semana."
+                  - letra: C
+                    html: "<strong>Termina em</strong>: <strong>Nunca</strong> ou uma data."
+                  - letra: D
+                    html: <strong>Concluir</strong> guarda a escolha.
+          - titulo: Defina as regras de reserva (opcional)
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>Role até o fim e clique em <strong>Avançado</strong>. Escolha como as reservas funcionam.</p>
+              - tipo: figura
+                imagem: reuniao-individual/4
+                formato: jpg
+                alt: Fim da etapa com Fuso horário e a seção Avançado aberta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 48.2
+                    largura: 28.5
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 5.25
+                    topo: 58.4
+                    largura: 28.25
+                    altura: 7
+                  - letra: C
+                    esquerda: 6.5
+                    topo: 68.6
+                    largura: 12.75
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 19.5
+                    topo: 68.6
+                    largura: 12.75
+                    altura: 6.6
+                  - letra: E
+                    esquerda: 6.5
+                    topo: 78
+                    largura: 25.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Fuso horário</strong>: o fuso usado nos horários."
+                  - letra: B
+                    html: <strong>Avançado</strong> abre as regras.
+                  - letra: C
+                    html: "<strong>Confirmação da reserva</strong>: <strong>Automática</strong> ou <strong>Manual (aprovo cada reserva)</strong>."
+                  - letra: D
+                    html: "<strong>Modo de agendamento</strong>: <strong>Livre</strong>, <strong>Uma de cada vez</strong> ou <strong>Tudo de uma vez</strong>."
+                  - letra: E
+                    html: "<strong>Prazo para agendar (opcional)</strong>: depois desta data, o aluno não consegue mais marcar."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Tudo de uma vez</strong> exige um limite de sessões por aluno. O limite fica na próxima etapa.</p>
+          - titulo: Clique em Avançar
+            onde: Entregáveis › Agendamento de horários
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Avançar</strong> para ir às configurações.</p>
+              - tipo: figura
+                imagem: reuniao-individual/4
+                formato: jpg
+                alt: Botão Avançar no fim da etapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.25
+                    topo: 92.2
+                    largura: 8.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Avançar</strong> leva à segunda etapa. Nada é salvo ainda.
+          - titulo: Limite as sessões por aluno (opcional)
+            onde: Agendamento de horários › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Sessões por aluno</strong> e digite o <strong>Limite por aluno</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-individual/5
+                formato: jpg
+                alt: Configurações do entregável com Sessões por aluno ligado e limite 4
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 30.2
+                    largura: 4.38
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 39.6
+                    largura: 8.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Desligado, o aluno pode reservar quantas vezes quiser.
+                  - letra: B
+                    html: "<strong>Limite por aluno</strong>: de 1 a 99 sessões."
+          - titulo: Escolha quem atende
+            onde: Agendamento de horários › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Todos os mentores da organização</strong> marcado para o aluno escolher qualquer mentor.</p>
+              - tipo: figura
+                imagem: reuniao-individual/5
+                formato: jpg
+                alt: Opção Todos os mentores da organização marcada com Máx. por aluno
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 51.2
+                    largura: 27
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 62.8
+                    largura: 8.5
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 5.12
+                    topo: 74.8
+                    largura: 29.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Os alunos escolhem qual mentor reservar dentro da disponibilidade.
+                  - letra: B
+                    html: "<strong>Máx. por aluno (cada mentor)</strong>: não pode passar o limite por aluno."
+                  - letra: C
+                    html: O link da reunião usa a conta conectada em <strong>Integrações</strong> (Google Meet ou Zoom).
+          - titulo: Ou escolha os mentores
+            onde: Agendamento de horários › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Para escolher os mentores, desmarque a opção e adicione cada um na lista.</p>
+              - tipo: figura
+                imagem: reuniao-individual/6
+                formato: jpg
+                alt: Lista de mentores escolhidos e convite por e-mail (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 19.2
+                    largura: 25.75
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 31.6
+                    largura: 25.75
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 6.5
+                    topo: 38.4
+                    largura: 25.75
+                    altura: 17
+                  - letra: D
+                    esquerda: 6.5
+                    topo: 62.6
+                    largura: 25
+                    altura: 13
+                  - letra: E
+                    esquerda: 6.38
+                    topo: 75
+                    largura: 11.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Desmarcada, aparece <strong>Mentores deste entregável</strong>.
+                  - letra: B
+                    html: "<strong>— Selecionar mentor —</strong>: adiciona um mentor por vez."
+                  - letra: C
+                    html: Os mentores escolhidos, com <strong>Máx. por aluno</strong> e <strong>Remover</strong>.
+                  - letra: D
+                    html: "<strong>Convidar mentor</strong>: <strong>E-mail</strong> e <strong>Nome</strong> de alguém de fora. O convite sai ao salvar."
+                  - letra: E
+                    html: "<strong>+ Convidar outro e-mail</strong>: mais um convite."
+          - titulo: Peça uma tarefa antes (opcional)
+            onde: Agendamento de horários › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Role para baixo e clique em <strong>Avançado</strong>. Escolha o <strong>Requisito</strong> e a <strong>Tarefa</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-individual/7
+                formato: jpg
+                alt: Seção Avançado aberta com Tarefa antes de agendar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.25
+                    topo: 43.6
+                    largura: 28.25
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 57.2
+                    largura: 12.75
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 19.5
+                    topo: 57.2
+                    largura: 12.75
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 6.5
+                    topo: 64.2
+                    largura: 25.75
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Avançado</strong> abre as regras extras.
+                  - letra: B
+                    html: "<strong>Requisito</strong>: <strong>Nenhum</strong>, <strong>Tarefa enviada</strong> ou <strong>Tarefa aprovada</strong>."
+                  - letra: C
+                    html: "<strong>Tarefa</strong>: uma tarefa deste programa."
+                  - letra: D
+                    html: "<strong>No-show bloqueia reagendamento</strong>: se o aluno faltar, não consegue marcar de novo. Vem marcado."
+          - titulo: Escreva uma descrição (opcional)
+            onde: Agendamento de horários › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição (opcional)</strong>, digite o que os alunos verão no portal.</p>
+              - tipo: figura
+                imagem: reuniao-individual/7
+                formato: jpg
+                alt: Campo Descrição preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 75.8
+                    largura: 25.75
+                    altura: 11.4
+                legenda:
+                  - letra: A
+                    html: O texto que aparece para os alunos no portal.
+          - titulo: Clique em Salvar
+            onde: Agendamento de horários › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Confira tudo e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-individual/7
+                formato: jpg
+                alt: Botões Voltar e Salvar no fim da página
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.5
+                    topo: 92.2
+                    largura: 6.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 92.2
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Voltar</strong> volta aos horários, sem perder o que você preencheu.
+                  - letra: B
+                    html: <strong>Salvar</strong> cria a reunião e abre os horários.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Sem título, aparece “Informe o título do entregável.”. Sem mentor, aparece “Adicione pelo menos um mentor ou marque todos os mentores.”.</p>
+          - titulo: Veja a reunião na lista
+            onde: Mentorias › programa › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>A página volta para <strong>Entregáveis</strong>. No cartão <strong>Reunião individual</strong>, clique em <strong>Ver lista</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-individual/8
+                formato: jpg
+                alt: Cartão Reunião individual com a lista aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.62
+                    topo: 37
+                    largura: 41.5
+                    altura: 7
+                  - letra: B
+                    esquerda: 53.62
+                    topo: 48.8
+                    largura: 41.5
+                    altura: 13.2
+                legenda:
+                  - letra: A
+                    html: <strong>Ver lista</strong> abre a lista. Aberta, mostra <strong>Recolher</strong>.
+                  - letra: B
+                    html: A reunião, com o status e o número de horários. <strong>Gerenciar</strong> abre a reunião para editar.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A reunião individual está criada, e os alunos já podem marcar um horário.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Escolhi a confirmação Manual. Onde aprovo as reservas?
+            html: <p>Na página <strong>Reuniões</strong>, no filtro <strong>Aguardando aprovação</strong>. <a href="guia:plataformas/reunioes-mentoria">Veja o guia de reuniões</a>.</p>
+          - pergunta: Qual a diferença para a reunião em grupo?
+            html: <p>Na reunião individual, cada aluno marca o seu horário com um mentor. Na reunião em grupo, a turma se encontra em horários fixos. <a href="guia:plataformas/reuniao-em-grupo">Veja como criar uma reunião em grupo</a>.</p>
+relacionados:
+  - plataformas/entregaveis-mentoria
+  - plataformas/reuniao-em-grupo
+  - plataformas/reunioes-mentoria
+  - plataformas/conectar-google-calendar

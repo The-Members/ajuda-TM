@@ -1,0 +1,793 @@
+slug: plataformas/gamificacao
+area: plataformas
+idioma: pt
+titulo: "Como configurar a gamificação: pontos, níveis e recompensas"
+resumo: Dê pontos aos alunos quando eles assistem, comentam e concluem aulas. Crie níveis e recompensas para eles conquistarem.
+resumo_busca: Em Edição › Gamificação defina os pontos de cada ação em Pontuação, crie os níveis em Níveis, as recompensas em Recompensa e zere o ranking em Ranking.
+palavras_chave:
+  - gamificação
+  - gameficação
+  - gamification
+  - game
+  - pontos
+  - pontuação
+  - xp
+  - coins
+  - níveis
+  - nível
+  - recompensa
+  - recompensas
+  - prêmio
+  - insígnia
+  - emblema
+  - medalha
+  - selo
+  - ranking
+  - zerar ranking
+  - limpar pontuação
+  - animação
+  - edição
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição › Gamificação</b>
+  - "<b>5</b> tipos de recompensa: arquivo, link, insígnia, embed e produto"
+  - Arquivos de até <b>15MB</b>; insígnia de <b>400x400</b>
+  - <b>11</b> animações e <b>3</b> sons para comemorar
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar a gamificação da sua plataforma. Os alunos ganham pontos ao usar a plataforma, sobem de nível e resgatam recompensas.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - Pelo menos um produto com o seu curso. Só os alunos dos produtos que você escolher participam.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Gamificação</strong>
+            onde: Edição › Gamificação
+            blocos:
+              - tipo: texto
+                html: <p>No menu <strong>Você está no modo edição</strong>, desça e clique em <strong>Gamificação</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/1
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Gamificação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 80.6
+                    largura: 35
+                    altura: 8.2
+                legenda:
+                  - letra: A
+                    html: <strong>Gamificação</strong>.
+          - titulo: Conheça as quatro partes
+            onde: Edição › Gamificação
+            blocos:
+              - tipo: texto
+                html: "<p>A gamificação tem quatro partes. Comece por <strong>Pontuação</strong>: os níveis e as recompensas usam esses pontos.</p>"
+              - tipo: figura
+                imagem: gamificacao/1
+                formato: jpg
+                alt: Painel Gamificação com Recompensa, Níveis, Pontuação e Ranking
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 12.8
+                    largura: 35.75
+                    altura: 8.8
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 22.6
+                    largura: 35.75
+                    altura: 9
+                  - letra: C
+                    esquerda: 63.25
+                    topo: 32.4
+                    largura: 35.75
+                    altura: 9
+                  - letra: D
+                    esquerda: 63.25
+                    topo: 42.4
+                    largura: 35.75
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: "<strong>Recompensa</strong>: prêmios que o aluno resgata."
+                  - letra: B
+                    html: "<strong>Níveis</strong>: fases que o aluno alcança com pontos."
+                  - letra: C
+                    html: "<strong>Pontuação</strong>: quantos pontos vale cada ação."
+                  - letra: D
+                    html: "<strong>Ranking</strong>: zera os pontos de todos."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você está no painel <strong>Gamificação</strong>. Agora siga as tarefas abaixo, na ordem.</p>
+  - id: pontuacao
+    rotulo: Outra tarefa
+    titulo: Definir os pontos
+    nota: Diga quantos pontos vale cada ação do aluno.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Pontuação</strong>
+            onde: Edição › Gamificação
+            blocos:
+              - tipo: texto
+                html: <p>No painel <strong>Gamificação</strong>, clique em <strong>Pontuação</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/1
+                formato: jpg
+                alt: Painel Gamificação com Recompensa, Níveis, Pontuação e Ranking
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 32.4
+                    largura: 35.75
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: <strong>Pontuação</strong>.
+          - titulo: Dê um nome aos pontos
+            onde: Edição › Gamificação › Pontuação
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome dos pontos (XP, COIN, PONTOS)</strong>, digite como os pontos vão se chamar. Por exemplo: XP.</p>"
+              - tipo: figura
+                imagem: gamificacao/2
+                formato: jpg
+                alt: Pontuação com o nome dos pontos e os pontos por ação na plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 22.6
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome dos pontos (XP, COIN, PONTOS)</strong>.
+          - titulo: Defina os pontos de cada ação
+            onde: Edição › Gamificação › Pontuação
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Pontuação Plataforma</strong>, digite quantos pontos o aluno ganha em cada ação: <strong>Comentário em aula</strong>, <strong>Assistir aula</strong>, <strong>Curtir aula</strong>, <strong>Finalizar módulo</strong> e <strong>Finalizar curso</strong>.</p>"
+              - tipo: figura
+                imagem: gamificacao/2
+                formato: jpg
+                alt: Pontuação com o nome dos pontos e os pontos por ação na plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 45.4
+                    largura: 36.25
+                    altura: 29.6
+                legenda:
+                  - letra: A
+                    html: Pontos por ação.
+          - titulo: Defina o bônus do dia
+            onde: Edição › Gamificação › Pontuação
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Pontuação por interação diária (24h)</strong>, cada linha tem uma quantidade e uma <strong>Pontuação</strong>. Quando o aluno faz essa quantidade no dia, ganha esses pontos a mais. Deixe 0 para não usar.</p>
+              - tipo: figura
+                imagem: gamificacao/3
+                formato: jpg
+                alt: Pontuação por interação diária com quantidades e pontos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 7.4
+                    largura: 36.25
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 63
+                    topo: 16.6
+                    largura: 36.25
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 63
+                    topo: 28
+                    largura: 36.25
+                    altura: 29.6
+                legenda:
+                  - letra: A
+                    html: <strong>Pontuação por interação diária (24h)</strong>.
+                  - letra: B
+                    html: <strong>Por login</strong> e os pontos dele.
+                  - letra: C
+                    html: Quantidades e pontos para aulas, curtidas, comentários, módulos e cursos.
+          - titulo: Defina os pontos da comunidade
+            onde: Edição › Gamificação › Pontuação
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Pontuação Comunidade</strong>, digite os pontos de <strong>Postar</strong>, <strong>Comentar post</strong>, <strong>Curtir post</strong> e <strong>Responder comentário</strong>, e o bônus do dia logo abaixo.</p>
+              - tipo: figura
+                imagem: gamificacao/4
+                formato: jpg
+                alt: Pontuação da comunidade, Permissões com produtos (dados de exemplo) e o botão Criar pontuação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 2.2
+                    largura: 36.25
+                    altura: 59.2
+                legenda:
+                  - letra: A
+                    html: Pontos e bônus do dia na comunidade.
+          - titulo: Escolha os produtos
+            onde: Edição › Gamificação › Pontuação
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Permissões</strong> › <strong>Produtos</strong>, escolha os produtos cujos alunos ganham pontos.</p>
+              - tipo: figura
+                imagem: gamificacao/4
+                formato: jpg
+                alt: Pontuação da comunidade, Permissões com produtos (dados de exemplo) e o botão Criar pontuação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 77.8
+                    largura: 36.25
+                    altura: 9.4
+                legenda:
+                  - letra: A
+                    html: <strong>Produtos</strong>.
+          - titulo: Clique em <strong>Criar pontuação</strong>
+            onde: Edição › Gamificação › Pontuação
+            blocos:
+              - tipo: texto
+                html: <p>Confira os números e clique em <strong>Criar pontuação</strong>. O botão tem esse nome mesmo quando você só muda os pontos.</p>
+              - tipo: figura
+                imagem: gamificacao/4
+                formato: jpg
+                alt: Pontuação da comunidade, Permissões com produtos (dados de exemplo) e o botão Criar pontuação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.25
+                    topo: 89.6
+                    largura: 12.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar pontuação</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>Para tirar um produto, clique no <strong>x</strong> dele em <strong>Produtos</strong>. Ele sai na hora, sem precisar salvar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os alunos dos produtos escolhidos começam a ganhar pontos.</p>
+  - id: niveis
+    rotulo: Outra tarefa
+    titulo: Criar um nível
+    nota: Crie uma fase que o aluno alcança juntando pontos. Crie vários, do menor para o maior.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Níveis</strong>
+            onde: Edição › Gamificação
+            blocos:
+              - tipo: texto
+                html: <p>No painel <strong>Gamificação</strong>, clique em <strong>Níveis</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/1
+                formato: jpg
+                alt: Painel Gamificação com Recompensa, Níveis, Pontuação e Ranking
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 22.6
+                    largura: 35.75
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: <strong>Níveis</strong>.
+          - titulo: Clique em <strong>Novo</strong>
+            onde: Edição › Gamificação › Níveis
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Listagem</strong> ficam os níveis e os pontos de cada um. Clique em <strong>Novo</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/5
+                formato: jpg
+                alt: Lista de níveis com os pontos de cada um (dados de exemplo) e o botão Novo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 19
+                    largura: 35.75
+                    altura: 44.8
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 64.8
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Níveis já criados.
+                  - letra: B
+                    html: Botão <strong>Novo</strong>.
+          - titulo: Digite o nome do nível
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome</strong>, digite o nome da fase. Por exemplo: Iniciante. Use até 32 caracteres.</p>"
+              - tipo: figura
+                imagem: gamificacao/6
+                formato: jpg
+                alt: Janela Novo nível com nome, pontos, cor, opções do perfil e produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 21
+                    largura: 36.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Digite os pontos necessários
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Pontos necessários</strong>, digite quantos pontos o aluno precisa para chegar a esse nível.</p>
+              - tipo: figura
+                imagem: gamificacao/6
+                formato: jpg
+                alt: Janela Novo nível com nome, pontos, cor, opções do perfil e produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 34.6
+                    largura: 36.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Pontos necessários</strong>.
+          - titulo: Escolha a cor e o que aparece no perfil
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Cor do nível</strong>, escolha a cor do nível no perfil do aluno. Deixe ligados <strong>Exibir nível no perfil</strong> e <strong>Exibir pontuação no perfil</strong> para o aluno ver o nível e os pontos.</p>
+              - tipo: figura
+                imagem: gamificacao/6
+                formato: jpg
+                alt: Janela Novo nível com nome, pontos, cor, opções do perfil e produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 45
+                    largura: 6.38
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 63
+                    topo: 51.4
+                    largura: 18.38
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Cor do nível</strong>.
+                  - letra: B
+                    html: <strong>Exibir nível no perfil</strong> e <strong>Exibir pontuação no perfil</strong>.
+          - titulo: Escolha os produtos
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Quem irá ganhar? (produto)</strong>, escolha os produtos cujos alunos podem chegar a esse nível.</p>
+              - tipo: figura
+                imagem: gamificacao/6
+                formato: jpg
+                alt: Janela Novo nível com nome, pontos, cor, opções do perfil e produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 65.2
+                    largura: 36.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Quem irá ganhar? (produto)</strong>.
+          - titulo: Coloque uma imagem
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Image</strong>, arraste uma imagem ou clique para escolher. Ela representa o nível.</p>
+              - tipo: figura
+                imagem: gamificacao/7
+                formato: jpg
+                alt: Janela Novo nível com a imagem, a animação e o botão Criar nível
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 27.4
+                    largura: 36.25
+                    altura: 36
+                legenda:
+                  - letra: A
+                    html: Área da imagem.
+          - titulo: Escolha a animação
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Animação</strong> e escolha em <strong>Selecionar animação</strong> o que o aluno vê ao chegar ao nível.</p>
+              - tipo: figura
+                imagem: gamificacao/7
+                formato: jpg
+                alt: Janela Novo nível com a imagem, a animação e o botão Criar nível
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 80.2
+                    largura: 36.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar animação</strong>.
+          - titulo: Clique em <strong>Criar nível</strong>
+            onde: Edição › Gamificação › Níveis › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Confira tudo e clique em <strong>Criar nível</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/7
+                formato: jpg
+                alt: Janela Novo nível com a imagem, a animação e o botão Criar nível
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.75
+                    topo: 89.6
+                    largura: 9.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar nível</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O nível entra na lista. Quando o aluno junta os pontos, ele sobe para esse nível.</p>
+  - id: recompensas
+    rotulo: Outra tarefa
+    titulo: Criar uma recompensa
+    nota: Ofereça um prêmio que o aluno resgata ao cumprir uma meta.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Recompensa</strong>
+            onde: Edição › Gamificação
+            blocos:
+              - tipo: texto
+                html: <p>No painel <strong>Gamificação</strong>, clique em <strong>Recompensa</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/1
+                formato: jpg
+                alt: Painel Gamificação com Recompensa, Níveis, Pontuação e Ranking
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 12.8
+                    largura: 35.75
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Recompensa</strong>.
+          - titulo: Clique em <strong>Nova recompensa</strong>
+            onde: Edição › Gamificação › Recompensa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Listagem</strong> ficam as recompensas. Clique em <strong>Nova recompensa</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/8
+                formato: jpg
+                alt: Lista de recompensas (dados de exemplo) com o botão Nova recompensa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 10.2
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova recompensa</strong>.
+          - titulo: Digite o nome da recompensa
+            onde: Edição › Gamificação › Recompensa › Nova recompensa
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome da recompensa</strong>, digite o nome que o aluno vai ver. Por exemplo: E-book bônus.</p>"
+              - tipo: figura
+                imagem: gamificacao/9
+                formato: jpg
+                alt: Janela Criar recompensa com nome, critério, pontos, descrição e produtos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 23.8
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da recompensa</strong>.
+          - titulo: Escolha como o aluno ganha
+            onde: Edição › Gamificação › Recompensa › Nova recompensa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Critério da recompensa</strong>, escolha <strong>Alcançar pontos</strong>, <strong>Passar na avaliação</strong> ou <strong>Conclusão de aula</strong>. Com <strong>Alcançar pontos</strong>, digite os <strong>Pontos necessários</strong>. Com as outras, escolha a <strong>Avaliação</strong> ou a <strong>Aula</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/9
+                formato: jpg
+                alt: Janela Criar recompensa com nome, critério, pontos, descrição e produtos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 35.6
+                    largura: 35.75
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 48.2
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Critério da recompensa</strong>.
+                  - letra: B
+                    html: <strong>Pontos necessários</strong>.
+          - titulo: Descreva e escolha os produtos
+            onde: Edição › Gamificação › Recompensa › Nova recompensa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição</strong>, explique o prêmio em poucas palavras. Em <strong>Quem poderá pontuar (turma/produto)</strong>, escolha os produtos cujos alunos podem resgatar.</p>
+              - tipo: figura
+                imagem: gamificacao/9
+                formato: jpg
+                alt: Janela Criar recompensa com nome, critério, pontos, descrição e produtos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 60
+                    largura: 35.75
+                    altura: 11.6
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 76.8
+                    largura: 35.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição</strong>.
+                  - letra: B
+                    html: <strong>Quem poderá pontuar (turma/produto)</strong>.
+          - titulo: Escolha o que o aluno recebe
+            onde: Edição › Gamificação › Recompensa › Nova recompensa
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Entregas do tipo</strong>, escolha: <strong>Arquivo</strong> (até 15MB), <strong>Link</strong> (clique em <strong>+</strong> para mais de um), <strong>Insignia</strong> (imagem de 400x400 no perfil do aluno), <strong>Embed</strong> (um código) ou <strong>Produto</strong> (outro produto seu). Depois preencha o campo ao lado.</p>"
+              - tipo: figura
+                imagem: gamificacao/10
+                formato: jpg
+                alt: Janela Criar recompensa com os tipos de entrega, a animação, o som e o botão Criar recompensa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 12.6
+                    largura: 10.38
+                    altura: 35.8
+                  - letra: B
+                    esquerda: 74.75
+                    topo: 12.6
+                    largura: 24.25
+                    altura: 35.8
+                legenda:
+                  - letra: A
+                    html: Tipos de entrega.
+                  - letra: B
+                    html: Campo da entrega. No exemplo, <strong>Arquivo</strong>.
+          - titulo: Escolha a animação e o som
+            onde: Edição › Gamificação › Recompensa › Nova recompensa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Selecionar animação</strong>, escolha o que aparece no resgate. Em <strong>Selecione o som</strong>, escolha <strong>New level</strong>, <strong>Success</strong>, <strong>Trumpets</strong> ou <strong>Sem som</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/10
+                formato: jpg
+                alt: Janela Criar recompensa com os tipos de entrega, a animação, o som e o botão Criar recompensa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 72.6
+                    largura: 35.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 84.2
+                    largura: 35.75
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar animação</strong>.
+                  - letra: B
+                    html: <strong>Selecione o som</strong>.
+          - titulo: Clique em <strong>Criar recompensa</strong>
+            onde: Edição › Gamificação › Recompensa › Nova recompensa
+            blocos:
+              - tipo: texto
+                html: <p>Confira tudo e clique em <strong>Criar recompensa</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/10
+                formato: jpg
+                alt: Janela Criar recompensa com os tipos de entrega, a animação, o som e o botão Criar recompensa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 91.2
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar recompensa</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A recompensa entra na lista. Quando o aluno cumpre a meta, ele pode resgatar o prêmio.</p>
+  - id: ranking
+    rotulo: Outra tarefa
+    titulo: Zerar o ranking
+    nota: "Comece uma nova disputa: tire os pontos de todos os alunos."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ranking</strong>
+            onde: Edição › Gamificação
+            blocos:
+              - tipo: texto
+                html: <p>No painel <strong>Gamificação</strong>, clique em <strong>Ranking</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/1
+                formato: jpg
+                alt: Painel Gamificação com Recompensa, Níveis, Pontuação e Ranking
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 42.4
+                    largura: 35.75
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: <strong>Ranking</strong>.
+          - titulo: Clique em <strong>Limpar pontuação geral</strong>
+            onde: Edição › Gamificação › Ranking
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Limpar pontuação geral</strong>. Abre a janela <strong>Deseja Continuar?</strong>.</p>
+              - tipo: figura
+                imagem: gamificacao/11
+                formato: jpg
+                alt: Painel Ranking com o botão Limpar pontuação geral
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 12.8
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Limpar pontuação geral</strong>.
+          - titulo: Confirme em <strong>Limpar permanentemente</strong>
+            onde: Edição › Gamificação › Ranking
+            blocos:
+              - tipo: texto
+                html: <p>Se tiver certeza, clique em <strong>Limpar permanentemente</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+      - tipo: aviso
+        estilo: warn
+        html: <p>Não dá para desfazer. O histórico de pontos da sua comunidade é apagado.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os pontos de todos os alunos voltam a zero e o ranking recomeça.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde o aluno vê os pontos e o nível?
+            html: <p>No perfil dele, quando <strong>Exibir nível no perfil</strong> e <strong>Exibir pontuação no perfil</strong> estão ligados no nível.</p>
+          - pergunta: Qual a diferença entre a imagem do nível e a insígnia?
+            html: <p>A imagem do nível mostra a fase do aluno. A insígnia é um selo que o aluno ganha ao resgatar uma recompensa do tipo <strong>Insignia</strong>.</p>
+          - pergunta: Como mudo ou apago uma recompensa?
+            html: <p>Em <strong>Recompensa</strong>, cada recompensa da lista tem um lápis para editar e uma lixeira para apagar.</p>
+          - pergunta: Posso dar um prêmio para quem passar em uma prova?
+            html: <p>Use uma recompensa com o critério <strong>Passar na avaliação</strong>. <a href="guia:plataformas/aula-avaliacao">Veja como criar uma aula de avaliação</a>.</p>
+          - pergunta: Onde vejo os pontos de todos os alunos?
+            html: <p>No relatório <strong>Gamificação</strong>, em Área de membros › Relatórios. <a href="guia:plataformas/relatorios-engajamento#gamificacao">Veja como ver o ranking da gamificação</a>.</p>
+relacionados:
+  - plataformas/comunidade
+  - plataformas/aula-avaliacao
+  - plataformas/html-personalizado
+  - plataformas/ver-como-aluno

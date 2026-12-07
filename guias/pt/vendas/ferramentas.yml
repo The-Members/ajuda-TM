@@ -1,0 +1,410 @@
+slug: vendas/ferramentas
+area: vendas
+idioma: pt
+titulo: Como usar as Ferramentas do checkout
+resumo: "A aba Ferramentas reúne 9 recursos para vender mais: nome na fatura, modelos de checkout, cupons, integrações e mais. Veja onde fica cada um."
+resumo_busca: "A aba Ferramentas de Vendas: Nome na fatura, Checkout Builder, Campos customizados, Cupons, Webhooks, ActiveCampaign, UTMify, Recovery AI e Chaves de Api."
+palavras_chave:
+  - ferramentas
+  - checkout
+  - nome na fatura
+  - checkout builder
+  - template
+  - campos customizados
+  - cupom
+  - cupons
+  - desconto
+  - webhook
+  - webhooks
+  - activecampaign
+  - utmify
+  - recovery ai
+  - recuperar vendas
+  - whatsapp
+  - chave de api
+  - api
+  - integrações
+  - integração
+  - zapier
+  - make
+  - n8n
+  - rd station
+  - hubspot
+fatos:
+  - <b>9</b> ferramentas
+  - "<b>3</b> integrações prontas: ActiveCampaign, UTMify e Recovery AI"
+  - Outros sistemas se ligam por <b>Webhooks</b>
+  - Abrir uma ferramenta <b>não muda nada</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conhecer as 9 ferramentas da aba <strong>Ferramentas</strong>, em <strong>Vendas</strong>. Só abrir as páginas não muda nada.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso ao checkout da TheMembers, no menu <strong>Vendas</strong>. <a href="guia:vendas/historico-vendas">Veja como acompanhar as suas vendas</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Ferramentas</strong>
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Vendas</strong>. Depois, clique na aba <strong>Ferramentas</strong>. Cada cartão é uma ferramenta.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas aberta, com a busca e os cartões Nome na fatura, Checkout Builder e Campos customizados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61
+                    topo: 23.4
+                    largura: 9.88
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 77.25
+                    topo: 36.4
+                    largura: 16.75
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 10.5
+                    topo: 48.6
+                    largura: 83.38
+                    altura: 33
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Ferramentas</strong>.
+                  - letra: B
+                    html: "<strong>Buscar ferramentas...</strong>: digite o nome de uma ferramenta."
+                  - letra: C
+                    html: Os cartões. Clique em <strong>Configurar</strong> para abrir uma ferramenta.
+          - titulo: Veja o <strong>Nome na fatura</strong>
+            onde: Menu › Vendas › Ferramentas › Nome na fatura
+            blocos:
+              - tipo: texto
+                html: '<p>No cartão <strong>Nome na fatura</strong>, clique em <strong>Configurar</strong>. É o nome que o comprador vê na fatura do cartão de crédito. Guia completo: <a href="guia:vendas/nome-na-fatura">Como mudar o nome na fatura do cartão</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/2
+                formato: jpg
+                alt: Janela Nome na fatura aberta à direita, com o campo do nome e o botão Atualizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 20.8
+                    largura: 27.12
+                    altura: 9.6
+                  - letra: B
+                    esquerda: 88.88
+                    topo: 35.2
+                    largura: 9.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome na fatura</strong>: use só letras e números, sem espaços. O contador mostra o limite."
+                  - letra: B
+                    html: "<strong>Atualizar</strong>: salva o nome."
+          - titulo: Abra o <strong>Checkout Builder</strong>
+            onde: Menu › Vendas › Ferramentas › Checkout Builder
+            blocos:
+              - tipo: texto
+                html: '<p>Volte para <strong>Ferramentas</strong> e clique em <strong>Configurar</strong> no cartão <strong>Checkout Builder</strong>. Aqui ficam os modelos (templates) da sua página de pagamento. Guia completo: <a href="guia:vendas/checkout-builder">Como criar um template de checkout</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/3
+                formato: jpg
+                alt: Página Checkout Builder com o botão Novo template e a lista de templates (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 68.12
+                    topo: 69.8
+                    largura: 12.5
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 82.12
+                    topo: 69.8
+                    largura: 9.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo template</strong>: cria um modelo de checkout."
+                  - letra: B
+                    html: "<strong>Selecionar ofertas</strong>: escolhe as ofertas que usam esse modelo."
+                  - letra: C
+                    html: O lápis edita o modelo. A lixeira apaga.
+          - titulo: Abra os <strong>Campos customizados</strong>
+            onde: Menu › Vendas › Ferramentas › Campos customizados
+            blocos:
+              - tipo: texto
+                html: '<p>Em <strong>Ferramentas</strong>, clique em <strong>Configurar</strong> no cartão <strong>Campos customizados</strong>. São perguntas extras que o comprador responde no checkout. Guia completo: <a href="guia:vendas/campos-customizados">Como criar campos customizados no checkout</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/4
+                formato: jpg
+                alt: Página Campos Customizados com o botão Novo campo customizado e a lista de campos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.12
+                    topo: 59.2
+                    largura: 18.5
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 70.5
+                    topo: 75
+                    largura: 6.62
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo campo customizado</strong>: cria uma pergunta nova."
+                  - letra: B
+                    html: "<strong>Status</strong>: mostra se o campo já foi <strong>Aprovado</strong>."
+          - titulo: Abra os <strong>Cupons</strong>
+            onde: Menu › Vendas › Ferramentas › Cupons
+            blocos:
+              - tipo: texto
+                html: '<p>Em <strong>Ferramentas</strong>, clique em <strong>Configurar</strong> no cartão <strong>Cupons</strong>. Um cupom é um código que dá desconto na compra. Guia completo: <a href="guia:vendas/cupons">Como criar um cupom de desconto</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/5
+                formato: jpg
+                alt: Página Cupons com o botão Novo cupom e a lista de cupons com código, desconto e ofertas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.12
+                    topo: 41
+                    largura: 11.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 77
+                    topo: 70.8
+                    largura: 4.5
+                    altura: 4.6
+                  - letra: C
+                    esquerda: 88.38
+                    topo: 69.8
+                    largura: 2.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo cupom</strong>: cria um código de desconto."
+                  - letra: B
+                    html: "<strong>Status</strong>: azul quer dizer que o cupom está ligado."
+                  - letra: C
+                    html: O lápis edita o cupom.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a chave de <strong>Status</strong> liga ou desliga o cupom. Só mexa nela se quiser mudar isso.</p>
+          - titulo: Abra os <strong>Webhooks</strong>
+            onde: Menu › Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: '<p>Em <strong>Ferramentas</strong>, clique em <strong>Configurar</strong> no cartão <strong>Webhooks</strong>. Um webhook avisa outro sistema na hora de uma venda, por exemplo. É assim que o checkout se liga a ferramentas como Zapier ou RD Station. Guia completo: <a href="guia:vendas/webhooks-checkout">Como criar um webhook no checkout</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Página Webhooks com o link da documentação, o botão Novo webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49.38
+                    topo: 46.4
+                    largura: 14.88
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 80.25
+                    topo: 70.8
+                    largura: 4.38
+                    altura: 4.6
+                  - letra: D
+                    esquerda: 87.38
+                    topo: 69.8
+                    largura: 3.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Acesse a documentação</strong>: abre as instruções técnicas."
+                  - letra: B
+                    html: "<strong>Novo webhook</strong>: cria um webhook."
+                  - letra: C
+                    html: "<strong>Status</strong>: azul quer dizer ligado."
+                  - letra: D
+                    html: O lápis edita o webhook.
+          - titulo: Abra o <strong>ActiveCampaign</strong>
+            onde: Menu › Vendas › Ferramentas › ActiveCampaign
+            blocos:
+              - tipo: texto
+                html: <p>O cartão <strong>ActiveCampaign</strong> liga o checkout à sua conta de e-mail marketing. Se ainda não estiver ligado, o botão é <strong>Integrar</strong>. Depois de ligado, clique em <strong>Configurar</strong> para criar as regras. <a href="guia:vendas/activecampaign-utmify">Veja como integrar o ActiveCampaign e a UTMify</a>.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/7
+                formato: jpg
+                alt: Página ActiveCampaign com o botão Adicionar regra e a lista de regras vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.62
+                    topo: 58.2
+                    largura: 13
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 11.75
+                    topo: 65.8
+                    largura: 80.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Adicionar regra</strong>: escolha quais compras vão para o ActiveCampaign."
+                  - letra: B
+                    html: Cada regra mostra <strong>Produtos</strong>, <strong>Lista</strong>, <strong>Eventos</strong> e <strong>Tags</strong>.
+          - titulo: Veja as integrações e as chaves de API
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Volte para <strong>Ferramentas</strong> e role a página até o fim. Uma integração ligada mostra <strong>Ativada</strong> no canto do cartão.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/8
+                formato: jpg
+                alt: "Últimos cartões da aba Ferramentas: ActiveCampaign, UTMify, Recovery AI e Chaves de Api"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 29.4
+                    largura: 28
+                    altura: 33
+                  - letra: B
+                    esquerda: 10.5
+                    topo: 62
+                    largura: 28
+                    altura: 35.8
+                  - letra: C
+                    esquerda: 38.12
+                    topo: 62
+                    largura: 28.12
+                    altura: 35.8
+                  - letra: D
+                    esquerda: 65.88
+                    topo: 62
+                    largura: 28
+                    altura: 35.8
+                legenda:
+                  - letra: A
+                    html: "<strong>ActiveCampaign</strong> ligado: <strong>Configurar</strong> abre as regras e <strong>Remover integração</strong> desliga."
+                  - letra: B
+                    html: "<strong>UTMify</strong>: mostra de onde vêm as suas vendas. Para ligar, clique em <strong>Integrar</strong> e cole o token da sua conta UTMify."
+                  - letra: C
+                    html: "<strong>Recovery AI</strong>: recupera vendas perdidas pelo WhatsApp, com IA."
+                  - letra: D
+                    html: "<strong>Chaves de Api</strong>: para ligar outros sistemas ao checkout."
+          - titulo: Entenda o <strong>Recovery AI</strong>
+            onde: Menu › Vendas › Ferramentas › Recovery AI
+            blocos:
+              - tipo: texto
+                html: '<p>Passe o mouse no <strong>ⓘ</strong> do cartão <strong>Recovery AI</strong>. A IA manda uma mensagem pelo WhatsApp a quem abandonou o carrinho ou teve o pagamento recusado. Depois, ela conversa com o cliente até a compra. Guia completo: <a href="guia:vendas/recovery-ai">Como recuperar vendas pelo WhatsApp com o Recovery AI</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/9
+                formato: jpg
+                alt: Explicação do Recovery AI aberta sobre o cartão, com o botão Desativar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.38
+                    topo: 89.4
+                    largura: 2.25
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 55.88
+                    topo: 87.6
+                    largura: 8.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: O <strong>ⓘ</strong> explica o que a IA faz.
+                  - letra: B
+                    html: <strong>Ativar</strong> liga a IA. Se ela já estiver ligada, o botão é <strong>Desativar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> <strong>Ativar</strong> e <strong>Desativar</strong> valem na hora, sem pedir confirmação.</p>
+          - titulo: Abra as <strong>Chaves de Api</strong>
+            onde: Menu › Vendas › Ferramentas › Chaves de Api
+            blocos:
+              - tipo: texto
+                html: '<p>Em <strong>Ferramentas</strong>, clique em <strong>Configurar</strong> no cartão <strong>Chaves de Api</strong>. Uma chave deixa outro sistema ler os dados do seu checkout. Guia completo: <a href="guia:vendas/chaves-api">Como criar uma chave de API do checkout</a>.</p>'
+              - tipo: figura
+                imagem: vendas-ferramentas/10
+                formato: jpg
+                alt: Página Chaves de Api com o link da documentação, o botão Nova chave de api e a lista vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.5
+                    topo: 48.4
+                    largura: 15
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 78.12
+                    topo: 59.2
+                    largura: 14.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Acesse a documentação</strong>: abre as instruções técnicas da API."
+                  - letra: B
+                    html: "<strong>Nova chave de api</strong>: cria uma chave."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde fica cada ferramenta do seu checkout.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quais integrações o checkout tem?
+            html: '<p>Três ficam prontas em <strong>Ferramentas</strong>: <strong>ActiveCampaign</strong>, <strong>UTMify</strong> e <strong>Recovery AI</strong>. As outras se ligam por <strong>Webhooks</strong>: Zapier, Make, n8n, Pluga, RD Station, HubSpot, Pipedrive, Clint, Lead Lovers, BotConversa, SendFlow, ZapFácil, Meu Grupo Vip e <a href="guia:vendas/nota-fiscal">emissores de nota fiscal como a eNotas</a>.</p>'
+          - pergunta: Onde ficam os pixels do Meta, Google Ads e TikTok?
+            html: <p>Não ficam em <strong>Ferramentas</strong>. Eles são configurados em cada produto, em <strong>Pixel de vendas</strong>. <a href="guia:produtos/pixel-de-vendas">Veja como adicionar o pixel de vendas</a>.</p>
+          - pergunta: Clicar em Desativar ou Remover integração muda algo na hora?
+            html: <p><strong>Desativar</strong> desliga o Recovery AI na hora. <strong>Remover integração</strong> abre uma janela para confirmar antes de desligar.</p>
+          - pergunta: É a mesma aba Ferramentas da Área de membros?
+            html: <p>Não. Esta é a do checkout, em <strong>Vendas</strong>. A da Área de membros tem outras ferramentas. <a href="guia:plataformas/ferramentas">Veja a aba Ferramentas da Área de membros</a>.</p>
+relacionados:
+  - vendas/webhooks-checkout
+  - vendas/automacoes
+  - vendas/integrar-crm
+  - vendas/whatsapp-grupos

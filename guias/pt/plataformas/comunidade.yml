@@ -1,0 +1,587 @@
+slug: plataformas/comunidade
+area: plataformas
+idioma: pt
+titulo: Como criar e personalizar a comunidade
+resumo: Dê nome à comunidade da sua plataforma, escolha quem pode entrar, coloque capa e cor e organize as conversas em grupos e canais.
+resumo_busca: Em Edição › Comunidade ligue Tornar visível para os alunos, dê nome e descrição, escolha capa e cor e clique em Salvar. Depois, na Comunidade, use o + de um grupo para criar grupos e canais.
+palavras_chave:
+  - comunidade
+  - rede social
+  - criar comunidade
+  - comunidade 2.0
+  - grupo
+  - canal
+  - canal privado
+  - capa da comunidade
+  - cor da comunidade
+  - ícone do canal
+  - comunidade por produto
+  - ranking
+  - continuar assistindo
+  - feed
+  - edição
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição</b>
+  - <b>1</b> comunidade por plataforma, com grupos e canais
+  - Nome com até <b>50</b> caracteres
+  - Nada muda até você clicar em <b>Salvar</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai preparar a comunidade da sua plataforma: o espaço onde os alunos publicam, comentam e conversam. Depois, vai organizar as conversas em <strong>grupos</strong> e <strong>canais</strong>.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - 'Para uma comunidade ou um canal só de quem comprou: um produto criado. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição e o link Comunidade no menu de cima
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Comunidade</strong>
+            onde: Edição › Comunidade
+            blocos:
+              - tipo: texto
+                html: <p>No menu <strong>Você está no modo edição</strong>, desça e clique em <strong>Comunidade</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/1
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Comunidade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 71.6
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Comunidade</strong>.
+          - titulo: Ligue <strong>Tornar visível para os alunos</strong>
+            onde: Edição › Comunidade › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Com essa chave ligada, os alunos veem a comunidade. Desligada, só você vê.</p>
+              - tipo: figura
+                imagem: comunidade/2
+                formato: jpg
+                alt: "Painel Comunidade com Configurações: visível para os alunos, nome, descrição e opções do feed"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.25
+                    topo: 19.2
+                    largura: 33.75
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Tornar visível para os alunos</strong>.
+          - titulo: Digite o nome e a descrição
+            onde: Edição › Comunidade › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, digite o nome da comunidade (até 50 caracteres). Em <strong>Descrição da Comunidade</strong>, conte em uma frase sobre o que ela é.</p>
+              - tipo: figura
+                imagem: comunidade/2
+                formato: jpg
+                alt: "Painel Comunidade com Configurações: visível para os alunos, nome, descrição e opções do feed"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.25
+                    topo: 29.2
+                    largura: 33.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 40.8
+                    largura: 33.75
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong> (obrigatório).
+                  - letra: B
+                    html: <strong>Descrição da Comunidade</strong>.
+          - titulo: Se quiser, deixe a comunidade só para quem comprou
+            onde: Edição › Comunidade › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Tornar comunidade privada</strong>. Em <strong>Produtos com acesso</strong>, escolha os produtos que liberam a entrada. Em <strong>Texto de Upsell</strong> e <strong>Link de Upsell</strong>, coloque o texto do botão e o link de compra para quem ainda não tem acesso.</p>
+              - tipo: figura
+                imagem: comunidade/3
+                formato: jpg
+                alt: Painel Comunidade com Tornar comunidade privada ligado, Produtos com acesso, Texto de Upsell e Link de Upsell
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.25
+                    topo: 13.2
+                    largura: 33.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 36.2
+                    largura: 33.75
+                    altura: 11.2
+                  - letra: C
+                    esquerda: 64.25
+                    topo: 47.8
+                    largura: 33.75
+                    altura: 11
+                  - letra: D
+                    esquerda: 64.25
+                    topo: 59.2
+                    largura: 33.75
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: <strong>Tornar comunidade privada</strong>.
+                  - letra: B
+                    html: <strong>Produtos com acesso</strong>.
+                  - letra: C
+                    html: '<strong>Texto de Upsell</strong>: o texto do botão, como "Compre agora".'
+                  - letra: D
+                    html: "<strong>Link de Upsell</strong>: a página de compra."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> quer um espaço separado para cada produto? Deixe a comunidade aberta e crie um canal privado para cada produto (veja <a href="#canal">Criar um canal</a>).</p>
+          - titulo: Escolha o que aparece no feed
+            onde: Edição › Comunidade › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Ligue ou desligue as três chaves. Passe o mouse no <strong>ⓘ</strong> para ler o que cada uma faz.</p>
+              - tipo: figura
+                imagem: comunidade/2
+                formato: jpg
+                alt: "Painel Comunidade com Configurações: visível para os alunos, nome, descrição e opções do feed"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.25
+                    topo: 58.8
+                    largura: 33.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 64.8
+                    largura: 33.75
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 64.25
+                    topo: 70.8
+                    largura: 33.75
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Tornar invisível os canais sem acesso</strong>: esconde os canais que o aluno não pode abrir. Desligada, eles aparecem com um cadeado e o botão de compra do canal."
+                  - letra: B
+                    html: "<strong>Visualizar o Continuar assistindo</strong>: mostra no feed a última aula que o aluno assistiu."
+                  - letra: C
+                    html: "<strong>Visualizar o Ranking</strong>: mostra no feed o ranking dos alunos."
+          - titulo: Coloque a capa e escolha a cor
+            onde: Edição › Comunidade › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>No lápis de <strong>Capa da comunidade</strong>, clique em <strong>Alterar capa</strong> e escolha uma imagem. Em <strong>Cor do plano de fundo</strong>, clique em uma cor. A <strong>Pré-visualização</strong> mostra onde elas aparecem.</p>
+              - tipo: figura
+                imagem: comunidade/4
+                formato: jpg
+                alt: Painel Comunidade com a Capa da comunidade, a Cor do plano de fundo, a Pré-visualização e o botão Salvar (capa de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 94.5
+                    topo: 12.6
+                    largura: 3.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 34.8
+                    largura: 33.75
+                    altura: 13.2
+                legenda:
+                  - letra: A
+                    html: "Lápis da <strong>Capa da comunidade</strong>: <strong>Alterar capa</strong> ou <strong>Remover capa</strong>."
+                  - letra: B
+                    html: <strong>Cor do plano de fundo</strong>. O <strong>+</strong> abre mais cores.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Comunidade
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>. Aparece a mensagem <strong>Comunidade atualizada com sucesso.</strong></p>
+              - tipo: figura
+                imagem: comunidade/4
+                formato: jpg
+                alt: Painel Comunidade com a Capa da comunidade, a Cor do plano de fundo, a Pré-visualização e o botão Salvar (capa de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 93.2
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A comunidade está pronta. Agora crie os grupos e os canais onde os alunos vão conversar.</p>
+  - id: grupo
+    rotulo: Outra tarefa
+    titulo: Criar um grupo
+    nota: Um grupo junta canais do mesmo assunto, como "Avisos" ou "Módulo 1". Ele aparece como um título no menu da comunidade.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a <strong>Comunidade</strong>
+            onde: Plataforma do aluno › Comunidade
+            blocos:
+              - tipo: texto
+                html: <p>Feche a <strong>Edição</strong> e clique em <strong>Comunidade</strong> no menu de cima da plataforma.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição e o link Comunidade no menu de cima
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.5
+                    topo: 3.2
+                    largura: 9.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Comunidade</strong>.
+          - titulo: Clique no <strong>+</strong> e em <strong>Adicionar grupo</strong>
+            onde: Comunidade › + › Adicionar grupo
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, passe o mouse sobre um grupo. Clique no <strong>+</strong> que aparece e em <strong>Adicionar grupo</strong>.</p>
+              - tipo: figura
+                imagem: comunidade/5
+                formato: jpg
+                alt: "Comunidade com o menu do + aberto: Adicionar grupo e Adicionar canal (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.75
+                    topo: 24.8
+                    largura: 3
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 15.62
+                    topo: 29
+                    largura: 14.12
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>+</strong> do grupo.
+                  - letra: B
+                    html: <strong>Adicionar grupo</strong>.
+          - titulo: Digite o nome do grupo
+            onde: Comunidade › Adicionar grupo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, digite o nome do grupo.</p>
+              - tipo: figura
+                imagem: comunidade/6
+                formato: jpg
+                alt: Janela Adicionar grupo com o campo Nome e os botões Cancelar e Adicionar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34
+                    topo: 47.8
+                    largura: 32
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Clique em <strong>Adicionar</strong>
+            onde: Comunidade › Adicionar grupo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar</strong>. Aparece a mensagem <strong>Grupo criado com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: comunidade/6
+                formato: jpg
+                alt: Janela Adicionar grupo com o campo Nome e os botões Cancelar e Adicionar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.62
+                    topo: 55.8
+                    largura: 9.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O grupo aparece no menu da comunidade. Agora coloque canais dentro dele.</p>
+  - id: canal
+    rotulo: Outra tarefa
+    titulo: Criar um canal
+    nota: O canal é onde os alunos publicam. Cada canal fica dentro de um grupo e tem nome, ícone, capa e cor próprios.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no <strong>+</strong> e em <strong>Adicionar canal</strong>
+            onde: Comunidade › + › Adicionar canal
+            blocos:
+              - tipo: texto
+                html: <p>Passe o mouse sobre o grupo onde o canal vai ficar. Clique no <strong>+</strong> e em <strong>Adicionar canal</strong>.</p>
+              - tipo: figura
+                imagem: comunidade/5
+                formato: jpg
+                alt: "Comunidade com o menu do + aberto: Adicionar grupo e Adicionar canal (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.75
+                    topo: 24.8
+                    largura: 3
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 15.62
+                    topo: 32
+                    largura: 14.12
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>+</strong> do grupo.
+                  - letra: B
+                    html: <strong>Adicionar canal</strong>.
+          - titulo: Escolha um ícone
+            onde: Comunidade › Adicionar canal › Detalhes do canal
+            blocos:
+              - tipo: texto
+                html: <p>Clique no quadradinho ao lado do nome. Em <strong>Adicionar ícone</strong>, escolha um emoji ou, em <strong>Fazer upload</strong>, uma imagem sua.</p>
+              - tipo: figura
+                imagem: comunidade/7
+                formato: jpg
+                alt: Janela Adicionar canal com Adicionar ícone aberto nas abas Emoji e Fazer upload (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 20.8
+                    largura: 4.5
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 65.5
+                    topo: 37.6
+                    largura: 16.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Ícone do canal.
+                  - letra: B
+                    html: <strong>Emoji</strong> ou <strong>Fazer upload</strong>.
+          - titulo: Digite o nome do canal
+            onde: Comunidade › Adicionar canal › Detalhes do canal
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, digite o nome do canal. Ele é obrigatório.</p>
+              - tipo: figura
+                imagem: comunidade/8
+                formato: jpg
+                alt: Janela Adicionar canal com Nome, Tornar canal privado ligado, Produtos com acesso e os campos de Upsell (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 20.8
+                    largura: 34.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Se quiser, deixe o canal só para quem comprou
+            onde: Comunidade › Adicionar canal › Detalhes do canal
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Tornar canal privado</strong>. Escolha os produtos em <strong>Produtos com acesso</strong> e, se quiser, o texto e o link do botão de compra.</p>
+              - tipo: figura
+                imagem: comunidade/8
+                formato: jpg
+                alt: Janela Adicionar canal com Nome, Tornar canal privado ligado, Produtos com acesso e os campos de Upsell (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 28.4
+                    largura: 34.88
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 52.8
+                    largura: 34.88
+                    altura: 7
+                  - letra: C
+                    esquerda: 63.62
+                    topo: 64
+                    largura: 34.88
+                    altura: 7
+                  - letra: D
+                    esquerda: 63.62
+                    topo: 75.2
+                    largura: 34.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Tornar canal privado</strong>.
+                  - letra: B
+                    html: <strong>Produtos com acesso</strong>.
+                  - letra: C
+                    html: <strong>Texto de Upsell</strong>.
+                  - letra: D
+                    html: <strong>Link de Upsell</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> <strong>Ativar moderação de posts</strong> e <strong>Ativar moderação de comentários</strong> fazem você aprovar antes de publicar. <a href="guia:plataformas/moderar-comunidade">Veja como moderar a comunidade</a>.</p>
+          - titulo: Escolha o que os alunos podem fazer
+            onde: Comunidade › Adicionar canal
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Interações de usuário</strong>, deixe ligado o que os alunos podem fazer. Em <strong>Mídias disponíveis</strong>, o que eles podem enviar nos posts.</p>
+              - tipo: figura
+                imagem: comunidade/9
+                formato: jpg
+                alt: Janela Adicionar canal com Interações de usuário e Mídias disponíveis (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 8.2
+                    largura: 34.88
+                    altura: 26.2
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 36.2
+                    largura: 34.88
+                    altura: 26.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Interações de usuário</strong>: <strong>Publicações</strong>, <strong>Comentários</strong> e <strong>Curtidas</strong>."
+                  - letra: B
+                    html: "<strong>Mídias disponíveis</strong>: <strong>Imagens</strong>, <strong>Vídeos</strong> e <strong>Arquivos</strong>."
+          - titulo: Coloque a capa e escolha a cor
+            onde: Comunidade › Adicionar canal › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar capa</strong> e escolha uma imagem. Em <strong>Cor do plano de fundo</strong>, clique em uma cor.</p>
+              - tipo: figura
+                imagem: comunidade/10
+                formato: jpg
+                alt: Janela Adicionar canal com Capa do canal, Cor do plano de fundo e o botão Adicionar canal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 28.8
+                    largura: 34.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 40.8
+                    largura: 34.88
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar capa</strong>.
+                  - letra: B
+                    html: <strong>Cor do plano de fundo</strong>.
+          - titulo: Clique em <strong>Adicionar canal</strong>
+            onde: Comunidade › Adicionar canal
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o fim e clique em <strong>Adicionar canal</strong>.</p>
+              - tipo: figura
+                imagem: comunidade/10
+                formato: jpg
+                alt: Janela Adicionar canal com Capa do canal, Cor do plano de fundo e o botão Adicionar canal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 93
+                    largura: 34.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar canal</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O canal aparece dentro do grupo, pronto para os alunos publicarem.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso ter uma comunidade para cada produto?
+            html: <p>A plataforma tem uma comunidade. Para separar por produto, crie um canal privado para cada produto e escolha esse produto em <strong>Produtos com acesso</strong>.</p>
+          - pergunta: Como mudo ou apago um grupo ou um canal?
+            html: <p>Passe o mouse sobre ele no menu da comunidade e clique nos <strong>⋯</strong>. Um grupo tem <strong>Renomear grupo</strong> e <strong>Excluir grupo</strong>. Um canal tem <strong>Editar canal</strong>, <strong>Mover para outro grupo</strong> e <strong>Excluir canal</strong>. Excluir um grupo apaga também os canais dele.</p>
+          - pergunta: Onde coloco o ícone da comunidade?
+            html: '<p>A comunidade tem capa e cor, sem ícone próprio. O ícone é de cada canal: escolha no passo <a href="#canal">Escolha um ícone</a>.</p>'
+          - pergunta: Como levo o aluno direto para um canal?
+            html: <p>Coloque o canal no cabeçalho da plataforma. <a href="guia:plataformas/vitrine-menu-cabecalho-rodape#comunidade">Veja como colocar uma comunidade no cabeçalho</a>.</p>
+relacionados:
+  - plataformas/moderar-comunidade
+  - plataformas/vitrine-menu-cabecalho-rodape
+  - plataformas/comentarios
+  - plataformas/menu-alunos

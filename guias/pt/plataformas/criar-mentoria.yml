@@ -1,0 +1,259 @@
+slug: plataformas/criar-mentoria
+area: plataformas
+idioma: pt
+titulo: Como criar um programa de mentoria
+resumo: Crie o programa de mentoria só com um nome. Descrição e imagens do portal do aluno são opcionais.
+resumo_busca: "Crie um programa em Mentorias › Nova mentoria: nome, descrição e imagens do portal."
+palavras_chave:
+  - mentoria
+  - mentorias
+  - programa de mentoria
+  - nova mentoria
+  - criar mentoria
+  - capa do portal
+  - logótipo
+  - logo
+  - portal do aluno
+  - descrição
+  - imagens
+fatos:
+  - Só o <b>nome</b> é obrigatório
+  - Imagens de até <b>2 MB</b>
+  - "Capa do portal: <b>1500 × 600 px</b>"
+  - Recurso em <b>BETA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um programa de mentoria. Depois, dentro dele, você adiciona reuniões, alunos e horários.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Saber abrir Mentorias. <a href="guia:plataformas/mentorias#passo-a-passo">Veja como acompanhar suas mentorias</a>.
+          - Se quiser, as imagens do portal do aluno em JPEG, PNG, WebP ou GIF, com até 2 MB cada.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Nova mentoria
+            onde: Mentorias › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Mentorias</strong>, clique em <strong>Nova mentoria</strong>.</p>
+              - tipo: figura
+                imagem: abas-mentorias/1
+                formato: jpg
+                alt: Aba Mentorias com a lista de mentorias e o botão Nova mentoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.62
+                    topo: 22
+                    largura: 6.62
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 87.25
+                    topo: 32.8
+                    largura: 10.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mentorias</strong>.
+                  - letra: B
+                    html: "<strong>Nova mentoria</strong>: abre o formulário do programa."
+          - titulo: Dê um nome ao programa
+            onde: Mentorias › Nova mentoria › Dados da mentoria
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome</strong>, digite um nome claro. Por exemplo: Aceleração 2026.</p>"
+              - tipo: figura
+                imagem: criar-mentoria/2
+                formato: jpg
+                alt: Formulário Nova mentoria com o campo Nome preenchido com um exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 54.4
+                    largura: 87.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome</strong>: o único campo obrigatório."
+              - tipo: aviso
+                estilo: info
+                html: <p>Quer criar já? Pule para o passo 7. Descrição e imagens podem ficar para depois.</p>
+          - titulo: Abra as opções avançadas
+            onde: Mentorias › Nova mentoria › Dados da mentoria
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Opções avançadas</strong>. Este passo e os próximos dois são opcionais.</p>
+              - tipo: figura
+                imagem: criar-mentoria/2
+                formato: jpg
+                alt: Formulário Nova mentoria com Opções avançadas fechado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 64.6
+                    largura: 87.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Opções avançadas</strong>: mostra a descrição e as imagens."
+          - titulo: Escreva uma descrição
+            onde: Mentorias › Nova mentoria › Opções avançadas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição</strong>, conte em poucas linhas o que o programa oferece.</p>
+              - tipo: figura
+                imagem: criar-mentoria/3
+                formato: jpg
+                alt: Opções avançadas abertas com o campo Descrição e a Capa do portal
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 31.2
+                    largura: 85.12
+                    altura: 18.8
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição</strong> do programa.
+          - titulo: Envie a capa do portal
+            onde: Mentorias › Nova mentoria › Opções avançadas › Imagens para o portal do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Capa do portal</strong>, clique no botão abaixo da caixa e escolha a imagem.</p>
+              - tipo: texto
+                html: <p>Se abrir a janela <strong>Recortar imagem</strong>, ajuste e clique em <strong>Aplicar recorte</strong>.</p>
+              - tipo: figura
+                imagem: criar-mentoria/3
+                formato: jpg
+                alt: Capa do portal com a medida recomendada e a caixa da imagem vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 63
+                    largura: 71
+                    altura: 36.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Capa do portal</strong>: formato 5:2, recomendado 1500 × 600 px. Deixe o importante no centro."
+          - titulo: Envie as outras imagens
+            onde: Mentorias › Nova mentoria › Opções avançadas › Imagens para o portal do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Role a página e escolha as outras imagens do mesmo jeito.</p>
+              - tipo: figura
+                imagem: criar-mentoria/4
+                formato: jpg
+                alt: Campos Logótipo e Imagem quadrada, ainda sem imagem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 20.4
+                    largura: 34.62
+                    altura: 34
+                  - letra: B
+                    esquerda: 9.62
+                    topo: 56.8
+                    largura: 31.12
+                    altura: 42.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Logótipo</strong>: quadrado, 512 × 512 px, PNG com fundo transparente."
+                  - letra: B
+                    html: <strong>Imagem quadrada (1:1)</strong>. Logo abaixo ficam <strong>Imagem panorâmica (16:9)</strong> e <strong>Imagem vertical (9:16)</strong>.
+          - titulo: Clique em Criar
+            onde: Mentorias › Nova mentoria
+            blocos:
+              - tipo: texto
+                html: <p>No fim do formulário, clique em <strong>Criar</strong>.</p>
+              - tipo: figura
+                imagem: criar-mentoria/5
+                formato: jpg
+                alt: Fim do formulário com Imagem vertical e os botões Cancelar e Criar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90
+                    topo: 86.2
+                    largura: 6
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar</strong>: cria o programa. <strong>Cancelar</strong> volta para a lista sem salvar."
+          - titulo: Abra o seu programa
+            onde: Mentorias › Mentorias › nome do programa
+            blocos:
+              - tipo: texto
+                html: <p>O programa aparece na <strong>Lista de mentorias</strong>. Clique no nome dele para abrir.</p>
+              - tipo: figura
+                imagem: criar-mentoria/6
+                formato: jpg
+                alt: Página de um programa de mentoria com as abas Entregáveis, Agenda, Reservas, Formulários, Alunos e Configuração (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 15
+                    largura: 14.88
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 6.75
+                    topo: 39
+                    largura: 47.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: O nome do programa.
+                  - letra: B
+                    html: "As abas do programa: <strong>Entregáveis</strong>, <strong>Agenda</strong>, <strong>Reservas</strong>, <strong>Formulários</strong>, <strong>Alunos</strong> e <strong>Configuração</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu programa de mentoria está criado.</p>
+      - tipo: aviso
+        estilo: info
+        html: '<p>Próximos passos: configurar os entregáveis, adicionar alunos e publicar horários. Para configurar os entregáveis, veja <a href="guia:plataformas/entregaveis-mentoria">como configurar os entregáveis da mentoria</a>. Para mudar os dados depois, veja <a href="guia:plataformas/configuracao-mentoria">como editar os dados de um programa de mentoria</a>. Para adicionar alunos, veja <a href="guia:plataformas/alunos-mentoria">como adicionar alunos e filtrar por tag na mentoria</a>. Para publicar horários, veja <a href="guia:plataformas/agenda-reservas">como abrir horários e acompanhar reservas</a>.</p>'
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso mudar o nome ou as imagens depois?
+            html: <p>Sim. Na <strong>Lista de mentorias</strong>, clique em <strong>Editar</strong> ao lado do programa. Tudo fica na aba <strong>Configuração</strong>. <a href="guia:plataformas/configuracao-mentoria">Veja como editar</a>.</p>
+          - pergunta: Onde vejo o que falta para lançar a mentoria?
+            html: <p>No topo da tela, clique no ícone com o número de passos, por exemplo <strong>4/7</strong>. Ele abre o <strong>Guia de lançamento</strong>.</p>
+          - pergunta: Como apago um programa?
+            html: <p>Na <strong>Lista de mentorias</strong>, <strong>Remover</strong> apaga o programa. Só clique se tiver certeza.</p>
+relacionados:
+  - plataformas/entregaveis-mentoria
+  - plataformas/agenda-reservas
+  - produtos/mentorias-produto
+  - plataformas/alunos-mentoria

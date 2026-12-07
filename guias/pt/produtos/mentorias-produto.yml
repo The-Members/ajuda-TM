@@ -1,0 +1,229 @@
+slug: produtos/mentorias-produto
+area: produtos
+idioma: pt
+titulo: Como liberar uma mentoria para quem compra o produto
+resumo: Na aba Mentorias do produto, escolha os programas de mentoria que o produto dá. Quem comprar entra na mentoria.
+resumo_busca: Ligue um ou mais programas de mentoria a um produto em Produtos › Editar › Mentorias e salve. Quem comprar o produto ganha acesso à mentoria.
+palavras_chave:
+  - mentoria
+  - mentorias
+  - mentoria no produto
+  - ligar mentoria
+  - vincular mentoria
+  - liberar mentoria
+  - vender mentoria
+  - programa de mentoria
+  - aba mentorias
+  - acesso à mentoria
+  - pesquisar e selecionar mentorias
+  - remover mentoria do produto
+fatos:
+  - <b>5</b> passos
+  - Um produto pode dar <b>várias mentorias</b>
+  - Só vale depois de <b>Salvar</b>
+  - Quem compra aparece em <b>Alunos</b> da mentoria
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar um programa de mentoria a um produto. Assim, quem comprar o produto ganha acesso à mentoria.</p> <p>Depois, veja como mudar ou tirar uma mentoria do produto.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto criado. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Um programa de mentoria criado. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong> no produto
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página do produto.</p>
+              - tipo: figura
+                imagem: lista-produtos/1
+                formato: jpg
+                alt: Lista de produtos com o botão Editar de um produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 59
+                    largura: 6
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Clique na aba <strong>Mentorias</strong>
+            onde: Produtos › Produto
+            blocos:
+              - tipo: texto
+                html: <p>Se o produto ainda não tem mentoria, a aba diz que nenhuma foi adicionada.</p>
+              - tipo: figura
+                imagem: mentorias-produto/1
+                formato: jpg
+                alt: Página do produto com a aba Mentorias aberta e o botão Adicionar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35
+                    topo: 23.4
+                    largura: 8.5
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mentorias</strong>.
+          - titulo: Clique em <strong>Adicionar</strong>
+            onde: Produto › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Aparece um campo de busca, e o botão vira <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: mentorias-produto/1
+                formato: jpg
+                alt: Página do produto com a aba Mentorias aberta e o botão Adicionar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.88
+                    topo: 67.4
+                    largura: 10.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar</strong>.
+          - titulo: Escolha a mentoria na lista
+            onde: Produto › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo <strong>Pesquisar e selecionar mentorias...</strong> e depois no nome do programa. Se tiver muitos, digite parte do nome. Repita para pôr mais de uma.</p>
+              - tipo: figura
+                imagem: mentorias-produto/2
+                formato: jpg
+                alt: Campo Pesquisar e selecionar mentorias aberto, com a lista de programas (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.75
+                    topo: 46.4
+                    largura: 70.25
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 11.75
+                    topo: 52.8
+                    largura: 70.25
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Pesquisar e selecionar mentorias...</strong>
+                  - letra: B
+                    html: Um programa da lista.
+          - titulo: Confira e clique em <strong>Salvar</strong>
+            onde: Produto › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>As mentorias escolhidas aparecem no campo e na lista abaixo. Nada muda até você salvar.</p>
+              - tipo: figura
+                imagem: mentorias-produto/3
+                formato: jpg
+                alt: Duas mentorias escolhidas no campo e na lista, com os botões Cancelar e Salvar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.75
+                    topo: 51.6
+                    largura: 70.25
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 10.5
+                    topo: 58.6
+                    largura: 83.5
+                    altura: 26.8
+                  - letra: C
+                    esquerda: 85.12
+                    topo: 85.8
+                    largura: 7
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: As mentorias escolhidas.
+                  - letra: B
+                    html: A lista, com o <strong>Nome</strong> de cada uma.
+                  - letra: C
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O produto está ligado à mentoria. A mensagem "Produto atualizado com sucesso!" confirma. Quem comprar o produto aparece na aba <strong>Alunos</strong> da mentoria. <a href="guia:plataformas/alunos-mentoria">Veja os alunos da mentoria</a>.</p>
+  - id: mudar
+    rotulo: Outra tarefa
+    titulo: Mudar ou tirar uma mentoria
+    nota: Abra a aba <strong>Mentorias</strong> do produto, como nos passos 1 e 2. Quando o produto já tem mentorias, o botão <strong>Adicionar</strong> se chama <strong>Editar</strong>. Clique nele.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na lixeira da mentoria que vai sair e em <strong>Salvar</strong>
+            onde: Produto › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Para pôr outra mentoria, escolha no campo, como no passo 4. Depois, clique em <strong>Salvar</strong>. Mudou de ideia? Clique em <strong>Cancelar</strong> antes de salvar e nada muda.</p>
+              - tipo: figura
+                imagem: mentorias-produto/3
+                formato: jpg
+                alt: Duas mentorias escolhidas no campo e na lista, com os botões Cancelar e Salvar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88
+                    topo: 67.2
+                    largura: 4.12
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 85.12
+                    topo: 85.8
+                    largura: 7
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lixeira (<strong>Remover</strong>).
+                  - letra: B
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O produto dá só as mentorias que estão na lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Um produto pode dar mais de uma mentoria?
+            html: <p>Sim. Escolha quantas quiser no campo antes de salvar.</p>
+          - pergunta: A lista de mentorias está vazia. O que faço?
+            html: <p>A aba mostra <strong>Nenhuma mentoria disponível</strong> quando você ainda não tem um programa. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.</p>
+          - pergunta: Preciso cadastrar o aluno na mentoria?
+            html: <p>Não. Quem tem acesso pelo produto aparece sozinho na aba <strong>Alunos</strong> da mentoria.</p>
+relacionados:
+  - produtos/entregaveis
+  - plataformas/criar-mentoria
+  - plataformas/alunos-mentoria
+  - produtos/ofertas

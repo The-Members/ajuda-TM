@@ -1,0 +1,151 @@
+slug: plataformas/subdominio
+area: plataformas
+idioma: pt
+titulo: Como alterar o subdomínio da plataforma
+resumo: Troque o nome que vem antes de .themembers.com.br no endereço da sua Área de membros.
+resumo_busca: Em Configurações › Domínios, digite o novo nome em Use um Subdomínio e clique em Salvar seu Subdomínio.
+palavras_chave:
+  - subdomínio
+  - alterar subdomínio
+  - mudar endereço
+  - endereço da plataforma
+  - link da plataforma
+  - link-base
+  - themembers.com.br
+  - url da plataforma
+  - nome da plataforma no link
+  - salvar seu subdomínio
+fatos:
+  - "Endereço: <b>https://nome.themembers.com.br</b>"
+  - Você muda só o <b>nome</b> do meio
+  - Cada subdomínio é de <b>uma plataforma só</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai mudar o endereço da sua Área de membros que termina em <strong>.themembers.com.br</strong>. Exemplo: de <code>escola.themembers.com.br</code> para <code>minhaescola.themembers.com.br</code>.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - O novo nome que você quer usar no endereço.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: subdominio/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Domínios no menu da esquerda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 23
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Domínios</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Domínios</strong>.</p>
+              - tipo: figura
+                imagem: subdominio/1
+                formato: jpg
+                alt: Menu da esquerda com o item Domínios selecionado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 45.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Domínios</strong>.
+          - titulo: Digite o novo subdomínio
+            onde: Configurações › Domínios › Use um Subdomínio
+            blocos:
+              - tipo: texto
+                html: <p>Role a tela até o fim. Em <strong>Use um Subdomínio</strong>, apague o nome atual e digite o novo.</p>
+              - tipo: figura
+                imagem: subdominio/2
+                formato: jpg
+                alt: Seção Use um Subdomínio com o nome minhaescola digitado no campo (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 79
+                    largura: 66.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo do subdomínio. Digite só o nome. <code>https://</code> e <code>.themembers.com.br</code> já estão na tela.
+          - titulo: Clique em <strong>Salvar seu Subdomínio</strong>
+            onde: Configurações › Domínios › Use um Subdomínio
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar seu Subdomínio</strong>. A mensagem <strong>Subdomínio alterado com sucesso</strong> aparece.</p>
+              - tipo: figura
+                imagem: subdominio/2
+                formato: jpg
+                alt: Botão Salvar seu Subdomínio abaixo do campo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 86.6
+                    largura: 15
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar seu Subdomínio</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Apareceu <strong>Esse subdomínio já está em uso.</strong>? Outra plataforma já usa esse nome. Escolha outro e salve de novo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A sua Área de membros agora abre no novo endereço. Ele aparece embaixo do nome da plataforma.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre subdomínio e domínio próprio?
+            html: <p>O subdomínio é o endereço que termina em <strong>.themembers.com.br</strong>. O domínio próprio é um endereço seu, como <code>www.seusite.com.br</code>. <a href="guia:plataformas/dominio">Veja como configurar o domínio da plataforma</a>.</p>
+          - pergunta: Onde vejo o endereço atual?
+            html: <p>Embaixo do nome da plataforma, no topo da Área de membros. Ele também está no campo de <strong>Use um Subdomínio</strong>.</p>
+          - pergunta: Apareceu “Esse subdomínio já está em uso.”. O que faço?
+            html: <p>Esse nome já é de outra plataforma. Tente outro, por exemplo com o nome da sua marca ou um número.</p>
+relacionados:
+  - plataformas/dominio
+  - plataformas/ver-como-aluno
+  - plataformas/area-de-membros
+  - primeiros-passos/antes-de-lancar

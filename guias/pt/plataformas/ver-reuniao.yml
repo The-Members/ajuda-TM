@@ -1,0 +1,280 @@
+slug: plataformas/ver-reuniao
+area: plataformas
+idioma: pt
+titulo: Como ver os detalhes de uma reunião
+resumo: Abra uma reunião para ver a gravação, a transcrição e os dados dela. Mude o nome e publique a gravação no portal.
+resumo_busca: "Em Mentorias › Reuniões › Ver reunião: veja a gravação, a transcrição e as informações da reunião, mude o nome e publique a gravação no portal do aluno."
+palavras_chave:
+  - ver reunião
+  - detalhes da reunião
+  - gravação
+  - transcrição
+  - nome da reunião
+  - editar nome
+  - publicar no portal
+  - portal do aluno
+  - sincronização da gravação
+  - reuniões
+  - mentoria
+fatos:
+  - Gravação e transcrição em <b>uma página</b>
+  - O novo nome vale no <b>Google e no Zoom</b>
+  - Publique a gravação no <b>portal do aluno</b>
+  - Recurso em <b>BETA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir uma reunião e ver a gravação, a transcrição e os dados dela. Também vai mudar o nome e publicar a gravação para os alunos.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma reunião criada. <a href="guia:plataformas/reunioes-mentoria">Veja como criar uma reunião</a>.
+          - 'Para ter gravação: o MentorBot na reunião. <a href="guia:plataformas/reunioes-mentoria#bot">Veja como enviar o bot</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Ver reunião
+            onde: Mentorias › Reuniões
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Reuniões</strong>, clique em <strong>Ver reunião</strong> na linha da reunião.</p>
+              - tipo: figura
+                imagem: ver-reuniao/1
+                formato: jpg
+                alt: Lista de reuniões com o botão Ver reunião em cada linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.75
+                    topo: 23.4
+                    largura: 8.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Ver reunião</strong>.
+          - titulo: Veja a gravação e a transcrição
+            onde: Mentorias › Reuniões › Ver reunião
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Gravação</strong> fica o vídeo. Em <strong>Transcrição</strong>, o texto da conversa. Eles aparecem poucos minutos depois do fim da reunião.</p>
+              - tipo: figura
+                imagem: ver-reuniao/2
+                formato: jpg
+                alt: Página Detalhes da reunião com Gravação, Transcrição e Informações da reunião (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 48.4
+                    largura: 68.5
+                    altura: 18
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 67.8
+                    largura: 68.5
+                    altura: 15.2
+                legenda:
+                  - letra: A
+                    html: <strong>Gravação</strong>.
+                  - letra: B
+                    html: <strong>Transcrição</strong>.
+          - titulo: Confira as informações da reunião
+            onde: Mentorias › Reuniões › Ver reunião
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Informações da reunião</strong>, veja o nome, os horários, o organizador, o estado e o link da reunião.</p>
+              - tipo: figura
+                imagem: ver-reuniao/2
+                formato: jpg
+                alt: Página Detalhes da reunião com Gravação, Transcrição e Informações da reunião (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.75
+                    topo: 48.4
+                    largura: 22.25
+                    altura: 51.6
+                legenda:
+                  - letra: A
+                    html: <strong>Informações da reunião</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê tudo sobre a reunião em uma página.</p>
+  - id: nome
+    rotulo: Outra tarefa
+    titulo: Mudar o nome da reunião
+    nota: O novo nome muda esta reunião e o convite no Google ou no Zoom.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Editar
+            onde: Mentorias › Reuniões › Ver reunião
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome da reunião</strong>, clique em <strong>Editar</strong>.</p>
+              - tipo: figura
+                imagem: ver-reuniao/2
+                formato: jpg
+                alt: Página Detalhes da reunião com Gravação, Transcrição e Informações da reunião (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 92
+                    topo: 58.4
+                    largura: 4.5
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Digite o novo nome
+            onde: Mentorias › Reuniões › Ver reunião › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Digite o novo nome no campo. Se deixar em branco, volta o nome do entregável.</p>
+              - tipo: figura
+                imagem: ver-reuniao/3
+                formato: jpg
+                alt: Informações da reunião com o campo do nome aberto, a caixa da série e o botão Guardar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.75
+                    topo: 60
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo do nome.
+          - titulo: Escolha se vale para a série
+            onde: Mentorias › Reuniões › Ver reunião › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Para mudar também as próximas reuniões, marque <strong>Aplicar também às próximas reuniões desta série</strong>.</p>
+              - tipo: figura
+                imagem: ver-reuniao/3
+                formato: jpg
+                alt: Informações da reunião com o campo do nome aberto, a caixa da série e o botão Guardar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.75
+                    topo: 74.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Caixa <strong>Aplicar também às próximas reuniões desta série</strong>.
+          - titulo: Clique em Guardar
+            onde: Mentorias › Reuniões › Ver reunião › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Guardar</strong>.</p>
+              - tipo: figura
+                imagem: ver-reuniao/3
+                formato: jpg
+                alt: Informações da reunião com o campo do nome aberto, a caixa da série e o botão Guardar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.75
+                    topo: 80.6
+                    largura: 7.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Guardar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A reunião tem um novo nome.</p>
+  - id: portal
+    rotulo: Outra tarefa
+    titulo: Publicar a gravação no portal
+    nota: Publique para o aluno assistir no portal, na home e na biblioteca de gravações.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Espere a gravação ficar pronta
+            onde: Mentorias › Reuniões › Ver reunião
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até <strong>Sincronização da gravação</strong>. Enquanto <strong>Vídeo tratado</strong> mostra <strong>—</strong>, o vídeo ainda não chegou.</p>
+              - tipo: figura
+                imagem: ver-reuniao/4
+                formato: jpg
+                alt: Cartões Portal do aluno, com Publicar no portal apagado, e Sincronização da gravação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.75
+                    topo: 57
+                    largura: 22.25
+                    altura: 38.8
+                legenda:
+                  - letra: A
+                    html: <strong>Sincronização da gravação</strong>.
+          - titulo: Clique em Publicar no portal
+            onde: Mentorias › Reuniões › Ver reunião
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Portal do aluno</strong>, clique em <strong>Publicar no portal</strong>.</p>
+              - tipo: figura
+                imagem: ver-reuniao/4
+                formato: jpg
+                alt: Cartões Portal do aluno, com Publicar no portal apagado, e Sincronização da gravação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.75
+                    topo: 42.4
+                    largura: 12.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Publicar no portal</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>O botão fica apagado, com o aviso <strong>Aguarde a gravação ficar pronta</strong>, até o vídeo chegar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os alunos podem assistir à gravação no portal.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que quer dizer “herdado do entregável”?
+            html: <p>O nome veio do entregável da mentoria que criou a reunião. Ao mudar o nome, esse aviso sai.</p>
+          - pergunta: Dá para mandar as gravações para o portal sozinhas?
+            html: <p>Sim. Marque essa opção em <strong>Personalização do bot</strong>. <a href="guia:plataformas/personalizar-bot">Veja como personalizar o bot</a>.</p>
+          - pergunta: Posso excluir uma reunião?
+            html: <p>Sim, com <strong>Excluir reunião</strong>, abaixo da transcrição. A reunião some de vez, e o painel pede confirmação duas vezes.</p>
+relacionados:
+  - plataformas/personalizar-bot
+  - plataformas/reunioes-mentoria
+  - plataformas/agenda-reservas
+  - plataformas/abas-mentorias

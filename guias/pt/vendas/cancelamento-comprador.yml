@@ -1,0 +1,256 @@
+slug: vendas/cancelamento-comprador
+area: vendas
+idioma: pt
+titulo: Como atender um pedido de cancelamento do comprador
+resumo: O comprador quer cancelar? Ele pede a você. Veja como cancelar a assinatura dele ou devolver o dinheiro de uma compra.
+resumo_busca: "O comprador pede o cancelamento a você: cancele a assinatura em Vendas › Assinaturas ou reembolse uma compra única no pedido."
+palavras_chave:
+  - cancelamento
+  - cancelar
+  - cancelar compra
+  - cancelar assinatura
+  - aluno quer cancelar
+  - comprador quer cancelar
+  - desistir da compra
+  - arrependimento
+  - devolver dinheiro
+  - reembolso
+  - garantia
+  - 7 dias
+  - suporte ao comprador
+  - perguntas frequentes checkout
+fatos:
+  - "O comprador <b>não cancela sozinho</b>: ele pede a você"
+  - "Assinatura: botão <b>Cancelar</b> no painel"
+  - "Compra única: botão <b>Reembolsar</b> no pedido"
+  - "Garantia da oferta: no mínimo <b>7 dias</b>"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Um comprador pediu para cancelar. Você vai cancelar a assinatura dele ou devolver o dinheiro de uma compra única.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - "O pedido do comprador. Ele não cancela pelo painel: ele fala com você pelo seu canal de atendimento, como e-mail ou WhatsApp."
+          - O nome ou o e-mail que o comprador usou na compra.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Cancele uma assinatura
+    nota: Use estes passos quando o comprador paga todo mês, ou a cada período. O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Assinaturas</strong>
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Assinaturas</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.88
+                    topo: 23.4
+                    largura: 9.38
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Assinaturas</strong>.
+          - titulo: Busque o comprador
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome ou o e-mail do comprador em <strong>Buscar assinaturas...</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65
+                    topo: 77.2
+                    largura: 16.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar assinaturas...</strong>.
+          - titulo: Clique na assinatura
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha da assinatura. O painel dela abre à direita.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 90.8
+                    largura: 79.62
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: Linha da assinatura.
+          - titulo: Confira o <strong>Status</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>Você só pode cancelar assinaturas <strong>Ativa</strong>, <strong>Teste gratuito</strong> ou <strong>Atrasada</strong>. No exemplo, ela já está <strong>Cancelada</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/3
+                formato: jpg
+                alt: Painel da assinatura na aba Detalhes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.38
+                    topo: 25.8
+                    largura: 35.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Status</strong> da assinatura.
+          - titulo: Clique em <strong>Cancelar</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no rodapé do painel. A janela <strong>Cancelar assinatura</strong> abre.</p>
+          - titulo: Escolha se devolve a última cobrança
+            onde: Vendas › Assinaturas › assinatura › Cancelar
+            blocos:
+              - tipo: texto
+                html: <p>Para devolver ao comprador o valor da última cobrança, marque <strong>Reembolsar última cobrança</strong>.</p>
+          - titulo: Clique em <strong>Cancelar assinatura</strong>
+            onde: Vendas › Assinaturas › assinatura › Cancelar
+            blocos:
+              - tipo: texto
+                html: <p>O comprador não recebe novas cobranças. Ele ainda acessa o conteúdo até o dia que a janela mostra.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A assinatura foi cancelada. Avise o comprador pelo mesmo canal em que ele pediu.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Para mudar a data ou o preço em vez de cancelar, veja <a href="guia:vendas/assinaturas">Como gerenciar as assinaturas</a>.</p>
+  - id: compra-unica
+    rotulo: Outra tarefa
+    titulo: Cancelar uma compra única
+    nota: Quando o comprador pagou uma vez só, cancelar é devolver o dinheiro.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Busque o comprador
+            onde: Menu › Vendas › Vendas › Histórico de pedidos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Vendas</strong>, desça até <strong>Histórico de pedidos</strong>. Digite o nome ou o e-mail em <strong>Buscar vendas...</strong>.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/1
+                formato: jpg
+                alt: Histórico de pedidos com a busca e um pedido na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 69.8
+                    largura: 16.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar vendas...</strong>.
+          - titulo: Clique no pedido
+            onde: Menu › Vendas › Vendas › Histórico de pedidos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha do pedido. O painel dele abre à direita.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/1
+                formato: jpg
+                alt: Histórico de pedidos com a busca e um pedido na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 83.6
+                    largura: 81.12
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: Linha do pedido.
+          - titulo: Clique em <strong>Reembolsar</strong>
+            onde: Vendas › pedido
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no rodapé do painel. A janela <strong>Reembolsar venda</strong> abre.</p>
+              - tipo: figura
+                imagem: reembolsos/3
+                formato: jpg
+                alt: Painel do pedido com os botões Cancelar reembolso e Reembolsar no rodapé (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.38
+                    topo: 90.8
+                    largura: 11.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Reembolsar</strong>. Fica cinza quando a venda não pode mais ser reembolsada, como no exemplo.
+          - titulo: Escolha o valor e o motivo
+            onde: Vendas › pedido › Reembolsar
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Valor a devolver</strong> em branco para devolver tudo. Em <strong>Motivo do reembolso</strong>, escolha <strong>Arrependimento da compra</strong> ou outro motivo.</p>
+          - titulo: Clique em <strong>Confirmar reembolso</strong>
+            onde: Vendas › pedido › Reembolsar
+            blocos:
+              - tipo: texto
+                html: <p>Depois de confirmar, não dá para desfazer.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O reembolso começou. Em até 48 horas ele é confirmado e o status da venda muda.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Mais detalhes sobre a janela de reembolso em <a href="guia:vendas/reembolsos#reembolsar">Reembolse a venda agora</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O comprador consegue cancelar sozinho?
+            html: <p>Não. Ele pede a você, e você cancela no painel. O atendimento ao comprador é feito por você, não pela TheMembers.</p>
+          - pergunta: Apareceu um pedido na aba Reembolsos. O que faço?
+            html: <p>Se você não fizer nada, o reembolso acontece sozinho na data em <strong>Reembolsa em:</strong>. Veja <a href="guia:vendas/reembolsos">Como acompanhar e responder aos pedidos de reembolso</a>.</p>
+          - pergunta: Até quando o comprador pode pedir o dinheiro de volta?
+            html: <p>Durante os <strong>Dias de garantia</strong> da oferta. O mínimo é 7 dias. Depois disso, combine direto com o comprador.</p>
+          - pergunta: Cancelar a assinatura devolve o dinheiro?
+            html: <p>Só se você marcar <strong>Reembolsar última cobrança</strong>. Sem isso, o comprador só deixa de ser cobrado.</p>
+relacionados:
+  - vendas/reembolsos
+  - vendas/assinaturas
+  - vendas/detalhes-pedido
+  - vendas/chargeback

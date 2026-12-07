@@ -1,0 +1,179 @@
+slug: plataformas/conectar-google-calendar
+area: plataformas
+idioma: pt
+titulo: Como conectar o Google Calendar
+resumo: Ligue a agenda do mentor ao Google Calendar. Assim, as reuniões ganham link e a agenda fica sincronizada.
+resumo_busca: Conecte a conta Google do mentor em Mentorias › Integrações.
+palavras_chave:
+  - google calendar
+  - google agenda
+  - agenda do mentor
+  - conectar agenda
+  - integrações
+  - mentorias
+  - link da reunião
+  - sincronizar agenda
+  - conta google
+fatos:
+  - Conexão <b>opcional</b>
+  - Só o <b>mentor</b> conecta
+  - O Google abre em <b>outra aba</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conectar a conta Google do mentor à área de Mentorias. Depois, os links das reuniões são criados sozinhos.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Saber abrir Mentorias. <a href="guia:plataformas/mentorias#passo-a-passo">Veja como acompanhar suas mentorias</a>.
+          - O e-mail e a senha da conta Google do mentor. Use a mesma conta que vai receber os convites das reuniões.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Integrações
+            onde: Mentorias › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Integrações</strong>. No topo fica o <strong>Google Calendar</strong>.</p>
+              - tipo: figura
+                imagem: conectar-google-calendar/1
+                formato: jpg
+                alt: Aba Integrações com a seção Google Calendar e o botão Conectar Google Calendar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 22
+                    largura: 7.5
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 32.8
+                    largura: 45.75
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Integrações</strong>.
+                  - letra: B
+                    html: "<strong>Google Calendar</strong>: a agenda do mentor."
+          - titulo: Veja se a agenda já está conectada
+            onde: Mentorias › Integrações › Agenda do mentor
+            blocos:
+              - tipo: texto
+                html: <p>Olhe o quadro <strong>Agenda do mentor</strong>. Se <strong>CONTA GOOGLE</strong> diz <strong>Não conectada</strong>, siga os próximos passos.</p>
+              - tipo: figura
+                imagem: conectar-google-calendar/1
+                formato: jpg
+                alt: Quadro Agenda do mentor com o status disconnected e a conta Google não conectada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 51
+                    largura: 52.5
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: "<strong>STATUS</strong>, <strong>CONTA GOOGLE</strong> e <strong>CONECTADO EM</strong>: mostram se há uma conta conectada."
+          - titulo: Leia a ajuda, se quiser
+            onde: Mentorias › Integrações › ⓘ
+            blocos:
+              - tipo: texto
+                html: <p>Clique no <strong>ⓘ</strong> ao lado de <strong>Google Calendar</strong>. Uma caixa explica para que serve a conexão.</p>
+              - tipo: figura
+                imagem: conectar-google-calendar/2
+                formato: jpg
+                alt: Ajuda Conectar Google Agenda aberta ao lado da seção Google Calendar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 94.5
+                    topo: 32.8
+                    largura: 3.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 68.88
+                    topo: 38
+                    largura: 29.12
+                    altura: 46.2
+                legenda:
+                  - letra: A
+                    html: O <strong>ⓘ</strong> abre a ajuda.
+                  - letra: B
+                    html: "<strong>Conectar Google Agenda</strong>: o passo é <strong>Opcional</strong> no <strong>Guia de lançamento</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p>Clique fora da caixa para fechá-la.</p>
+          - titulo: Clique em Conectar Google Calendar
+            onde: Mentorias › Integrações › Agenda do mentor
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Conectar Google Calendar</strong>. O Google abre em uma nova aba.</p>
+              - tipo: figura
+                imagem: conectar-google-calendar/1
+                formato: jpg
+                alt: Botão Conectar Google Calendar no quadro Agenda do mentor
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 64.4
+                    largura: 16.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar Google Calendar</strong>.
+          - titulo: Autorize a conta Google do mentor
+            onde: Nova aba › Google
+            blocos:
+              - tipo: texto
+                html: <p>Na aba do Google, entre com a conta do mentor. Depois, permita o acesso à agenda.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> use a conta que vai receber os convites e criar os links das reuniões.</p>
+          - titulo: Volte para o painel
+            onde: Mentorias › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Volte para a aba do painel. A página recarrega sozinha.</p>
+              - tipo: texto
+                html: <p>Em <strong>CONTA GOOGLE</strong> aparece a conta que você conectou.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A agenda do mentor está conectada ao Google Calendar.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Sou obrigado a conectar o Google Calendar?
+            html: <p>Não, é opcional. Sem ele, as reuniões funcionam, mas você cria os links das reuniões à mão.</p>
+          - pergunta: O aluno precisa conectar alguma coisa?
+            html: <p>Não. Só o mentor conecta a agenda. O aluno apenas recebe e acessa o link da reunião.</p>
+          - pergunta: O que mais fica na aba Integrações?
+            html: <p>O Zoom e os números de WhatsApp. <a href="guia:plataformas/abas-mentorias#passo-a-passo">Veja as abas de Mentorias</a>.</p>
+relacionados:
+  - plataformas/agenda-reservas
+  - plataformas/abas-mentorias
+  - plataformas/reunioes-mentoria
+  - plataformas/reuniao-em-grupo

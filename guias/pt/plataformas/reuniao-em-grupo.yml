@@ -1,0 +1,454 @@
+slug: plataformas/reuniao-em-grupo
+area: plataformas
+idioma: pt
+titulo: Como criar uma reunião em grupo
+resumo: Crie uma turma com horários fixos na mentoria. Você escolhe os dias, a duração e o app da reunião.
+resumo_busca: "Crie a reunião em grupo de um programa de mentoria: horários da turma, mentores e app da reunião."
+palavras_chave:
+  - reunião em grupo
+  - turma
+  - horários da turma
+  - série
+  - encontro
+  - recorrência
+  - repetição
+  - mentoria
+  - entregável
+  - zoom
+  - google meet
+  - criar e agendar
+fatos:
+  - "<b>2</b> etapas: horários e configurações"
+  - "Cada encontro: <b>15 a 120 min</b>"
+  - Precisa do <b>Google Meet ou Zoom</b> conectado
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar uma reunião em grupo: uma turma que se encontra em dias e horários fixos.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria criado. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - O Google Calendar ou o Zoom conectado em <strong>Integrações</strong>. <a href="guia:plataformas/conectar-google-calendar">Veja como conectar o Google Calendar</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a reunião em grupo
+            onde: Mentorias › programa › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Reunião em grupo</strong>, clique em <strong>Criar reunião em grupo</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/1
+                formato: jpg
+                alt: Aba Entregáveis com o botão Criar reunião em grupo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.38
+                    topo: 75.4
+                    largura: 14.88
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Criar reunião em grupo</strong> abre a página <strong>Horários da turma</strong>.
+          - titulo: Dê um nome à série
+            onde: Entregáveis › Horários da turma
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar título</strong> e digite o nome. A série é o conjunto de encontros da turma.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/2
+                formato: jpg
+                alt: Página Horários da turma com o nome da série preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 20.4
+                    largura: 29.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O nome da série. Ele aparece no topo da página.
+          - titulo: Escolha a duração
+            onde: Entregáveis › Horários da turma
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Duração da sessão</strong>, escolha quanto dura cada encontro.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/2
+                formato: jpg
+                alt: Campo Duração da sessão com 1 hora escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 35
+                    largura: 29.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: De <strong>15 min</strong> a <strong>120 min</strong>. Começa em <strong>1 hora</strong>.
+          - titulo: Escolha os dias e horários
+            onde: Entregáveis › Horários da turma
+            blocos:
+              - tipo: texto
+                html: <p>Em cada dia da turma, clique em ⊕ e digite o início e o fim do encontro.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/2
+                formato: jpg
+                alt: Lista dos dias da semana com horários na segunda e na quarta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.12
+                    topo: 58
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 8.25
+                    topo: 63
+                    largura: 13.38
+                    altura: 6.2
+                  - letra: C
+                    esquerda: 25.38
+                    topo: 63
+                    largura: 3.75
+                    altura: 6.2
+                  - letra: D
+                    esquerda: 31
+                    topo: 63
+                    largura: 3.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: "⊕ <strong>Adicionar período</strong>: liga o dia ou adiciona outra faixa."
+                  - letra: B
+                    html: Início e fim do encontro.
+                  - letra: C
+                    html: "<strong>Remover período</strong>: tira a faixa."
+                  - letra: D
+                    html: "<strong>Copiar para os outros dias</strong>: repete a faixa em todos os dias."
+              - tipo: aviso
+                estilo: info
+                html: "<p>A duração divide cada faixa em encontros. Exemplo: de 09:00 a 11:00 com 1 hora dá dois encontros.</p>"
+          - titulo: Confira a semana
+            onde: Entregáveis › Horários da turma
+            blocos:
+              - tipo: texto
+                html: <p>À direita, veja os encontros da semana. Use <strong>‹</strong> e <strong>›</strong> para mudar de semana.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/2
+                formato: jpg
+                alt: Prévia da semana com encontros na segunda e na quarta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 48.12
+                    topo: 38.6
+                    largura: 9.38
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: Um encontro da turma na prévia.
+          - titulo: Escolha a repetição
+            onde: Entregáveis › Horários da turma
+            blocos:
+              - tipo: texto
+                html: <p>Abra a lista de repetição e escolha <strong>Não se repete</strong>, <strong>Repetir semanalmente</strong> ou <strong>Personalizar…</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/2
+                formato: jpg
+                alt: Lista de repetição com Repetir semanalmente escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 51.6
+                    largura: 29.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A repetição dos horários. Começa em <strong>Repetir semanalmente</strong>.
+          - titulo: Personalize a repetição (opcional)
+            onde: Horários da turma › Personalizar…
+            blocos:
+              - tipo: texto
+                html: <p>Se escolheu <strong>Personalizar…</strong>, preencha a janela e clique em <strong>Concluir</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/3
+                formato: jpg
+                alt: Janela Recorrência personalizada com Repetir a cada, Início e Termina em
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44
+                    topo: 35.8
+                    largura: 6
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 35.75
+                    topo: 46.8
+                    largura: 32.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 35.75
+                    topo: 57.8
+                    largura: 32.88
+                    altura: 10.2
+                  - letra: D
+                    esquerda: 61
+                    topo: 69.4
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Repetir a cada</strong>: de 1 a 12 semanas."
+                  - letra: B
+                    html: "<strong>Início</strong>: a data da primeira semana."
+                  - letra: C
+                    html: "<strong>Termina em</strong>: <strong>Nunca</strong> ou uma data."
+                  - letra: D
+                    html: <strong>Concluir</strong> guarda a escolha.
+          - titulo: Clique em Avançar
+            onde: Entregáveis › Horários da turma
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Avançar</strong> para ir às configurações.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/2
+                formato: jpg
+                alt: Botão Avançar no fim da página Horários da turma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.25
+                    topo: 92.2
+                    largura: 8.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Avançar</strong> leva à segunda etapa. Nada é salvo ainda.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Sem nome ou sem horário, aparece um aviso. Sem app de reunião conectado, abre a janela <strong>Conecte um app de reunião</strong>.</p>
+          - titulo: Escolha quem abre a série
+            onde: Horários da turma › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Quem abre esta série</strong>, escolha o mentor que publica os horários.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/4
+                formato: jpg
+                alt: Configurações do entregável com o mentor escolhido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 36
+                    largura: 27
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O mentor escolhido entra na lista com a marca <strong>Abre a série</strong>.
+          - titulo: Escolha os outros mentores
+            onde: Horários da turma › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Todos os mentores da organização</strong>, ou escolha os mentores na lista.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/4
+                formato: jpg
+                alt: "Opções de mentores: todos os mentores, lista de mentores e convite por e-mail (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 43
+                    largura: 27
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 61
+                    largura: 27
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 6.5
+                    topo: 67.6
+                    largura: 27
+                    altura: 6.4
+                  - letra: D
+                    esquerda: 6.5
+                    topo: 82
+                    largura: 27
+                    altura: 6.6
+                  - letra: E
+                    esquerda: 6.5
+                    topo: 88.6
+                    largura: 11.25
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Todos os mentores da organização</strong>: qualquer mentor pode conduzir os encontros."
+                  - letra: B
+                    html: "<strong>— Selecionar mentor —</strong>: adiciona um mentor por vez."
+                  - letra: C
+                    html: Os mentores escolhidos. Os que você adiciona têm <strong>Remover</strong>.
+                  - letra: D
+                    html: "<strong>Convidar mentor</strong>: digite o <strong>E-mail</strong> e o <strong>Nome</strong> de alguém de fora."
+                  - letra: E
+                    html: "<strong>+ Convidar outro e-mail</strong>: mais um convite."
+          - titulo: Escolha o app da reunião
+            onde: Horários da turma › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Role para baixo. Em <strong>App da reunião</strong>, escolha <strong>Google Meet</strong> ou <strong>Zoom</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/5
+                formato: jpg
+                alt: App da reunião com Zoom escolhido e Google Meet indisponível
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 45
+                    largura: 27
+                    altura: 9.2
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 53.6
+                    largura: 27
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Google Meet</strong>: só aparece ativo com o Google Calendar conectado."
+                  - letra: B
+                    html: "<strong>Zoom</strong>: só aparece ativo com o Zoom conectado."
+          - titulo: Escreva uma descrição (opcional)
+            onde: Horários da turma › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Avançado</strong> e digite a descrição.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/5
+                formato: jpg
+                alt: Seção Avançado aberta com o campo Descrição preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.25
+                    topo: 63.6
+                    largura: 29.5
+                    altura: 7
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 75.8
+                    largura: 27
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: <strong>Avançado</strong> abre a descrição.
+                  - letra: B
+                    html: "<strong>Descrição (opcional)</strong>: o que os alunos verão no portal."
+          - titulo: Clique em Criar e agendar
+            onde: Horários da turma › Configurações do entregável
+            blocos:
+              - tipo: texto
+                html: <p>Confira tudo e clique em <strong>Criar e agendar</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/5
+                formato: jpg
+                alt: Botões Voltar e Criar e agendar no fim da página
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.5
+                    topo: 92.2
+                    largura: 6.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 22.75
+                    topo: 92.2
+                    largura: 11.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Voltar</strong> volta aos horários, sem perder o que você preencheu.
+                  - letra: B
+                    html: <strong>Criar e agendar</strong> cria a reunião e publica os horários.
+          - titulo: Veja a reunião na lista
+            onde: Mentorias › programa › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>A página volta para <strong>Entregáveis</strong>. No cartão <strong>Reunião em grupo</strong>, clique em <strong>Ver lista</strong>.</p>
+              - tipo: figura
+                imagem: reuniao-em-grupo/6
+                formato: jpg
+                alt: Cartão Reunião em grupo com a lista de reuniões aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.12
+                    topo: 37
+                    largura: 42.12
+                    altura: 7
+                  - letra: B
+                    esquerda: 8.12
+                    topo: 48.6
+                    largura: 42.12
+                    altura: 13.4
+                legenda:
+                  - letra: A
+                    html: <strong>Ver lista</strong> abre a lista. Aberta, mostra <strong>Recolher</strong>.
+                  - letra: B
+                    html: A reunião, com o status e o número de horários. <strong>Gerenciar</strong> abre a reunião para editar.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A reunião em grupo está criada, e os horários da turma estão na agenda.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Apareceu “Conecte um app de reunião”. E agora?
+            html: <p>Conecte o Google Calendar ou o Zoom em <strong>Integrações</strong>. <a href="guia:plataformas/conectar-google-calendar">Veja como conectar o Google Calendar</a>.</p>
+          - pergunta: Posso criar mais de uma reunião em grupo?
+            html: <p>Sim. O cartão diz “Em geral um por mentoria”, mas você pode criar outras com <strong>Criar reunião em grupo</strong>.</p>
+          - pergunta: Posso transformar a reunião em grupo em individual?
+            html: <p>Não. O tipo é definido na criação. Para mudar, exclua o entregável e crie outro.</p>
+relacionados:
+  - plataformas/entregaveis-mentoria
+  - plataformas/reuniao-individual
+  - plataformas/conectar-google-calendar
+  - plataformas/reunioes-mentoria

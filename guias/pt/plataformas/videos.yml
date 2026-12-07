@@ -1,0 +1,162 @@
+slug: plataformas/videos
+area: plataformas
+idioma: pt
+titulo: Como acompanhar seus vídeos no ThePlayer
+resumo: O ThePlayer guarda e toca os vídeos das suas aulas. Veja quantos vídeos você tem e quanto espaço usa.
+resumo_busca: Resumo de vídeos, armazenamento e tráfego no ThePlayer.
+palavras_chave:
+  - vídeos
+  - theplayer
+  - armazenamento
+  - tráfego
+  - banda
+  - consumo
+  - faturas
+  - processamento
+fatos:
+  - Vídeos, armazenamento e tráfego
+  - Tráfego <b>renova todo mês</b>
+  - <b>3</b> abas
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir o ThePlayer e conferir seus vídeos e o espaço usado.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra Vídeos
+            onde: Menu › Plataformas › Vídeos › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Vídeos</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Cartão Vídeos com Armazenamento, Banda e o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.12
+                    topo: 83.2
+                    largura: 6.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Abrir</strong> de Vídeos.
+          - titulo: Confira seus vídeos
+            onde: ThePlayer › Visão geral › Resumo da plataforma
+            blocos:
+              - tipo: texto
+                html: <p>Os blocos mostram quantos vídeos estão prontos, processando ou com erro.</p>
+              - tipo: figura
+                imagem: videos/1
+                formato: jpg
+                alt: Resumo da plataforma do ThePlayer com os blocos Vídeos, Em processamento, Com erro e Reproduções
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 41.4
+                    largura: 41.5
+                    altura: 15.6
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 41.4
+                    largura: 41.5
+                    altura: 15.6
+                  - letra: C
+                    esquerda: 10.5
+                    topo: 57.4
+                    largura: 41.5
+                    altura: 15.6
+                  - letra: D
+                    esquerda: 52.38
+                    topo: 57.4
+                    largura: 41.5
+                    altura: 15.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Vídeos</strong>: total e quantos estão prontos para assistir."
+                  - letra: B
+                    html: "<strong>Em processamento</strong>: ficam prontos em alguns minutos."
+                  - letra: C
+                    html: "<strong>Com erro</strong>: vídeos com problema."
+                  - letra: D
+                    html: "<strong>Reproduções</strong>: quantas vezes os vídeos foram vistos."
+          - titulo: Veja o espaço e o tráfego usados
+            onde: ThePlayer › Visão geral
+            blocos:
+              - tipo: texto
+                html: <p>A barra mostra quanto do seu limite já foi usado.</p>
+              - tipo: figura
+                imagem: videos/1
+                formato: jpg
+                alt: Blocos Armazenamento e Tráfego do mês com barras de uso e o link Ver consumo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 74.6
+                    largura: 41.5
+                    altura: 23.2
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 74.6
+                    largura: 41.5
+                    altura: 23.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Armazenamento</strong>: espaço ocupado pelos vídeos."
+                  - letra: B
+                    html: "<strong>Tráfego</strong> do mês: quanto os alunos assistiram. Renova todo mês."
+          - titulo: Use as abas para ir mais fundo
+            onde: ThePlayer › abas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Vídeos</strong> você vê a lista. Em <strong>Consumo e faturas</strong>, o uso e as cobranças.</p>
+              - tipo: figura
+                imagem: videos/1
+                formato: jpg
+                alt: Abas Visão geral, Vídeos e Consumo e faturas do ThePlayer
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.12
+                    topo: 23.6
+                    largura: 25.38
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Visão geral</strong>, <strong>Vídeos</strong> e <strong>Consumo e faturas</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe como estão seus vídeos e seu espaço.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Meu vídeo ainda não aparece. E agora?
+            html: <p>Ele pode estar <strong>Em processamento</strong>. Espere alguns minutos.</p>
+          - pergunta: Quando o tráfego zera?
+            html: <p>Todo mês. A data aparece no bloco de tráfego, em <strong>Renova em</strong>.</p>
+relacionados:
+  - plataformas/theplayer-videos
+  - plataformas/area-de-membros
+  - plataformas/visao-geral
+  - primeiros-passos/inicio

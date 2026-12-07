@@ -1,0 +1,793 @@
+slug: plataformas/aula-avaliacao
+area: plataformas
+idioma: pt
+titulo: Como criar uma aula de avaliação
+resumo: Monte uma prova, um quiz ou um teste de perfil e coloque numa aula. O aluno responde dentro do curso.
+resumo_busca: Crie a avaliação em Edição › Minhas avaliações na plataforma do aluno, monte as perguntas em Configurar e escolha a avaliação na aba Avaliação da aula.
+palavras_chave:
+  - avaliação
+  - avaliações
+  - aula de avaliação
+  - prova
+  - quiz
+  - questionário
+  - simulado
+  - exercício
+  - múltipla escolha
+  - discursiva
+  - upload de arquivo
+  - trabalho
+  - comportamental
+  - perfil
+  - teste de perfil
+  - pontos
+  - média
+  - nota mínima
+  - cronômetro
+  - tempo limite
+  - tentativas
+  - Minhas avaliações
+  - editar avaliação
+fatos:
+  - Criada em <b>Minhas avaliações</b>
+  - Perguntas de <b>múltipla escolha</b>, <b>discursiva</b> ou <b>upload</b>
+  - "<b>Comportamental</b>: perfis e pontos, sem nota"
+  - Entra no curso pela aba <b>Avaliação</b> da aula
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma avaliação com perguntas e colocá-la numa aula do curso. A avaliação é montada na plataforma do aluno; a aula, no painel.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso com pelo menos um módulo. <a href="guia:plataformas/criar-modulo">Veja como criar um módulo</a>.
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Primeiro você cria a avaliação. Depois coloca ela numa aula.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/1
+                formato: jpg
+                alt: Plataforma do aluno com o botão Edição no canto superior direito
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Minhas avaliações</strong>
+            onde: Plataforma do aluno › Edição › Minhas avaliações
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/2
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Minhas avaliações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 68.6
+                    largura: 35
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Minhas avaliações</strong>.
+          - titulo: Clique em <strong>Novo</strong>
+            onde: Edição › Minhas avaliações › Novo
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra as avaliações que você já criou.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/3
+                formato: jpg
+                alt: Lista Minhas avaliações com o botão Novo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 14.8
+                    largura: 36.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo</strong>.
+          - titulo: Digite o nome da avaliação
+            onde: Minhas avaliações › Criar avaliação
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome da avaliação</strong>, digite um nome que você reconheça. Ele aparece na lista da aula.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/4
+                formato: jpg
+                alt: Formulário Criar avaliação preenchido com dados de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 29
+                    largura: 30.62
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da avaliação</strong>.
+          - titulo: Escolha <strong>Comum</strong> em <strong>Tipo da avaliação</strong>
+            onde: Criar avaliação › Tipo da avaliação
+            blocos:
+              - tipo: texto
+                html: '<p><strong>Comum</strong> tem respostas certas e nota: é a prova ou o quiz. Para um teste de perfil, veja a <a href="#comportamental">avaliação comportamental</a>.</p>'
+              - tipo: figura
+                imagem: aula-avaliacao/4
+                formato: jpg
+                alt: Campo Tipo da avaliação com a opção Comum
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 44.8
+                    largura: 29.88
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: <strong>Tipo da avaliação</strong>.
+          - titulo: Escolha tempo e tentativas (opcional)
+            onde: Criar avaliação › Avaliação com cronômetro
+            blocos:
+              - tipo: texto
+                html: <p>Para limitar o tempo, ligue <strong>Avaliação com cronômetro</strong>, depois <strong>Tempo limite</strong>, e preencha <strong>Horas</strong>, <strong>Minutos</strong> e <strong>Segundos</strong>. Para o aluno poder refazer, ligue <strong>Habilitar mais de uma tentativa?</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/4
+                formato: jpg
+                alt: Chaves Avaliação com cronômetro e Habilitar mais de uma tentativa no formulário
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.5
+                    topo: 36
+                    largura: 3.38
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 84.38
+                    topo: 51.6
+                    largura: 3.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Avaliação com cronômetro</strong>.
+                  - letra: B
+                    html: <strong>Habilitar mais de uma tentativa?</strong>
+          - titulo: Deixe <strong>Publicado</strong> em <strong>Sim</strong> e digite a média
+            onde: Criar avaliação › Média (Porcentagem)
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Média (Porcentagem)</strong>, digite quantos por cento de acertos o aluno precisa para passar. Por exemplo, <strong>70</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/4
+                formato: jpg
+                alt: Campos Publicado e Média (Porcentagem) preenchidos com Sim e 70
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 60.4
+                    largura: 29.88
+                    altura: 6
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 70.8
+                    largura: 30.62
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: "<strong>Publicado</strong>: <strong>Sim</strong>."
+                  - letra: B
+                    html: <strong>Média (Porcentagem)</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Criar avaliação › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>A avaliação é criada, ainda sem perguntas, e aparece em <strong>Minhas avaliações</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/4
+                formato: jpg
+                alt: Botão Salvar no fim do formulário Criar avaliação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64
+                    topo: 80.2
+                    largura: 8.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Clique em <strong>⋯</strong> e em <strong>Configurar</strong>
+            onde: Minhas avaliações › ⋯ › Configurar
+            blocos:
+              - tipo: texto
+                html: <p>Na linha da avaliação, clique nos três pontinhos e em <strong>Configurar</strong>. A tela das perguntas abre.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/5
+                formato: jpg
+                alt: Menu de uma avaliação aberto com Configurar, Editar e Remover (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 93.25
+                    topo: 47.6
+                    largura: 3.5
+                    altura: 5
+                  - letra: B
+                    esquerda: 78.88
+                    topo: 31.6
+                    largura: 18.25
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Três pontinhos da avaliação.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Escolha <strong>Múltipla escolha</strong>
+            onde: Configurar › Tipo de questão
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tipo de questão</strong>, deixe <strong>Múltipla escolha</strong>. As outras opções estão em <a href="#pergunta-aberta">pergunta discursiva ou de upload</a>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/6
+                formato: jpg
+                alt: Lista Tipo de questão aberta com Múltipla escolha, Discursiva e Upload
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 15.8
+                    largura: 24.5
+                    altura: 16.4
+                legenda:
+                  - letra: A
+                    html: <strong>Múltipla escolha</strong>, <strong>Discursiva</strong> e <strong>Upload</strong>.
+          - titulo: Escreva a pergunta e as respostas
+            onde: Configurar › Criação de pergunta
+            blocos:
+              - tipo: texto
+                html: <p>Digite a pergunta em <strong>Qual sua pergunta?</strong>. Clique em <strong>Adicionar resposta</strong> uma vez para cada alternativa e escreva cada uma.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/7
+                formato: jpg
+                alt: Pergunta de múltipla escolha com três respostas de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 32.75
+                    topo: 27.8
+                    largura: 60.25
+                    altura: 15.2
+                  - letra: B
+                    esquerda: 76.5
+                    topo: 20.8
+                    largura: 16.5
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 37.5
+                    topo: 43.4
+                    largura: 51.5
+                    altura: 39
+                legenda:
+                  - letra: A
+                    html: Campo da pergunta.
+                  - letra: B
+                    html: <strong>Adicionar resposta</strong>.
+                  - letra: C
+                    html: As respostas. O ícone vermelho apaga uma resposta.
+          - titulo: Marque a resposta certa
+            onde: Configurar › Criação de pergunta
+            blocos:
+              - tipo: texto
+                html: <p>Clique na bolinha à esquerda da resposta certa. Quer explicar a resposta ao aluno? Clique em <strong>Adicionar feedback</strong> (opcional).</p>
+              - tipo: figura
+                imagem: aula-avaliacao/7
+                formato: jpg
+                alt: Resposta 7 marcada como certa na pergunta de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39
+                    topo: 52.8
+                    largura: 12.62
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 33.62
+                    topo: 60.4
+                    largura: 3.62
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar feedback</strong>.
+                  - letra: B
+                    html: Bolinha da resposta certa.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Configurar › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>A pergunta é salva e aparece na lista da esquerda. Para outra pergunta, clique em <strong>Nova pergunta</strong> e repita os passos 10 a 13.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/7
+                formato: jpg
+                alt: Botões Salvar e Nova pergunta na tela das perguntas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.38
+                    topo: 7.4
+                    largura: 7.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 0.75
+                    topo: 92.2
+                    largura: 24.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+                  - letra: B
+                    html: <strong>Nova pergunta</strong>.
+          - titulo: No painel, crie uma aula e clique em <strong>Avaliação</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo › Curso › Nova aula
+            blocos:
+              - tipo: texto
+                html: <p>Abra o curso, clique em <strong>Nova aula</strong> no módulo e digite o nome da aula. Depois clique na aba <strong>Avaliação</strong>. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/12
+                formato: jpg
+                alt: Formulário Crie sua nova aula com a aba Avaliação aberta e uma avaliação escolhida (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 37.6
+                    largura: 87.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52
+                    topo: 51
+                    largura: 22.25
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da aula</strong>.
+                  - letra: B
+                    html: Aba <strong>Avaliação</strong>.
+          - titulo: Escolha a avaliação
+            onde: Crie sua nova aula › Avaliação › Selecione uma avaliação
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Selecione uma avaliação:</strong>, escolha a avaliação que você criou.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/12
+                formato: jpg
+                alt: Lista Selecione uma avaliação com a avaliação de exemplo escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 59.6
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Selecione uma avaliação:</strong>
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Crie sua nova aula › Próximo
+            blocos:
+              - tipo: texto
+                html: "<p>A aula ainda não foi criada: falta o banner.</p>"
+              - tipo: figura
+                imagem: aula-avaliacao/12
+                formato: jpg
+                alt: Botão Próximo abaixo da avaliação escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 66.6
+                    largura: 87.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+          - titulo: Escolha o banner e clique em <strong>Enviar</strong>
+            onde: Edite o banner da sua aula › Enviar
+            blocos:
+              - tipo: texto
+                html: <p>Envie o <strong>Banner Horizontal</strong> ou escolha uma cor em <strong>Padrão</strong>, como numa aula comum. Depois clique em <strong>Enviar</strong>.</p>
+              - tipo: figura
+                imagem: criar-aula/9
+                formato: jpg
+                alt: Etapa do banner com o botão Enviar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.25
+                    topo: 50.8
+                    largura: 43.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Enviar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A aula de avaliação está no curso. O aluno abre a aula e responde às perguntas.</p>
+  - id: pergunta-aberta
+    rotulo: Outra tarefa
+    titulo: Criar uma pergunta discursiva ou de upload
+    nota: O aluno responde com um texto ou envia um arquivo.
+    blocos:
+      - tipo: texto
+        html: <p>Na pergunta <strong>Discursiva</strong>, o aluno escreve a resposta. No <strong>Upload</strong>, ele envia um arquivo, como um trabalho em PDF. Você corrige essas respostas depois. <a href="guia:plataformas/avaliacoes">Veja como corrigir as respostas</a>.</p>
+      - tipo: passos
+        itens:
+          - titulo: Escolha <strong>Discursiva</strong> ou <strong>Upload</strong>
+            onde: Minhas avaliações › ⋯ › Configurar › Tipo de questão
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Configurar</strong> na avaliação. Em <strong>Tipo de questão</strong>, escolha <strong>Discursiva</strong> ou <strong>Upload</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/6
+                formato: jpg
+                alt: Lista Tipo de questão aberta com Múltipla escolha, Discursiva e Upload
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 15.8
+                    largura: 24.5
+                    altura: 16.4
+                legenda:
+                  - letra: A
+                    html: <strong>Discursiva</strong> e <strong>Upload</strong>.
+          - titulo: Escreva a pergunta
+            onde: Configurar › Criação de pergunta
+            blocos:
+              - tipo: texto
+                html: <p>Digite a pergunta ou a orientação. Não há respostas para marcar. No <strong>Upload</strong>, a nota mostra os arquivos aceitos.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/8
+                formato: jpg
+                alt: Pergunta de Upload com o texto de exemplo e a lista de extensões aceitas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 9.2
+                    largura: 24.5
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 32.75
+                    topo: 27.8
+                    largura: 60.25
+                    altura: 15.2
+                  - letra: C
+                    esquerda: 60.75
+                    topo: 43.4
+                    largura: 32.25
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Tipo de questão</strong>: <strong>Upload</strong>."
+                  - letra: B
+                    html: A pergunta.
+                  - letra: C
+                    html: "Arquivos aceitos: .jpg, .jpeg, .png, .gif, .pdf, .csv, .xls, .xlsx, .doc, .docx, .ppt, .pptx, .zip ou .rar. Vídeos não."
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Configurar › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>A pergunta é salva na avaliação.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/8
+                formato: jpg
+                alt: Botão Salvar na tela das perguntas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.38
+                    topo: 7.4
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A pergunta está na avaliação. As respostas chegam para correção em <strong>Avaliações</strong>, no painel.</p>
+  - id: comportamental
+    rotulo: Outra tarefa
+    titulo: Criar uma avaliação comportamental
+    nota: "Não há resposta certa: cada resposta dá pontos a um perfil."
+    blocos:
+      - tipo: texto
+        html: <p>Use para descobrir o perfil do aluno, como um teste de estilo de estudo. Crie a avaliação como no passo 3, mas escolha <strong>Comportamental</strong> em <strong>Tipo da avaliação</strong>. O campo <strong>Média (Porcentagem)</strong> some, porque não há nota.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Novo perfil</strong>
+            onde: Minhas avaliações › ⋯ › Configurar › Todos os seus perfis
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Configurar</strong> na avaliação comportamental. Primeiro vêm os perfis. Clique em <strong>Novo perfil</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/9
+                formato: jpg
+                alt: Tela Todos os seus perfis com um perfil selecionado e o botão Próximo (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.12
+                    topo: 22.4
+                    largura: 11.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Novo perfil</strong>.
+          - titulo: Digite o nome do perfil e clique em <strong>Salvar</strong>
+            onde: Todos os seus perfis › Criar perfis
+            blocos:
+              - tipo: texto
+                html: <p>Repita para cada perfil que o teste vai medir.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/10
+                formato: jpg
+                alt: Janela Criar perfis com o nome de um perfil de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.88
+                    topo: 22.2
+                    largura: 32.25
+                    altura: 7.8
+                  - letra: B
+                    esquerda: 57.75
+                    topo: 31.4
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Nome do perfil.
+                  - letra: B
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Clique no perfil e em <strong>Próximo</strong>
+            onde: Todos os seus perfis › Próximo
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome do perfil para selecionar. Depois clique em <strong>Próximo</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/9
+                formato: jpg
+                alt: Perfil de exemplo selecionado e botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 32.75
+                    topo: 34.2
+                    largura: 53.38
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 84.75
+                    topo: 51.4
+                    largura: 8.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O perfil.
+                  - letra: B
+                    html: Botão <strong>Próximo</strong>.
+          - titulo: Escreva a pergunta e as respostas
+            onde: Configurar › Criação de pergunta
+            blocos:
+              - tipo: texto
+                html: <p>Digite a pergunta. Clique em <strong>Adicionar resposta</strong> para cada alternativa e escreva cada uma.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/11
+                formato: jpg
+                alt: Pergunta comportamental com duas respostas de exemplo e os pontos do perfil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 32.75
+                    topo: 27.8
+                    largura: 60.25
+                    altura: 8
+                  - letra: B
+                    esquerda: 34.88
+                    topo: 36.2
+                    largura: 53.88
+                    altura: 7.8
+                legenda:
+                  - letra: A
+                    html: A pergunta.
+                  - letra: B
+                    html: Uma resposta.
+          - titulo: Dê pontos em <strong>Atribuir pontos</strong>
+            onde: Criação de pergunta › Atribuir pontos
+            blocos:
+              - tipo: texto
+                html: <p>Abaixo de cada resposta, clique em <strong>Atribuir pontos</strong> e digite quantos pontos ela soma a cada perfil.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/11
+                formato: jpg
+                alt: Atribuir pontos aberto com 3 pontos para o perfil de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.88
+                    topo: 43.4
+                    largura: 53.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 36.12
+                    topo: 53.8
+                    largura: 21.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Atribuir pontos</strong>.
+                  - letra: B
+                    html: Pontos do perfil.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Configurar › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>A pergunta é salva. Para outra, clique em <strong>Nova pergunta</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/11
+                formato: jpg
+                alt: Botão Salvar na pergunta comportamental
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.38
+                    topo: 7.4
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Coloque a avaliação numa aula, como nos passos 14 a 17. O resultado mostra os pontos do aluno em cada perfil.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Editar uma avaliação
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Mude os dados em <strong>Editar</strong>
+            onde: Minhas avaliações › ⋯ › Editar
+            blocos:
+              - tipo: texto
+                html: "<p>Clique nos três pontinhos da avaliação e em <strong>Editar</strong>. O mesmo formulário abre: mude nome, tempo, tentativas, <strong>Publicado</strong> ou média e clique em <strong>Salvar</strong>.</p>"
+              - tipo: figura
+                imagem: aula-avaliacao/5
+                formato: jpg
+                alt: Menu da avaliação com Configurar, Editar e Remover (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 78.88
+                    topo: 36.2
+                    largura: 18.25
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 78.88
+                    topo: 40.8
+                    largura: 18.25
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+                  - letra: B
+                    html: <strong>Remover</strong> apaga a avaliação.
+              - tipo: aviso
+                estilo: warn
+                html: "<p>Cuidado com <strong>Remover</strong>: ele apaga a avaliação.</p>"
+          - titulo: Mude uma pergunta em <strong>Configurar</strong>
+            onde: Minhas avaliações › ⋯ › Configurar
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Configurar</strong>. Na lista da esquerda, clique no lápis da pergunta, faça a mudança e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/7
+                formato: jpg
+                alt: Lista de perguntas à esquerda, com o lápis de editar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.38
+                    topo: 12.8
+                    largura: 3.12
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 88.38
+                    topo: 7.4
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lápis da pergunta.
+                  - letra: B
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A avaliação está atualizada.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso ter vídeo e avaliação na mesma aula?
+            html: <p>Sim. No formulário da aula, escolha o vídeo na aba <strong>Vídeo</strong>. Depois clique em <strong>Avaliação</strong> e escolha a avaliação. Os dois ficam na mesma aula.</p>
+          - pergunta: Onde vejo as respostas dos alunos?
+            html: <p>No painel, na aba <strong>Avaliações</strong> da Área de membros. <a href="guia:plataformas/avaliacoes">Veja como ver e corrigir as respostas</a>.</p>
+          - pergunta: Posso dar o certificado só para quem passar?
+            html: <p>Sim. Na aba <strong>Certificado</strong> do curso, escolha a avaliação em <strong>Emissão após aprovação na avaliação</strong>. <a href="guia:plataformas/certificado-curso">Veja como criar o certificado</a>.</p>
+          - pergunta: Por que não acho o botão de criar avaliação no painel?
+            html: <p>A aba <strong>Avaliações</strong> do painel só lista as avaliações e as respostas. Você cria e muda as avaliações em <strong>Edição › Minhas avaliações</strong>, na plataforma do aluno.</p>
+relacionados:
+  - plataformas/avaliacoes
+  - plataformas/criar-aula
+  - plataformas/certificado-curso
+  - plataformas/gamificacao

@@ -1,0 +1,213 @@
+slug: plataformas/ferramentas
+area: plataformas
+idioma: pt
+titulo: Como usar a aba Ferramentas
+resumo: "A aba Ferramentas tem 3 recursos extras: anúncios para vender mais, avisos no aplicativo e webhooks. Veja onde fica cada um."
+resumo_busca: "A aba Ferramentas da Área de membros: Anúncios de upselling, Notificação de app e Webhooks."
+palavras_chave:
+  - ferramentas
+  - upselling
+  - anúncios
+  - anúncio
+  - vender mais
+  - notificação de app
+  - notificação push
+  - push
+  - aplicativo
+  - webhooks
+  - webhook
+  - histórico de webhook
+  - integração
+fatos:
+  - <b>3</b> ferramentas
+  - Anúncios para alunos em <b>Anúncios de upselling</b>
+  - <b>Notificação de app</b> em versão Beta
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conhecer as 3 ferramentas da aba <strong>Ferramentas</strong>. Só abrir as páginas não muda nada.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma área de membros. <a href="guia:plataformas/area-de-membros">Veja como usar a Área de membros</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Ferramentas</strong>
+            onde: Plataformas › Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, clique na aba <strong>Ferramentas</strong>. Aparecem 3 cartões.</p>
+              - tipo: figura
+                imagem: ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas aberta, com os cartões Anúncios de upselling, Notificação de app e Webhooks
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.75
+                    topo: 23
+                    largura: 7.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                  - letra: C
+                    esquerda: 37
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                  - letra: D
+                    esquerda: 67.62
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Ferramentas</strong>.
+                  - letra: B
+                    html: "<strong>Anúncios de upselling</strong>: mostre outros produtos seus aos alunos."
+                  - letra: C
+                    html: "<strong>Notificação de app</strong>: envie avisos no aplicativo da sua plataforma."
+                  - letra: D
+                    html: "<strong>Webhooks</strong>: avise outro sistema quando algo acontece na plataforma."
+          - titulo: Abra <strong>Anúncios de upselling</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Anúncios de upselling
+            blocos:
+              - tipo: texto
+                html: <p>Clique no cartão <strong>Anúncios de upselling</strong>. Abre a lista dos seus anúncios.</p>
+              - tipo: figura
+                imagem: ferramentas/2
+                formato: jpg
+                alt: Página Anúncios de upselling com o botão Novo anúncio e a lista de anúncios (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 10.4
+                    largura: 5.62
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 85.62
+                    topo: 47.6
+                    largura: 10.38
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 6.5
+                    topo: 55.6
+                    largura: 91.38
+                    altura: 44.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Voltar</strong>: volta para os 3 cartões."
+                  - letra: B
+                    html: "<strong>Novo anúncio</strong>: cria um anúncio."
+                  - letra: C
+                    html: Seus anúncios. Veja quantos foram <strong>ENVIADOS</strong>, os <strong>CLIQUES NO CTA</strong> (no botão do anúncio), a <strong>CONVERSÃO</strong> e o <strong>STATUS</strong>.
+          - titulo: Abra <strong>Notificação de app</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Notificação de app
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Ferramentas</strong>, clique no cartão <strong>Notificação de app</strong>.</p>
+              - tipo: figura
+                imagem: ferramentas/3
+                formato: jpg
+                alt: Página Notificação de app com o botão Nova notificação, o aviso de versão Beta e a lista vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86
+                    topo: 28.4
+                    largura: 12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 36.4
+                    largura: 91.62
+                    altura: 10.2
+                  - letra: C
+                    esquerda: 6.5
+                    topo: 48
+                    largura: 91.38
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Nova notificação</strong>: cria um aviso para o aplicativo."
+                  - letra: B
+                    html: O aviso de que a ferramenta está em versão Beta.
+                  - letra: C
+                    html: Os avisos enviados, com <strong>PRODUTO</strong>, <strong>ENVIADO EM</strong> e <strong>STATUS</strong>.
+          - titulo: Abra <strong>Webhooks</strong>
+            onde: Plataformas › Área de membros › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: '<p>Em <strong>Ferramentas</strong>, clique no cartão <strong>Webhooks</strong>. Um webhook manda os dados para outro sistema na hora em que algo acontece. Por exemplo: um aluno concluiu uma aula. Veja <a href="guia:plataformas/webhooks">como criar um webhook</a>.</p>'
+              - tipo: figura
+                imagem: ferramentas/4
+                formato: jpg
+                alt: Página Webhooks com o botão Criar webhook e a lista de webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.12
+                    topo: 45.6
+                    largura: 10.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 63.88
+                    topo: 60.2
+                    largura: 3.62
+                    altura: 4
+                  - letra: C
+                    esquerda: 71.88
+                    topo: 58.8
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar webhook</strong>: cria um webhook."
+                  - letra: B
+                    html: "<strong>STATUS</strong>: azul quer dizer ligado."
+                  - letra: C
+                    html: "<strong>Ver histórico</strong>: mostra cada envio desse webhook. Ao lado ficam o lápis (editar) e a lixeira (apagar)."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde fica cada ferramenta da sua Área de membros.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é upselling?
+            html: <p>É oferecer outro produto seu a quem já é aluno. O anúncio aparece dentro da plataforma.</p>
+          - pergunta: Por que não consigo usar a Notificação de app?
+            html: <p>Ela está em versão Beta. A própria página avisa que a contratação estará disponível em breve.</p>
+          - pergunta: Os alunos veem os webhooks?
+            html: <p>Não. O webhook só manda dados para o endereço (<strong>URL</strong>) que você escolher.</p>
+relacionados:
+  - plataformas/anuncios-upselling
+  - plataformas/area-de-membros
+  - plataformas/avisos-formularios
+  - plataformas/integracoes

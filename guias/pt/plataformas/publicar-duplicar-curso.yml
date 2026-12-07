@@ -1,0 +1,548 @@
+slug: plataformas/publicar-duplicar-curso
+area: plataformas
+idioma: pt
+titulo: Como publicar, despublicar e duplicar um curso
+resumo: Tire um curso do ar enquanto ele não está pronto e publique quando quiser. Faça o mesmo com módulos e aulas, e crie cópias deles.
+resumo_busca: Publique ou despublique um curso, um módulo ou uma aula, e duplique cursos, módulos e aulas na aba Conteúdo.
+palavras_chave:
+  - publicar curso
+  - despublicar curso
+  - tirar do ar
+  - esconder curso
+  - rascunho
+  - não publicado
+  - publicar módulo
+  - despublicar módulo
+  - publicar aula
+  - despublicar aula
+  - duplicar curso
+  - copiar curso
+  - duplicar módulo
+  - duplicar aula
+  - copiar aula
+  - cópia
+  - conteúdo
+fatos:
+  - Vale para <b>curso, módulo e aula</b>
+  - Publicar e despublicar valem <b>na hora</b>
+  - Selo <b>Publicado</b> ou <b>Não publicado</b>
+  - A cópia <b>não entra</b> nos produtos sozinha
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai tirar um curso do ar ou colocá-lo no ar para os alunos. Um conteúdo <strong>Não publicado</strong> fica escondido dos alunos.</p><p>Depois, veja como fazer o mesmo com um módulo ou uma aula, e como duplicar um curso, um módulo ou uma aula.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso criado. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o curso
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong>, clique no nome do curso. O selo no canto do card mostra se ele está <strong>Publicado</strong> ou <strong>Não publicado</strong>.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com os cards dos cursos e o selo Publicado (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.25
+                    topo: 57
+                    largura: 6.25
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 38.5
+                    topo: 84.4
+                    largura: 9.38
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Selo de status do curso.
+                  - letra: B
+                    html: Nome do curso.
+          - titulo: Clique em <strong>Informações</strong>
+            onde: Conteúdo › Curso › Informações
+            blocos:
+              - tipo: texto
+                html: <p>A página do curso abre na aba <strong>Módulos</strong>. Clique na aba <strong>Informações</strong>.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/2
+                formato: jpg
+                alt: Página do curso na aba Módulos, com o selo Publicado e os três pontinhos de cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.5
+                    topo: 23.4
+                    largura: 7.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Informações</strong>.
+          - titulo: Clique em <strong>Despublicar curso</strong>
+            onde: Informações › Despublicar curso
+            blocos:
+              - tipo: texto
+                html: <p>Role até o fim da página. Clique em <strong>Despublicar curso</strong>. O curso sai do ar na hora, sem precisar salvar.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/3
+                formato: jpg
+                alt: Fim da aba Informações do curso, com os botões Salvar alterações e Despublicar curso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.25
+                    topo: 59.2
+                    largura: 19.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Despublicar curso</strong>. Em um curso não publicado, ele fica verde e se chama <strong>Publicar curso</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>O botão age na hora. Não há janela de confirmação.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O curso está fora do ar e o card mostra <strong>Não publicado</strong>. Para colocá-lo no ar de novo, clique em <strong>Publicar curso</strong> no mesmo lugar. Com o curso no ar, <a href="guia:plataformas/vitrine-cursos">coloque-o na vitrine</a>.</p>
+  - id: modulo
+    rotulo: Outra tarefa
+    titulo: Publicar ou despublicar um módulo
+    nota: Esconda um módulo do curso sem tirar o curso inteiro do ar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique nos três pontinhos do módulo
+            onde: Conteúdo › Curso › Módulos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Módulos</strong>, cada módulo mostra o selo <strong>Publicado</strong> ou <strong>Não publicado</strong>. Clique nos três pontinhos do módulo.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/2
+                formato: jpg
+                alt: Página do curso na aba Módulos, com o selo Publicado e os três pontinhos de cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.38
+                    topo: 52.2
+                    largura: 6.88
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 91.88
+                    topo: 51
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Selo de status do módulo.
+                  - letra: B
+                    html: Três pontinhos do módulo.
+          - titulo: Clique em <strong>Despublicar</strong>
+            onde: Módulos › ⋯ › Despublicar
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Despublicar</strong>. O módulo sai do ar na hora.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/4
+                formato: jpg
+                alt: Menu dos três pontinhos de um módulo aberto, com Editar, Editar em nova aba, Duplicar, Despublicar e Deletar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 71.4
+                    largura: 13.38
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Despublicar</strong>. Em um módulo não publicado, o item se chama <strong>Publicar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O selo do módulo muda para <strong>Não publicado</strong>. Para publicar de novo, use o mesmo menu e clique em <strong>Publicar</strong>.</p>
+  - id: aula
+    rotulo: Outra tarefa
+    titulo: Publicar ou despublicar uma aula
+    nota: Esconda uma aula sem mexer no resto do módulo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o módulo
+            onde: Conteúdo › Curso › Módulos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na setinha à esquerda do nome do módulo. As aulas aparecem embaixo, em <strong>Aulas</strong>.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/5
+                formato: jpg
+                alt: Módulo aberto com a lista de aulas e o menu dos três pontinhos de uma aula (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 51
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Setinha do módulo.
+          - titulo: Clique nos três pontinhos da aula
+            onde: Módulos › Aulas
+            blocos:
+              - tipo: texto
+                html: <p>Cada aula mostra o selo <strong>Publicado</strong> ou <strong>Não publicado</strong>. Clique nos três pontinhos da aula.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/5
+                formato: jpg
+                alt: Módulo aberto com a lista de aulas e o menu dos três pontinhos de uma aula (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.12
+                    topo: 66.4
+                    largura: 6.88
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 91.25
+                    topo: 65.4
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Selo de status da aula.
+                  - letra: B
+                    html: Três pontinhos da aula.
+          - titulo: Clique em <strong>Despublicar</strong>
+            onde: Aulas › ⋯ › Despublicar
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Despublicar</strong>. A aula sai do ar na hora.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/5
+                formato: jpg
+                alt: Módulo aberto com a lista de aulas e o menu dos três pontinhos de uma aula (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.38
+                    topo: 85.6
+                    largura: 13.38
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Despublicar</strong>. Em uma aula não publicada, o item se chama <strong>Publicar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O selo da aula muda para <strong>Não publicado</strong>. Para publicar de novo, use o mesmo menu e clique em <strong>Publicar</strong>.</p>
+  - id: duplicar-curso
+    rotulo: Outra tarefa
+    titulo: Duplicar um curso
+    nota: Crie uma cópia de um curso, com ou sem os módulos e as aulas.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no ícone de duplicar
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong>, clique no ícone de duplicar (dois quadrados) no card do curso. A janela <strong>Duplicar curso</strong> abre.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com os cards dos cursos e o selo Publicado (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.62
+                    topo: 83
+                    largura: 4.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Ícone de duplicar.
+          - titulo: Escolha o que copiar
+            onde: Conteúdo › Duplicar curso
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Duplicar todos os módulos</strong> para copiar os módulos. Para copiar também as aulas, marque <strong>Duplicar todas as aulas</strong>.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/6
+                formato: jpg
+                alt: Janela Duplicar curso com as opções de módulos e aulas e o nome do novo curso (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 50.6
+                    largura: 16.62
+                    altura: 4
+                  - letra: B
+                    esquerda: 52
+                    topo: 50.6
+                    largura: 14.75
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Duplicar todos os módulos</strong>.
+                  - letra: B
+                    html: <strong>Duplicar todas as aulas</strong>. Só fica disponível com a primeira marcada.
+          - titulo: Confira o nome
+            onde: Conteúdo › Duplicar curso
+            blocos:
+              - tipo: texto
+                html: <p>O <strong>Nome do novo curso</strong> já vem com o nome do curso e um número. Troque se quiser.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/6
+                formato: jpg
+                alt: Janela Duplicar curso com as opções de módulos e aulas e o nome do novo curso (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 58
+                    largura: 49.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do novo curso</strong>.
+          - titulo: Clique em <strong>Duplicar curso</strong>
+            onde: Conteúdo › Duplicar curso
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Duplicar curso</strong>. Aparece a mensagem <strong>Seu curso foi duplicado.</strong></p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/6
+                formato: jpg
+                alt: Janela Duplicar curso com as opções de módulos e aulas e o nome do novo curso (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.25
+                    topo: 67.6
+                    largura: 10.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Duplicar curso</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A cópia aparece na aba <strong>Conteúdo</strong>, com o nome que você escolheu.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>A cópia não entra sozinha nos produtos. Para os alunos de um produto verem a cópia, coloque o curso nos <strong>Entregáveis</strong> desse produto.</p>
+  - id: duplicar-modulo
+    rotulo: Outra tarefa
+    titulo: Duplicar um módulo
+    nota: Copie um módulo para o mesmo curso ou para outro curso.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Duplicar</strong> no menu do módulo
+            onde: Módulos › ⋯ › Duplicar
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos três pontinhos do módulo e em <strong>Duplicar</strong>. A janela <strong>Duplicar módulo</strong> abre.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/4
+                formato: jpg
+                alt: Menu dos três pontinhos de um módulo aberto, com Editar, Editar em nova aba, Duplicar, Despublicar e Deletar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 66.6
+                    largura: 13.38
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Duplicar</strong>.
+          - titulo: Marque <strong>Duplicar aulas</strong>
+            onde: Módulos › Duplicar módulo
+            blocos:
+              - tipo: texto
+                html: <p>Para levar as aulas junto, marque <strong>Duplicar aulas</strong>. O nome já vem preenchido; troque se quiser.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/7
+                formato: jpg
+                alt: Janela Duplicar módulo com Duplicar aulas, Nome do novo módulo e Duplicar para (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.12
+                    topo: 43.6
+                    largura: 10.25
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 53.6
+                    largura: 49.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Duplicar aulas</strong>.
+                  - letra: B
+                    html: <strong>Nome do novo módulo</strong>.
+          - titulo: Escolha o curso em <strong>Duplicar para</strong>
+            onde: Módulos › Duplicar módulo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Duplicar para</strong>, escolha o curso que recebe a cópia. Ele já vem com o curso atual.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/7
+                formato: jpg
+                alt: Janela Duplicar módulo com Duplicar aulas, Nome do novo módulo e Duplicar para (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 65.2
+                    largura: 49.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Duplicar para</strong>.
+          - titulo: Clique em <strong>Duplicar módulo</strong>
+            onde: Módulos › Duplicar módulo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Duplicar módulo</strong>.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/7
+                formato: jpg
+                alt: Janela Duplicar módulo com Duplicar aulas, Nome do novo módulo e Duplicar para (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.25
+                    topo: 76.6
+                    largura: 11.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Duplicar módulo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Seu módulo foi duplicado.</strong> e a cópia entra na aba <strong>Módulos</strong> do curso que você escolheu.</p>
+  - id: duplicar-aula
+    rotulo: Outra tarefa
+    titulo: Duplicar uma aula
+    nota: Copie uma aula para o mesmo módulo ou para outro módulo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Duplicar</strong> no menu da aula
+            onde: Aulas › ⋯ › Duplicar
+            blocos:
+              - tipo: texto
+                html: <p>Abra o módulo, clique nos três pontinhos da aula e em <strong>Duplicar</strong>. A janela <strong>Duplicar aula</strong> abre.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/5
+                formato: jpg
+                alt: Módulo aberto com a lista de aulas e o menu dos três pontinhos de uma aula (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.38
+                    topo: 80.8
+                    largura: 13.38
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Duplicar</strong>.
+          - titulo: Escolha o módulo em <strong>Duplicar para</strong>
+            onde: Aulas › Duplicar aula
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Duplicar para</strong>, escolha o módulo que recebe a cópia. Ele já vem com o módulo atual.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/8
+                formato: jpg
+                alt: Janela Duplicar aula com o campo Duplicar para (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 56.6
+                    largura: 49.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Duplicar para</strong>.
+          - titulo: Clique em <strong>Duplicar aula</strong>
+            onde: Aulas › Duplicar aula
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Duplicar aula</strong>.</p>
+              - tipo: figura
+                imagem: publicar-duplicar-curso/8
+                formato: jpg
+                alt: Janela Duplicar aula com o campo Duplicar para (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67
+                    topo: 68
+                    largura: 10
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Duplicar aula</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Sua aula foi duplicada.</strong> e a cópia entra no módulo que você escolheu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Despublicar apaga o conteúdo?
+            html: <p>Não. O curso, o módulo ou a aula continua no painel. Ele só fica escondido dos alunos até você publicar de novo.</p>
+          - pergunta: Despubliquei o curso. Preciso despublicar os módulos também?
+            html: <p>Não. Com o curso fora do ar, os alunos não veem nada dele. Use o menu do módulo ou da aula quando quiser esconder só uma parte.</p>
+          - pergunta: Posso copiar o curso sem os módulos?
+            html: <p>Sim. Deixe <strong>Duplicar todos os módulos</strong> desmarcado. A cópia vem só com o curso, sem módulos e sem aulas.</p>
+          - pergunta: Os alunos do curso original veem a cópia?
+            html: <p>Não sozinhos. A cópia não entra nos produtos. Coloque o curso nos <strong>Entregáveis</strong> do produto. <a href="guia:primeiros-passos/organizacao">Veja como cursos e produtos se ligam</a>.</p>
+relacionados:
+  - plataformas/certificado-curso
+  - plataformas/adicionar-alunos
+  - plataformas/criar-modulo
+  - primeiros-passos/organizacao

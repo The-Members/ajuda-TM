@@ -1,0 +1,274 @@
+slug: produtos/configuracoes-produto
+area: produtos
+idioma: pt
+titulo: Como configurar um produto
+resumo: Na aba Configurações do produto você muda o nome e a descrição, escolhe os e-mails automáticos e informa os contatos de suporte.
+resumo_busca: "Mude as configurações de um produto em Produtos › Editar › Configurações: nome, descrição, e-mails automáticos, contatos de suporte e pixel de vendas. Depois, salve."
+palavras_chave:
+  - configurações do produto
+  - editar produto
+  - nome do produto
+  - descrição
+  - e-mail de primeiro acesso
+  - e-mail de nova assinatura
+  - suporte
+  - WhatsApp de suporte
+  - e-mail de suporte
+  - página de vendas
+  - pixel
+  - salvar produto
+fatos:
+  - <b>7</b> passos
+  - Tudo só vale depois de <b>Salvar produto</b>
+  - <b>Checkout</b> não muda depois de criado
+  - "Pixel: <b>Meta</b>, <b>Google</b> e <b>TikTok</b>"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai abrir a aba <strong>Configurações</strong> de um produto, ajustar o que precisa e salvar. Os preços e as formas de pagamento não ficam aqui: ficam nas ofertas do produto.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto criado. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong> no produto
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página do produto.</p>
+              - tipo: figura
+                imagem: lista-produtos/1
+                formato: jpg
+                alt: Lista de produtos com o botão Editar de um produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 59
+                    largura: 6
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Clique na aba <strong>Configurações</strong>
+            onde: Produtos › Produto
+            blocos:
+              - tipo: texto
+                html: <p>A aba mostra tudo o que você pode mudar no produto, de cima para baixo.</p>
+              - tipo: figura
+                imagem: configuracoes-produto/1
+                formato: jpg
+                alt: Página do produto com a aba Configurações aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17
+                    topo: 23.4
+                    largura: 10.75
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 14.88
+                    topo: 34.4
+                    largura: 20.12
+                    altura: 9.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                  - letra: B
+                    html: O nome do produto e o link do checkout.
+          - titulo: Mude o nome e a descrição, se precisar
+            onde: Configurações › Informações básicas do produto
+            blocos:
+              - tipo: texto
+                html: <p>O nome é obrigatório. A descrição aparece para o comprador. Sem ideia? Clique em <strong>Gerar com IA</strong>.</p>
+              - tipo: figura
+                imagem: configuracoes-produto/2
+                formato: jpg
+                alt: Informações básicas do produto com nome e descrição de exemplo, e os e-mails automáticos ligados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 25
+                    largura: 79.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 81.5
+                    topo: 32
+                    largura: 10.62
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 12.38
+                    topo: 36.6
+                    largura: 79.75
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do Produto</strong>.
+                  - letra: B
+                    html: <strong>Gerar com IA</strong>.
+                  - letra: C
+                    html: <strong>Descrição</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Checkout</strong> e <strong>Id do produto no checkout</strong> aparecem logo abaixo, só para consulta. Eles não mudam depois que o produto é criado.</p>
+          - titulo: Ligue ou desligue os e-mails automáticos
+            onde: Configurações › Configurações de Notificação por E-mail
+            blocos:
+              - tipo: texto
+                html: <p>Ligado (azul), o e-mail é enviado. Desligado, não.</p>
+              - tipo: figura
+                imagem: configuracoes-produto/2
+                formato: jpg
+                alt: Chaves Email de primeiro acesso e Email de nova assinatura ligadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 88.6
+                    largura: 17.75
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 93.6
+                    largura: 17.62
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Email de primeiro acesso</strong>: o e-mail com o acesso, enviado para quem entra pela primeira vez."
+                  - letra: B
+                    html: "<strong>Email de nova assinatura</strong>: o e-mail enviado quando alguém assina o produto."
+          - titulo: Preencha os contatos de suporte
+            onde: Configurações › Suporte ao cliente
+            blocos:
+              - tipo: texto
+                html: <p>Diga ao comprador onde pedir ajuda. Todos os campos são opcionais.</p>
+              - tipo: figura
+                imagem: configuracoes-produto/3
+                formato: jpg
+                alt: Suporte ao cliente com página de vendas e e-mail de suporte de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 21
+                    largura: 79.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 31
+                    largura: 79.75
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 12.38
+                    topo: 40.6
+                    largura: 79.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Instagram ou página de vendas</strong>: o link começa com <code>https://</code>."
+                  - letra: B
+                    html: <strong>Email de suporte</strong>.
+                  - letra: C
+                    html: "<strong>WhatsApp de suporte</strong>: escolha o país e digite o número."
+          - titulo: Adicione um pixel de vendas, se você faz anúncios
+            onde: Configurações › Pixel de vendas
+            blocos:
+              - tipo: texto
+                html: <p>O pixel mede as vendas que vêm dos seus anúncios. Escolha a plataforma e cole o código dela. Cada pixel é salvo na hora, sem <strong>Salvar produto</strong>. <a href="guia:produtos/pixel-de-vendas">Veja como adicionar o pixel de vendas</a>.</p>
+              - tipo: figura
+                imagem: configuracoes-produto/4
+                formato: jpg
+                alt: Pixel de vendas com as abas Meta, Ads, Analytics e TikTok, o botão Adicionar pixel e, embaixo, Excluir produto e Salvar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 27
+                    largura: 79.75
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 38
+                    largura: 37.5
+                    altura: 7
+                  - letra: C
+                    esquerda: 12.38
+                    topo: 61.4
+                    largura: 10.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "As plataformas: <strong>Meta</strong>, <strong>Ads</strong>, <strong>Analytics</strong> e <strong>TikTok</strong>."
+                  - letra: B
+                    html: <strong>ID do pixel</strong>.
+                  - letra: C
+                    html: <strong>Adicionar pixel</strong>.
+          - titulo: Clique em <strong>Salvar produto</strong>
+            onde: Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Fica no fim da página. Aparece o aviso <strong>Produto atualizado com sucesso!</strong></p>
+              - tipo: figura
+                imagem: configuracoes-produto/4
+                formato: jpg
+                alt: Botão Salvar produto no fim da aba Configurações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.38
+                    topo: 88.2
+                    largura: 16.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar produto</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: "<p><strong>Atenção:</strong> se você sair da página sem salvar, as mudanças se perdem. <strong>Excluir produto</strong>, à esquerda, apaga o produto: só clique se for isso que você quer.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As configurações do produto estão salvas. Agora confira as ofertas, onde ficam o preço e as formas de pagamento. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso trocar o checkout de um produto?
+            html: <p>Não. <strong>Checkout</strong> e <strong>Id do produto no checkout</strong> ficam fixos depois que o produto é criado. Para usar outro checkout, <a href="guia:produtos/criar-produto">crie um produto novo</a>.</p>
+          - pergunta: Onde mudo o preço?
+            html: <p>Nas ofertas do produto, na aba <strong>Ofertas</strong>. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.</p>
+          - pergunta: Como desativo ou excluo o produto?
+            html: <p><strong>Excluir produto</strong> fica no fim desta aba e pede para você digitar EXCLUIR para confirmar. Veja <a href="guia:produtos/editar-desativar-excluir-produto#excluir">como excluir</a> e <a href="guia:produtos/editar-desativar-excluir-produto#desativar">como desativar um produto</a>.</p>
+          - pergunta: A aba do meu produto é diferente. Por quê?
+            html: <p>Produtos de checkout de fora (Hotmart, Eduzz…) mostram também <strong>Tipo de cobrança</strong>, que não muda, e a expiração do acesso. Produtos de evento presencial mostram as datas, o local e os participantes. <a href="guia:produtos/evento-presencial">Veja como vender ingressos de um evento presencial</a>.</p>
+relacionados:
+  - produtos/ofertas
+  - produtos/pixel-de-vendas
+  - produtos/editar-desativar-excluir-produto
+  - plataformas/email-boas-vindas

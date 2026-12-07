@@ -1,0 +1,298 @@
+slug: vendas/whatsapp-grupos
+area: vendas
+idioma: pt
+titulo: Como integrar o checkout com ferramentas de WhatsApp e grupos
+resumo: Avise o BotConversa, a SendFlow, a ZapFácil ou o Meu Grupo Vip a cada venda, Pix, boleto ou carrinho abandonado. A ligação é feita por um webhook do checkout.
+resumo_busca: Copie o link de webhook da sua ferramenta de WhatsApp (BotConversa, SendFlow, ZapFácil, Meu Grupo Vip) e crie um webhook em Vendas › Ferramentas › Webhooks com os eventos que disparam as mensagens.
+palavras_chave:
+  - whatsapp
+  - botconversa
+  - bot conversa
+  - sendflow
+  - send flow
+  - zapfácil
+  - zapfacil
+  - meu grupo vip
+  - grupo vip
+  - grupos de whatsapp
+  - automação de whatsapp
+  - mensagem automática
+  - abandono de carrinho
+  - pix gerado
+  - boleto gerado
+  - webhook
+  - integração
+fatos:
+  - Funciona com <b>qualquer</b> ferramenta que receba webhook
+  - <b>1 webhook</b> para cada ferramenta
+  - "Eventos úteis: <b>Aprovada</b>, <b>Pix gerado</b>, <b>Boleto gerado</b>, <b>Abandono de carrinho</b>"
+  - A mensagem é montada <b>na ferramenta</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar o checkout a uma ferramenta de WhatsApp, como <strong>BotConversa</strong>, <strong>SendFlow</strong>, <strong>ZapFácil</strong> ou <strong>Meu Grupo Vip</strong>. A cada evento escolhido, a ferramenta recebe os dados do comprador e envia a sua mensagem ou o link do grupo.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma conta na ferramenta de WhatsApp, com um plano que tenha webhook. No BotConversa, por exemplo, o webhook é do plano PRO.
+          - Acesso à aba <strong>Ferramentas</strong>, em <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja como usar as Ferramentas do checkout</a>.
+          - Saber o básico de um webhook do checkout ajuda. <a href="guia:vendas/webhooks-checkout">Veja como criar um webhook no checkout</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar. As telas usam dados de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Copie o link de webhook na sua ferramenta
+            onde: Sua ferramenta de WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Em outra aba, entre na ferramenta e crie um webhook. Ela gera um link (<strong>URL</strong>). Copie esse link.</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "<strong>BotConversa</strong>: <strong>Automações › Webhook › Criar Novo Webhook</strong>."
+                  - "<strong>SendFlow</strong>: crie uma automação do tipo <strong>API</strong> e copie o <strong>Link de Acionamento</strong>."
+                  - "<strong>ZapFácil</strong> e <strong>Meu Grupo Vip</strong>: procure a área de <strong>Webhooks</strong> ou <strong>Integrações</strong>."
+              - tipo: texto
+                html: <p>Os menus dessas ferramentas podem mudar. Na dúvida, veja a ajuda de cada uma.</p>
+          - titulo: Abra os <strong>Webhooks</strong>
+            onde: Menu › Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>No checkout, clique em <strong>Vendas</strong> e abra a aba <strong>Ferramentas</strong>. No cartão <strong>Webhooks</strong>, clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Webhooks e o botão Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 36.6
+                    largura: 28
+                    altura: 33
+                  - letra: B
+                    esquerda: 83.12
+                    topo: 59.4
+                    largura: 8.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Webhooks</strong>.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Novo webhook</strong>
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar novo webhook</strong>, à direita.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Página Webhooks com o botão Novo webhook (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Novo webhook</strong>.
+          - titulo: Digite o nome da ferramenta
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do webhook</strong>, use o nome da ferramenta, por exemplo "BotConversa". Assim você o encontra fácil na lista.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/1
+                formato: jpg
+                alt: Janela Criar novo webhook preenchida para o BotConversa (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 14.8
+                    largura: 27.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do webhook</strong>.
+          - titulo: Cole o link em <strong>URL</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Cole o link que você copiou da ferramenta no passo 1.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/1
+                formato: jpg
+                alt: Campo URL com um link de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 25.8
+                    largura: 27.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: "<strong>URL</strong>: o link da sua ferramenta."
+          - titulo: Escolha os <strong>Produtos</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Abra a lista <strong>Produtos</strong> e marque os produtos que vão disparar as mensagens. <strong>Todos</strong> marca todos eles.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/1
+                formato: jpg
+                alt: Campo Produtos com um produto escolhido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 36.2
+                    largura: 27.12
+                    altura: 10.4
+                legenda:
+                  - letra: A
+                    html: <strong>Produtos</strong>.
+          - titulo: Abra <strong>Eventos</strong> e desmarque <strong>Todos</strong>
+            onde: Webhooks › Novo webhook › Eventos
+            blocos:
+              - tipo: texto
+                html: <p>A lista já vem com <strong>Todos</strong> marcado. Desmarque para escolher só os eventos que vão gerar mensagens.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/2
+                formato: jpg
+                alt: Lista de eventos aberta, com Todos desmarcado e Aprovada marcada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 46.6
+                    largura: 27.12
+                    altura: 10.2
+                  - letra: B
+                    esquerda: 71.88
+                    topo: 61.4
+                    largura: 26.5
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Eventos</strong>.
+                  - letra: B
+                    html: <strong>Todos</strong>, desmarcado.
+          - titulo: Marque <strong>Aprovada</strong>
+            onde: Eventos › Transacional
+            blocos:
+              - tipo: texto
+                html: <p>Use para dar boas-vindas ou mandar o link do grupo a quem pagou.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/2
+                formato: jpg
+                alt: Evento Aprovada marcado no grupo Transacional
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.88
+                    topo: 85.2
+                    largura: 26.5
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: <strong>Aprovada</strong>.
+          - titulo: Marque os eventos de Pix, boleto e carrinho
+            onde: Eventos › Transacional e Outros
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Pix gerado</strong> e <strong>Boleto gerado</strong> para lembrar quem ainda não pagou. Marque <strong>Abandono de carrinho</strong> para chamar quem desistiu da compra.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/3
+                formato: jpg
+                alt: Eventos Pix gerado, Boleto gerado e Abandono de carrinho marcados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.88
+                    topo: 68.2
+                    largura: 26.5
+                    altura: 9
+                  - letra: B
+                    esquerda: 71.88
+                    topo: 92
+                    largura: 26.5
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Pix gerado</strong> e <strong>Boleto gerado</strong>.
+                  - letra: B
+                    html: <strong>Abandono de carrinho</strong>, em <strong>Outros</strong>.
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Feche a lista de eventos e confira os campos. O webhook aparece na lista, ligado.</p>
+              - tipo: figura
+                imagem: vendas-whatsapp-grupos/1
+                formato: jpg
+                alt: Botão Criar webhook no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.88
+                    topo: 90.8
+                    largura: 10.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar webhook</strong>.
+          - titulo: Teste e ative na ferramenta
+            onde: Sua ferramenta de WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Na ferramenta, confira se os dados chegaram e monte a mensagem com eles. No BotConversa, deixe o webhook em <strong>TESTE</strong> até ver os dados e depois mude para <strong>ATIVO</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A cada evento marcado, a sua ferramenta recebe os dados do comprador e envia a mensagem no WhatsApp.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Uso mais de uma ferramenta. Como faço?
+            html: <p>Crie um webhook para cada ferramenta, cada um com o link dela. Você pode escolher eventos diferentes em cada um.</p>
+          - pergunta: Como sei se o aviso foi enviado?
+            html: <p>Abra o pedido em <strong>Vendas</strong> e veja a aba <strong>Histórico</strong>. Ela mostra os webhooks enviados. <a href="guia:vendas/detalhes-pedido">Veja os detalhes de um pedido</a>.</p>
+          - pergunta: A ferramenta parou de receber. O que confiro?
+            html: <p>Veja se a chave de <strong>Status</strong> do webhook está ligada e se o link ainda é o mesmo na ferramenta. <a href="guia:vendas/webhooks-checkout#editar">Veja como editar ou desligar um webhook</a>.</p>
+          - pergunta: Preciso de uma ferramenta para recuperar vendas pelo WhatsApp?
+            html: <p>Não. A <strong>Recovery AI</strong> do checkout faz isso sem outra ferramenta. <a href="guia:vendas/recovery-ai">Veja como usar a Recovery AI</a>.</p>
+relacionados:
+  - vendas/webhooks-checkout
+  - vendas/automacoes
+  - vendas/integrar-crm
+  - vendas/recovery-ai

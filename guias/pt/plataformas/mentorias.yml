@@ -1,0 +1,185 @@
+slug: plataformas/mentorias
+area: plataformas
+idioma: pt
+titulo: Como acompanhar suas mentorias
+resumo: A tela Insights mostra, num só lugar, o que precisa da sua atenção nas mentorias.
+resumo_busca: Filtros, resumo do dia e as abas da área de Mentorias.
+palavras_chave:
+  - mentorias
+  - mentoria
+  - insights
+  - reuniões
+  - agenda
+  - mentorados
+  - tarefas
+  - bot
+  - tags
+fatos:
+  - Recurso em <b>BETA</b>
+  - <b>6</b> abas
+  - Filtro de período e de mentoria
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir Mentorias, filtrar os números e ver o que fazer primeiro.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra Mentorias
+            onde: Menu › Plataformas › Mentorias › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Mentorias</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Cartão Mentorias com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.12
+                    topo: 46.4
+                    largura: 6.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Abrir</strong> de Mentorias.
+          - titulo: Escolha o período e a mentoria
+            onde: Mentorias › Insights › Filtros da dashboard
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o <strong>Período</strong> e a <strong>Mentoria</strong>. Depois, clique em <strong>Aplicar</strong>.</p>
+              - tipo: figura
+                imagem: mentorias/1
+                formato: jpg
+                alt: Tela Insights de Mentorias com os filtros de período e mentoria e o botão Aplicar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.12
+                    topo: 41.4
+                    largura: 12.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 73.38
+                    topo: 41.4
+                    largura: 16
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 89.38
+                    topo: 41.4
+                    largura: 7
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "Período. Exemplo: <strong>14 dias</strong>."
+                  - letra: B
+                    html: Mentoria. <strong>Todas</strong> mostra tudo junto.
+                  - letra: C
+                    html: Botão <strong>Aplicar</strong>.
+          - titulo: Veja o que fazer primeiro
+            onde: Mentorias › Insights › Resumo operacional
+            blocos:
+              - tipo: texto
+                html: <p>Cada bloco mostra um número e um link. Clique no link para resolver.</p>
+              - tipo: figura
+                imagem: mentorias/1
+                formato: jpg
+                alt: "Blocos do Resumo operacional: Reservas a aprovar, Tarefas a rever, Confirmadas e Mentorias ativas"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.5
+                    topo: 62.4
+                    largura: 46
+                    altura: 20.8
+                  - letra: B
+                    esquerda: 51.88
+                    topo: 62.4
+                    largura: 46.12
+                    altura: 20.8
+                  - letra: C
+                    esquerda: 6.5
+                    topo: 82.6
+                    largura: 46
+                    altura: 17.4
+                  - letra: D
+                    esquerda: 51.88
+                    topo: 82.6
+                    largura: 46.12
+                    altura: 17.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Reservas a aprovar</strong>: pedidos de horário esperando você."
+                  - letra: B
+                    html: "<strong>Tarefas a rever</strong>: envios dos alunos sem resposta."
+                  - letra: C
+                    html: "<strong>Confirmadas</strong>: encontros marcados nos próximos dias."
+                  - letra: D
+                    html: "<strong>Mentorias ativas</strong>: programas em andamento."
+          - titulo: Use as abas e os botões do topo
+            onde: Mentorias › topo da página
+            blocos:
+              - tipo: texto
+                html: <p>As abas levam para cada parte. Os botões criam uma reunião na hora.</p>
+              - tipo: figura
+                imagem: mentorias/1
+                formato: jpg
+                alt: Abas Insights, Mentorias, Agenda, Reuniões, Integrações e Tags, e os botões Criar reunião agora e Adicionar bot na reunião agora
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.75
+                    topo: 25.6
+                    largura: 40.38
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 66.5
+                    topo: 24.4
+                    largura: 12.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 79.38
+                    topo: 24.4
+                    largura: 18.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "Abas: <strong>Insights</strong>, <strong>Mentorias</strong>, <strong>Agenda</strong>, <strong>Reuniões</strong>, <strong>Integrações</strong> e <strong>Tags</strong>."
+                  - letra: B
+                    html: <strong>Criar reunião agora</strong>.
+                  - letra: C
+                    html: <strong>Adicionar bot na reunião agora</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que precisa da sua atenção nas mentorias.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que quer dizer BETA?
+            html: <p>É um recurso novo. Ele pode mudar um pouco com o tempo.</p>
+          - pergunta: Como crio uma mentoria nova?
+            html: <p>Em <a href="guia:plataformas/visao-geral#passo-a-passo"><strong>Plataformas</strong></a>, clique em <strong>Criar mentoria</strong> no cartão Mentorias.</p>
+relacionados:
+  - plataformas/abas-mentorias
+  - plataformas/criar-mentoria
+  - plataformas/grupos
+  - plataformas/revisar-tarefas
+  - plataformas/visao-geral

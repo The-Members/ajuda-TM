@@ -1,0 +1,382 @@
+slug: plataformas/nome-descricao-termos
+area: plataformas
+idioma: pt
+titulo: Como alterar o nome, a descrição, os termos de uso e a política de privacidade
+resumo: Mude o nome e a descrição da sua plataforma e coloque os termos de uso e a política de privacidade no rodapé.
+resumo_busca: Em Edição › Informações & SEO mude o nome e a descrição da plataforma; em Edição › Footer escreva os Termos de uso e as Políticas de privacidade.
+palavras_chave:
+  - nome da plataforma
+  - mudar nome
+  - alterar nome
+  - descrição da plataforma
+  - descrição
+  - seo
+  - informações & seo
+  - termos de uso
+  - termos de serviço
+  - política de privacidade
+  - políticas de privacidade
+  - privacidade
+  - lgpd
+  - disclaimer
+  - documentação jurídica
+  - rodapé
+  - footer
+  - termos e ajuda
+  - edição
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição</b>
+  - <b>Nome da plataforma</b> é obrigatório
+  - Descrição com até <b>191</b> caracteres
+  - Termos e política ficam no rodapé, em <b>Termos e ajuda</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai mudar o nome e a descrição da sua plataforma. Depois você vê como colocar os termos de uso e a política de privacidade no rodapé.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - "O texto dos seus termos e da sua política. A TheMembers não tem um modelo pronto: peça ao seu advogado ou ao jurídico da sua empresa."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Primeiro, o nome e a descrição da plataforma.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Informações &amp; SEO</strong>
+            onde: Plataforma do aluno › Edição › Informações & SEO
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito. <strong>Informações &amp; SEO</strong> fica perto do fim da lista.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com as opções Footer e Informações & SEO
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 88.8
+                    largura: 35
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Informações &amp; SEO</strong>.
+          - titulo: Digite o nome
+            onde: Edição › Informações & SEO
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome da plataforma</strong>, digite o nome que os alunos vão ver. Esse campo é obrigatório.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/1
+                formato: jpg
+                alt: Informações & SEO com os campos Nome da plataforma e Descrição da plataforma e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.12
+                    topo: 17.8
+                    largura: 35.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da plataforma</strong>.
+          - titulo: Escreva a descrição
+            onde: Edição › Informações & SEO
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição da plataforma</strong>, escreva um resumo curto do que a sua plataforma ensina. Use até 191 caracteres.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/1
+                formato: jpg
+                alt: Informações & SEO com os campos Nome da plataforma e Descrição da plataforma e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.12
+                    topo: 29
+                    largura: 35.88
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição da plataforma</strong>. O número ao lado conta os caracteres.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Informações & SEO
+            blocos:
+              - tipo: texto
+                html: <p>O nome e a descrição só mudam quando você salva. Aparece a mensagem <strong>Dados alterados com sucesso!</strong>.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/1
+                formato: jpg
+                alt: Informações & SEO com os campos Nome da plataforma e Descrição da plataforma e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 42.8
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A sua plataforma tem um nome novo. Ele aparece na aba do navegador e na página de login, em <strong>Acesse à …</strong>.</p>
+  - id: termos
+    rotulo: Outra tarefa
+    titulo: Colocar os termos de uso
+    nota: Os termos de uso ficam numa página própria. O aluno abre essa página pelo rodapé.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Footer</strong>
+            onde: Plataforma do aluno › Edição › Footer
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Edição</strong>, clique em <strong>Footer</strong> (rodapé).</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com as opções Footer e Informações & SEO
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 80
+                    largura: 35
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Footer</strong>.
+          - titulo: Confira o rodapé e clique em <strong>Termos de uso</strong>
+            onde: Edição › Footer
+            blocos:
+              - tipo: texto
+                html: <p>A chave <strong>Ativar footer?</strong> precisa estar azul, ou o rodapé não aparece. Ela vale na hora em que você clica. Depois, clique em <strong>Termos de uso</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/9
+                formato: jpg
+                alt: Footer com a chave Ativar footer? e os botões Termos de uso e Políticas de privacidade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 12.2
+                    largura: 11.88
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 17.8
+                    largura: 14.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar footer?</strong> ligada.
+                  - letra: B
+                    html: Botão <strong>Termos de uso</strong>.
+          - titulo: Cole o texto
+            onde: Edição › Footer › Termos de uso
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Termos de uso</strong>. Apague o texto que estiver lá e cole o seu. A barra de cima tem negrito, títulos e listas.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/2
+                formato: jpg
+                alt: Janela Termos de uso com um texto de exemplo e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 21.5
+                    topo: 24.8
+                    largura: 57
+                    altura: 22.6
+                legenda:
+                  - letra: A
+                    html: Caixa do texto.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Footer › Termos de uso
+            blocos:
+              - tipo: texto
+                html: <p>A janela fecha sozinha depois de salvar. <strong>Cancelar</strong> fecha sem guardar.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/2
+                formato: jpg
+                alt: Janela Termos de uso com um texto de exemplo e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.12
+                    topo: 49
+                    largura: 7.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Veja a página dos termos
+            onde: Plataforma do aluno › Rodapé › Termos de uso
+            blocos:
+              - tipo: texto
+                html: <p>No fim da vitrine, em <strong>Termos e ajuda</strong>, clique em <strong>Termos de uso</strong>. A página mostra o seu texto.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/10
+                formato: jpg
+                alt: Rodapé da vitrine com a coluna Termos e ajuda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62
+                    topo: 52.8
+                    largura: 13.5
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: <strong>Termos e ajuda</strong>, com <strong>Termos de uso</strong> e <strong>Políticas de privacidade</strong>.
+              - tipo: figura
+                imagem: nome-descricao-termos/4
+                formato: jpg
+                alt: Página Termos de uso com um texto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5
+                    topo: 18
+                    largura: 58
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: A página dos termos, com o seu texto (aqui, um texto de exemplo).
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os seus termos de uso estão no rodapé da plataforma.</p>
+  - id: privacidade
+    rotulo: Outra tarefa
+    titulo: Colocar a política de privacidade
+    nota: A política de privacidade fica ao lado dos termos, no mesmo rodapé.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Políticas de privacidade</strong>
+            onde: Edição › Footer
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Edição › Footer</strong>, confira se <strong>Ativar footer?</strong> está azul. Depois, clique em <strong>Políticas de privacidade</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/9
+                formato: jpg
+                alt: Footer com a chave Ativar footer? e os botões Termos de uso e Políticas de privacidade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.38
+                    topo: 17.8
+                    largura: 19.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Políticas de privacidade</strong>.
+          - titulo: Cole o texto
+            onde: Edição › Footer › Políticas de privacidade
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Políticas de privacidade</strong>. Apague o texto que estiver lá e cole o seu.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/3
+                formato: jpg
+                alt: Janela Políticas de privacidade com um texto de exemplo e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 21.5
+                    topo: 24.8
+                    largura: 57
+                    altura: 22.6
+                legenda:
+                  - letra: A
+                    html: Caixa do texto.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Footer › Políticas de privacidade
+            blocos:
+              - tipo: texto
+                html: <p>A janela fecha sozinha depois de salvar.</p>
+              - tipo: figura
+                imagem: nome-descricao-termos/3
+                formato: jpg
+                alt: Janela Políticas de privacidade com um texto de exemplo e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.12
+                    topo: 49
+                    largura: 7.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A sua política de privacidade está no rodapé, em <strong>Termos e ajuda › Políticas de privacidade</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A TheMembers tem um modelo de termos ou de política?
+            html: <p>Não. Esses textos são do seu negócio. Peça ao seu advogado ou ao jurídico da sua empresa.</p>
+          - pergunta: O aluno precisa entrar na plataforma para ler os termos?
+            html: <p>Não. As páginas de termos e de política abrem sem login, pelo rodapé.</p>
+          - pergunta: Os termos não aparecem no rodapé. O que faço?
+            html: <p>Em <strong>Edição › Footer</strong>, ligue a chave <strong>Ativar footer?</strong>. Sem ela, o rodapé fica escondido.</p>
+          - pergunta: O nome não salva. Por quê?
+            html: <p>O <strong>Nome da plataforma</strong> não pode ficar vazio. E a descrição aceita até 191 caracteres.</p>
+relacionados:
+  - plataformas/html-personalizado
+  - plataformas/vitrine-menu-cabecalho-rodape
+  - plataformas/aparencia
+  - plataformas/pagina-login

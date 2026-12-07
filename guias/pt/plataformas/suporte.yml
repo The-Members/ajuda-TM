@@ -1,0 +1,301 @@
+slug: plataformas/suporte
+area: plataformas
+idioma: pt
+titulo: Como acompanhar os tickets de suporte
+resumo: Veja os pedidos de ajuda que os alunos enviam, responda a cada um e encerre o ticket quando o problema estiver resolvido.
+resumo_busca: "Em Alunos › Suporte: encontre os tickets dos alunos, responda e encerre."
+palavras_chave:
+  - suporte
+  - tickets
+  - ticket
+  - chamado
+  - pedido de ajuda
+  - responder ticket
+  - encerrar ticket
+  - abertos
+  - fechados
+  - gerenciar
+fatos:
+  - "<b>2</b> status: Aberto e Fechado"
+  - Busca por aluno ou título
+  - Resposta pelo próprio painel
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a lista de tickets, achar os que estão abertos e responder ao aluno. Um ticket é um pedido de ajuda que o aluno envia pela área de membros.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Alunos na sua plataforma. Eles abrem os tickets pela área de membros. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o <strong>Suporte</strong>
+            onde: Plataformas › Área de membros › Alunos › Suporte
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, clique na aba <strong>Alunos</strong>. No menu à esquerda, clique em <strong>Suporte</strong>.</p>
+              - tipo: figura
+                imagem: suporte/1
+                formato: jpg
+                alt: Lista de tickets de suporte com aluno, título, status e o botão Gerenciar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 62
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Clique em <strong>Suporte</strong>.
+          - titulo: Encontre um ticket
+            onde: Plataformas › Área de membros › Alunos › Suporte
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra o aluno, o título do ticket e o status. Use a busca ou os filtros para achar um ticket.</p>
+              - tipo: figura
+                imagem: suporte/1
+                formato: jpg
+                alt: Lista de tickets de suporte com aluno, título, status e o botão Gerenciar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 52
+                    largura: 45.75
+                    altura: 10.4
+                  - letra: B
+                    esquerda: 75
+                    topo: 52
+                    largura: 9.5
+                    altura: 10.4
+                  - letra: C
+                    esquerda: 84.75
+                    topo: 52
+                    largura: 11.25
+                    altura: 10.4
+                legenda:
+                  - letra: A
+                    html: Digite o nome do aluno ou o título do ticket.
+                  - letra: B
+                    html: "<strong>Filtrar status</strong>: <strong>Todos</strong>, <strong>Abertos</strong> ou <strong>Fechados</strong>."
+                  - letra: C
+                    html: "<strong>Filtrar comunidades</strong>: mostra os tickets de uma comunidade."
+          - titulo: Mostre só os tickets <strong>Abertos</strong>
+            onde: Plataformas › Área de membros › Alunos › Suporte
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Filtrar status</strong>, escolha <strong>Abertos</strong>. A lista mostra só os tickets que esperam resposta.</p>
+              - tipo: figura
+                imagem: suporte/2
+                formato: jpg
+                alt: Lista de tickets filtrada por Abertos, com um ticket e o botão Gerenciar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75
+                    topo: 55.8
+                    largura: 9.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Escolha <strong>Abertos</strong>.
+          - titulo: Abra o ticket
+            onde: Plataformas › Área de membros › Alunos › Suporte
+            blocos:
+              - tipo: texto
+                html: <p>No ticket que você quer responder, clique em <strong>Gerenciar</strong>.</p>
+              - tipo: figura
+                imagem: suporte/2
+                formato: jpg
+                alt: Lista de tickets filtrada por Abertos, com um ticket e o botão Gerenciar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.12
+                    topo: 74
+                    largura: 5.5
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 85.38
+                    topo: 73
+                    largura: 10.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Aberto</strong>: o ticket ainda não foi encerrado."
+                  - letra: B
+                    html: Clique em <strong>Gerenciar</strong>.
+          - titulo: Leia o pedido do aluno
+            onde: Plataformas › Área de membros › Alunos › Suporte › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>O ticket abre como uma conversa. Veja quem enviou e o que o aluno escreveu.</p>
+              - tipo: figura
+                imagem: suporte/3
+                formato: jpg
+                alt: Ticket aberto com o título, os dados do aluno, a mensagem, o campo de resposta e os botões Responder e Encerrar ticket (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.88
+                    topo: 27.2
+                    largura: 86.62
+                    altura: 8
+                  - letra: B
+                    esquerda: 8.25
+                    topo: 37.8
+                    largura: 28.5
+                    altura: 9
+                  - letra: C
+                    esquerda: 76
+                    topo: 50.2
+                    largura: 17.62
+                    altura: 15
+                legenda:
+                  - letra: A
+                    html: O título, a data e o status do ticket.
+                  - letra: B
+                    html: O nome, o e-mail e o telefone do aluno.
+                  - letra: C
+                    html: A mensagem do aluno.
+          - titulo: Escreva a resposta
+            onde: Plataformas › Área de membros › Alunos › Suporte › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo <strong>Escreva aqui...</strong> e digite a sua resposta.</p>
+              - tipo: figura
+                imagem: suporte/3
+                formato: jpg
+                alt: Ticket aberto com o título, os dados do aluno, a mensagem, o campo de resposta e os botões Responder e Encerrar ticket (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9
+                    topo: 69.4
+                    largura: 72.62
+                    altura: 13.8
+                legenda:
+                  - letra: A
+                    html: Escreva aqui. A barra de cima tem negrito, itálico e link.
+          - titulo: Envie a resposta
+            onde: Plataformas › Área de membros › Alunos › Suporte › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Responder</strong>.</p>
+              - tipo: figura
+                imagem: suporte/3
+                formato: jpg
+                alt: Ticket aberto com o título, os dados do aluno, a mensagem, o campo de resposta e os botões Responder e Encerrar ticket (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.88
+                    topo: 69.2
+                    largura: 13.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Responder</strong> fica ativo depois que você escreve.
+          - titulo: Encerre o ticket
+            onde: Plataformas › Área de membros › Alunos › Suporte › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>Quando o problema estiver resolvido, clique em <strong>Encerrar ticket</strong>.</p>
+              - tipo: figura
+                imagem: suporte/3
+                formato: jpg
+                alt: Ticket aberto com o título, os dados do aluno, a mensagem, o campo de resposta e os botões Responder e Encerrar ticket (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.12
+                    topo: 39.2
+                    largura: 14.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Encerrar ticket</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: "<p>Encerre só no fim: um ticket fechado não mostra mais o campo de resposta.</p>"
+          - titulo: Confira os tickets fechados
+            onde: Plataformas › Área de membros › Alunos › Suporte › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Filtrar status</strong>, escolha <strong>Fechados</strong>. Clique em <strong>Gerenciar</strong> para rever a conversa.</p>
+              - tipo: figura
+                imagem: suporte/4
+                formato: jpg
+                alt: Ticket fechado com a data de fechamento e a conversa entre o aluno e a plataforma (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.5
+                    topo: 28.6
+                    largura: 21
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 68.5
+                    topo: 64.2
+                    largura: 25.12
+                    altura: 14.6
+                legenda:
+                  - letra: A
+                    html: A data em que o ticket foi fechado e o status <strong>Fechado</strong>.
+                  - letra: B
+                    html: A resposta da plataforma na conversa.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno tem a sua resposta e o ticket está fechado. Volte em <strong>Abertos</strong> sempre que quiser ver os pedidos novos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como o aluno abre um ticket?
+            html: <p>Pela área de membros. O passo a passo para o aluno fica no guia <strong>Como abrir um ticket de suporte</strong> (em breve).</p>
+          - pergunta: Posso responder um ticket fechado?
+            html: <p>Não. Um ticket fechado mostra a conversa, mas não tem o campo de resposta.</p>
+          - pergunta: A lista está vazia. Está certo?
+            html: <p>Sim, se nenhum aluno abriu um ticket ainda. Os tickets aparecem aqui quando os alunos pedem ajuda.</p>
+          - pergunta: Qual a diferença entre tickets e dúvidas?
+            html: <p>Os tickets são pedidos de ajuda sobre a plataforma ou o acesso. As dúvidas são perguntas sobre o conteúdo de uma aula. <a href="guia:plataformas/duvidas">Veja como responder dúvidas</a>.</p>
+relacionados:
+  - plataformas/menu-alunos
+  - plataformas/duvidas
+  - plataformas/comentarios
+  - plataformas/adicionar-alunos

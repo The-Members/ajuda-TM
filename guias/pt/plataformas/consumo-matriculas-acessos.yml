@@ -1,0 +1,555 @@
+slug: plataformas/consumo-matriculas-acessos
+area: plataformas
+idioma: pt
+titulo: Como ver o consumo, as matrículas e os acessos dos alunos
+resumo: Veja quanto cada aluno já concluiu de um curso, tudo o que um aluno fez, quem está com a matrícula ativa ou inativa e quando os alunos entraram na plataforma.
+resumo_busca: "Em Relatórios: progresso por curso, consumo de um aluno, aula por aula, matrículas ativas ou inativas e acessos dos alunos."
+palavras_chave:
+  - relatório de consumo
+  - consumo de conteúdo
+  - progresso do aluno
+  - progresso por curso
+  - porcentagem de consumo
+  - consumo de um aluno
+  - progresso nas aulas
+  - aulas concluídas
+  - relatório de inscrições
+  - matrículas ativas
+  - matrículas inativas
+  - assinaturas
+  - relatório de logins
+  - acessos
+  - último acesso
+  - data de acesso
+fatos:
+  - <b>5</b> relatórios para acompanhar os alunos
+  - Busque <b>um aluno</b> pelo e-mail
+  - Até <b>2 anos</b> na tela
+  - Baixe o arquivo com <b>todas as linhas</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir os relatórios da <strong>Central de Relatórios</strong> que mostram o que os alunos fazem. Primeiro, quanto cada aluno concluiu de um curso. Depois, outras quatro tarefas.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Relatórios</strong>
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua plataforma e clique em <strong>Relatórios</strong>. A <strong>Central de Relatórios</strong> abre.</p>
+              - tipo: figura
+                imagem: relatorios/1
+                formato: jpg
+                alt: Central de Relatórios com a aba Relatórios
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 23
+                    largura: 6
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Relatórios</strong>.
+          - titulo: Clique em <strong>Consumo</strong> e abra <strong>Progresso por curso</strong>
+            onde: Relatórios › Catálogo › Consumo
+            blocos:
+              - tipo: texto
+                html: <p>Clique na categoria <strong>Consumo</strong>. No cartão <strong>Progresso por curso</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: metricas/3
+                formato: jpg
+                alt: Relatórios da categoria Consumo, com o cartão Progresso por curso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.12
+                    topo: 11.4
+                    largura: 7.12
+                    altura: 6
+                  - letra: B
+                    esquerda: 37.12
+                    topo: 34.8
+                    largura: 30.12
+                    altura: 28.8
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Consumo</strong>.
+                  - letra: B
+                    html: "<strong>Progresso por curso</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o curso
+            onde: Progresso por curso › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Curso</strong>, escolha o curso. Para ver um aluno só, digite o e-mail dele em <strong>Aluno</strong>.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/1
+                formato: jpg
+                alt: Filtros Aluno e Curso preenchidos no relatório Progresso por curso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 17.6
+                    largura: 22.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8
+                    topo: 51.2
+                    largura: 22.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Aluno</strong>: o e-mail completo ou o começo do nome. Opcional."
+                  - letra: B
+                    html: "<strong>Curso</strong>: o curso que você quer ver."
+          - titulo: Clique em <strong>Aplicar filtros</strong>
+            onde: Progresso por curso › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra uma linha para cada aluno no curso, inclusive quem nunca acessou.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/1
+                formato: jpg
+                alt: Botão Aplicar filtros no relatório Progresso por curso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 82
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Aplicar filtros</strong>: atualiza a tabela."
+          - titulo: Veja quanto cada aluno concluiu
+            onde: Progresso por curso › Tabela
+            blocos:
+              - tipo: texto
+                html: <p>Arraste a tabela para o lado até ver <strong>% CONCLUÍDO</strong>. Ela conta as aulas concluídas sobre o total de aulas do curso.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/1
+                formato: jpg
+                alt: Colunas % concluído, Aulas concluídas e Total de aulas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.12
+                    topo: 44.2
+                    largura: 13.12
+                    altura: 17.6
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 44.2
+                    largura: 25.38
+                    altura: 17.6
+                legenda:
+                  - letra: A
+                    html: "<strong>% CONCLUÍDO</strong>: quanto do curso o aluno concluiu."
+                  - letra: B
+                    html: <strong>AULAS CONCLUÍDAS</strong> e <strong>TOTAL DE AULAS</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p>Em <strong>Situação no curso</strong>, filtre por <strong>Concluído</strong>, <strong>Em andamento</strong> ou <strong>Nunca acessou</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê quanto cada aluno concluiu do curso. Para ter o arquivo, clique em <strong>Baixar</strong>. <a href="guia:plataformas/relatorios">Veja como baixar um relatório</a>.</p>
+  - id: um-aluno
+    rotulo: Outra tarefa
+    titulo: Ver tudo o que um aluno fez
+    nota: Todos os cursos de um aluno, com aulas abertas e concluídas, curtidas e avaliações.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Consumo de um aluno</strong>
+            onde: Relatórios › Catálogo › Consumo
+            blocos:
+              - tipo: texto
+                html: <p>Na categoria <strong>Consumo</strong>, clique em <strong>Abrir</strong> no cartão <strong>Consumo de um aluno</strong>.</p>
+              - tipo: figura
+                imagem: metricas/3
+                formato: jpg
+                alt: Cartão do relatório Consumo de um aluno
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.62
+                    topo: 64.4
+                    largura: 30.38
+                    altura: 29
+                legenda:
+                  - letra: A
+                    html: "<strong>Consumo de um aluno</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Digite o aluno e clique em <strong>Aplicar filtros</strong>
+            onde: Consumo de um aluno › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Aluno</strong>, digite o e-mail completo do aluno. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/2
+                formato: jpg
+                alt: Filtro Aluno preenchido e botão Aplicar filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 45.6
+                    largura: 22.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8
+                    topo: 70.6
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Aluno</strong>: o e-mail do aluno."
+                  - letra: B
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja o resultado, curso a curso
+            onde: Consumo de um aluno › Tabela
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um curso em que o aluno teve atividade no período. Os totais são de todo o histórico.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/2
+                formato: jpg
+                alt: Resultado do relatório Consumo de um aluno com curso, porcentagem e aulas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.75
+                    topo: 48.6
+                    largura: 8.5
+                    altura: 17.2
+                  - letra: B
+                    esquerda: 61.25
+                    topo: 48.6
+                    largura: 13.25
+                    altura: 17.2
+                  - letra: C
+                    esquerda: 73.5
+                    topo: 48.6
+                    largura: 23.75
+                    altura: 17.2
+                legenda:
+                  - letra: A
+                    html: <strong>CURSO</strong>.
+                  - letra: B
+                    html: "<strong>% DO CURSO</strong>: quanto do curso ele concluiu."
+                  - letra: C
+                    html: <strong>AULAS CONCLUÍDAS</strong> e <strong>TOTAL DE AULAS</strong>. Arraste para o lado para ver curtidas, avaliações e acessos.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê tudo o que o aluno fez em cada curso.</p>
+  - id: aula-por-aula
+    rotulo: Outra tarefa
+    titulo: Ver o progresso aula por aula
+    nota: Quanto cada aluno assistiu de cada aula e se concluiu.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Progresso nas aulas</strong>
+            onde: Relatórios › Catálogo › Consumo
+            blocos:
+              - tipo: texto
+                html: <p>Na categoria <strong>Consumo</strong>, clique em <strong>Abrir</strong> no cartão <strong>Progresso nas aulas</strong>.</p>
+              - tipo: figura
+                imagem: metricas/3
+                formato: jpg
+                alt: Cartão do relatório Progresso nas aulas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 34.8
+                    largura: 30.25
+                    altura: 28.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Progresso nas aulas</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o curso, o módulo e a aula
+            onde: Progresso nas aulas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o <strong>Curso</strong>. Depois, se quiser, o <strong>Módulo</strong> e a <strong>Aula</strong>. Em <strong>Concluiu a aula</strong>, escolha <strong>Sim</strong> ou <strong>Não</strong>. Clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/3
+                formato: jpg
+                alt: Filtros Curso, Módulo, Aula e Concluiu a aula no relatório Progresso nas aulas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 28
+                    largura: 22.75
+                    altura: 28.6
+                  - letra: B
+                    esquerda: 8
+                    topo: 57.4
+                    largura: 22.75
+                    altura: 10.8
+                  - letra: C
+                    esquerda: 8
+                    topo: 82
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Curso</strong>, <strong>Módulo</strong> e <strong>Aula</strong>: cada um abre depois do anterior."
+                  - letra: B
+                    html: "<strong>Concluiu a aula</strong>: <strong>Sim</strong> ou <strong>Não</strong>."
+                  - letra: C
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja quanto cada aluno assistiu
+            onde: Progresso nas aulas › Tabela
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um aluno em uma aula.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/3
+                formato: jpg
+                alt: Colunas % assistido e Concluiu no relatório Progresso nas aulas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 51.12
+                    topo: 46.2
+                    largura: 14.5
+                    altura: 39.6
+                  - letra: B
+                    esquerda: 64.62
+                    topo: 46.2
+                    largura: 8.5
+                    altura: 39.6
+                legenda:
+                  - letra: A
+                    html: "<strong>% ASSISTIDO</strong>: quanto da aula o aluno assistiu."
+                  - letra: B
+                    html: "<strong>CONCLUIU</strong>: se ele concluiu a aula."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê o progresso de cada aluno em cada aula.</p>
+  - id: matriculas
+    rotulo: Outra tarefa
+    titulo: Ver as matrículas ativas ou inativas
+    nota: Quem está com acesso ativo, inativo, cancelado ou expirado em cada produto.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Alunos e matrículas</strong>
+            onde: Relatórios › Catálogo › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na categoria <strong>Alunos</strong>. No cartão <strong>Alunos e matrículas</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: exportar-alunos/1
+                formato: jpg
+                alt: Categoria Alunos com os cartões Alunos e matrículas e Acessos à plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 42.8
+                    largura: 6.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Alunos</strong>.
+                  - letra: B
+                    html: "<strong>Alunos e matrículas</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha a situação e clique em <strong>Aplicar filtros</strong>
+            onde: Alunos e matrículas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Situação</strong> e marque, por exemplo, <strong>Ativa</strong> ou <strong>Inativa</strong>. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/4
+                formato: jpg
+                alt: Lista Situação aberta com Ativa, Inativa, Cancelada e outras (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.12
+                    topo: 31
+                    largura: 27
+                    altura: 39.2
+                  - letra: B
+                    esquerda: 8
+                    topo: 69.2
+                    largura: 22.75
+                    altura: 7
+                  - letra: C
+                    esquerda: 8
+                    topo: 90
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "As situações: <strong>Ativa</strong>, <strong>Inativa</strong>, <strong>Cancelada</strong>, <strong>Reembolsada</strong>, <strong>Chargeback</strong>, <strong>Pendente</strong>, <strong>Expirada</strong>, <strong>Removida</strong> e <strong>Outro</strong>. Dá para marcar mais de uma."
+                  - letra: B
+                    html: <strong>Situação</strong>.
+                  - letra: C
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja a situação de cada matrícula
+            onde: Alunos e matrículas › Tabela
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é a matrícula de um aluno em um produto, com a data de entrada, o vencimento e o cancelamento.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/4
+                formato: jpg
+                alt: Coluna Situação no relatório Alunos e matrículas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.25
+                    topo: 32.6
+                    largura: 10
+                    altura: 38.6
+                legenda:
+                  - letra: A
+                    html: <strong>SITUAÇÃO</strong> da matrícula no produto.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê quais matrículas estão ativas ou inativas.</p>
+  - id: acessos
+    rotulo: Outra tarefa
+    titulo: Ver quando os alunos acessaram
+    nota: Cada entrada na área de membros, com dia, hora e aparelho. Ou quem não entrou no período.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Acessos à plataforma</strong>
+            onde: Relatórios › Catálogo › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na categoria <strong>Alunos</strong>, clique em <strong>Abrir</strong> no cartão <strong>Acessos à plataforma</strong>.</p>
+              - tipo: figura
+                imagem: exportar-alunos/1
+                formato: jpg
+                alt: Cartão do relatório Acessos à plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Acessos à plataforma</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o que mostrar e clique em <strong>Aplicar filtros</strong>
+            onde: Acessos à plataforma › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o período em <strong>Data do acesso</strong>. Em <strong>Mostrar</strong>, escolha <strong>Acessos</strong> ou <strong>Não acessou no período</strong>. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/5
+                formato: jpg
+                alt: Filtros Mostrar e Agrupar por no relatório Acessos à plataforma (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 42
+                    largura: 22.75
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 8
+                    topo: 53.8
+                    largura: 22.75
+                    altura: 17
+                  - letra: C
+                    esquerda: 8
+                    topo: 84.6
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Mostrar</strong>: <strong>Acessos</strong>, ou <strong>Não acessou no período</strong> para ver quem tem assinatura ativa e não entrou."
+                  - letra: B
+                    html: "<strong>Agrupar por</strong>: <strong>Cada acesso</strong>, <strong>Aluno</strong> ou <strong>Dia</strong>. Só vale para <strong>Acessos</strong>."
+                  - letra: C
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja a data e o aparelho
+            onde: Acessos à plataforma › Tabela
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um acesso, com o navegador e o sistema.</p>
+              - tipo: figura
+                imagem: consumo-matriculas-acessos/5
+                formato: jpg
+                alt: Colunas Data do acesso e Aparelho (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.5
+                    topo: 49.2
+                    largura: 14.75
+                    altura: 12.6
+                  - letra: B
+                    esquerda: 73.25
+                    topo: 49.2
+                    largura: 11
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: "<strong>DATA DO ACESSO</strong>: dia e hora."
+                  - letra: B
+                    html: "<strong>APARELHO</strong>: computador, celular ou tablet."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê quando e como os alunos entraram na plataforma.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que o aluno aparece com 0%?
+            html: <p>A porcentagem conta só as aulas concluídas. Se o aluno abriu as aulas e não concluiu nenhuma, ele fica com 0%.</p>
+          - pergunta: Como recebo esses relatórios por e-mail?
+            html: <p>Salve o relatório como modelo e agende o envio. <a href="guia:plataformas/relatorios#envio-automatico">Veja como receber o relatório por e-mail</a>.</p>
+          - pergunta: Como vejo os alunos que não entram há muitos dias?
+            html: <p>Abra o relatório <strong>Alunos inativos</strong>, na categoria <strong>Alunos</strong>. Ele mostra quem tem assinatura ativa e não acessa há alguns dias.</p>
+          - pergunta: Onde vejo os dados de um aluno?
+            html: <p>No perfil do aluno, na aba <strong>Alunos</strong>. <a href="guia:plataformas/gerenciar-aluno">Veja como buscar e gerenciar um aluno</a>.</p>
+relacionados:
+  - plataformas/relatorios
+  - plataformas/exportar-alunos
+  - plataformas/gerenciar-aluno
+  - primeiros-passos/metricas

@@ -1,0 +1,165 @@
+slug: plataformas/visao-geral
+area: plataformas
+idioma: pt
+titulo: Como encontrar o que você entrega em Plataformas
+resumo: Plataformas reúne tudo o que o seu cliente recebe depois de comprar. Veja onde fica cada parte.
+resumo_busca: "Os 4 tipos de entrega: área de membros, mentorias, grupos e vídeos."
+palavras_chave:
+  - plataformas
+  - área de membros
+  - mentorias
+  - grupos
+  - vídeos
+  - theplayer
+  - entrega
+  - criar
+fatos:
+  - <b>4</b> tipos de entrega
+  - Botão <b>Criar</b> para começar algo novo
+  - Botão <b>Abrir</b> para gerenciar
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir Plataformas, conhecer os 4 tipos de entrega e criar ou abrir cada um.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Plataformas</strong> no menu
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>É o ícone de quadradinhos, logo abaixo de <strong>Início</strong>.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Tela Plataformas com os cartões Área de membros, Mentorias, Grupos e Vídeos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 17.8
+                    largura: 3.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Ícone de <strong>Plataformas</strong> no menu.
+          - titulo: Conheça os 4 tipos de entrega
+            onde: Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>Cada cartão é um jeito de entregar o que você vende.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Os quatro cartões da tela Plataformas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.12
+                    topo: 27.4
+                    largura: 46
+                    altura: 29
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 27.4
+                    largura: 46.12
+                    altura: 29
+                  - letra: C
+                    esquerda: 6.12
+                    topo: 56.6
+                    largura: 46
+                    altura: 36.6
+                  - letra: D
+                    esquerda: 52.12
+                    topo: 56.6
+                    largura: 46.12
+                    altura: 36.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Área de membros</strong>: seus cursos e aulas."
+                  - letra: B
+                    html: "<strong>Mentorias</strong>: encontros e acompanhamento dos mentorados."
+                  - letra: C
+                    html: "<strong>Grupos</strong>: grupos de WhatsApp e Telegram para quem compra."
+                  - letra: D
+                    html: "<strong>Vídeos</strong>: seus vídeos e o espaço usado."
+          - titulo: Clique em <strong>Criar</strong> para começar algo novo
+            onde: Plataformas › Criar
+            blocos:
+              - tipo: texto
+                html: "<p>Escolha o que quer criar: <strong>Curso</strong>, <strong>Mentoria</strong> ou <strong>Grupo</strong>.</p>"
+              - tipo: figura
+                imagem: plataformas/2
+                formato: jpg
+                alt: Menu do botão Criar aberto, com as opções Curso, Mentoria e Grupo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.12
+                    topo: 16.8
+                    largura: 10.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 77.12
+                    topo: 23.6
+                    largura: 21.12
+                    altura: 19.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar</strong>.
+                  - letra: B
+                    html: Opções do que você pode criar.
+              - tipo: aviso
+                estilo: info
+                html: "<p>Cada cartão também tem um atalho: <strong>Criar curso</strong>, <strong>Criar mentoria</strong> e <strong>Criar grupo</strong>.</p>"
+          - titulo: Clique em <strong>Abrir</strong> para gerenciar
+            onde: Plataformas › cartão › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>O botão <strong>Abrir</strong> leva para a área completa daquele tipo de entrega.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Botão Abrir no cartão Área de membros
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 46.4
+                    largura: 6.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Abrir</strong> da Área de membros.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde criar e abrir cada tipo de entrega.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso usar os 4 tipos?
+            html: <p>Não. Use só o que combina com o que você vende.</p>
+          - pergunta: Onde vejo quanto espaço meus vídeos usam?
+            html: <p>No cartão <strong>Vídeos</strong>, em <strong>Armazenamento</strong> e <strong>Banda</strong>.</p>
+relacionados:
+  - plataformas/area-de-membros
+  - plataformas/mentorias
+  - plataformas/grupos
+  - plataformas/videos

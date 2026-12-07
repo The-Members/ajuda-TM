@@ -1,0 +1,310 @@
+slug: plataformas/marca-dagua
+area: plataformas
+idioma: pt
+titulo: Como configurar a marca d'água dos PDFs
+resumo: Escolha o que aparece por cima dos PDFs das aulas e como fica.
+resumo_busca: Em Configurações › Marca d'água dos PDFs, escolha o tipo, a cor e a aparência da marca d'água, confira a prévia e clique em Salvar.
+palavras_chave:
+  - marca d'água
+  - marca dagua
+  - watermark
+  - pdf
+  - pdf protegido
+  - proteger pdf
+  - aula de pdf
+  - logo no pdf
+  - texto no pdf
+  - dados do aluno
+  - cpf no pdf
+  - pirataria
+  - opacidade
+  - prévia
+fatos:
+  - "Caminho: <b>Configurações › Marca d'água dos PDFs</b>"
+  - Vale para <b>todos os PDFs</b> da plataforma
+  - "Texto personalizado: até <b>60 caracteres</b>"
+  - "PDFs antigos: envie <b>de novo</b>"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai escolher a <strong>marca d'água</strong>: o nome, logo ou texto que aparece por cima dos PDFs das aulas. Ela ajuda a proteger o seu material. A escolha vale para todos os PDFs desta plataforma.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Pelo menos uma aula com PDF, para ver a marca d'água funcionando.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: marca-dagua/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Marca d'água dos PDFs no menu da esquerda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 23
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Marca d'água dos PDFs</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Marca d'água dos PDFs</strong>. À direita, a <strong>Prévia</strong> mostra uma página de exemplo.</p>
+              - tipo: figura
+                imagem: marca-dagua/1
+                formato: jpg
+                alt: Página Marca d'água dos PDFs com o tipo, a cor e a prévia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 73
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Marca d'água dos PDFs</strong>.
+          - titulo: Escolha o <strong>Tipo</strong>
+            onde: Configurações › Marca d'água dos PDFs
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Tipo</strong>, escolha o que vai aparecer no PDF: <strong>Logo da plataforma</strong>, <strong>Nome da plataforma</strong> ou <strong>Texto personalizado</strong>.</p>"
+              - tipo: figura
+                imagem: marca-dagua/2
+                formato: jpg
+                alt: Tipo Texto personalizado escolhido, com o campo Texto preenchido com um exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 19.2
+                    largura: 28.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: As três opções. <strong>Logo da plataforma</strong> só pode ser escolhida quando a plataforma tem logo.
+          - titulo: Digite o texto
+            onde: Marca d'água dos PDFs › Tipo
+            blocos:
+              - tipo: texto
+                html: "<p>Escolheu <strong>Texto personalizado</strong>? Digite o texto no campo <strong>Texto</strong>. Exemplo: Material exclusivo para alunos.</p>"
+              - tipo: figura
+                imagem: marca-dagua/2
+                formato: jpg
+                alt: Campo Texto com o exemplo Material exclusivo para alunos e o contador 30/60
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 33.8
+                    largura: 28.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Texto</strong>. Use até 60 caracteres.
+          - titulo: Escolha a <strong>Cor do texto</strong>
+            onde: Marca d'água dos PDFs › Tipo
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Cor do texto</strong>, clique na bolinha e escolha a cor. Você também pode digitar o código da cor, como #000000.</p>"
+              - tipo: figura
+                imagem: marca-dagua/2
+                formato: jpg
+                alt: "Campo Cor do texto com o código #000000"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 44.2
+                    largura: 28.62
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Cor do texto</strong>. Ele não aparece quando o tipo é <strong>Logo da plataforma</strong>.
+          - titulo: Ajuste a opacidade e o tamanho
+            onde: Marca d'água dos PDFs › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Aparência</strong>, arraste as barras de <strong>Opacidade</strong> e <strong>Tamanho</strong>.</p>
+              - tipo: figura
+                imagem: marca-dagua/3
+                formato: jpg
+                alt: Seção Aparência com as barras de opacidade, tamanho e rotação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 10.8
+                    largura: 28.62
+                    altura: 9
+                  - letra: B
+                    esquerda: 30.25
+                    topo: 20.2
+                    largura: 28.62
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Opacidade</strong>: de 5% a 60%. Quanto menor, mais transparente."
+                  - letra: B
+                    html: "<strong>Tamanho</strong>: de 10% a 100% da largura da página."
+          - titulo: Escolha a <strong>Posição</strong>
+            onde: Marca d'água dos PDFs › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Posição</strong>, clique em <strong>Centro</strong> (uma vez, no meio da página) ou <strong>Repetida pela página</strong> (várias vezes).</p>
+              - tipo: figura
+                imagem: marca-dagua/3
+                formato: jpg
+                alt: Posição Repetida pela página escolhida, com a prévia mostrando o texto repetido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 33.2
+                    largura: 28.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Opções <strong>Centro</strong> e <strong>Repetida pela página</strong>.
+          - titulo: Ajuste a <strong>Rotação</strong>
+            onde: Marca d'água dos PDFs › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>Arraste a barra de <strong>Rotação</strong> para inclinar a marca d'água, de -90° a 90°.</p>
+              - tipo: figura
+                imagem: marca-dagua/3
+                formato: jpg
+                alt: Barra Rotação em 45 graus
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 40.2
+                    largura: 28.62
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: Barra <strong>Rotação</strong>.
+          - titulo: Ajuste os <strong>Dados do aluno</strong>
+            onde: Marca d'água dos PDFs › Dados do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Os dados do aluno aparecem no topo do PDF quando essa opção está ligada na aula. Arraste as barras de <strong>Opacidade</strong> e <strong>Tamanho da letra</strong>.</p>
+              - tipo: figura
+                imagem: marca-dagua/3
+                formato: jpg
+                alt: Seção Dados do aluno com as barras de opacidade e tamanho da letra
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 54.8
+                    largura: 28.62
+                    altura: 28.2
+                legenda:
+                  - letra: A
+                    html: <strong>Opacidade</strong> (10% a 100%) e <strong>Tamanho da letra</strong> (6 pt a 16 pt) dos dados do aluno.
+          - titulo: Confira a <strong>Prévia</strong>
+            onde: Marca d'água dos PDFs › Prévia
+            blocos:
+              - tipo: texto
+                html: <p>A <strong>Prévia</strong> muda sozinha a cada ajuste. Clique em <strong>Retrato</strong> ou <strong>Paisagem</strong> para ver a página de pé ou deitada.</p>
+              - tipo: figura
+                imagem: marca-dagua/3
+                formato: jpg
+                alt: Prévia de uma página de exemplo com a marca d'água repetida e os dados de um aluno de exemplo no topo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 7.4
+                    largura: 13.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 61.5
+                    topo: 14
+                    largura: 33.62
+                    altura: 75.6
+                legenda:
+                  - letra: A
+                    html: Botões <strong>Retrato</strong> e <strong>Paisagem</strong>.
+                  - letra: B
+                    html: A página de exemplo com a marca d'água.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Marca d'água dos PDFs
+            blocos:
+              - tipo: texto
+                html: <p>Gostou do resultado? Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: marca-dagua/3
+                formato: jpg
+                alt: Botões Restaurar padrão e Salvar no fim da página
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54
+                    topo: 86
+                    largura: 6.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A mensagem <strong>Marca d'água salva</strong> aparece. Os PDFs das aulas passam a mostrar a nova marca d'água.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Depois de salvar, um quadro mostra quantos PDFs estão sendo atualizados. Se nada mudou, ele diz <strong>Nenhum PDF precisa ser atualizado.</strong></p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Os PDFs que já estão nas aulas mudam?
+            html: <p>Os PDFs enviados antes desta novidade não mudam. Para usar a nova marca d'água neles, envie o PDF de novo na aula.</p>
+          - pergunta: Por que não consigo escolher Logo da plataforma?
+            html: '<p>A sua plataforma ainda não tem logo. O painel avisa: <strong>Sua plataforma ainda não tem logo. Use o nome ou um texto.</strong> <a href="guia:plataformas/aparencia#passo-a-passo">Veja como enviar o logo</a>.</p>'
+          - pergunta: O que faz o botão Restaurar padrão?
+            html: <p>Ele volta todos os campos para o padrão. A mudança só vale depois que você clica em <strong>Salvar</strong>.</p>
+relacionados:
+  - plataformas/aula-pdf-link-embed
+  - plataformas/criar-curso
+  - plataformas/idiomas
+  - plataformas/area-de-membros
