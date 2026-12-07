@@ -1,102 +1,203 @@
 # Ordem de produção dos guias novos da central de ajuda.
 #
-# Critério (estimativa de quem escreve, sem número de acesso ainda):
-#   1. o que trava dinheiro ou acesso (sem isso o cliente não vende, não recebe ou não entra)
-#   2. o que todo cliente novo faz na primeira semana
-#   3. o que gera mais chamado no suporte hoje (links do painel que apontam para a central antiga)
-#   4. recursos avançados, usados por menos gente
+# Critério (decisão do Gabriel em 2026-12-07, sem número de acesso ainda):
+#   1. o que trava dinheiro
+#   2. entregar o conteúdo ao aluno
+#   3. configuração da plataforma e da conta
+#   4. uso interno do dia a dia (vendas, CRM, agentes)
+#   5. integrações com outras plataformas ficam por último
 # Quando a exportação do Crisp e a tela Desempenho da ajuda tiverem dados reais, a ordem passa a seguir os números.
 #
 # estado: rascunho (texto pronto, sem print) | capturado (prints feitos) | publicado (em guias/pt) | falta (ainda não escrito)
 # Os comandos /guia-fila, /guia-prints e /guia-publicar leem e atualizam este arquivo.
 
 ondas:
-  - nome: 1. Receber e sacar (trava dinheiro)
-    motivo: Sem cadastro aprovado o cliente vende e não recebe. É a dúvida mais urgente de quem começa.
+  - nome: 1. Receber e sacar
+    motivo: "Trava dinheiro: sem cadastro aprovado o cliente vende e não recebe."
     guias:
-      - { tema: Cadastro para receber (dados da empresa ou pessoa, documentos), area: financeiro, estado: falta }
-      - { tema: Cadastro em análise, recusado ou pendente de regularização, area: financeiro, estado: falta }
-      - { tema: Entender o saldo (disponível, a liberar, reserva), area: financeiro, estado: falta }
-      - { tema: Como sacar e prazos do saque, area: financeiro, estado: falta }
-      - { tema: Conta bancária de recebimento, area: financeiro, estado: falta }
-      - { tema: Extrato e taxas, area: financeiro, estado: falta }
-
-  - nome: 2. Entrar e cuidar da conta (trava acesso)
-    motivo: Login por código e equipe são as primeiras dúvidas de toda conta nova.
+      - slug: financeiro/cadastro-para-receber
+        estado: rascunho
+      - slug: financeiro/verificar-identidade
+        estado: rascunho
+      - slug: financeiro/identidade-nao-confirmada
+        estado: rascunho
+      - slug: financeiro/regularizacao-cadastral
+        estado: rascunho
+      - slug: financeiro/conta-recebedora
+        estado: rascunho
+      - slug: financeiro/saldo-e-extrato
+        estado: rascunho
+      - slug: financeiro/sacar
+        estado: rascunho
+      - slug: financeiro/conta-thebank
+        estado: rascunho
+      - slug: financeiro/auditoria-carteira
+        estado: rascunho
+  - nome: 2. Entregar o conteúdo
+    motivo: "Prioridade do Gabriel: o aluno precisa receber e acessar o que comprou. Completa os guias de Plataformas da head de atendimento."
     guias:
-      - { tema: Entrar com o código enviado por e-mail, area: conta, estado: falta }
-      - { tema: Perfil e dados da conta, area: conta, estado: falta }
-      - { tema: Convidar a equipe e definir permissões, area: conta, estado: falta }
-      - { tema: Plano e cobrança da The Members, area: conta, estado: falta }
-      - { tema: Notificações, area: conta, estado: falta }
-
-  - nome: 3. Trazer vendas de outra plataforma (integrações)
-    motivo: Quem migra precisa liberar o acesso dos alunos no mesmo dia. Ordem pelas plataformas mais usadas no Brasil.
+      - slug: plataformas/editar-modulo
+        estado: rascunho
+      - slug: integracoes/pandavideo
+        estado: rascunho
+      - slug: integracoes/vimeo
+        estado: rascunho
+      - slug: plataformas/acesso-facil-sms
+        estado: rascunho
+      - slug: plataformas/notificacao-de-app
+        estado: rascunho
+      - slug: plataformas/theaccess
+        estado: rascunho
+      - tema: Quiz
+        area: plataformas
+        estado: falta
+      - tema: "TM Experience: criar uma experiência"
+        area: plataformas
+        estado: falta
+      - tema: ListBoss
+        area: plataformas
+        estado: falta
+  - nome: 3. Configuração da plataforma e da conta
+    motivo: "Prioridade do Gabriel: deixar a plataforma pronta (domínio, acesso, equipe, plano)."
     guias:
-      - { slug: integracoes/hotmart, estado: rascunho }
-      - { slug: integracoes/kiwify, estado: rascunho }
-      - { slug: integracoes/eduzz, estado: rascunho }
-      - { slug: integracoes/monetizze, estado: rascunho }
-      - { slug: integracoes/ticto, estado: rascunho }
-      - { slug: integracoes/kirvano, estado: rascunho }
-      - { slug: integracoes/hubla, estado: rascunho }
-      - { slug: integracoes/perfectpay, estado: rascunho }
-      - { slug: integracoes/braip, estado: rascunho }
-      - { slug: integracoes/guru, estado: rascunho }
-      - { slug: integracoes/greenn, estado: rascunho }
-      - { slug: integracoes/yampi, estado: rascunho }
-      - { slug: integracoes/appmax, estado: rascunho }
-      - { slug: integracoes/herospark, estado: rascunho }
-      - { slug: integracoes/doppus, estado: rascunho }
-      - { slug: integracoes/payt, estado: rascunho }
-      - { slug: integracoes/lia, estado: rascunho }
-      - { slug: integracoes/assiny, estado: rascunho }
-      - { slug: integracoes/celetus, estado: rascunho }
-      - { slug: integracoes/onprofit, estado: rascunho }
-      - { slug: integracoes/voomp, estado: rascunho }
-
-  - nome: 4. Entregar o conteúdo (vídeo, app e acesso)
-    motivo: Completa o que a head de atendimento já cobriu em Plataformas.
+      - slug: integracoes/cloudflare
+        estado: rascunho
+      - slug: conta/entrar-com-codigo
+        estado: rascunho
+      - slug: conta/recuperar-senha
+        estado: rascunho
+      - slug: conta/dados-da-conta
+        estado: rascunho
+      - slug: conta/equipe
+        estado: rascunho
+      - tema: Permissões de um membro do time
+        area: conta
+        estado: falta
+      - slug: conta/trocar-organizacao
+        estado: rascunho
+      - slug: conta/plano
+        estado: rascunho
+      - slug: conta/notificacoes
+        estado: rascunho
+      - tema: Criar conta na The Members
+        area: conta
+        estado: falta
+  - nome: 4. Uso interno do dia a dia
+    motivo: "Prioridade do Gabriel: o que o time do cliente usa todo dia dentro do painel (vendas, CRM, agentes)."
     guias:
-      - { slug: plataformas/editar-modulo, estado: rascunho }
-      - { slug: integracoes/pandavideo, estado: rascunho }
-      - { slug: integracoes/vimeo, estado: rascunho }
-      - { slug: plataformas/acesso-facil-sms, estado: rascunho }
-      - { slug: plataformas/notificacao-de-app, estado: rascunho }
-      - { slug: plataformas/theaccess, estado: rascunho }
-      - { slug: integracoes/cloudflare, estado: rascunho }
-
-  - nome: 5. Comprador (rodapé do checkout e e-mails)
-    motivo: Tira do suporte as dúvidas de quem comprou.
+      - tema: Analytics do checkout
+        area: vendas
+        estado: falta
+      - tema: Teste A/B de checkout
+        area: vendas
+        estado: falta
+      - tema: Sistema de afiliados e suas configurações
+        area: vendas
+        estado: falta
+      - slug: crm/ativar-crm
+        estado: rascunho
+      - slug: crm/criar-funil
+        estado: rascunho
+      - slug: crm/etapas-funil
+        estado: rascunho
+      - slug: crm/negocios
+        estado: rascunho
+      - tema: Conectar o WhatsApp ao CRM
+        area: crm
+        estado: falta
+      - tema: Contatos e conversas
+        area: crm
+        estado: falta
+      - tema: Automações do CRM
+        area: crm
+        estado: falta
+      - slug: agentes-ia/visao-geral
+        estado: rascunho
+      - slug: agentes-ia/ligar-agente
+        estado: rascunho
+      - slug: agentes-ia/criar-sdr
+        estado: rascunho
+      - slug: agentes-ia/roteiro-sdr
+        estado: rascunho
+      - slug: agentes-ia/persona
+        estado: rascunho
+      - slug: agentes-ia/base-de-conhecimento
+        estado: rascunho
+      - slug: agentes-ia/assistente-checkout
+        estado: rascunho
+      - slug: agentes-ia/notificacoes
+        estado: rascunho
+      - slug: agentes-ia/desempenho
+        estado: rascunho
+  - nome: 5. Comprador
+    motivo: "Rodapé do checkout e e-mails: tira do suporte as dúvidas de quem comprou."
     guias:
-      - { tema: Acessar o que comprei, area: comprador, estado: falta }
-      - { tema: Cancelar uma assinatura, area: comprador, estado: falta }
-      - { tema: Pedir reembolso, area: comprador, estado: falta }
-
-  - nome: 6. CRM
-    motivo: Usado depois que a venda já roda.
-    guias:
-      - { tema: Visão geral do CRM, area: crm, estado: falta }
-      - { tema: Conectar o WhatsApp, area: crm, estado: falta }
-      - { tema: Contatos e conversas, area: crm, estado: falta }
-      - { tema: Funis de atendimento, area: crm, estado: falta }
-      - { tema: Automações, area: crm, estado: falta }
-
-  - nome: 7. Agentes de IA
-    motivo: Recurso novo, pede explicação desde o primeiro uso.
-    guias:
-      - { slug: agentes-ia/visao-geral, estado: rascunho }
-      - { slug: agentes-ia/ligar-agente, estado: rascunho }
-      - { tema: Roteiro e base de conhecimento do agente, area: agentes-ia, estado: falta }
-      - { tema: Desempenho do agente, area: agentes-ia, estado: falta }
-
-  - nome: 8. MCP (construir com IA)
+      - tema: Acessar o que comprei
+        area: comprador
+        estado: falta
+      - tema: Cancelar uma assinatura
+        area: comprador
+        estado: falta
+      - tema: Pedir reembolso
+        area: comprador
+        estado: falta
+  - nome: 6. MCP (construir com IA)
     motivo: Público menor e mais técnico.
     guias:
-      - { slug: mcp/conectar-ia, estado: rascunho }
-      - { slug: mcp/acompanhar-ia, estado: rascunho }
-      - { slug: mcp/desconectar-ia, estado: rascunho }
-
-  - nome: 9. Telas restantes do painel
-    motivo: Telas de prioridade 2 e 3 do telas.yml ainda sem guia.
-    guias: []
+      - slug: mcp/conectar-ia
+        estado: rascunho
+      - slug: mcp/acompanhar-ia
+        estado: rascunho
+      - slug: mcp/desconectar-ia
+        estado: rascunho
+  - nome: 7. Integrações com outras plataformas
+    motivo: Por último, por decisão do Gabriel em 2026-12-07. Rascunhos já escritos; prints só depois das ondas acima.
+    guias:
+      - tema: Integrações de e-mail (ActiveCampaign, LeadLovers)
+        area: integracoes
+        estado: falta
+      - tema: Pixel e login do Facebook e do Google
+        area: integracoes
+        estado: falta
+      - slug: integracoes/hotmart
+        estado: rascunho
+      - slug: integracoes/kiwify
+        estado: rascunho
+      - slug: integracoes/eduzz
+        estado: rascunho
+      - slug: integracoes/monetizze
+        estado: rascunho
+      - slug: integracoes/ticto
+        estado: rascunho
+      - slug: integracoes/kirvano
+        estado: rascunho
+      - slug: integracoes/hubla
+        estado: rascunho
+      - slug: integracoes/perfectpay
+        estado: rascunho
+      - slug: integracoes/braip
+        estado: rascunho
+      - slug: integracoes/guru
+        estado: rascunho
+      - slug: integracoes/greenn
+        estado: rascunho
+      - slug: integracoes/yampi
+        estado: rascunho
+      - slug: integracoes/appmax
+        estado: rascunho
+      - slug: integracoes/herospark
+        estado: rascunho
+      - slug: integracoes/doppus
+        estado: rascunho
+      - slug: integracoes/payt
+        estado: rascunho
+      - slug: integracoes/lia
+        estado: rascunho
+      - slug: integracoes/assiny
+        estado: rascunho
+      - slug: integracoes/celetus
+        estado: rascunho
+      - slug: integracoes/onprofit
+        estado: rascunho
+      - slug: integracoes/voomp
+        estado: rascunho
