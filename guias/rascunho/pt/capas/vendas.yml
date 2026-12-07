@@ -1,0 +1,32 @@
+slug: capas/vendas
+area: capas
+idioma: pt
+titulo: Capa da área Vendas
+resumo: Print de capa da área Vendas na central de ajuda. Não é um guia.
+resumo_busca: null
+palavras_chave: []
+fatos: []
+atualizado_em: null
+relacionados: []
+secoes:
+  - id: capa
+    rotulo: null
+    titulo: Capa
+    nota: null
+    blocos:
+      - tipo: figura
+        imagem: capas/vendas
+        formato: jpg
+        alt: Tela Vendas com o total vendido e a taxa de aprovação do cartão (dados de exemplo)
+        largura: 800
+        altura: 500
+        marcas: []
+        legenda: []
+        captura:
+          url: /checkout
+          cenarios:
+            - admin
+            - vendas-exemplo
+          acoes:
+            - pausa: 4000
+        claro: true
