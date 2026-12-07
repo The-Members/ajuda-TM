@@ -17,7 +17,8 @@
     "produzir": "node scripts/produzir.ts",
     "painel": "node scripts/painel.ts",
     "importar": "node scripts/importar.ts",
-    "capturar": "node scripts/capturar.ts"
+    "capturar": "node scripts/capturar.ts",
+    "publicar": "node scripts/publicar.ts"
   },
   "dependencies": {
     "node-html-parser": "^9.0.14",
