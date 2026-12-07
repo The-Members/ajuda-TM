@@ -1,0 +1,151 @@
+slug: plataformas/acesso-facil-sms
+area: plataformas
+idioma: pt
+titulo: Como acompanhar os SMS do Acesso fácil
+resumo: O Acesso fácil (EasyAccess) manda um SMS para ajudar o aluno no primeiro acesso. Veja o saldo e o histórico de envios.
+resumo_busca: "Na página EasyAccess: veja a quantidade restante de SMS, o dia de renovação e o histórico com estudante, telefone, data e status (Enviado, Recebido, Falha de envio)."
+palavras_chave:
+  - acesso fácil
+  - easyaccess
+  - easy access
+  - sms
+  - histórico de sms
+  - saldo de sms
+  - primeiro acesso
+  - limite de sms
+  - falha de envio
+fatos:
+  - "<b>3</b> status: Enviado, Recebido e Falha de envio"
+  - Saldo <b>renova todo mês</b>
+  - Só para <b>consultar</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>EasyAccess</strong> e conferir o saldo de SMS e o histórico de envios.</p><p>Use para saber se um aluno recebeu o SMS de acesso.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - O Acesso fácil ativo na sua conta.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a página <strong>EasyAccess</strong>
+            onde: Menu › Plataformas › Área de membros › Ferramentas › EasyAccess
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, abra a ferramenta <strong>EasyAccess</strong>. A página mostra os SMS que foram enviados.</p>
+              - tipo: figura
+                imagem: acesso-facil-sms/1
+                formato: jpg
+                alt: Página EasyAccess com o saldo de SMS e o histórico (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.06
+                    topo: 13.78
+                    largura: 15.58
+                    altura: 6.13
+                legenda:
+                  - letra: A
+                    html: Título <strong>EasyAccess</strong>.
+                claro: true
+          - titulo: Veja quantos SMS restam
+            onde: Ferramentas › EasyAccess
+            blocos:
+              - tipo: texto
+                html: <p>No topo, <strong>Quantidade restante:</strong> mostra quantos SMS você ainda tem e o total. <strong>Renovação todo dia:</strong> mostra o dia do mês em que o saldo volta.</p>
+              - tipo: figura
+                imagem: acesso-facil-sms/1
+                formato: jpg
+                alt: Topo da página EasyAccess com a quantidade restante e o dia de renovação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.17
+                    topo: 26.02
+                    largura: 11.2
+                    altura: 3.67
+                  - letra: B
+                    esquerda: 55.16
+                    topo: 26.02
+                    largura: 10.88
+                    altura: 3.67
+                legenda:
+                  - letra: A
+                    html: <strong>Quantidade restante:</strong> o saldo de SMS.
+                  - letra: B
+                    html: <strong>Renovação todo dia:</strong> o dia em que o saldo volta.
+                claro: true
+          - titulo: Confira o histórico
+            onde: Ferramentas › EasyAccess
+            blocos:
+              - tipo: texto
+                html: "<p>A tabela mostra cada SMS: <strong>Estudante</strong>, <strong>Telefone</strong>, <strong>Data e hora</strong> e <strong>status</strong>.</p>"
+              - tipo: figura
+                imagem: acesso-facil-sms/1
+                formato: jpg
+                alt: Tabela do histórico de SMS com as colunas Estudante, Telefone, Data e hora e status
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.17
+                    topo: 35.47
+                    largura: 75.83
+                    altura: 43.98
+                legenda:
+                  - letra: A
+                    html: As colunas do histórico.
+                claro: true
+              - tipo: tabela
+                cabecalho:
+                  - Status
+                  - O que quer dizer
+                linhas:
+                  - - <strong>Enviado</strong>
+                    - O SMS saiu e ainda não foi confirmado.
+                  - - <strong>Recebido</strong>
+                    - O SMS chegou ao celular do aluno.
+                  - - <strong>Falha de envio</strong>
+                    - O SMS não foi entregue. Confira o telefone do aluno.
+      - tipo: aviso
+        estilo: warn
+        html: "<p>Se o saldo acabar, a página avisa: <strong>Você atingiu o limite de SMS enviados.</strong> Clique em <strong>entre em contato</strong> para falar com o time.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe quantos SMS restam e quem recebeu cada um.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A página mostra “Quer reduzir sua taxa de reembolso?”. Por quê?
+            html: <p>O Acesso fácil ainda não está ativo na sua conta. Clique em <strong>Inscreva-se Agora</strong> para entrar na lista de espera.</p>
+          - pergunta: A tabela está vazia. É um erro?
+            html: <p>Não. Aparece <strong>Você ainda não possui nenhum histórico de SMS.</strong> quando nenhum SMS foi enviado.</p>
+          - pergunta: Posso reenviar um SMS por esta página?
+            html: <p>Não. A página só mostra o saldo e o histórico.</p>
+relacionados:
+  - plataformas/primeiro-acesso
+  - plataformas/acesso-aluno
+  - plataformas/ferramentas
+  - plataformas/email-boas-vindas

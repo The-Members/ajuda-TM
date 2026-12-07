@@ -1,0 +1,198 @@
+slug: integracoes/cloudflare
+area: integracoes
+idioma: pt
+titulo: Como integrar a Cloudflare à área de membros
+resumo: Use os vídeos que você guarda na Cloudflare nas aulas da sua Área de membros. Você cola dois dados da sua conta e salva.
+resumo_busca: "Em Configurações › Integrações › CloudFlare: cole o Token e o Id da conta da Cloudflare e clique em Salvar."
+palavras_chave:
+  - cloudflare
+  - cloud flare
+  - cloudflare stream
+  - vídeo
+  - vídeos
+  - plataforma de vídeo
+  - token
+  - id da conta
+  - integração
+  - integrar
+fatos:
+  - "<b>2</b> campos: Token e Id da conta"
+  - Grupo <b>Plataformas de vídeo</b>
+  - Salve em <b>Salvar</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>Dados do CloudFlare</strong>, colar o token e o ID da sua conta e salvar.</p><p>Use quando os vídeos das suas aulas ficam na Cloudflare.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta na Cloudflare, com acesso às configurações dela.
+          - O token e o ID da sua conta, copiados do painel da Cloudflare.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: cloudflare/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: cloudflare/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>CloudFlare</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o grupo <strong>Plataformas de vídeo</strong> e clique no cartão <strong>CloudFlare</strong>. A página da integração abre.</p>
+              - tipo: figura
+                imagem: cloudflare/2
+                formato: jpg
+                alt: Grupo Plataformas de vídeo com o cartão CloudFlare
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.1
+                    topo: 72.22
+                    largura: 15.8
+                    altura: 21.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>CloudFlare</strong>.
+                claro: true
+          - titulo: Cole o <strong>Token</strong>
+            onde: Integrações › Dados do CloudFlare
+            blocos:
+              - tipo: texto
+                html: <p>Copie o token no painel da Cloudflare e cole no campo <strong>Token</strong>.</p>
+              - tipo: figura
+                imagem: cloudflare/3
+                formato: jpg
+                alt: Página Dados do CloudFlare com os campos Token e Id da conta e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 38.29
+                    largura: 81.81
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Token</strong>.
+                claro: true
+          - titulo: Cole o <strong>Id da conta</strong>
+            onde: Integrações › Dados do CloudFlare
+            blocos:
+              - tipo: texto
+                html: <p>Copie o ID da sua conta no painel da Cloudflare e cole no campo <strong>Id da conta</strong>.</p>
+              - tipo: figura
+                imagem: cloudflare/3
+                formato: jpg
+                alt: Página Dados do CloudFlare com o campo Id da conta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 46.95
+                    largura: 81.81
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Id da conta</strong>.
+                claro: true
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Integrações › Dados do CloudFlare
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>Integração atualizada com sucesso.</strong></p>
+              - tipo: figura
+                imagem: cloudflare/3
+                formato: jpg
+                alt: Página Dados do CloudFlare com o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.97
+                    topo: 57.73
+                    largura: 5.88
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p>Se aparecer <strong>Não foi possível realizar a integração, tente novamente.</strong>, confira o token e o ID e salve de novo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A Cloudflare está ligada à sua Área de membros.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde acho o token e o ID da conta?
+            html: <p>No painel da Cloudflare, na sua conta. A TheMembers não gera esses dados.</p>
+          - pergunta: Posso trocar os dados depois?
+            html: <p>Sim. Abra a página de novo. Os dados salvos aparecem nos campos. Troque e clique em <strong>Salvar</strong>.</p>
+          - pergunta: Tenho mais de uma Área de membros. Preciso repetir?
+            html: <p>Sim. Os dados da Cloudflare são salvos em cada Área de membros.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/criar-aula
+  - plataformas/videos
+  - integracoes/pandavideo

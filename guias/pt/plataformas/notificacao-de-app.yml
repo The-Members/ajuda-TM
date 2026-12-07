@@ -1,0 +1,355 @@
+slug: plataformas/notificacao-de-app
+area: plataformas
+idioma: pt
+titulo: Como enviar uma notificação no aplicativo
+resumo: Mande um aviso para o celular dos alunos que usam o aplicativo da sua plataforma. Envie na hora ou agende.
+resumo_busca: "Em Ferramentas › Notificação de app: clique em Nova notificação, preencha título e conteúdo, filtre por produto e clique em Disparar agora. Dá para agendar com data e hora e para excluir."
+palavras_chave:
+  - notificação de app
+  - notificação push
+  - push notification
+  - push
+  - aplicativo
+  - app
+  - aviso no celular
+  - agendar notificação
+  - disparar notificação
+  - excluir notificação
+  - ferramentas
+fatos:
+  - Título com até <b>150</b> caracteres
+  - Conteúdo com até <b>250</b> caracteres
+  - Envie <b>agora</b> ou <b>agende</b>
+  - Ferramenta em versão <b>Beta</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a ferramenta <strong>Notificação de app</strong>, escrever um aviso e disparar para os alunos.</p><p>Use para avisar de uma aula nova, de um lançamento ou de uma live.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - O aplicativo da sua plataforma. O aviso só chega para quem tem o aplicativo instalado.
+          - "O texto do aviso: um título e uma frase curta."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Notificação de app</strong>
+            onde: Menu › Plataformas › Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Ferramentas</strong>. Depois, clique no cartão <strong>Notificação de app</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/1
+                formato: jpg
+                alt: Aba Ferramentas com os cartões Anúncios de upselling, Notificação de app e Webhooks
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.82
+                    topo: 30.67
+                    largura: 28.24
+                    altura: 16.22
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Notificação de app</strong>.
+                claro: true
+          - titulo: Clique em <strong>Nova notificação</strong>
+            onde: Ferramentas › Notificação de app
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página <strong>Nova notificação</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/2
+                formato: jpg
+                alt: Página Notificação de app com o botão Nova notificação e o aviso de versão Beta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.96
+                    topo: 25.33
+                    largura: 10.62
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova notificação</strong>.
+                claro: true
+          - titulo: Digite o <strong>Título da notificação</strong>
+            onde: Notificação de app › Nova notificação
+            blocos:
+              - tipo: texto
+                html: <p>O título tem de 3 a 150 caracteres. O celular à direita mostra como o aviso vai ficar.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/3
+                formato: jpg
+                alt: Página Nova notificação com o formulário e a prévia no celular
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 41.33
+                    largura: 45.42
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: "<strong>Título da notificação</strong>. Exemplo: “Novo Lançamento!”."
+                claro: true
+          - titulo: Escreva o <strong>Conteúdo da notificação</strong>
+            onde: Notificação de app › Nova notificação
+            blocos:
+              - tipo: texto
+                html: <p>Descreva o aviso em poucas palavras. O conteúdo tem de 3 a 250 caracteres.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/3
+                formato: jpg
+                alt: Página Nova notificação com o campo Conteúdo da notificação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 50.89
+                    largura: 45.42
+                    altura: 10.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Conteúdo da notificação</strong>.
+                claro: true
+          - titulo: Escolha quem recebe (opcional)
+            onde: Notificação de app › Nova notificação
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Filtrar para alunos dos seguintes produtos:</strong>, marque os produtos. Se você não marcar nenhum, vai para <strong>Todos os alunos</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/3
+                formato: jpg
+                alt: Página Nova notificação com o filtro de produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 62
+                    largura: 34.17
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: Filtro de produtos. Vazio quer dizer <strong>Todos os alunos</strong>.
+                claro: true
+          - titulo: Clique em <strong>Disparar agora</strong>
+            onde: Notificação de app › Nova notificação
+            blocos:
+              - tipo: texto
+                html: <p>A janela pergunta se você quer disparar a notificação agora.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/3
+                formato: jpg
+                alt: Página Nova notificação com o botão Disparar agora
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 78.56
+                    largura: 45.42
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Disparar agora</strong>.
+                claro: true
+          - titulo: Confirme em <strong>Sim, disparar</strong>
+            onde: Nova notificação › Confirmação
+            blocos:
+              - tipo: texto
+                html: <p>Aparece <strong>Sua notificação foi disparada com sucesso</strong>. Clique em <strong>Fechar</strong> para voltar à lista. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/4
+                formato: jpg
+                alt: Janela de confirmação com os botões Cancelar e Sim, disparar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49.23
+                    topo: 53.44
+                    largura: 14.45
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 36.32
+                    topo: 53.44
+                    largura: 13.19
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: "<strong>Sim, disparar</strong>: envia o aviso."
+                  - letra: B
+                    html: "<strong>Cancelar</strong>: volta para o formulário."
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p>Depois de disparada, a notificação não pode ser editada. Confira o texto antes de confirmar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A notificação foi enviada e aparece na lista com o status <strong>Enviado</strong>.</p>
+  - id: agendar
+    rotulo: Outra tarefa
+    titulo: Agende uma notificação
+    nota: Use para o aviso sair sozinho no dia e na hora que você escolher.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Marque <strong>Gostaria de agendar esse disparo?</strong>
+            onde: Notificação de app › Nova notificação
+            blocos:
+              - tipo: texto
+                html: <p>Preencha o título e o conteúdo e marque a caixa. Aparecem os campos <strong>Data</strong> e <strong>Hora</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/5
+                formato: jpg
+                alt: Página Nova notificação com a caixa de agendamento marcada e os campos Data e Hora
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.71
+                    topo: 71.89
+                    largura: 16.23
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 11.88
+                    topo: 80.22
+                    largura: 19.24
+                    altura: 3.78
+                  - letra: C
+                    esquerda: 34.72
+                    topo: 80.22
+                    largura: 19.24
+                    altura: 3.78
+                legenda:
+                  - letra: A
+                    html: Caixa <strong>Gostaria de agendar esse disparo?</strong>.
+                  - letra: B
+                    html: Campo <strong>Data</strong>.
+                  - letra: C
+                    html: Campo <strong>Hora</strong>.
+                claro: true
+          - titulo: Clique em <strong>Confirmar agendamento</strong>
+            onde: Notificação de app › Nova notificação
+            blocos:
+              - tipo: texto
+                html: <p>Na janela, confirme em <strong>Sim, agendar</strong>. Aparece <strong>Sua notificação foi agendada com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/5
+                formato: jpg
+                alt: Página Nova notificação com o botão Confirmar agendamento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 88.11
+                    largura: 45.42
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Confirmar agendamento</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A notificação aparece na lista com o status <strong>Agendado</strong>.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Exclua uma notificação
+    nota: Vale para notificações enviadas e agendadas.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu da notificação e clique em <strong>Excluir</strong>
+            onde: Ferramentas › Notificação de app
+            blocos:
+              - tipo: texto
+                html: <p>Na lista, a coluna <strong>Status</strong> mostra <strong>Enviado</strong> ou <strong>Agendado</strong>. Abra o menu no fim da linha e clique em <strong>Excluir</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/6
+                formato: jpg
+                alt: Lista de notificações com as colunas Título, Conteúdo, Produto, Enviado em e Status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.38
+                    topo: 42.78
+                    largura: 12.86
+                    altura: 5.83
+                  - letra: B
+                    esquerda: 74.1
+                    topo: 57.78
+                    largura: 13.19
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Status</strong>.
+                  - letra: B
+                    html: Opção <strong>Excluir</strong>.
+                claro: true
+          - titulo: Confirme em <strong>Sim, excluir</strong>
+            onde: Notificação de app › Excluir
+            blocos:
+              - tipo: texto
+                html: <p>Aparece <strong>Sua notificação foi excluída com sucesso</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: notificacao-de-app/7
+                formato: jpg
+                alt: Janela de confirmação com os botões Cancelar e Sim, excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49.23
+                    topo: 53.44
+                    largura: 14.45
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: "<strong>Sim, excluir</strong>: apaga a notificação."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A notificação saiu da lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem recebe a notificação?
+            html: <p>Os alunos que usam o aplicativo da sua plataforma. Com o filtro de produtos, só os alunos dos produtos marcados.</p>
+          - pergunta: Posso editar uma notificação depois de enviar?
+            html: <p>Não. A lista só tem a opção <strong>Excluir</strong>. Para corrigir, envie uma nova.</p>
+          - pergunta: Excluir uma notificação agendada cancela o envio?
+            html: "<p>A janela avisa: <strong>Essa notificação está agendada, deseja excluir?</strong> Se você confirmar, ela sai da lista.</p>"
+          - pergunta: A página fala em versão Beta. O que isso quer dizer?
+            html: <p>A ferramenta está em teste. A própria página avisa que a contratação estará disponível em breve.</p>
+relacionados:
+  - plataformas/ferramentas
+  - plataformas/notificacoes-lembrete
+  - plataformas/avisos-formularios
+  - plataformas/anuncios-upselling

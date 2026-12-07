@@ -678,3 +678,50 @@ produtos/mentorias-produto:
 # admin:/minhaconta#profile  (Perfil)
 # admin:/minhaconta#plan  (Plano)
 # admin:/time  (Time)
+plataformas/editar-modulo:
+  telas:
+    - admin:/content/update/module/:id/:id
+    - admin:/content/update/module/:id
+  pedido_ia: Mude o nome do módulo "Módulo 1" do curso "Meu primeiro curso" para "Boas-vindas".
+  antigos: []
+integracoes/pandavideo:
+  telas:
+    - admin:/configuracoes/integracoes/pandavideo
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:panda
+      url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-com-a-panda-video-1rcie0g/
+integracoes/vimeo:
+  telas:
+    - admin:/configuracoes/integracoes/vimeo
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:vimeo
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-vimeo-cwmgwl/
+plataformas/acesso-facil-sms:
+  telas:
+    - admin:/plataformas/ferramentas/easy-access
+  pedido_ia: null
+  antigos: []
+plataformas/notificacao-de-app:
+  telas:
+    - admin:/plataformas/ferramentas/push_notification/:id
+    - admin:/plataformas/ferramentas/push_notification/:id/configuration
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:pushNotifications
+      url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-push-notification-no-aplicativo-ub89vi/
+plataformas/theaccess:
+  telas:
+    - admin:/configuracoes/integracoes/theaccess
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:theAccess
+      url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-theaccess-k8khe4/
+integracoes/cloudflare:
+  telas:
+    - admin:/configuracoes/integracoes/cloudflare
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:cloudflare
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-cloudflare-u6h8c5/

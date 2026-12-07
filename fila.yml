@@ -54,17 +54,17 @@ ondas:
     motivo: "Prioridade do Gabriel: o aluno precisa receber e acessar o que comprou. Completa os guias de Plataformas da head de atendimento."
     guias:
       - slug: plataformas/editar-modulo
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/pandavideo
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/vimeo
-        estado: rascunho
+        estado: publicado
       - slug: plataformas/acesso-facil-sms
-        estado: rascunho
+        estado: publicado
       - slug: plataformas/notificacao-de-app
-        estado: rascunho
+        estado: publicado
       - slug: plataformas/theaccess
-        estado: rascunho
+        estado: publicado
       - tema: Quiz
         area: plataformas
         estado: falta
@@ -78,7 +78,7 @@ ondas:
     motivo: "Prioridade do Gabriel: deixar a plataforma pronta (domínio, acesso, equipe, plano)."
     guias:
       - slug: integracoes/cloudflare
-        estado: rascunho
+        estado: publicado
       - slug: conta/entrar-com-codigo
         estado: rascunho
       - slug: conta/recuperar-senha

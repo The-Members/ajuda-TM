@@ -1,0 +1,183 @@
+slug: plataformas/theaccess
+area: plataformas
+idioma: pt
+titulo: Como configurar o TheAccess
+resumo: Deixe os alunos entrarem na Área de membros com o login do seu próprio site, sem e-mail e senha da TheMembers.
+resumo_busca: "Em Configurações › Integrações › TheAccess: cole a chave pública do seu sistema de login e clique em Salvar Chave pública."
+palavras_chave:
+  - theaccess
+  - the access
+  - login próprio
+  - login único
+  - sso
+  - jwt
+  - rs256
+  - chave pública
+  - autenticação
+  - entrar sem senha
+  - integração interna
+fatos:
+  - "<b>1</b> campo: a chave pública"
+  - Login <b>sem e-mail e senha</b>
+  - Grupo <b>Integrações internas</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>TheAccess</strong>, colar a chave pública do seu sistema de login e salvar.</p><p>Use quando você já tem um sistema de login próprio e quer que o aluno entre na Área de membros por ele.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Um sistema de login próprio, que assina os acessos com JWT (RS256).
+          - A chave pública desse sistema. Peça a quem cuida do seu site.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: theaccess/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: theaccess/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>TheAccess</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>No topo, no grupo <strong>Integrações internas</strong>, clique no cartão <strong>TheAccess</strong>. A página dele abre.</p>
+              - tipo: figura
+                imagem: theaccess/2
+                formato: jpg
+                alt: Grupo Integrações internas com o cartão TheAccess
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.1
+                    topo: 45.78
+                    largura: 15.8
+                    altura: 20
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>TheAccess</strong>.
+                claro: true
+          - titulo: Cole a chave em <strong>Forneça sua chave pública</strong>
+            onde: Integrações › TheAccess
+            blocos:
+              - tipo: texto
+                html: <p>Cole a chave pública inteira do seu sistema de login. É com ela que a TheMembers confere quem está entrando.</p>
+              - tipo: figura
+                imagem: theaccess/3
+                formato: jpg
+                alt: Página TheAccess com o campo Forneça sua chave pública e o botão Salvar Chave pública
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 49.22
+                    largura: 81.81
+                    altura: 24.72
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Forneça sua chave pública</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O seu sistema precisa assinar os acessos no formato JWT, com RS256. Peça a chave pública a quem cuida do seu site.</p>
+          - titulo: Clique em <strong>Salvar Chave pública</strong>
+            onde: Integrações › TheAccess
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>Chave pública salva com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: theaccess/3
+                formato: jpg
+                alt: Página TheAccess com o botão Salvar Chave pública
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.46
+                    topo: 77.61
+                    largura: 12.39
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar Chave pública</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p>O campo não pode ficar vazio. Se ficar, aparece <strong>Chave pública inválida, a chave não pode ser nula</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A TheMembers passa a aceitar os acessos assinados pelo seu sistema.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Para quem é o TheAccess?
+            html: <p>Para quem já tem um sistema de login próprio. Se os seus alunos entram com e-mail e senha da TheMembers, você não precisa dele.</p>
+          - pergunta: O que é a chave pública?
+            html: <p>É um texto longo gerado pelo seu sistema de login. Com ela, a TheMembers confere se o acesso veio mesmo do seu sistema.</p>
+          - pergunta: Posso trocar a chave depois?
+            html: <p>Sim. Abra a página. A chave salva aparece no campo. Cole a nova e clique em <strong>Salvar Chave pública</strong>.</p>
+          - pergunta: O aluno ainda pode entrar com e-mail e senha?
+            html: <p>Esta página só salva a chave. Em caso de dúvida sobre o login dos alunos, fale com o suporte.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/tokens
+  - plataformas/primeiro-acesso
+  - plataformas/acesso-aluno

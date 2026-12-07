@@ -103,6 +103,10 @@ areas:
       - plataformas/grupos-numero
       - plataformas/videos
       - plataformas/theplayer-videos
+      - plataformas/editar-modulo
+      - plataformas/acesso-facil-sms
+      - plataformas/notificacao-de-app
+      - plataformas/theaccess
   - slug: vendas
     rotulo: Vender
     titulo: Vendas
@@ -183,3 +187,12 @@ areas:
     descricao: Os seus dados de acesso, a equipe da empresa e as preferências do painel.
     onde: Menu da conta › canto superior direito
     guias: []
+  - slug: integracoes
+    rotulo: Conexões
+    titulo: Integrações
+    descricao: Ligue a The Members a outras plataformas de venda, vídeo e domínio.
+    onde: Menu › Plataformas › Ferramentas
+    guias:
+      - integracoes/pandavideo
+      - integracoes/vimeo
+      - integracoes/cloudflare

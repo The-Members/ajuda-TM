@@ -1,0 +1,186 @@
+slug: integracoes/vimeo
+area: integracoes
+idioma: pt
+titulo: Como integrar o Vimeo à área de membros
+resumo: Use os vídeos que você guarda no Vimeo nas aulas da sua Área de membros. Você autoriza o acesso com a sua conta do Vimeo.
+resumo_busca: "Em Configurações › Integrações › Vimeo: clique em Autenticar, autorize o acesso no site do Vimeo e confira o campo Seu Token de autenticação."
+palavras_chave:
+  - vimeo
+  - vídeo
+  - vídeos
+  - plataforma de vídeo
+  - autenticar
+  - token de autenticação
+  - integração
+  - integrar
+fatos:
+  - <b>Nada</b> para digitar
+  - Você autoriza com a <b>sua conta do Vimeo</b>
+  - Grupo <b>Plataformas de vídeo</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>Vimeo</strong>, clicar em <strong>Autenticar</strong> e autorizar o acesso no site do Vimeo.</p><p>Use quando os vídeos das suas aulas ficam no Vimeo.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta no Vimeo, com o login e a senha em mãos.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: vimeo/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: vimeo/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>Vimeo</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o grupo <strong>Plataformas de vídeo</strong> e clique no cartão <strong>Vimeo</strong>. A página da integração abre.</p>
+              - tipo: figura
+                imagem: vimeo/2
+                formato: jpg
+                alt: Grupo Plataformas de vídeo com o cartão Vimeo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.25
+                    topo: 72.22
+                    largura: 15.8
+                    altura: 21.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Vimeo</strong>.
+                claro: true
+          - titulo: Clique em <strong>Autenticar</strong>
+            onde: Integrações › Vimeo
+            blocos:
+              - tipo: texto
+                html: <p>Você é levado para o site do Vimeo.</p>
+              - tipo: figura
+                imagem: vimeo/3
+                formato: jpg
+                alt: Página Vimeo com o botão Autenticar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.02
+                    topo: 37.56
+                    largura: 7.83
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Autenticar</strong>.
+                claro: true
+          - titulo: Autorize o acesso no Vimeo
+            onde: Site do Vimeo
+            blocos:
+              - tipo: texto
+                html: <p>Entre na sua conta do Vimeo e autorize o acesso. Depois, o Vimeo traz você de volta para a TheMembers.</p>
+          - titulo: Confira o token
+            onde: Integrações › Vimeo
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>Integração atualizada com sucesso.</strong> A página passa a mostrar o campo <strong>Seu Token de autenticação</strong> e o botão <strong>Autenticar novamente</strong>.</p>
+              - tipo: figura
+                imagem: vimeo/4
+                formato: jpg
+                alt: Página Vimeo com o campo Seu Token de autenticação preenchido e o botão Autenticar novamente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 39
+                    largura: 81.81
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 79.8
+                    topo: 49.78
+                    largura: 13.05
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Seu Token de autenticação</strong>. Não dá para editar.
+                  - letra: B
+                    html: Botão <strong>Autenticar novamente</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p>Se aparecer um erro dizendo que o código do Vimeo pode ter expirado, clique em Autenticar e autorize de novo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Vimeo está ligado à sua conta.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso copiar algum token do Vimeo?
+            html: <p>Não. Ao clicar em <strong>Autenticar</strong>, o Vimeo gera o token e a página mostra ele pronto.</p>
+          - pergunta: Quando uso Autenticar novamente?
+            html: <p>Quando trocar de conta do Vimeo ou quando os vídeos pararem de carregar.</p>
+          - pergunta: Deu erro ao voltar do Vimeo. O que faço?
+            html: <p>O código do Vimeo vale por pouco tempo. Clique em <strong>Autenticar</strong> e autorize de novo, sem demorar.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/criar-aula
+  - plataformas/videos
+  - integracoes/pandavideo
