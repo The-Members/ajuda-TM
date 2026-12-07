@@ -78,10 +78,12 @@ O painel carrega `/ai/themembers-ai?embed=1` em um iframe. Toda mensagem é `pos
 | Direção | `tipo` | Dados | Para quê |
 |---|---|---|---|
 | painel para IA | `tela` | `{ chave, titulo, entidade: { tipo, id } \| null }` | Enviado ao carregar e a cada navegação. |
-| IA para painel | `pronto` | nenhum | Iframe carregou; o painel reenvia `tela`. |
+| painel para IA | `pedido` | `{ texto }` | Botão "Fazer isso para mim" da aba Ajuda: o texto (até 500 caracteres) entra no campo da conversa, sem enviar. Se a IA ainda não avisou `pronto`, o painel guarda e manda depois. |
+| IA para painel | `pronto` | nenhum | Iframe carregou; o painel reenvia `tela` e manda o `pedido` guardado. |
 | IA para painel | `abrir_ajuda` | `{ chave }` | A IA citou um tutorial; o painel troca para a aba Ajuda. |
 | IA para painel | `dados_alterados` | `{ area }` | Uma ação mudou dados; o painel dispara `tm-shell:dados-alterados` em `window` para o app recarregar. |
 | IA para painel | `chamar_humano` | `{ resumo }` | O painel abre o Intercom com `Intercom('showNewMessage', resumo)`. |
+| IA para painel | `destacar` | `{ texto }` | "Mostrar onde fica": o painel procura na tela o botão, campo, aba ou menu com esse nome, rola até ele e destaca por 8 segundos. Sem achar, avisa no próprio painel. |
 
 `entidade.tipo`: `curso`, `modulo`, `aula`, `produto`, `oferta`, `plataforma`, `aluno`.
 
@@ -93,6 +95,8 @@ Como a The Members IA cumpre isto (Frente B, `agent-tm`, branch `feat/assistant-
 - `tela`: a `chave` é normalizada no backend (mesma regra da seção 1). `titulo` vai até 80 caracteres. `entidade` fora da lista acima é ignorada.
 - `abrir_ajuda` sai no clique do link do tutorial que a IA citou (`/ai/ajuda?chave=`), não sozinho. Fora do painel o mesmo link abre a página cheia.
 - `dados_alterados.area` é a área do assistente da ferramenta que rodou: `conteudo`, `alunos`, `checkout`, `checkout_produtos`, `checkout_conta`, `eventos`, `videos`, `ias`, `crm`, `funis`, `contatos`, `conversas`, `automacoes`, `campanhas`, `integracoes`, `visual`, `mentoria` ou `geral`. Uma mensagem por área, uma vez por alteração feita.
+- `destacar` sai no clique do link `[Mostrar onde fica](#mostrar=Nome+do+botão)` que a IA escreve (só dentro do painel e com tela conhecida; a regra vai no bloco "Tela atual" das instruções). O painel compara pelo nome visível, sem acento nem maiúsculas, e nunca usa o texto como seletor.
+- Sugestões da tela vazia: dentro do painel vêm da tela (`AssistantSuggestions::forScreen`): tutorial da tela, item aberto e área. Fora dele, dos números da conta.
 - `chamar_humano` sai uma vez quando a IA passa o caso, e de novo a cada clique em "Falar com o time". O `resumo` começa com `Tela: {titulo} ({chave})` quando há tela. O evento `chamou_humano` é gravado pelo backend nessa hora: o painel não precisa mandar `POST /ai/api/ajuda/eventos` para ele.
 
 ## 4. Repositório de conteúdo (`ajuda-TM`)
@@ -141,7 +145,8 @@ Texto completo em Markdown.
 ## 5. Flags (Pennant, api-TM)
 
 - `ajuda:painel`: mostra o botão Ajuda e o painel.
-- `ia:todas-telas`: mostra o botão e a aba The Members IA no painel.
+- `ia:todas-telas`: mostra o botão e a aba The Members IA no painel. Atalho: Ctrl+J (Cmd+J no Mac).
+- `mcp:clientes` (já existia): com ela, o fim do tutorial mostra "Conectar seu app de IA", que leva para `/construir-com-ia/mcp`.
 
 Sem a flag, o topo continua com o link antigo da Central de Ajuda.
 
