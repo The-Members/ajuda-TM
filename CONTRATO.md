@@ -153,3 +153,78 @@ Sem a flag, o topo continua com o link antigo da Central de Ajuda.
 ## 6. Regras de texto
 
 Português simples, frases curtas, "você", sem travessão, sem emoji. Dados de exemplo fictícios (Ana Souza, valores redondos).
+
+## 8. Central de ajuda interna (guias)
+
+A central vive dentro do dashboard: o painel `<tm-assist>` mostra o guia da tela e tem um modo de tela cheia com início, áreas, busca e guia. O conteúdo vem da base escrita pela equipe de atendimento, importada por `yarn importar` para `guias/<idioma>/`.
+
+### 8.1 Arquivos de conteúdo
+
+- `guias/<idioma>/central.yml`: `comece_por_aqui` (lista de slugs) e `areas` (em ordem), cada uma com `slug`, `rotulo`, `titulo`, `descricao`, `onde` e `guias` (slugs em ordem; a ordem define anterior e próximo). Área sem guias aparece como "em produção".
+- `guias/<idioma>/<area>/<slug>.yml`: um guia. Formato em `scripts/lib/guia.ts` (`Guia`, `Secao`, `Bloco`, `Passo`, `Marca`).
+- `guias.yml` (na raiz, opcional por guia): mapa `slug -> { telas: [chave de tela], pedido_ia: "texto" | null, antigos: [URL da central antiga] }`.
+- `img/<pasta>/<n>.<idioma>.<formato>`: prints. No guia, `figura.imagem` vem sem idioma nem extensão (`criar-curso/1`). Print no tema claro, quando existir: `img/<pasta>/<n>.<idioma>.claro.<formato>`; o guia marca com `figura.claro: true`.
+- Slug do guia: `area/nome` (ex.: `plataformas/criar-curso`).
+- HTML dentro do guia: só `p, strong, b, em, i, a, code, br, ul, ol, li, span, small`. Links internos usam `href="guia:area/nome"`, `href="guia:area/nome#secao"`, `href="area:slug"` ou `href="central:"`. O backend limpa o HTML na sincronização e devolve esses links como estão; quem desenha a tela resolve.
+
+### 8.2 API (agent-tm, mesmas regras de `tm-auth` e de origem das outras rotas da ajuda)
+
+`GET /ai/api/ajuda/central?idioma=pt`
+
+```json
+{
+  "areas": [{ "slug": "plataformas", "rotulo": "Área de membros", "titulo": "Plataformas", "descricao": "...", "onde": "Menu › Plataformas", "total": 79,
+              "guias": [{ "slug": "plataformas/criar-curso", "titulo": "Como criar um curso", "resumo": "..." }] }],
+  "comece_por_aqui": [{ "slug": "...", "titulo": "...", "resumo": "..." }],
+  "mais_acessados": [{ "slug": "...", "titulo": "...", "area": "Plataformas" }],
+  "mais_buscados": ["criar curso", "cupom"],
+  "base_imagens": "https://.../ajuda/img"
+}
+```
+
+`mais_acessados` (até 6, últimos 30 dias, evento `viu_guia`) e `mais_buscados` (até 8 termos com resultado, últimos 30 dias) vêm vazios enquanto não houver dado real. Nunca inventar.
+
+`GET /ai/api/ajuda/guia?slug=plataformas/criar-curso&idioma=pt`: `200` com
+
+```json
+{
+  "guia": {
+    "slug": "plataformas/criar-curso", "titulo": "...", "resumo": "...", "fatos": ["<b>2</b> campos obrigatórios"],
+    "area": { "slug": "plataformas", "titulo": "Plataformas" },
+    "secoes": [{ "id": "passo-a-passo", "rotulo": "Como fazer", "titulo": "Passo a passo", "nota": "...", "blocos": [] }],
+    "relacionados": [{ "slug": "...", "titulo": "...", "resumo": "...", "area": "Plataformas" }],
+    "anterior": { "slug": "...", "titulo": "..." }, "proximo": { "slug": "...", "titulo": "..." },
+    "pedido_ia": "Crie um curso chamado ...", "atualizado_em": "2026-12-06",
+    "url_pagina": "/ai/ajuda/plataformas/criar-curso"
+  },
+  "base_imagens": "https://.../ajuda/img"
+}
+```
+
+`404` com `{ "guia": null }` quando o slug não existe. URL de um print: `{base_imagens}/{imagem}.{idioma}.{formato}` (com `.claro` antes do formato quando `claro` for verdadeiro e o tema for claro).
+
+`GET /ai/api/ajuda/tela?chave=...`: continua como na seção 2 e ganha `"guias": [{ "slug", "titulo", "resumo" }]`, os guias ligados à tela resolvida (pelo `guias.yml`), na ordem da central. O primeiro é o guia principal da tela. Lista vazia quando não houver.
+
+`GET /ai/api/ajuda/busca?q=...`: cada resultado passa a ser `{ "slug", "titulo", "resumo", "area", "trecho" }` (guias). Mantém `chave` e `url_pagina` por compatibilidade quando houver.
+
+`POST /ai/api/ajuda/eventos`: além dos tipos da seção 2, aceita
+
+| `tipo` | Campos | Quando |
+|---|---|---|
+| `viu_guia` | `guia` | Abriu um guia (painel, central ou página). |
+| `tempo_guia` | `guia`, `segundos` (1 a 3600) | Saiu do guia; só o tempo com a tela visível. |
+| `buscou` | `termo`, `resultados` (quantos) | Busca enviada (depois de parar de digitar). |
+| `clicou_busca` | `termo`, `guia` | Clicou em um resultado. |
+| `avaliou_guia` | `guia`, `util` (bool), `motivo` (texto curto, opcional) | "Isso ajudou?" |
+| `clicou_ia` | `guia` | Clicou em "Faça com a IA". |
+
+Todos aceitam `origem`: `painel`, `central` ou `pagina`. `chave` continua opcional nesses tipos.
+
+### 8.3 Páginas (agent-tm)
+
+- `GET /ai/ajuda`, `GET /ai/ajuda/{area}`, `GET /ai/ajuda/{area}/{guia}`: central pública, só leitura, sem login, no mesmo desenho do painel (DS v2, claro e escuro). `?chave=` antigo redireciona para o guia da tela.
+- `GET /ai/ajuda/desempenho`: só organização interna. Guias mais acessados, ranking do que foi buscado, buscas sem resultado, tempo médio de tela por guia, taxa de "ajudou", cliques em "Faça com a IA" e pedidos de humano por tela.
+
+### 8.4 Abrir a ajuda de qualquer lugar do dashboard
+
+`window.dispatchEvent(new CustomEvent('tm-shell:ajuda', { detail: { guia: 'plataformas/criar-curso' } }))` abre o painel no guia, sem trocar de página. `detail.central: true` abre o modo de tela cheia. O endereço ganha `?ajuda=<slug>` (ou `?ajuda=central`) para compartilhar e voltar com o botão do navegador.
