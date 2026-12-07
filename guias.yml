@@ -1,0 +1,680 @@
+# Mapa guia -> telas, pedido para a IA e artigos da central antiga. Formato: CONTRATO.md, seção 8.1.
+# Mesma ordem de guias/pt/central.yml. Quando dois guias apontam para a mesma tela, o primeiro é o principal.
+
+primeiros-passos/inicio:
+  telas:
+    - admin:/inicio
+  pedido_ia: null
+  antigos: []
+primeiros-passos/ia-themembers:
+  telas: []
+  pedido_ia: null
+  antigos: []
+primeiros-passos/barra-superior:
+  telas: []
+  pedido_ia: null
+  antigos: []
+primeiros-passos/antes-de-lancar:
+  telas: []
+  pedido_ia: null
+  antigos: []
+primeiros-passos/organizacao:
+  telas: []
+  pedido_ia: null
+  antigos: []
+primeiros-passos/metricas:
+  telas: []
+  pedido_ia: Mostre quanto eu vendi nos últimos 7 dias.
+  antigos: []
+plataformas/visao-geral:
+  telas:
+    - admin:/apps
+  pedido_ia: null
+  antigos: []
+plataformas/area-de-membros:
+  telas:
+    - admin:/plataformas/edit/:id
+  pedido_ia: null
+  antigos: []
+plataformas/criar-curso:
+  telas:
+    - admin:/content/create/course
+    - admin:/plataformas/edit/:id#conteudo
+  pedido_ia: Crie um curso chamado "Meu primeiro curso".
+  antigos: []
+plataformas/criar-modulo:
+  telas:
+    - admin:/content/create/course/module
+    - admin:/content/update/course
+    - admin:/content/update/module/:id/:id
+  pedido_ia: Crie um módulo chamado "Módulo 1" no curso "Meu primeiro curso".
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-um-modulo-19u5kce/
+plataformas/criar-aula:
+  telas:
+    - admin:/content/create/lesson
+    - admin:/content/update/lesson
+  pedido_ia: Crie uma aula chamada "Aula 1" no módulo "Módulo 1" do curso "Meu primeiro curso".
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-zdacp7/
+plataformas/aula-pdf-link-embed:
+  telas:
+    - admin:/content/create/lesson
+  pedido_ia: Crie uma aula de link externo chamada "Material extra" no módulo "Módulo 1".
+  antigos: []
+plataformas/aula-ao-vivo:
+  telas:
+    - admin:/content/create/lesson
+  pedido_ia: Crie uma aula chamada "Aula ao vivo" no módulo "Módulo 1" com o link da minha live do YouTube.
+  antigos: []
+plataformas/aula-avaliacao:
+  telas:
+    - admin:/content/create/lesson
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-de-avaliacao-1e61tg8/
+    - https://ajuda.themembers.com.br/pt-br/article/avaliacoes-o-que-e-e-como-criar-na-plataforma-6g9num/
+plataformas/multidescricao:
+  telas:
+    - admin:/content/create/lesson
+    - admin:/content/update/lesson
+  pedido_ia: null
+  antigos: []
+plataformas/jornada-obrigatoria:
+  telas:
+    - admin:/content/update/course
+  pedido_ia: Ligue a jornada obrigatória no curso "Meu primeiro curso".
+  antigos: []
+plataformas/publicar-duplicar-curso:
+  telas:
+    - admin:/content/update/course
+  pedido_ia: Despublique o curso "Meu primeiro curso".
+  antigos: []
+plataformas/certificado-curso:
+  telas:
+    - admin:/content/update/course
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-certificado-para-seu-curso-bzq89n/
+plataformas/conteudo-gratuito-botao-compra:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/vitrine-cursos:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-adicionar-o-conteudo-ou-curso-na-vitrine-para-os-alunos-1gk9hmt/
+plataformas/aparencia:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-escolher-o-tema-da-pagina-de-aula-ftmxu6/
+plataformas/letreiro:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/adicionar-alunos:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-aluno-ohgc6t/
+plataformas/gerenciar-aluno:
+  telas:
+    - admin:/comunidade/alunos
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: Busque o aluno com o e-mail "aluno@exemplo.com" e mostre os produtos dele.
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-gerenciar-seus-alunos-1yel457/
+plataformas/acesso-aluno:
+  telas:
+    - admin:/comunidade/alunos
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-verificar-os-eventos-ou-logs-de-envio-e-disparo-de-e-mail-1kiuyvv/
+plataformas/turmas:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/exportar-alunos:
+  telas:
+    - admin:/plataformas/edit/:id#reports
+  pedido_ia: null
+  antigos: []
+plataformas/importar-alunos-csv:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-adicionar-uma-base-de-alunos-por-planilha-fx4ibj/
+plataformas/menu-alunos:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos: []
+plataformas/convites:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-ou-editar-um-convite-gx6n1x/
+plataformas/comentarios:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-moderacao-dos-comentarios-1b9jsfw/
+plataformas/duvidas:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-responder-duvidas-dos-alunos-nas-aulas-18ye1bq/
+plataformas/suporte:
+  telas:
+    - admin:/comunidade/tickets/gerenciar
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-funcionam-os-tickets-e-o-suporte-para-alunos-126vnv/
+plataformas/integracoes:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+    - admin:/configuracoes/integracoes/hotmart
+    - admin:/configuracoes/integracoes/cloudflare
+  pedido_ia: null
+  antigos: []
+plataformas/idiomas:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-idiomas-na-plataforma-12z2c3n/
+plataformas/dominio:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-um-dominio-personalizado-1da00m/
+plataformas/apontar-dominio:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos: []
+plataformas/subdominio:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-alterar-o-subdominio-da-minha-plataforma-oqii9c/
+plataformas/tokens:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-um-token-1niokv0/
+plataformas/primeiro-acesso:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-primeiro-acesso-1e5mhyx/
+    - https://ajuda.themembers.com.br/pt-br/article/senha-padrao-o-que-e-e-como-funciona-4p0ejs/
+plataformas/email-boas-vindas:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-editar-um-e-mail-transacional-8ghao2/
+    - https://ajuda.themembers.com.br/pt-br/article/e-mail-rejeitado-o-que-fazer-10u8g31
+plataformas/marca-dagua:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos: []
+plataformas/relatorios:
+  telas:
+    - admin:/plataformas/edit/:id#reports
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-exportar-relatorios-na-plataforma-8zfv28/
+plataformas/consumo-matriculas-acessos:
+  telas:
+    - admin:/plataformas/edit/:id#reports
+  pedido_ia: Liste os alunos com matrícula ativa na minha plataforma.
+  antigos: []
+plataformas/relatorios-avaliacoes-certificados-convites:
+  telas:
+    - admin:/plataformas/edit/:id#reports
+  pedido_ia: null
+  antigos: []
+plataformas/relatorios-engajamento:
+  telas:
+    - admin:/plataformas/edit/:id#reports
+  pedido_ia: null
+  antigos: []
+plataformas/avaliacoes:
+  telas:
+    - admin:/plataformas/edit/:id#assessments
+    - admin:/plataformas/resultados
+    - admin:/plataformas/correcao
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-visualizar-as-respostas-das-avaliacoes-7h56q4/
+plataformas/ferramentas:
+  telas:
+    - admin:/plataformas/edit/:id#tools
+  pedido_ia: null
+  antigos: []
+plataformas/anuncios-upselling:
+  telas:
+    - admin:/plataformas/ferramentas/upselling/:id
+    - admin:/plataformas/ferramentas/upselling/:id/create
+    - admin:/plataformas/ferramentas/upselling/:id/:id/edit
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/novidade-upselling-como-adicionar-anuncios-na-sua-plataforma-l50pk0/
+plataformas/funil-anuncios:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/webhooks:
+  telas:
+    - admin:/plataformas/ferramentas/webhooks/:id
+    - admin:/plataformas/ferramentas/webhooks/:id/:id
+  pedido_ia: null
+  antigos: []
+plataformas/ver-como-aluno:
+  telas:
+    - admin:/apps
+  pedido_ia: null
+  antigos: []
+plataformas/carrosseis:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/banners-principais:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/vitrine-menu-cabecalho-rodape:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-colocar-links-importantes-no-cabecalho-1wndw9i/
+plataformas/pagina-login:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-personalizar-ou-editar-a-pagina-de-login-lg00cq/
+plataformas/nome-descricao-termos:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-alterar-o-nome-e-descricao-da-sua-plataforma-1ucrqm3/
+    - https://ajuda.themembers.com.br/pt-br/article/como-colocar-os-termos-de-uso-e-politicas-de-privacidade-do-seu-produto-9rfhpo/
+plataformas/html-personalizado:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-adicionar-html-personalizado-12yfgex/
+plataformas/comunidade:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/lancamento-comunidade-20-1o58yeq/
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-comunidade-xrlb8u/
+plataformas/moderar-comunidade:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-realizar-a-moderacao-dos-posts-na-comunidade-20-14gt0un/
+    - https://ajuda.themembers.com.br/pt-br/article/como-gerenciar-as-denuncias-de-postagens-na-comunidade-1m0k8t9/
+plataformas/gamificacao:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-pontuacao-dentro-da-gamificacao-18jjh54/
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-os-niveis-da-gamificacao-para-alunos-1rd41j4/
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-as-recompensas-da-gamificacao-198j1gu/
+    - https://ajuda.themembers.com.br/pt-br/article/como-ativar-e-configurar-o-ranking-dos-alunos-6czuwu/
+plataformas/avisos-formularios:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/notificacoes-lembrete:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/mentorias:
+  telas: []
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/mentorias-conheca-o-novo-produto-disponivel-no-dashboard-para-sua-area-de-membros-mhu0fj/
+plataformas/abas-mentorias:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/criar-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/entregaveis-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/reuniao-em-grupo:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/reuniao-individual:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/agenda-reservas:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/formularios-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/alunos-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/configuracao-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/reunioes-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/personalizar-bot:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/ver-reuniao:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/conectar-google-calendar:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/tags-mentoria:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/revisar-tarefas:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/grupos:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/grupos-abas:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/grupos-mensagem:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/grupos-numero:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/videos:
+  telas: []
+  pedido_ia: null
+  antigos: []
+plataformas/theplayer-videos:
+  telas: []
+  pedido_ia: null
+  antigos: []
+vendas/ao-vivo:
+  telas:
+    - admin:/checkout/ao-vivo
+  pedido_ia: Mostre quanto eu vendi hoje.
+  antigos: []
+vendas/historico-vendas:
+  telas:
+    - admin:/checkout#vendas
+    - admin:/checkout
+  pedido_ia: Liste as minhas vendas dos últimos 7 dias.
+  antigos: []
+vendas/detalhes-pedido:
+  telas:
+    - admin:/checkout#vendas
+  pedido_ia: Mostre os detalhes da última compra de "cliente@exemplo.com".
+  antigos: []
+vendas/assinaturas:
+  telas:
+    - admin:/checkout#assinaturas
+  pedido_ia: Liste as minhas assinaturas ativas.
+  antigos: []
+vendas/coprodutores:
+  telas:
+    - admin:/checkout#coprodutores
+  pedido_ia: null
+  antigos: []
+vendas/ferramentas:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/nome-na-fatura:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/checkout-builder:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/campos-customizados:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/cupons:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/webhooks-checkout:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/automacoes:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/integrar-crm:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/whatsapp-grupos:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/nota-fiscal:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/activecampaign-utmify:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/recovery-ai:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/chaves-api:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+vendas/reembolsos:
+  telas:
+    - admin:/checkout#solicitarreembolso
+  pedido_ia: Liste os pedidos de reembolso em aberto.
+  antigos: []
+vendas/cancelamento-comprador:
+  telas:
+    - admin:/checkout#assinaturas
+    - admin:/checkout#vendas
+  pedido_ia: null
+  antigos: []
+vendas/chargeback:
+  telas:
+    - admin:/checkout#chargeback
+  pedido_ia: Liste os chargebacks em aberto.
+  antigos: []
+produtos/lista-produtos:
+  telas:
+    - admin:/produto
+  pedido_ia: Liste os meus produtos.
+  antigos: []
+produtos/criar-produto:
+  telas:
+    - admin:/produto
+  pedido_ia: Crie um produto chamado "Meu primeiro produto".
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-criar-um-produto-ou-oferta-na-plataforma-trmlmf/
+produtos/ofertas:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Crie uma oferta chamada "Oferta de lançamento" por R$ 97 no produto "Meu primeiro produto".
+  antigos: []
+produtos/produto-recorrente:
+  telas:
+    - admin:/produto
+    - admin:/produto/edit/:id
+  pedido_ia: Crie um produto de assinatura mensal chamado "Clube de assinantes".
+  antigos: []
+produtos/checkout-pagamento:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Deixe só cartão e Pix como formas de pagamento na oferta "Oferta de lançamento".
+  antigos: []
+produtos/parcelamento-juros:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Permita parcelar em até 12 vezes no cartão na oferta "Oferta de lançamento".
+  antigos: []
+produtos/parcelamento-inteligente:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Crie uma oferta com parcelamento inteligente chamada "Plano parcelado" no produto "Meu primeiro produto".
+  antigos: []
+produtos/templates-oferta:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: null
+  antigos: []
+produtos/order-bump:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Adicione a oferta "Oferta extra" como order bump na oferta "Oferta de lançamento".
+  antigos: []
+produtos/instant-bump:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Crie um Instant Bump com a oferta "Oferta extra" na oferta "Oferta de lançamento".
+  antigos: []
+produtos/pagina-obrigado-exit-popup:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Use "https://seusite.com.br/obrigado" como página de obrigado da oferta "Oferta de lançamento".
+  antigos: []
+produtos/configuracoes-produto:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Mude o nome do produto "Meu primeiro produto" para "Curso completo".
+  antigos: []
+produtos/pixel-de-vendas:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-configurar-pixels-em-produtos-do-checkout-proprio-da-themembers-jqnicr
+produtos/editar-desativar-excluir-produto:
+  telas:
+    - admin:/produto
+    - admin:/produto/edit/:id
+  pedido_ia: Desative o produto "Meu primeiro produto".
+  antigos: []
+produtos/evento-presencial:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: null
+  antigos: []
+produtos/entregaveis:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: Adicione o curso "Meu primeiro curso" aos entregáveis do produto "Meu primeiro produto".
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/como-editar-o-entregavel-do-seu-produto-1dhgqm8/
+produtos/mentorias-produto:
+  telas:
+    - admin:/produto/edit/:id
+  pedido_ia: null
+  antigos: []
+
+# ---------------------------------------------------------------------------
+# (a) Artigos da central antiga que não casaram com nenhum guia (guias ainda por escrever).
+#     Fontes: admin-TM src/constants/helpDeskLinks/index.ts, plataforma-TM src/constants/helpDeskLinks.ts, api-TM config/help-center.php.
+#     Formato: fonte:chave  URL
+#
+# admin-TM:main  https://ajuda.themembers.com.br/pt-br/  (página inicial da central antiga)
+# admin-TM:theAccess  https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-theaccess-k8khe4/
+# admin-TM:appMax  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-appmax-bb09yw/
+# admin-TM:assiny  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-assiny-1eb5bqw/
+# admin-TM:braip  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-braip-1e2ybel/
+# admin-TM:celetus  https://ajuda.themembers.com.br/pt-br/article/como-integrar-com-a-celetus-1ycyvt8/
+# admin-TM:doppus  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-doppus-1p9ib3m/
+# admin-TM:eduzz  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-myeduzz-ou-orbita-da-eduzz-z77nzr/
+# admin-TM:greenn  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-greenn-1d9nhwc/
+# admin-TM:guru  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-digital-manager-guru-wh7312/
+# admin-TM:herospark  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-herospark-1uce0p6/
+# admin-TM:hotmart  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hotmart-uz7j8d/
+# admin-TM:hubla  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hubla-1ms3jg4/
+# admin-TM:kirvano  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-kirvano-1nrq567/
+# admin-TM:kiwify  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-kiwify-tgipi/
+# admin-TM:lia  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-lia-xy8ahj/
+# admin-TM:monetizze  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-monetizze-zhbm87/
+# admin-TM:onprofit  https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-integracao-com-a-onprofit-1up718/
+# admin-TM:payT  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-payt-za8y6b/
+# admin-TM:perfectPay  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-perfect-pay-918ex3/
+# admin-TM:ticto  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-ticto-r7jvtz/
+# admin-TM:voomp  https://ajuda.themembers.com.br/pt-br/article/como-fazer-integracao-com-a-voomp-6fs3kc/
+# admin-TM:yampi  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-yampi-gyartr/
+# admin-TM:cloudflare  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-cloudflare-u6h8c5/
+# admin-TM:panda  https://ajuda.themembers.com.br/pt-br/article/como-integrar-com-a-panda-video-1rcie0g/
+# admin-TM:vimeo  https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-vimeo-cwmgwl/
+# admin-TM:pushNotifications  https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-push-notification-no-aplicativo-ub89vi/
+# admin-TM:theMembersCheckout  https://ajuda.themembers.com.br/pt-br/category/o-checkout-da-themembers-15ijpf8/  (categoria, não é artigo)
+# plataforma-TM:showcase, plataforma-TM:appearance, plataforma-TM:mainBanner  https://ajuda.themembers.com.br/pt-br/category/area-de-membros-visao-do-aluno-fbw7rk/  (categoria, não é artigo)
+#
+# (b) Telas com prioridade 1 em telas.yml para as quais nenhum guia aponta.
+#
+# admin:/content/update/module/:id  (Módulos do curso)
+# admin:/checkout#carteira  (Carteira)
+# admin:/minhaconta  (Minha conta)
+# admin:/minhaconta#profile  (Perfil)
+# admin:/minhaconta#plan  (Plano)
+# admin:/time  (Time)
