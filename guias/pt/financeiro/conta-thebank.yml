@@ -1,0 +1,229 @@
+slug: financeiro/conta-thebank
+area: financeiro
+idioma: pt
+titulo: Como ver as taxas e os dados da sua Conta TheBank
+resumo: Veja as taxas do checkout, a taxa de saque, a conta bancária e os dados do seu cadastro para receber.
+resumo_busca: Em Minha conta › Conta TheBank, veja os dados pessoais e da empresa, os dados bancários, o saque automático e as taxas do checkout e de saque.
+palavras_chave:
+  - Conta TheBank
+  - TheBank
+  - taxas
+  - taxas do checkout
+  - taxa de saque
+  - taxa do boleto
+  - taxa do cartão
+  - dados bancários
+  - saque automático
+  - plano de antecipação
+  - antecipação
+  - dados da empresa
+  - razão social
+  - status do cadastro
+fatos:
+  - Tela só de <b>consulta</b>
+  - Só <b>Admin</b> e <b>Diretoria</b> veem a aba
+  - Mostra a <b>Taxa de Saque</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a aba <strong>Conta TheBank</strong> e ver os dados do seu cadastro, a sua conta bancária e as suas taxas.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cargo <strong>Admin</strong> ou <strong>Diretoria</strong> na organização.
+          - O cadastro do checkout concluído. <a href="guia:financeiro/cadastro-para-receber">Veja como concluir o cadastro</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Minha conta</strong>
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto superior direito. Depois, clique em <strong>Minha conta</strong>.</p>
+              - tipo: figura
+                imagem: conta-thebank/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Minha conta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 11.72
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Minha conta</strong>.
+                claro: true
+          - titulo: Clique na aba <strong>Conta TheBank</strong>
+            onde: Barra superior › nome da conta › Minha conta › Conta TheBank
+            blocos:
+              - tipo: texto
+                html: <p>No topo da página, clique em <strong>Conta TheBank</strong>.</p>
+              - tipo: figura
+                imagem: conta-thebank/2
+                formato: jpg
+                alt: Minha conta na aba Conta TheBank com os quadros Dados pessoais e Dados da Empresa (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.03
+                    topo: 17.33
+                    largura: 7.62
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Conta TheBank</strong>.
+                claro: true
+          - titulo: Veja os <strong>Dados pessoais</strong>
+            onde: Barra superior › nome da conta › Minha conta › Conta TheBank
+            blocos:
+              - tipo: texto
+                html: <p>O quadro mostra <strong>Nome Completo:</strong>, <strong>Telefone:</strong>, <strong>Data de Nascimento:</strong> e <strong>Endereço Completo:</strong>. Ao lado do nome fica o status da verificação de identidade.</p>
+              - tipo: figura
+                imagem: conta-thebank/2
+                formato: jpg
+                alt: Minha conta na aba Conta TheBank com os quadros Dados pessoais e Dados da Empresa (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.25
+                    topo: 39.78
+                    largura: 27.01
+                    altura: 4.33
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Dados pessoais</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Esse quadro só aparece para o cargo <strong>Admin</strong>. Com a verificação pendente, o botão <strong>Concluir Cadastro KYC</strong> abre a verificação de identidade.</p>
+          - titulo: Veja os <strong>Dados da Empresa</strong>
+            onde: Barra superior › nome da conta › Minha conta › Conta TheBank
+            blocos:
+              - tipo: texto
+                html: <p>O quadro mostra <strong>Razão Social:</strong>, <strong>Nome Fantasia:</strong>, <strong>Data de Abertura:</strong> e <strong>Plano de Antecipação:</strong>.</p>
+              - tipo: figura
+                imagem: conta-thebank/4
+                formato: jpg
+                alt: Minha conta na aba Conta TheBank com os quadros Dados pessoais e Dados da Empresa (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.25
+                    topo: 22.11
+                    largura: 27.01
+                    altura: 4.33
+                  - letra: B
+                    esquerda: 42.57
+                    topo: 48.33
+                    largura: 50.28
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Dados da Empresa</strong>.
+                  - letra: B
+                    html: <strong>Plano de Antecipação:</strong>.
+                claro: true
+          - titulo: Veja os <strong>Dados Bancários</strong>
+            onde: Barra superior › nome da conta › Minha conta › Conta TheBank
+            blocos:
+              - tipo: texto
+                html: <p>Role a página. O quadro mostra o <strong>Banco:</strong>, a <strong>Agência:</strong>, a <strong>Conta:</strong>, o <strong>Tipo:</strong> e se o <strong>Saque Automático:</strong> está <strong>Habilitado</strong> ou <strong>Desabilitado</strong>.</p>
+              - tipo: figura
+                imagem: conta-thebank/3
+                formato: jpg
+                alt: Aba Conta TheBank rolada até os quadros Dados Bancários e Taxas do Checkout (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.25
+                    topo: 28.33
+                    largura: 27.01
+                    altura: 4.33
+                  - letra: B
+                    esquerda: 42.57
+                    topo: 28.33
+                    largura: 50.28
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Dados Bancários</strong>.
+                  - letra: B
+                    html: <strong>Saque Automático:</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Para trocar a conta bancária, <a href="guia:financeiro/conta-recebedora">veja como alterar a conta recebedora</a>.</p>
+          - titulo: Veja as <strong>Taxas do Checkout</strong>
+            onde: Barra superior › nome da conta › Minha conta › Conta TheBank
+            blocos:
+              - tipo: texto
+                html: <p>O quadro mostra a taxa de <strong>Boleto:</strong>, de <strong>Cartão de Crédito:</strong> e a <strong>Taxa de Saque:</strong>.</p>
+              - tipo: figura
+                imagem: conta-thebank/3
+                formato: jpg
+                alt: Aba Conta TheBank rolada até os quadros Dados Bancários e Taxas do Checkout (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.25
+                    topo: 67.67
+                    largura: 27.01
+                    altura: 4.33
+                  - letra: B
+                    esquerda: 42.57
+                    topo: 87.33
+                    largura: 50.28
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Taxas do Checkout</strong>.
+                  - letra: B
+                    html: <strong>Taxa de Saque:</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde ver os seus dados para receber e as suas taxas.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso mudar os dados nessa tela?
+            html: <p>Não. Essa tela é só de consulta. Para mudar um dado ou uma taxa, fale com o atendimento pelo chat do painel.</p>
+          - pergunta: Não vejo a aba Conta TheBank. Por quê?
+            html: <p>A aba só aparece para os cargos <strong>Admin</strong> e <strong>Diretoria</strong>.</p>
+          - pergunta: Apareceu “Taxas de Checkout não configurada”. O que faço?
+            html: <p>Fale com o suporte. As taxas da sua conta ainda não foram configuradas.</p>
+          - pergunta: Os Dados Bancários dizem que não cadastrei a conta bancária. O que faço?
+            html: <p>Clique em <strong>Concluir meu cadastro</strong>. Você vai para <strong>Vendas</strong>, onde termina o cadastro. <a href="guia:financeiro/cadastro-para-receber">Veja como concluir o cadastro</a>.</p>
+          - pergunta: Onde vejo as taxas de parcelamento?
+            html: <p>Na <strong>Auditoria</strong> da carteira, em <strong>Taxas de parcelamento</strong>. <a href="guia:financeiro/auditoria-carteira">Veja como abrir a Auditoria</a>.</p>
+relacionados:
+  - financeiro/conta-recebedora
+  - financeiro/sacar
+  - financeiro/auditoria-carteira
+  - conta/dados-da-conta

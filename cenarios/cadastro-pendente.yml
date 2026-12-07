@@ -1,0 +1,4 @@
+# Conta que criou a conta no checkout e ainda não finalizou o cadastro (faixa amarela).
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: missing, message: Cadastro incompleto., registration_review_status: null }

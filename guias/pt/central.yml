@@ -162,7 +162,15 @@ areas:
     titulo: Financeiro
     descricao: Conclua o cadastro para receber, acompanhe o saldo e faça saques.
     onde: Menu › Dinheiro › Financeiro
-    guias: []
+    guias:
+      - financeiro/verificar-identidade
+      - financeiro/identidade-nao-confirmada
+      - financeiro/regularizacao-cadastral
+      - financeiro/conta-recebedora
+      - financeiro/saldo-e-extrato
+      - financeiro/sacar
+      - financeiro/conta-thebank
+      - financeiro/auditoria-carteira
   - slug: crm
     rotulo: Clientes
     titulo: CRM
@@ -186,7 +194,11 @@ areas:
     titulo: Conta e equipe
     descricao: Os seus dados de acesso, a equipe da empresa e as preferências do painel.
     onde: Menu da conta › canto superior direito
-    guias: []
+    guias:
+      - conta/recuperar-senha
+      - conta/dados-da-conta
+      - conta/equipe
+      - conta/plano
   - slug: integracoes
     rotulo: Conexões
     titulo: Integrações

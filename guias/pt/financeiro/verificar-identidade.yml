@@ -1,0 +1,225 @@
+slug: financeiro/verificar-identidade
+area: financeiro
+idioma: pt
+titulo: Como verificar a sua identidade
+resumo: Envie o seu documento e uma selfie pelo celular para liberar o seu cadastro e os seus saques.
+resumo_busca: Em Vendas, confirme os seus dados, leia o QR Code com o celular e envie documento e selfie para verificar a sua identidade.
+palavras_chave:
+  - verificar identidade
+  - verificação de identidade
+  - KYC
+  - prova de vida
+  - documentos
+  - envio de documentos
+  - selfie
+  - biometria facial
+  - QR Code
+  - confirmar dados
+  - identidade verificada
+  - conta em aprovação
+fatos:
+  - Feito pelo <b>celular</b>, com QR Code
+  - Documento e selfie do <b>titular</b>
+  - Aprovação em até <b>48h</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai confirmar os seus dados no painel. Depois, vai enviar o seu documento e uma selfie pelo celular. É isso que libera o seu cadastro e os seus saques.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cadastro do checkout finalizado. <a href="guia:financeiro/cadastro-para-receber">Veja como concluir o cadastro</a>.
+          - O cargo <strong>Admin</strong> na organização.
+          - Um celular com câmera.
+          - O documento do titular do cadastro em mãos.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Clique para completar o envio dos documentos</strong>
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Na faixa amarela <strong>Seu cadastro está quase pronto!</strong>, clique no link.</p>
+              - tipo: figura
+                imagem: verificar-identidade/1
+                formato: jpg
+                alt: Tela Vendas com a faixa amarela Seu cadastro está quase pronto e o link para completar o envio dos documentos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.74
+                    topo: 28
+                    largura: 21.99
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: Link <strong>Clique para completar o envio dos documentos</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>A mesma janela abre quando você clica em <strong>Solicitar saque</strong> sem ter a identidade verificada.</p>
+          - titulo: Confira os seus dados
+            onde: Menu › Vendas › verificação de identidade
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Confirme seus dados antes de continuar</strong> mostra o nome, o CPF e a <strong>Data de nascimento</strong> do titular. Veja se está tudo certo.</p>
+              - tipo: figura
+                imagem: verificar-identidade/2
+                formato: jpg
+                alt: Janela Confirme seus dados antes de continuar com o aviso Atenção, o nome, o CPF, a data de nascimento e os botões Cancelar e Verificar minha identidade (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 34.33
+                    largura: 32.08
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: Os dados do titular do cadastro.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção!</strong> Os documentos e a selfie devem ser do titular do cadastro. Documentos de outra pessoa não são aceitos.</p>
+          - titulo: Clique em <strong>Verificar minha identidade</strong>
+            onde: Menu › Vendas › verificação de identidade
+            blocos:
+              - tipo: texto
+                html: <p>Se os dados estão certos, clique em <strong>Verificar minha identidade</strong>. Para sair, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: verificar-identidade/2
+                formato: jpg
+                alt: Janela Confirme seus dados antes de continuar com o aviso Atenção, o nome, o CPF, a data de nascimento e os botões Cancelar e Verificar minha identidade (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44.54
+                    topo: 65.89
+                    largura: 7.05
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 51.31
+                    topo: 65.89
+                    largura: 14.73
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: fecha a janela."
+                  - letra: B
+                    html: "<strong>Verificar minha identidade</strong>: segue para o QR Code."
+                claro: true
+          - titulo: Leia o QR Code com o celular
+            onde: Menu › Vendas › verificação de identidade
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Verifique a sua identidade</strong>. Aponte a câmera do celular para o QR Code e abra o link.</p>
+              - tipo: figura
+                imagem: verificar-identidade/3
+                formato: jpg
+                alt: Janela Verifique a sua identidade com o QR Code, o botão Verificar minha identidade e o texto Aguardando verificação para continuar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 41.44
+                    largura: 26.53
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 33.96
+                    topo: 64.11
+                    largura: 16.54
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: O QR Code para ler com o celular.
+                  - letra: B
+                    html: "<strong>Verificar minha identidade</strong>: abre a verificação em outra aba, sem QR Code."
+                claro: true
+          - titulo: Envie o documento e a selfie
+            onde: No celular
+            blocos:
+              - tipo: texto
+                html: <p>No celular, siga as instruções da tela. Você vai fotografar o seu documento e o seu rosto.</p>
+              - tipo: figura
+                imagem: verificar-identidade/3
+                formato: jpg
+                alt: Janela Verifique a sua identidade com o QR Code, o botão Verificar minha identidade e o texto Aguardando verificação para continuar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.07
+                    topo: 70.78
+                    largura: 20.97
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: No painel, o botão mostra <strong>Aguardando verificação para continuar...</strong> até você terminar no celular.
+                claro: true
+          - titulo: Aguarde a análise
+            onde: Menu › Vendas › verificação de identidade
+            blocos:
+              - tipo: texto
+                html: <p>Depois do envio, o painel mostra <strong>Sua conta está em processo de aprovação</strong>. Você pode clicar em <strong>Voltar para o Dashboard</strong> e continuar usando o painel.</p>
+              - tipo: figura
+                imagem: verificar-identidade/4
+                formato: jpg
+                alt: Janela Sua conta está em processo de aprovação com o botão Voltar para o Dashboard
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.07
+                    topo: 63
+                    largura: 29.86
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Voltar para o Dashboard</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Essa etapa pode levar até 48h. Quando terminar, a TheMembers avisa você.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quando a análise termina, aparece <strong>Identidade verificada!</strong>. A partir daí você pode receber e sacar.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem deve fazer a verificação?
+            html: <p>O titular do cadastro. O documento e a selfie precisam ser da mesma pessoa que aparece na janela de confirmação.</p>
+          - pergunta: Posso fechar a janela enquanto espero?
+            html: <p>Sim. Clique em <strong>Voltar para o Dashboard</strong>. A análise continua.</p>
+          - pergunta: Onde vejo como está a minha verificação?
+            html: <p>No menu da conta, clique em <strong>Minha conta</strong> e depois na aba <strong>Conta TheBank</strong>. Em <strong>Dados pessoais</strong>, o status aparece ao lado do seu nome. Enquanto estiver pendente, o botão <strong>Concluir Cadastro KYC</strong> abre a verificação.</p>
+          - pergunta: Apareceu “Identidade não confirmada”. O que faço?
+            html: <p>Você pode tentar de novo. <a href="guia:financeiro/identidade-nao-confirmada">Veja como resolver o aviso Identidade não confirmada</a>.</p>
+          - pergunta: Não sou o administrador. Posso fazer a verificação?
+            html: <p>Não. Você vê o aviso <strong>Contate o Administrador para concluir o envio de documentos</strong>. Só quem tem o cargo <strong>Admin</strong> faz a verificação.</p>
+relacionados:
+  - financeiro/cadastro-para-receber
+  - financeiro/identidade-nao-confirmada
+  - financeiro/sacar
+  - financeiro/conta-thebank

@@ -1,0 +1,8 @@
+# Integrações de vídeo e TheAccess ainda não configuradas (telas vazias, prontas para o passo a passo).
+respostas:
+  - rota: /api/auth/integracoes/vimeo-index/
+    corpo: {}
+  - rota: /api/auth/integracoes/cloudflare-index/
+    corpo: {}
+  - rota: /api/auth/admin/integrations/the-access
+    corpo: { data: null }

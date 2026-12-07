@@ -1,0 +1,17 @@
+# Usuário com acesso a várias organizações (tela Trocar acesso, com Continuar em, Outras empresas e busca). Dados fictícios.
+cookies:
+  last_organization: "1"
+respostas:
+  - rota: /api/v2/users/me/orgs
+    corpo:
+      data:
+        platforms: []
+        staff:
+          - { id: 1, organization_id: 1, name: School Music, description: Escola de música online, logo_square: null, logo_horizontal: null, favicon: null, role: Admin }
+          - { id: 2, organization_id: 2, name: Curso exemplo 1, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Suporte }
+          - { id: 3, organization_id: 3, name: Curso exemplo 2, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Diretoria }
+          - { id: 4, organization_id: 4, name: Curso exemplo 3, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Designer }
+          - { id: 5, organization_id: 5, name: Curso exemplo 4, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Suporte }
+          - { id: 6, organization_id: 6, name: Curso exemplo 5, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Suporte }
+          - { id: 7, organization_id: 7, name: Curso exemplo 6, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Designer }
+          - { id: 8, organization_id: 8, name: Curso exemplo 7, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Suporte }

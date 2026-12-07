@@ -1,0 +1,16 @@
+# Conta com atualização cadastral pendente (faixa amarela com o link do formulário).
+armazenamento:
+  checkout_access_token: ficticio
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: aci_required }
+  - rota: /v1/organizations/registration-review/prefill
+    corpo:
+      owner_required: true
+      revenue: { max: 12000000 }
+      address: &endereco { zipcode: "01001000", street: Rua das Flores, street_number: "123", complement: Sala 4, neighborhood: Centro, city: São Paulo, state: SP, country: BR }
+      owner: { address: *endereco, revenue: { max: 6000000 } }
+      review: { process_id: revisao-exemplo-1, type: aci, status: aci_required, deadline_at: "2027-01-15T23:59:59-03:00", requested_fields: [revenue.max, address.zipcode, address.street_number, owner.revenue.max] }
+  - rota: /v1/organizations/registration-review
+    metodo: POST
+    corpo: {}

@@ -1,0 +1,72 @@
+# Área de membros de exemplo (School Music) no lugar da plataforma do seed local. Dados fictícios; o id continua 1.
+respostas:
+  - rota: /api/auth/admin/platform/show-all
+    corpo:
+      - id: 1
+        organization_id: 1
+        name: School Music
+        description: Escola de música online
+        address: schoolmusic.themembers.com.br
+        type: premium
+        template_id: null
+        active: 1
+        redirect_url: https://schoolmusic.themembers.com.br
+        support_email: null
+        is_checkout_enablement: true
+        created_at: 2026-11-24T22:35:24.000000Z
+        updated_at: 2026-11-24T22:35:24.000000Z
+        deleted_at: null
+        communication_language: pt_BR
+        advancedSettings: []
+        templateSettings:
+          - id: 1
+            tenant_id: 1
+            logo_square: ""
+            logo_horizontal: ""
+            favicon: ""
+            primary_color: "#007AFF"
+            text_color: "#eab9ec"
+            login_theme: 0
+            login_text: Bem-vindo à School Music
+            banner_custom_transition_type: slide
+            overlay_banner_login: 50
+            login_banner: https://via.placeholder.com/800x400.png/0044bb?text=expedita
+            background_color_primary: "#0a13d5"
+            background_color_secondary: null
+            shadow_size: "0"
+            font_primary: Arial
+            showcase_url_redirect: null
+            overlay_color: "#be7e6c"
+            overlay_intensity: "61"
+            comment: 0
+            banner_custom_autoplay_time: "6709"
+            banner_custom_autoplay: 0
+            showcase: 0
+            login_theme_placement: center
+            theme_classes: 0
+            sidebar: 0
+            show_blocked_content: 0
+            direct_login_time_measure: minutes
+            direct_login_expires_in: 30
+            direct_login_single_access: 0
+            direct_login: 1
+            login_banner_vertical: https://via.placeholder.com/400x800.png/004411?text=et
+            footer_visible: 1
+            cta_login: 0
+            show_carrousel_continue_course: 0
+            show_carrousel_continue_module: 0
+            show_carrousel_continue_class: 1
+            show_carrousel_highlight: 1
+            course_page_indicator: 1
+            module_page_indicator: 1
+            created_at: 2026-11-24T22:35:24.000000Z
+            updated_at: 2026-11-24T22:35:24.000000Z
+            title_cta_login: Começar Agora
+            link_cta_login: https://schoolmusic.themembers.com.br
+            reward_id: null
+            await_comment_approval: 0
+            header_position: standard
+            header_type: solid
+            fix_header_on_scroll: 0
+            magic_link_enabled: 1
+            layout_express: true

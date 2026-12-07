@@ -18,21 +18,21 @@ ondas:
       - slug: financeiro/cadastro-para-receber
         estado: rascunho
       - slug: financeiro/verificar-identidade
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/identidade-nao-confirmada
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/regularizacao-cadastral
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/conta-recebedora
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/saldo-e-extrato
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/sacar
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/conta-thebank
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/auditoria-carteira
-        estado: rascunho
+        estado: publicado
   - nome: 2. Mais lidos hoje na central antiga
     motivo: Lista "Artigos lidos frequentemente" do Crisp em 2026-12-07. UTMify e criar produto já têm guia publicado. Três dos seis são do aplicativo próprio (TheApps) e não têm guia novo.
     guias:
@@ -82,18 +82,18 @@ ondas:
       - slug: conta/entrar-com-codigo
         estado: rascunho
       - slug: conta/recuperar-senha
-        estado: rascunho
+        estado: publicado
       - slug: conta/dados-da-conta
-        estado: rascunho
+        estado: publicado
       - slug: conta/equipe
-        estado: rascunho
+        estado: publicado
       - tema: Permissões de um membro do time
         area: conta
         estado: falta
       - slug: conta/trocar-organizacao
         estado: rascunho
       - slug: conta/plano
-        estado: rascunho
+        estado: publicado
       - slug: conta/notificacoes
         estado: rascunho
       - tema: Criar conta na The Members

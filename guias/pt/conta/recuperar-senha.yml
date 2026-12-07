@@ -1,0 +1,202 @@
+slug: conta/recuperar-senha
+area: conta
+idioma: pt
+titulo: Como criar uma nova senha
+resumo: Esqueceu a senha do painel? Confirme o seu e-mail com um código e escolha uma senha nova.
+resumo_busca: Na tela de entrada, clique em Entrar com senha e em Esqueci minha senha, informe o código enviado por e-mail e crie a nova senha.
+palavras_chave:
+  - senha
+  - esqueci minha senha
+  - recuperar senha
+  - nova senha
+  - trocar senha
+  - redefinir senha
+  - resetar senha
+  - criar senha
+  - código de 6 dígitos
+  - não consigo entrar
+fatos:
+  - Senha com pelo menos <b>8 caracteres</b>
+  - Código de <b>6 dígitos</b> por e-mail
+  - Você entra <b>na hora</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai confirmar o seu e-mail com um código e escolher uma nova senha para o painel.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O e-mail cadastrado na sua conta TheMembers.
+          - Acesso à caixa de entrada desse e-mail.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Entrar com senha</strong>
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Abra o painel. Na tela de entrada, clique em <strong>Entrar com senha</strong>.</p>
+              - tipo: figura
+                imagem: recuperar-senha/1
+                formato: jpg
+                alt: Tela de entrada do painel com a opção Entrar com senha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 67.14
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: <strong>Entrar com senha</strong>.
+                claro: true
+          - titulo: Digite o seu e-mail
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>No campo <strong>E-mail</strong>, digite o e-mail da sua conta.</p>
+              - tipo: figura
+                imagem: recuperar-senha/2
+                formato: jpg
+                alt: Tela de entrada com os campos E-mail e Senha e o link Esqueci minha senha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 37.03
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>E-mail</strong>.
+                claro: true
+          - titulo: Clique em <strong>Esqueci minha senha</strong>
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Esqueci minha senha</strong>, acima do campo <strong>Senha</strong>. O painel envia um código para o seu e-mail.</p>
+              - tipo: figura
+                imagem: recuperar-senha/2
+                formato: jpg
+                alt: Tela de entrada com os campos E-mail e Senha e o link Esqueci minha senha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.4
+                    topo: 43.7
+                    largura: 9.69
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: Link <strong>Esqueci minha senha</strong>.
+                claro: true
+          - titulo: Digite o código
+            onde: Tela de entrada do painel › Recupere sua senha
+            blocos:
+              - tipo: texto
+                html: <p>Abra o seu e-mail, copie o código de 6 dígitos e digite em <strong>Código de 6 dígitos</strong>. O código vale por 10 minutos.</p>
+              - tipo: figura
+                imagem: recuperar-senha/3
+                formato: jpg
+                alt: Tela Recupere sua senha com o campo Código de 6 dígitos (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 45.36
+                    largura: 31.39
+                    altura: 7.56
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Código de 6 dígitos</strong>.
+                claro: true
+          - titulo: Escolha a nova senha
+            onde: Tela de entrada do painel › Crie uma nova senha
+            blocos:
+              - tipo: texto
+                html: <p>Digite a senha em <strong>Nova senha</strong> e de novo em <strong>Repita a nova senha</strong>. Use pelo menos 8 caracteres.</p>
+              - tipo: figura
+                imagem: recuperar-senha/4
+                formato: jpg
+                alt: Tela Crie uma nova senha com os campos Nova senha e Repita a nova senha e o botão Salvar e entrar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 46
+                    largura: 28.61
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 3.47
+                    topo: 54.89
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nova senha</strong>.
+                  - letra: B
+                    html: Campo <strong>Repita a nova senha</strong>.
+                claro: true
+          - titulo: Clique em <strong>Salvar e entrar</strong>
+            onde: Tela de entrada do painel › Crie uma nova senha
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar e entrar</strong>.</p>
+              - tipo: figura
+                imagem: recuperar-senha/4
+                formato: jpg
+                alt: Tela Crie uma nova senha com os campos Nova senha e Repita a nova senha e o botão Salvar e entrar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 61.56
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar e entrar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Senha alterada com sucesso.</strong> Você já está dentro do painel.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso de senha para usar o painel?
+            html: <p>Não. Você pode entrar só com o código de 6 dígitos. <a href="guia:conta/entrar-com-codigo">Veja como entrar com o código</a>.</p>
+          - pergunta: Apareceu “As senhas não são iguais”. O que faço?
+            html: <p>Digite a mesma senha nos dois campos.</p>
+          - pergunta: O código não chegou. O que faço?
+            html: <p>Veja o spam e a aba Promoções. Depois de alguns segundos, clique em <strong>Reenviar código</strong>.</p>
+          - pergunta: Não tenho mais acesso ao e-mail da conta. E agora?
+            html: <p>Fale com o atendimento da TheMembers.</p>
+relacionados:
+  - conta/entrar-com-codigo
+  - conta/dados-da-conta
+  - conta/trocar-organizacao

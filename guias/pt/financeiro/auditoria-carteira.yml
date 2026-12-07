@@ -1,0 +1,338 @@
+slug: financeiro/auditoria-carteira
+area: financeiro
+idioma: pt
+titulo: Como conferir a reserva de segurança na Auditoria
+resumo: Entenda de onde vem o valor disponível para saque, veja as suas taxas e peça um relatório de auditoria.
+resumo_busca: Em Vendas › Carteira › Ver detalhes de Auditoria, veja a reserva de segurança, a retenção, as taxas, os pedidos e saques e a memória de cálculo.
+palavras_chave:
+  - auditoria
+  - reserva de segurança
+  - retenção
+  - retenção de segurança
+  - janela de retenção
+  - memória de cálculo
+  - valor disponível
+  - disponível para saque
+  - taxas
+  - taxa de saque
+  - pedidos e saques
+  - solicitar auditoria
+  - relatório de auditoria
+  - saldo bloqueado
+fatos:
+  - Mostra a <b>conta</b> do disponível para saque
+  - Relatório por e-mail em até <b>24 horas</b>
+  - Formatos <b>CSV</b> e <b>XLSX</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a <strong>Auditoria</strong> da carteira. Ela mostra quanto do seu saldo está na reserva de segurança e como o valor disponível para saque foi calculado.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Permissão para ver a carteira. Se a tela não abrir, peça ao administrador da conta.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ver detalhes de Auditoria</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Carteira</strong>. No cartão <strong>Disponível para saque</strong>, clique em <strong>Ver detalhes de Auditoria</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/1
+                formato: jpg
+                alt: Aba Carteira com o link Ver detalhes de Auditoria no cartão Disponível para saque (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 65.56
+                    largura: 10.44
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Link <strong>Ver detalhes de Auditoria</strong>.
+                claro: true
+          - titulo: Veja os números da sua conta
+            onde: Menu › Vendas › Carteira › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Os cartões do topo mostram <strong>Valor disponível</strong>, <strong>Disponível para saque</strong>, <strong>Reserva de Segurança</strong>, <strong>% Retenção</strong> e <strong>Janela de retenção</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/2
+                formato: jpg
+                alt: Tela Auditoria com os cartões Valor disponível, Disponível para saque, Reserva de Segurança, % Retenção e Janela de retenção e as Taxas por forma de pagamento (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.49
+                    topo: 61.56
+                    largura: 11.14
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 46.37
+                    topo: 61.56
+                    largura: 11.14
+                    altura: 3.56
+                  - letra: C
+                    esquerda: 76.15
+                    topo: 61.56
+                    largura: 11.14
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: "<strong>Disponível para saque</strong>: valor disponível menos saques pendentes e retenção de segurança."
+                  - letra: B
+                    html: "<strong>Reserva de Segurança</strong>: parte do saldo reservada por segurança."
+                  - letra: C
+                    html: "<strong>Janela de retenção</strong>: período, em dias, das vendas que entram no cálculo."
+                claro: true
+          - titulo: Veja as suas taxas
+            onde: Menu › Vendas › Carteira › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Taxas por forma de pagamento</strong>, veja a taxa de cada forma de pagamento e a <strong>Taxa de saque</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/2
+                formato: jpg
+                alt: Tela Auditoria com os cartões Valor disponível, Disponível para saque, Reserva de Segurança, % Retenção e Janela de retenção e as Taxas por forma de pagamento (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 75.56
+                    largura: 70.69
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: <strong>Taxas por forma de pagamento</strong>.
+                claro: true
+          - titulo: Confira <strong>Pedidos e saques</strong>
+            onde: Menu › Vendas › Carteira › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Role a página. A lista mostra cada pedido e cada saque, com <strong>Status</strong>, <strong>Forma de pagamento</strong>, <strong>Data</strong>, <strong>Valor</strong> e se entrou na <strong>Reserva de Segurança</strong>. Para ver só um período, clique em <strong>Filtrar</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/3
+                formato: jpg
+                alt: Tela Auditoria rolada até o quadro Pedidos e saques, com os botões Filtrar e Solicitar Auditoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 26.44
+                    largura: 10.81
+                    altura: 4.44
+                  - letra: B
+                    esquerda: 67.4
+                    topo: 25.56
+                    largura: 7.41
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Pedidos e saques</strong>.
+                  - letra: B
+                    html: "<strong>Filtrar</strong>: escolhe o período."
+                claro: true
+          - titulo: Leia a memória de cálculo
+            onde: Menu › Vendas › Carteira › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>No fim da página, <strong>Memória de cálculo da Reserva de Segurança</strong> mostra a conta passo a passo, com os valores da sua conta.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/4
+                formato: jpg
+                alt: Tela Auditoria rolada até a Memória de cálculo da Reserva de Segurança (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.53
+                    topo: 47.72
+                    largura: 70.83
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: <strong>Memória de cálculo da Reserva de Segurança</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Sem reserva configurada, a tela mostra <strong>Esta organização não tem retenção de segurança configurada.</strong></p>
+          - titulo: Clique em <strong>Atualizar</strong>
+            onde: Menu › Vendas › Carteira › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Os números ficam guardados por alguns segundos. Para ver os valores mais recentes, clique em <strong>Atualizar</strong>. Para sair, clique em <strong>Voltar para a carteira</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/2
+                formato: jpg
+                alt: Tela Auditoria com os cartões Valor disponível, Disponível para saque, Reserva de Segurança, % Retenção e Janela de retenção e as Taxas por forma de pagamento (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.33
+                    topo: 39.56
+                    largura: 8.7
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 14.86
+                    topo: 34.67
+                    largura: 11.58
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Atualizar</strong>.
+                  - letra: B
+                    html: <strong>Voltar para a carteira</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe quanto está na reserva de segurança e por que o valor disponível para saque é esse.</p>
+  - id: solicitar
+    rotulo: Relatório
+    titulo: Peça um relatório de auditoria
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Solicitar Auditoria</strong>
+            onde: Menu › Vendas › Carteira › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>No quadro <strong>Pedidos e saques</strong>, clique em <strong>Solicitar Auditoria</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/3
+                formato: jpg
+                alt: Tela Auditoria rolada até o quadro Pedidos e saques, com os botões Filtrar e Solicitar Auditoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.53
+                    topo: 25.56
+                    largura: 12.76
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Solicitar Auditoria</strong>.
+                claro: true
+          - titulo: Escolha o <strong>Tipo de Auditoria</strong>
+            onde: Menu › Vendas › Carteira › Auditoria › Solicitar Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>Auditoria em todas as Transações</strong> ou <strong>Auditoria nos Pedidos e Saques</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/5
+                formato: jpg
+                alt: Janela Solicitar Auditoria com Tipo de Auditoria, E-mail, Período e Formatos e os botões Cancelar e Solicitar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.49
+                    topo: 20.44
+                    largura: 39.03
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Tipo de Auditoria</strong>.
+                claro: true
+          - titulo: Preencha o pedido
+            onde: Menu › Vendas › Carteira › Auditoria › Solicitar Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>E-mail</strong> que vai receber o relatório. Escolha o <strong>Período</strong>. Em <strong>Formatos</strong>, marque <strong>CSV</strong>, <strong>XLSX</strong> ou os dois.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/5
+                formato: jpg
+                alt: Janela Solicitar Auditoria com Tipo de Auditoria, E-mail, Período e Formatos e os botões Cancelar e Solicitar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.49
+                    topo: 30.44
+                    largura: 39.03
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 30.49
+                    topo: 38
+                    largura: 39.03
+                    altura: 4
+                  - letra: C
+                    esquerda: 30.49
+                    topo: 78
+                    largura: 39.03
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Campo <strong>E-mail</strong>.
+                  - letra: B
+                    html: <strong>Período</strong>.
+                  - letra: C
+                    html: "<strong>Formatos</strong>: <strong>CSV</strong> e <strong>XLSX</strong>."
+                claro: true
+          - titulo: Clique em <strong>Solicitar</strong>
+            onde: Menu › Vendas › Carteira › Auditoria › Solicitar Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Solicitar</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: auditoria-carteira/5
+                formato: jpg
+                alt: Janela Solicitar Auditoria com Tipo de Auditoria, E-mail, Período e Formatos e os botões Cancelar e Solicitar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.86
+                    topo: 89.11
+                    largura: 6.65
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Solicitar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Auditoria solicitada</strong>. O relatório chega no e-mail informado em até 24 horas.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é a reserva de segurança?
+            html: <p>É uma parte do seu saldo que fica reservada por segurança. Ela é calculada sobre as vendas da janela de retenção.</p>
+          - pergunta: Como o Disponível para saque é calculado?
+            html: <p>É o valor disponível, menos os saques pendentes, menos a retenção de segurança. A memória de cálculo mostra essa conta com os seus números.</p>
+          - pergunta: Os números não mudaram depois de uma venda. Por quê?
+            html: <p>A tela guarda os dados por alguns segundos. Clique em <strong>Atualizar</strong>.</p>
+          - pergunta: Não vejo o link Ver detalhes de Auditoria. Por quê?
+            html: <p>A Auditoria só aparece para quem tem permissão de ver a carteira. Peça ao administrador da conta.</p>
+relacionados:
+  - financeiro/saldo-e-extrato
+  - financeiro/sacar
+  - financeiro/conta-thebank
+  - vendas/chargeback

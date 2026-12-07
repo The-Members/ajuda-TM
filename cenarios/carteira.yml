@@ -1,0 +1,109 @@
+# Carteira com saldo, conta recebedora, saques em vários status e reserva de segurança. Valores fictícios, em centavos.
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: null }
+  - rota: /v1/kyc-status
+    corpo: { type: individual, status: approved }
+  - rota: /v1/kyc/me
+    corpo: { name: Marina Souza Exemplo, document: "12345678909", birth_date: "14/05/1990" }
+  - rota: /v1/wallet/balance
+    corpo:
+      balance: { available: 1284550, blocked_for_withdrawal: 128455, available_for_withdrawal: 1156095, waiting_funds: 436020 }
+      international_balance: { available: { amount: 0, currency: USD }, pending: { amount: 0, currency: USD } }
+  - rota: /v1/wallet/receiver-account
+    corpo: &conta
+      bank: { id: "5", code: "260", name: Nu Pagamentos S.A. }
+      status: active
+      type: checking
+      agency: { number: "0001", check_number: "" }
+      account: { number: "1234567", check_number: "8" }
+  - rota: /v1/wallet/bank-accounts
+    corpo: [*conta]
+  - rota: /v1/wallet/bank-withdrawals
+    corpo:
+      data:
+        - { code: BWp2r5t9, bank: &banco { code: "260", name: Nu Pagamentos S.A., account_number: "1234567-8" }, requested_at: "2026-12-07T09:12:00-03:00", released_at: null, amount: "150000", status: pending }
+        - { code: BWn8c4v1, bank: *banco, requested_at: "2026-12-03T14:40:00-03:00", released_at: null, amount: "80000", status: processing }
+        - { code: BWk3j9x2, bank: *banco, requested_at: "2026-11-26T10:05:00-03:00", released_at: "2026-11-27T11:20:00-03:00", amount: "320000", status: finished }
+        - { code: BWh5d2m7, bank: *banco, requested_at: "2026-11-18T16:30:00-03:00", released_at: null, amount: "50000", status: denied }
+        - { code: BWf1a9s3, bank: *banco, requested_at: "2026-11-10T08:15:00-03:00", released_at: "2026-11-11T09:02:00-03:00", amount: "210000", status: finished }
+      links: { first: null, last: null, prev: null, next: null }
+      meta: { path: "", per_page: 15, next_cursor: null, prev_cursor: null }
+  - rota: /v1/wallet/audit
+    corpo:
+      audit:
+        window_days: 30
+        percentage: 10
+        volume: 1584550
+        withdrawn: 300000
+        base: 1284550
+        blocked: 128455
+        available: 1284550
+        holds: 0
+        available_for_withdrawal: 1156095
+        taxes:
+          credit_card: { percentage: 4.99, amount: 250 }
+          pix: { percentage: 1.99, amount: 199 }
+          boleto: { percentage: 0, amount: 349 }
+          apple_pay: { percentage: 7.49, amount: 250 }
+          stripe: { percentage: null, amount: null }
+          installment_shared_percentage: 1.5
+          withdrawal_fee_amount: 367
+        tax_installments:
+          - { installment: 1, percentage: 0, source: default }
+          - { installment: 2, percentage: 4.99, source: default }
+          - { installment: 3, percentage: 8.97, source: default }
+        items: &itens
+          - type: withdrawal
+            date: "2026-11-26T10:05:00-03:00"
+            volume_amount: -300000
+            running_total: 1284550
+            in_safety_retention: true
+            order: null
+            withdrawal:
+              id: BWk3j9x2
+              group_id: null
+              origin: manual
+              requested_at: "2026-11-26T10:05:00-03:00"
+              amount: 320000
+              transfer_fee: 367
+              hold_amount: 0
+              slices:
+                - { id: BWk3j9x2, psp: PAGARME, status: finished, amount: 320000, transfer_fee: 367, released_at: "2026-11-27T11:20:00-03:00", counted: true, on_hold: false }
+          - type: order
+            date: "2026-11-24T14:03:11-03:00"
+            volume_amount: 44730
+            running_total: 1584550
+            in_safety_retention: true
+            order: { id: "7212345678901234567", status: paid, method: credit_card, paid_at: "2026-11-24T14:03:11-03:00", reversed_at: null, amount: 49700, split_amount: 44730 }
+            withdrawal: null
+          - type: order
+            date: "2026-11-22T09:41:00-03:00"
+            volume_amount: 9310
+            running_total: 1539820
+            in_safety_retention: true
+            order: { id: "7212345678901234999", status: paid, method: pix, paid_at: "2026-11-22T09:41:00-03:00", reversed_at: null, amount: 9700, split_amount: 9310 }
+            withdrawal: null
+          - type: order
+            date: "2026-11-20T19:12:00-03:00"
+            volume_amount: 0
+            running_total: 1530510
+            in_safety_retention: true
+            order: { id: "7212345678901235111", status: refunded, method: credit_card, paid_at: "2026-11-20T19:12:00-03:00", reversed_at: "2026-11-21T10:00:00-03:00", amount: 19700, split_amount: 17730 }
+            withdrawal: null
+  - rota: /v1/wallet/audits/orders-withdrawals
+    corpo:
+      data: *itens
+      links: { first: null, last: null, prev: null, next: null }
+      meta: { path: "", per_page: 15, next_cursor: null, prev_cursor: null }
+  - rota: /v1/wallet/receiver-account
+    metodo: POST
+    corpo: *conta
+  - rota: /v1/wallet/bank-withdrawals
+    metodo: POST
+    corpo: { amount: 150000 }
+  - rota: /v1/reports/
+    metodo: POST
+    corpo: {}
+  - rota: /thepayments/token
+    corpo: { tb_organization_id: "7531432014680481792", token: ficticio }

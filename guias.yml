@@ -725,3 +725,67 @@ integracoes/cloudflare:
   antigos:
     - constante: admin-TM:cloudflare
       url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-cloudflare-u6h8c5/
+financeiro/verificar-identidade:
+  telas:
+    - admin:/checkout
+    - admin:/checkout#carteira
+  pedido_ia: null
+  antigos: []
+financeiro/identidade-nao-confirmada:
+  telas:
+    - admin:/checkout#carteira
+  pedido_ia: null
+  antigos: []
+financeiro/regularizacao-cadastral:
+  telas:
+    - admin:/cadastro-checkout/atualizacao
+    - admin:/cadastro-checkout/atualizacao/formulario
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/regularizacao-cadastral-de-dados-de-vendedor-b96w1p/
+financeiro/conta-recebedora:
+  telas:
+    - admin:/checkout#carteira
+  pedido_ia: null
+  antigos: []
+financeiro/saldo-e-extrato:
+  telas:
+    - admin:/checkout#carteira
+  pedido_ia: Mostre o saldo da minha carteira e os meus últimos saques.
+  antigos: []
+financeiro/sacar:
+  telas:
+    - admin:/checkout#carteira
+  pedido_ia: null
+  antigos:
+    - https://ajuda.themembers.com.br/pt-br/article/entenda-as-regras-de-saque-no-checkout-themembers-u0xyl6/
+financeiro/conta-thebank:
+  telas:
+    - admin:/minhaconta#thebank
+  pedido_ia: null
+  antigos: []
+financeiro/auditoria-carteira:
+  telas: []
+  pedido_ia: null
+  antigos: []
+conta/recuperar-senha:
+  telas:
+    - admin:/
+  pedido_ia: null
+  antigos: []
+conta/dados-da-conta:
+  telas:
+    - admin:/minhaconta#profile
+    - admin:/minhaconta
+  pedido_ia: null
+  antigos: []
+conta/equipe:
+  telas:
+    - admin:/time
+  pedido_ia: null
+  antigos: []
+conta/plano:
+  telas:
+    - admin:/minhaconta#plan
+  pedido_ia: null
+  antigos: []

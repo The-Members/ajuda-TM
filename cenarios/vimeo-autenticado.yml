@@ -1,0 +1,4 @@
+# Vimeo já autenticado: a página mostra o token (fictício) e o botão Autenticar novamente.
+respostas:
+  - rota: /api/auth/integracoes/vimeo-index/
+    corpo: { token_client: exemplo0a1b2c3d4e5f60718293a4b5c6d7 }

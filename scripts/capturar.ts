@@ -35,7 +35,9 @@ import { ALTURA, ESTADO, LARGURA, abrirNavegador, baseUrl, garantirLogin, limpar
 
 type Acao = { clicar?: string; preencher?: string; valor?: string; esperar?: string; rolar?: string; pausa?: number; seletor?: string };
 type Alvo = { letra: string; texto?: string; papel?: string; seletor?: string | null; folga?: number };
-type Captura = { url: string; preparar?: string | null; acoes?: Acao[]; alvos?: Alvo[] };
+type Resposta = { rota: string; metodo?: string; status?: number; corpo?: unknown };
+type Cenario = { cookies?: Record<string, string>; armazenamento?: Record<string, string>; respostas?: Resposta[] };
+type Captura = { url: string; preparar?: string | null; acoes?: Acao[]; alvos?: Alvo[]; cenarios?: string[]; sem_login?: boolean };
 type Figura = Extract<Bloco, { tipo: 'figura' }> & { captura?: Captura; claro?: boolean };
 
 const SAIDA_L = 800;
@@ -84,6 +86,22 @@ for (const f of todas) {
 if (grupos.size === 0) {
   console.error('Nenhuma figura para capturar neste guia.');
   process.exit(1);
+}
+
+/**
+ * Cenário de dados fictícios (cenarios/<nome>.yml): cookies, localStorage (`armazenamento`) e respostas prontas para rotas da API.
+ * Serve para telas que dependem de serviço externo ou de um estado difícil de montar em local.
+ * A rota casa por trecho da URL; a última resposta que casa ganha (dentro do arquivo e entre cenários).
+ */
+function carregarCenarios(nomes: string[] = []): Cenario {
+  const junto: Cenario = { cookies: {}, armazenamento: {}, respostas: [] };
+  for (const nome of nomes) {
+    const c = parse(readFileSync(path.join(RAIZ, 'cenarios', `${nome}.yml`), 'utf8')) as Cenario;
+    Object.assign(junto.cookies!, c.cookies ?? {});
+    Object.assign(junto.armazenamento!, c.armazenamento ?? {});
+    junto.respostas!.push(...(c.respostas ?? []));
+  }
+  return junto;
 }
 
 function localizar(page: Page, alvo: { texto?: string; papel?: string; seletor?: string | null }): Locator {
@@ -164,7 +182,7 @@ try {
     });
     await limparAmbiente(contexto);
     await contexto.addCookies([{ name: 'tm_theme', value: tema, url: baseUrl() }]);
-    const page = await contexto.newPage();
+    const paginaPadrao = await contexto.newPage();
 
     for (const [imagem, grupo] of grupos) {
       const pedido = grupo.find((f) => f.captura)?.captura;
@@ -173,8 +191,41 @@ try {
         continue;
       }
 
+      // Print com cenário fictício ou sem login usa um contexto só dele, para não sujar os outros.
+      const cenario = carregarCenarios(pedido.cenarios);
+      const proprio = pedido.sem_login || (pedido.cenarios?.length ?? 0) > 0;
+      const ctx = proprio
+        ? await navegador.newContext({
+            storageState: pedido.sem_login ? undefined : ESTADO,
+            viewport: { width: LARGURA, height: ALTURA },
+            colorScheme: tema === 'light' ? 'light' : 'dark',
+            locale: 'pt-BR',
+          })
+        : contexto;
+      if (proprio) {
+        await limparAmbiente(ctx);
+        await ctx.addCookies([
+          { name: 'tm_theme', value: tema, url: baseUrl() },
+          ...Object.entries(cenario.cookies ?? {}).map(([name, value]) => ({ name, value, url: baseUrl() })),
+        ]);
+        // `armazenamento` grava chaves no localStorage antes de a página carregar.
+        await ctx.addInitScript((itens) => {
+          for (const [chave, valor] of Object.entries(itens)) localStorage.setItem(chave, valor);
+        }, cenario.armazenamento ?? {});
+        for (const r of cenario.respostas ?? []) {
+          await ctx.route(
+            (url) => url.href.includes(r.rota),
+            (rota) =>
+              !r.metodo || rota.request().method() === r.metodo.toUpperCase()
+                ? rota.fulfill({ status: r.status ?? 200, json: r.corpo ?? {} })
+                : rota.fallback(),
+          );
+        }
+      }
+      const page = proprio ? await ctx.newPage() : paginaPadrao;
+
       try {
-        await page.goto(baseUrl() + pedido.url, { waitUntil: 'domcontentloaded', timeout: 180_000 });
+        await page.goto((/^https?:/.test(pedido.url) ? "" : baseUrl()) + pedido.url, { waitUntil: 'domcontentloaded', timeout: 180_000 });
         await page.waitForLoadState('networkidle', { timeout: 60_000 }).catch(() => {});
         await executar(page, grupo.find((f) => f.captura?.acoes?.length)?.captura?.acoes ?? []);
 
@@ -207,7 +258,7 @@ try {
           if (tema === temas[0]) figura.marcas = marcas;
         }
 
-        const jpg = await reduzir(contexto, await page.screenshot({ type: 'png' }));
+        const jpg = await reduzir(ctx, await page.screenshot({ type: 'png' }));
         const destino = path.join(RAIZ, 'img', `${imagem}.${idioma}${tema === 'light' ? '.claro' : ''}.jpg`);
         mkdirSync(path.dirname(destino), { recursive: true });
         writeFileSync(destino, jpg);
@@ -220,6 +271,8 @@ try {
         console.log(`ok  ${path.relative(RAIZ, destino)}`);
       } catch (erro) {
         problemas.push(`${imagem} (${tema}): ${(erro as Error).message.split('\n')[0]}`);
+      } finally {
+        if (proprio) await ctx.close();
       }
     }
     await contexto.close();

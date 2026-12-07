@@ -1,0 +1,245 @@
+slug: financeiro/conta-recebedora
+area: financeiro
+idioma: pt
+titulo: Como alterar a conta recebedora
+resumo: Troque a conta bancária que recebe os seus saques.
+resumo_busca: Em Vendas › Carteira, clique em Alterar conta e informe tipo de conta, banco, agência e conta. A conta precisa estar no mesmo CPF ou CNPJ do cadastro.
+palavras_chave:
+  - conta recebedora
+  - conta bancária
+  - alterar conta
+  - trocar conta
+  - mudar banco
+  - dados bancários
+  - agência
+  - conta corrente
+  - conta poupança
+  - dígito
+  - banco
+  - receber saque
+fatos:
+  - Conta no <b>mesmo CPF ou CNPJ</b> do cadastro
+  - <b>Corrente</b> ou <b>poupança</b>
+  - Vale para os <b>próximos saques</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai trocar a conta bancária que recebe os seus saques.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - "Os dados da nova conta: banco, agência, conta e dígito."
+          - Uma conta no mesmo CPF ou CNPJ da sua conta no checkout TheMembers.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Carteira</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Carteira</strong>. O cartão <strong>Conta recebedora</strong> mostra a conta atual.</p>
+              - tipo: figura
+                imagem: conta-recebedora/1
+                formato: jpg
+                alt: Aba Carteira com o cartão Conta recebedora mostrando banco, agência e conta e o botão Alterar conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.23
+                    topo: 48.22
+                    largura: 21.07
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Conta recebedora</strong>, com banco, <strong>Agência</strong> e <strong>Conta</strong>.
+                claro: true
+          - titulo: Clique em <strong>Alterar conta</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Conta recebedora</strong>, clique em <strong>Alterar conta</strong>.</p>
+              - tipo: figura
+                imagem: conta-recebedora/1
+                formato: jpg
+                alt: Aba Carteira com o cartão Conta recebedora mostrando banco, agência e conta e o botão Alterar conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.23
+                    topo: 81.33
+                    largura: 21.07
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Alterar conta</strong>.
+                claro: true
+          - titulo: Escolha o <strong>Tipo de conta</strong>
+            onde: Menu › Vendas › Carteira › Alterar conta recebedora
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Conta corrente</strong> ou <strong>Conta poupança</strong>.</p>
+              - tipo: figura
+                imagem: conta-recebedora/2
+                formato: jpg
+                alt: Janela Alterar conta recebedora com o aviso Atenção ao documento e os campos Tipo de conta, Banco, Agência e Conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 42.22
+                    largura: 6.99
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: <strong>Tipo de conta</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção ao documento:</strong> a conta precisa ter sido criada com o mesmo CPF ou CNPJ da sua conta no checkout TheMembers.</p>
+          - titulo: Escolha o <strong>Banco</strong>
+            onde: Menu › Vendas › Carteira › Alterar conta recebedora
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione um banco</strong> e escolha o banco da nova conta.</p>
+              - tipo: figura
+                imagem: conta-recebedora/2
+                formato: jpg
+                alt: Janela Alterar conta recebedora com o aviso Atenção ao documento e os campos Tipo de conta, Banco, Agência e Conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 51.44
+                    largura: 31.39
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Banco</strong>.
+                claro: true
+          - titulo: Digite a agência e a conta
+            onde: Menu › Vendas › Carteira › Alterar conta recebedora
+            blocos:
+              - tipo: texto
+                html: <p>Digite a <strong>Agência</strong> e a <strong>Conta</strong>, só com números. Digite o <strong>Dígito</strong> da conta.</p>
+              - tipo: figura
+                imagem: conta-recebedora/2
+                formato: jpg
+                alt: Janela Alterar conta recebedora com o aviso Atenção ao documento e os campos Tipo de conta, Banco, Agência e Conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 60.56
+                    largura: 7.78
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 41.74
+                    topo: 60.56
+                    largura: 6.39
+                    altura: 6.22
+                  - letra: C
+                    esquerda: 48.13
+                    topo: 60.56
+                    largura: 10.56
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Agência</strong>.
+                  - letra: B
+                    html: "<strong>Dígito (opc.)</strong>: só se a sua agência tiver dígito."
+                  - letra: C
+                    html: Campo <strong>Conta</strong> e o <strong>Dígito</strong>.
+                claro: true
+          - titulo: Clique em <strong>Alterar conta recebedora</strong>
+            onde: Menu › Vendas › Carteira › Alterar conta recebedora
+            blocos:
+              - tipo: texto
+                html: <p>Confira os dados e clique em <strong>Alterar conta recebedora</strong>, no fim da janela. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: conta-recebedora/2
+                formato: jpg
+                alt: Janela Alterar conta recebedora com o aviso Atenção ao documento e os campos Tipo de conta, Banco, Agência e Conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44.73
+                    topo: 72.33
+                    largura: 7.05
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 51.77
+                    topo: 72.33
+                    largura: 14.27
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: fecha a janela sem mudar nada."
+                  - letra: B
+                    html: Botão <strong>Alterar conta recebedora</strong>.
+                claro: true
+          - titulo: Clique em <strong>Entendi</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a janela <strong>Conta recebedora alterada!</strong>. Clique em <strong>Entendi</strong>.</p>
+              - tipo: figura
+                imagem: conta-recebedora/3
+                formato: jpg
+                alt: Janela Conta recebedora alterada! com o botão Entendi
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 57.54
+                    topo: 56.11
+                    largura: 6.42
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Entendi</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os seus próximos saques vão para a nova conta.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso usar a conta de outra pessoa ou de outra empresa?
+            html: <p>Não. A conta precisa estar no mesmo CPF ou CNPJ da sua conta no checkout TheMembers.</p>
+          - pergunta: O botão Alterar conta recebedora está cinza. Por quê?
+            html: <p>Ele só funciona depois que você muda algum dado da conta.</p>
+          - pergunta: Quando devo preencher o Dígito (opc.) da agência?
+            html: <p>Só se o número da sua agência tiver dígito. Se não tiver, deixe em branco.</p>
+          - pergunta: Onde mais vejo a minha conta bancária?
+            html: <p>No menu da conta, em <strong>Minha conta</strong> › <strong>Conta TheBank</strong> › <strong>Dados Bancários</strong>. <a href="guia:financeiro/conta-thebank">Veja os dados da sua Conta TheBank</a>.</p>
+          - pergunta: Apareceu “Algo deu errado”. O que faço?
+            html: <p>Tente de novo em alguns instantes. Se o erro continuar, fale com o atendimento pelo chat do painel.</p>
+relacionados:
+  - financeiro/sacar
+  - financeiro/saldo-e-extrato
+  - financeiro/conta-thebank
+  - financeiro/cadastro-para-receber

@@ -1,0 +1,235 @@
+slug: financeiro/identidade-nao-confirmada
+area: financeiro
+idioma: pt
+titulo: Como resolver o aviso Identidade não confirmada
+resumo: A verificação de identidade falhou? Tente de novo ou corrija os dados do proprietário.
+resumo_busca: Quando aparecer Identidade não confirmada, clique em Tentar novamente e refaça a verificação. Se o painel pedir, atualize os dados do proprietário.
+palavras_chave:
+  - identidade não confirmada
+  - identidade rejeitada
+  - identidade recusada
+  - verificação falhou
+  - tentar novamente
+  - refazer verificação
+  - KYC recusado
+  - atualize seus dados
+  - dados do proprietário
+  - documento recusado
+  - selfie recusada
+fatos:
+  - Você pode <b>tentar de novo</b>
+  - Documento e selfie do <b>titular</b>
+  - Sem identidade verificada, <b>não há saque</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai refazer a verificação de identidade que não foi aprovada. Se o painel pedir, você também vai corrigir os dados do proprietário da conta.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cargo <strong>Admin</strong> na organização.
+          - Um celular com câmera.
+          - O documento do titular do cadastro em mãos.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Tente a verificação de novo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o aviso
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Carteira</strong>. Clique em <strong>Solicitar saque</strong>. Abre a janela <strong>Identidade não confirmada</strong>.</p>
+              - tipo: figura
+                imagem: identidade-nao-confirmada/1
+                formato: jpg
+                alt: Janela Identidade não confirmada com o link Central de ajuda e o botão Tentar novamente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.04
+                    topo: 43.89
+                    largura: 27.92
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: Janela <strong>Identidade não confirmada</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Você também pode ter recebido um e-mail com o botão <strong>Refazer verificação de identidade</strong>. Ele leva para a <strong>Carteira</strong>.</p>
+          - titulo: Clique em <strong>Tentar novamente</strong>
+            onde: Menu › Vendas › Carteira › verificação de identidade
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Tentar novamente</strong>. O painel cria uma nova verificação.</p>
+              - tipo: figura
+                imagem: identidade-nao-confirmada/1
+                formato: jpg
+                alt: Janela Identidade não confirmada com o link Central de ajuda e o botão Tentar novamente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.85
+                    topo: 57.22
+                    largura: 11.1
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 36.04
+                    topo: 53.33
+                    largura: 8.34
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Tentar novamente</strong>.
+                  - letra: B
+                    html: Link <strong>Central de ajuda</strong>.
+                claro: true
+          - titulo: Refaça a verificação
+            onde: Menu › Vendas › Carteira › verificação de identidade
+            blocos:
+              - tipo: texto
+                html: <p>Leia o novo QR Code com o celular e envie o documento e a selfie de novo. <a href="guia:financeiro/verificar-identidade">Veja o passo a passo da verificação</a>.</p>
+              - tipo: figura
+                imagem: identidade-nao-confirmada/2
+                formato: jpg
+                alt: Janela Verifique a sua identidade com um novo QR Code
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 41.89
+                    largura: 26.53
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: O novo QR Code.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> o documento e a selfie devem ser do titular do cadastro.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A nova verificação foi enviada. Quando for aprovada, aparece <strong>Identidade verificada!</strong>.</p>
+  - id: atualizar-dados
+    rotulo: Dados do proprietário
+    titulo: Atualize os dados do proprietário
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Clique para informar os dados</strong>
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>Se a faixa amarela disser <strong>É necessário informar os dados de pessoa física do proprietário da organização.</strong>, clique no link da faixa.</p>
+              - tipo: figura
+                imagem: identidade-nao-confirmada/3
+                formato: jpg
+                alt: Tela Vendas com a faixa amarela pedindo os dados de pessoa física do proprietário e o link Clique para informar os dados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.35
+                    topo: 28
+                    largura: 14.25
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: Link <strong>Clique para informar os dados</strong>.
+                claro: true
+          - titulo: Preencha os dados
+            onde: Menu › Vendas › Atualize seus dados
+            blocos:
+              - tipo: texto
+                html: <p>Na janela <strong>Atualize seus dados</strong>, preencha <strong>Nome completo</strong>, <strong>Documento (CPF)</strong> e <strong>Data de nascimento</strong> do proprietário.</p>
+              - tipo: figura
+                imagem: identidade-nao-confirmada/4
+                formato: jpg
+                alt: Janela Atualize seus dados com os campos Nome completo, Documento (CPF) e Data de nascimento e o botão Atualizar dados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 40.56
+                    largura: 32.08
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 33.96
+                    topo: 50.33
+                    largura: 32.08
+                    altura: 6.22
+                  - letra: C
+                    esquerda: 33.96
+                    topo: 59.44
+                    largura: 32.08
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome completo</strong>.
+                  - letra: B
+                    html: Campo <strong>Documento (CPF)</strong>.
+                  - letra: C
+                    html: Campo <strong>Data de nascimento</strong>.
+                claro: true
+          - titulo: Clique em <strong>Atualizar dados</strong>
+            onde: Menu › Vendas › Atualize seus dados
+            blocos:
+              - tipo: texto
+                html: <p>Confira os dados e clique em <strong>Atualizar dados</strong>.</p>
+              - tipo: figura
+                imagem: identidade-nao-confirmada/4
+                formato: jpg
+                alt: Janela Atualize seus dados com os campos Nome completo, Documento (CPF) e Data de nascimento e o botão Atualizar dados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 66.11
+                    largura: 32.08
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Atualizar dados</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os dados do proprietário foram atualizados. Se o painel pedir, faça a verificação de identidade em seguida.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que a minha identidade não foi confirmada?
+            html: <p>O painel não mostra o motivo. Confira se o documento e a selfie são do titular do cadastro. Veja também se o nome, o CPF e a data de nascimento do cadastro estão certos.</p>
+          - pergunta: Quantas vezes posso tentar?
+            html: <p>O botão <strong>Tentar novamente</strong> cria uma nova verificação. Se o aviso voltar, fale com o atendimento pelo chat do painel.</p>
+          - pergunta: Posso sacar enquanto isso?
+            html: <p>Não. Ao clicar em <strong>Solicitar saque</strong>, o painel abre a verificação de identidade. O saque só é liberado depois da aprovação.</p>
+          - pergunta: Não sou o administrador. Posso refazer a verificação?
+            html: <p>Não. Só quem tem o cargo <strong>Admin</strong> faz a verificação e atualiza os dados do proprietário.</p>
+relacionados:
+  - financeiro/verificar-identidade
+  - financeiro/sacar
+  - financeiro/cadastro-para-receber
+  - financeiro/conta-thebank

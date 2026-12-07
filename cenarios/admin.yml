@@ -1,0 +1,48 @@
+# Usuário com o cargo Admin na organização (libera saque, verificação, equipe e Conta TheBank). Dados fictícios.
+cookies:
+  organization_role: Admin
+respostas:
+  - rota: /api/v2/users/me/orgs
+    corpo:
+      data:
+        platforms: []
+        staff:
+          - { id: 1, organization_id: 1, name: School Music, description: Escola de música online, logo_square: null, logo_horizontal: null, favicon: null, role: Admin }
+  - rota: /api/auth/admin/team
+    corpo:
+      - { user_id: 11111111-1111-4111-8111-111111111111, dashboard_role_id: 1, user: { name: Marina Souza, email: marina@schoolmusic.com.br } }
+      - { user_id: 22222222-2222-4222-8222-222222222222, dashboard_role_id: 2, user: { name: Rafael Lima, email: rafael@schoolmusic.com.br } }
+      - { user_id: 33333333-3333-4333-8333-333333333333, dashboard_role_id: 3, user: { name: Bianca Rocha, email: bianca@schoolmusic.com.br } }
+  - rota: /v1/seller-profile
+    corpo:
+      user:
+        full_name: Marina Souza Exemplo
+        document: "12345678909"
+        email: marina@schoolmusic.com.br
+        phone: "11912345678"
+        birth_date: "1990-05-14"
+        full_address: Rua das Flores, 123, Centro, São Paulo, SP, 01001-000
+        kyc_status: approved
+        language: pt_BR
+      business:
+        legal_name: School Music Cursos Ltda
+        trade_name: School Music
+        document: "12345678000190"
+        email: financeiro@schoolmusic.com.br
+        phone: "1130001234"
+        full_address: Rua das Flores, 123, Centro, São Paulo, SP, 01001-000
+        opening_date: "2021-03-10"
+        mcc: 8299
+        anticipation_plan: D+30
+      bank_account:
+        bank: 260 - Nu Pagamentos S.A.
+        type: checking
+        agency: { number: "0001", digit: "" }
+        account: { number: "1234567", digit: "8" }
+        automatic_withdrawal_enabled: false
+      checkout_fees:
+        pix: { percentage: "1.99", fixed_fee: 199 }
+        boleto: { percentage: "0", fixed_fee: 349 }
+        credit_card: { percentage: "4.99", fixed_fee: 250 }
+        withdrawal_fee: 367
+      installment_fees: null

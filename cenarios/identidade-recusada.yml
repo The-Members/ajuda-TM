@@ -1,0 +1,12 @@
+# Conta com a verificação de identidade recusada. Usar depois do cenário carteira.
+respostas:
+  - rota: /v1/kyc/me
+    corpo: { name: Marina Souza Exemplo, document: "12345678909", birth_date: "14/05/1990" }
+  - rota: /kyc-status
+    corpo:
+      type: individual
+      status: failed_check_id
+      latest_kyc_request: { id: kyc-exemplo-1, url: "https://exemplo.themembers.com.br/verificar", qrcode_url: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 21" shape-rendering="crispEdges"><rect width="21" height="21" fill="white"/><path fill="black" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0zM9 1h1v3H9zM11 2h2v1h-2zM8 5h3v1H8zM9 8h2v2H9zM12 8h1v1h-1zM14 9h3v1h-3zM18 8h2v2h-2zM1 9h2v1H1zM4 8h2v2H4zM8 11h1v3H8zM10 12h3v1h-3zM14 12h2v2h-2zM17 11h1v2h-1zM19 12h2v1h-2zM9 15h2v2H9zM12 16h3v1h-3zM16 15h1v3h-1zM18 16h3v2h-3zM8 18h2v2H8zM11 19h2v2h-2zM14 18h1v2h-1zM17 19h2v2h-2z"/><path fill="white" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="black" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2z"/></svg>' }
+  - rota: /kyc-status
+    metodo: POST
+    corpo: { id: kyc-exemplo-2 }
