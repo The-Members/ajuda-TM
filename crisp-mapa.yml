@@ -1,0 +1,2041 @@
+# Mapa da central de ajuda antiga (Crisp) para os guias novos.
+# Data: 2026-12-07
+# Fonte: https://ajuda.themembers.com.br/pt-br/ (8 categorias) conferida com o sitemap (sitemap-articles-1.xml e sitemap-articles-2.xml): os mesmos 324 artigos nos dois, nenhum sobrando.
+# Total de artigos: 324
+# Com guia novo publicado: 226
+# Com guia novo em rascunho: 43
+# Sem equivalente (falta): 55
+#
+# Campos de cada artigo: titulo, url, subsecao (seção da categoria no Crisp, null quando o artigo está solto), novo (area/slug ou null),
+# estado (publicado | rascunho | falta), casado_por, tema_sugerido (só quando falta).
+# casado_por: antigos = URL do campo `antigos` (sem contar barra final nem o sufixo de id);
+#             antigos_id = mesmo id do Crisp no campo `antigos`, mas o slug do artigo mudou (vale corrigir a URL em guias.yml ou no _area.yml);
+#             titulo = título ou assunto claramente coberto pelo guia (conferido por palavra-chave no texto do guia). Vale revisar antes de trocar links.
+# publicado = guia listado em guias/pt/central.yml; rascunho = guia em guias/rascunho/pt.
+#
+# URLs do campo `antigos` que não existem mais no Crisp com esse endereço:
+#   plataformas/email-boas-vindas: https://ajuda.themembers.com.br/pt-br/article/como-editar-um-e-mail-transacional-8ghao2  (hoje é https://ajuda.themembers.com.br/pt-br/article/como-editar-o-e-mail-de-acesso-e-boas-vindas-enviado-aos-alunos-8ghao2/)
+#   plataformas/gamificacao: https://ajuda.themembers.com.br/pt-br/article/como-ativar-e-configurar-o-ranking-dos-alunos-6czuwu  (artigo não está mais na central antiga)
+#   financeiro/regularizacao-cadastral: https://ajuda.themembers.com.br/pt-br/article/regularizacao-cadastral-de-dados-de-vendedor-b96w1p  (hoje é https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-regularizacao-cadastral-de-dados-de-vendedor-b96w1p/)
+#
+
+resumo:
+  total: 324
+  publicado: 226
+  rascunho: 43
+  falta: 55
+  por_categoria:
+    - {categoria: "Área de Membros (Visão do Aluno)", total: 57, publicado: 55, rascunho: 0, falta: 2}
+    - {categoria: "Dashboard (Área do Administrador)", total: 92, publicado: 80, rascunho: 7, falta: 5}
+    - {categoria: "Integrações", total: 27, publicado: 0, rascunho: 24, falta: 3}
+    - {categoria: "Nossos Serviços", total: 12, publicado: 0, rascunho: 0, falta: 12}
+    - {categoria: "O Checkout da TheMembers", total: 81, publicado: 66, rascunho: 8, falta: 7}
+    - {categoria: "Suporte ao Administrador", total: 38, publicado: 21, rascunho: 3, falta: 14}
+    - {categoria: "Suporte ao Aluno", total: 11, publicado: 2, rascunho: 0, falta: 9}
+    - {categoria: "Comece por aqui", total: 6, publicado: 2, rascunho: 1, falta: 3}
+
+mais_lidos:
+  - titulo: "Como integrar o seu checkout com a UTMify"
+    url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-o-seu-checkout-com-a-utmify-14klfvz/
+    novo: vendas/activecampaign-utmify
+    estado: publicado
+  - titulo: "Como criar um produto ou oferta na plataforma?"
+    url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-produto-ou-oferta-na-plataforma-trmlmf/
+    novo: produtos/criar-produto
+    estado: publicado
+  - titulo: "TheApps: Como criar conta desenvolvedora na Apple/App Store"
+    url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-criar-conta-desenvolvedora-na-appleapp-store-165d8fi/
+    novo: null
+    estado: falta
+  - titulo: "TheApps: Como verificar ou solicitar o seu DUNS gratuitamente"
+    url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-verificar-ou-solicitar-o-seu-duns-gratuitamente-1a39lyw/
+    novo: null
+    estado: falta
+  - titulo: "Como fazer a integração com a Hotmart?"
+    url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hotmart-uz7j8d/
+    novo: integracoes/hotmart
+    estado: rascunho
+  - titulo: "TheApps: Como funciona o aplicativo da plataforma?"
+    url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-funciona-o-aplicativo-da-plataforma-16ltzzt/
+    novo: null
+    estado: falta
+
+categorias:
+  - nome: "Área de Membros (Visão do Aluno)"
+    url: https://ajuda.themembers.com.br/pt-br/category/area-de-membros-visao-do-aluno-fbw7rk/
+    total: 57
+    subsecoes_vazias: ["Avaliações Respondidas", "Perfil & Painel do Aluno"]
+    artigos:
+      - titulo: "Lançamento: Comunidade 2.0"
+        url: https://ajuda.themembers.com.br/pt-br/article/lancamento-comunidade-20-1o58yeq/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/comunidade
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar uma comunidade?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-comunidade-xrlb8u/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/comunidade
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como adicionar ícone e capa na comunidade"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-icone-e-capa-na-comunidade-unq2vn/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/comunidade
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como realizar a moderação dos posts na Comunidade 2.0"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-realizar-a-moderacao-dos-posts-na-comunidade-20-14gt0un/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/moderar-comunidade
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar uma comunidade em separado para cada produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-comunidade-em-separado-para-cada-produto-mgjtj1/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/comunidade
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como definir a cor da comunidade?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-definir-a-cor-da-comunidade-1ud4ce3/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/comunidade
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como limitar as ações dos alunos dentro da comunidade?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-limitar-as-acoes-dos-alunos-dentro-da-comunidade-1icn3gl/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/moderar-comunidade
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como fixar posts/publicações nas comunidades?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fixar-postspublicacoes-nas-comunidades-ki42bf/
+        subsecao: "Comunidade - A rede social da sua plataforma"
+        novo: plataformas/moderar-comunidade
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como personalizar ou editar a página de login?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-personalizar-ou-editar-a-pagina-de-login-lg00cq/
+        subsecao: "Página de Login"
+        novo: plataformas/pagina-login
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como colocar link externo na página de login?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-colocar-link-externo-na-pagina-de-login-rimi1i/
+        subsecao: "Página de Login"
+        novo: plataformas/pagina-login
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como escolher a posição e tema da caixa de login?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-escolher-a-posicao-e-tema-da-caixa-de-login-1cg7xp6/
+        subsecao: "Página de Login"
+        novo: plataformas/pagina-login
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como personalizar o direcionamento do aluno após o login?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-personalizar-o-direcionamento-do-aluno-apos-o-login-1bh1jt1/
+        subsecao: "Página de Login"
+        novo: plataformas/pagina-login
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar os níveis da gamificação para alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-os-niveis-da-gamificacao-para-alunos-1rd41j4/
+        subsecao: "Gamificação - O sistema de pontos da sua plataforma"
+        novo: plataformas/gamificacao
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como configurar a pontuação dentro da gamificação?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-pontuacao-dentro-da-gamificacao-18jjh54/
+        subsecao: "Gamificação - O sistema de pontos da sua plataforma"
+        novo: plataformas/gamificacao
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como configurar as recompensas da gamificação?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-as-recompensas-da-gamificacao-198j1gu/
+        subsecao: "Gamificação - O sistema de pontos da sua plataforma"
+        novo: plataformas/gamificacao
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como excluir pontuação do ranking da gamificação?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-excluir-pontuacao-do-ranking-da-gamificacao-17tzayb/
+        subsecao: "Gamificação - O sistema de pontos da sua plataforma"
+        novo: plataformas/gamificacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar HTML personalizado?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-html-personalizado-12yfgex/
+        subsecao: "HTML Personalizado"
+        novo: plataformas/html-personalizado
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar um banner principal?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-banner-principal-hm7fbx/
+        subsecao: "Banner Principal"
+        novo: plataformas/banners-principais
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar link no banner principal?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-link-no-banner-principal-mdeohu/
+        subsecao: "Banner Principal"
+        novo: plataformas/banners-principais
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ordenar os banners principais?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ordenar-os-banners-principais-mew07q/
+        subsecao: "Banner Principal"
+        novo: plataformas/banners-principais
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como definir o tempo e tipo de transição entre um banner e outro?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-definir-o-tempo-e-tipo-de-transicao-entre-um-banner-e-outro-10r8u9j/
+        subsecao: "Banner Principal"
+        novo: plataformas/banners-principais
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como escolher o tema da página de aula?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-escolher-o-tema-da-pagina-de-aula-ftmxu6/
+        subsecao: "Página de Aula"
+        novo: plataformas/aparencia
+        estado: publicado
+        casado_por: antigos
+      - titulo: "O que é o letreiro e como adicionar nas aulas?"
+        url: https://ajuda.themembers.com.br/pt-br/article/o-que-e-o-letreiro-e-como-adicionar-nas-aulas-8snw7v/
+        subsecao: "Página de Aula"
+        novo: plataformas/letreiro
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ocultar os conteúdos bloqueados para os alunos na vitrine?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ocultar-os-conteudos-bloqueados-para-os-alunos-na-vitrine-b63cvi/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: null
+        estado: falta
+        tema_sugerido: "Ocultar na vitrine os conteúdos que o aluno ainda não comprou"
+      - titulo: "Como adicionar suas logotipos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-suas-logotipos-1pn68p6/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/aparencia
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como definir a cor dos botões e textos da plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-definir-a-cor-dos-botoes-e-textos-da-plataforma-1h7natc/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/aparencia
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como deixar a vitrine aberta exibindo os carrosséis antes do login?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-deixar-a-vitrine-aberta-exibindo-os-carrosseis-antes-do-login-7vflbq/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/pagina-login
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como definir cor de fundo, degradê ou background da vitrine?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-definir-cor-de-fundo-degrade-ou-background-da-vitrine-4gslwi/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/aparencia
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar um menu lateral na vitrine?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-menu-lateral-na-vitrine-jq0l2a/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/vitrine-menu-cabecalho-rodape
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como alterar a fonte principal da plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-a-fonte-principal-da-plataforma-v84oo2/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/aparencia
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar a exibição de indicador de páginas?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-exibicao-de-indicador-de-paginas-1nlwxb3/
+        subsecao: "Aparência & Personalização de Marca"
+        novo: plataformas/vitrine-menu-cabecalho-rodape
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma avaliação de múltipla escolha?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-avaliacao-de-multipla-escolha-xikb/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Avaliações: O que é e como criar na plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/avaliacoes-o-que-e-e-como-criar-na-plataforma-6g9num/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar quiz na área de membros?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-quiz-na-area-de-membros-1kuib3v/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: null
+        estado: falta
+        tema_sugerido: "Quiz na área de membros (tema já está na fila, onda 2)"
+      - titulo: "Como criar uma avaliação de Upload de arquivo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-avaliacao-de-upload-de-arquivo-rcdduh/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar avaliação de perfil ou comportamental na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-avaliacao-de-perfil-ou-comportamental-na-plataforma-y3gu9k/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma avaliação discursiva?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-avaliacao-discursiva-1bo2px/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar e visualizar feedback das respostas das avaliações para os alunos"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-e-visualizar-feedback-das-respostas-das-avaliacoes-para-os-alunos-16gb81b/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como editar uma avaliação?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-editar-uma-avaliacao-15poo9h/
+        subsecao: "Criação de Avaliações/Quiz/Exercícios/Provas"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como colocar os termos de uso e políticas de privacidade do seu produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-colocar-os-termos-de-uso-e-politicas-de-privacidade-do-seu-produto-9rfhpo/
+        subsecao: "Footer ou Rodapé"
+        novo: plataformas/nome-descricao-termos
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como adicionar as redes sociais no rodapé da vitrine?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-as-redes-sociais-no-rodape-da-vitrine-acmbbw/
+        subsecao: "Footer ou Rodapé"
+        novo: plataformas/vitrine-menu-cabecalho-rodape
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como colocar os termos de uso do seu produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-colocar-os-termos-de-uso-do-seu-produto-k3a3hx/
+        subsecao: "Footer ou Rodapé"
+        novo: plataformas/nome-descricao-termos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como colocar as políticas de privacidade de seu produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-colocar-as-politicas-de-privacidade-de-seu-produto-sthzix/
+        subsecao: "Footer ou Rodapé"
+        novo: plataformas/nome-descricao-termos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Quais notificações estão disponíveis para os alunos na plataforma e como elas são disparadas?"
+        url: https://ajuda.themembers.com.br/pt-br/article/quais-notificacoes-estao-disponiveis-para-os-alunos-na-plataforma-e-como-elas-sao-disparadas-f9qwvs/
+        subsecao: "Notificações & Lembretes dos Alunos"
+        novo: plataformas/notificacoes-lembrete
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar o conteúdo ou curso na vitrine para os alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-o-conteudo-ou-curso-na-vitrine-para-os-alunos-1gk9hmt/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/vitrine-cursos
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar novo carrossel?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-novo-carrossel-vupxno/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Lembrete de Estudo para Aluno: Aprenda como configurar"
+        url: https://ajuda.themembers.com.br/pt-br/article/lembrete-de-estudo-para-aluno-aprenda-como-configurar-f54gi0/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/notificacoes-lembrete
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como editar um carrossel já existente e adicionar novos conteúdos a ele"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-editar-um-carrossel-ja-existente-e-adicionar-novos-conteudos-a-ele-14rin6v/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ordenar vitrine?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ordenar-vitrine-1jb91hy/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/vitrine-cursos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ativar o carrossel automático em alta?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ativar-o-carrossel-automatico-em-alta-g99did/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ativar o carrossel automático continuar assistindo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ativar-o-carrossel-automatico-continuar-assistindo-1gvinrh/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ativar o carrossel automático minha lista?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ativar-o-carrossel-automatico-minha-lista-ofwifu/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como o aluno favorita aulas?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-favorita-aulas-py32qn/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Carrossel express: conheça o novo layout da vitrine"
+        url: https://ajuda.themembers.com.br/pt-br/article/carrossel-express-conheca-o-novo-layout-da-vitrine-1rvfqp3/
+        subsecao: "Vitrine & Carrosséis"
+        novo: plataformas/carrosseis
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como alterar o nome e descrição da sua plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-o-nome-e-descricao-da-sua-plataforma-1ucrqm3/
+        subsecao: "Nome da Plataforma + SEO"
+        novo: plataformas/nome-descricao-termos
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como colocar links importantes no cabeçalho?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-colocar-links-importantes-no-cabecalho-1wndw9i/
+        subsecao: "Header ou Cabeçalho"
+        novo: plataformas/vitrine-menu-cabecalho-rodape
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como colocar uma comunidade no cabeçalho/header da plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-colocar-uma-comunidade-no-cabecalhoheader-da-plataforma-wh7b74/
+        subsecao: "Header ou Cabeçalho"
+        novo: plataformas/vitrine-menu-cabecalho-rodape
+        estado: publicado
+        casado_por: titulo
+  - nome: "Dashboard (Área do Administrador)"
+    url: https://ajuda.themembers.com.br/pt-br/category/dashboard-area-do-administrador-pso3oq/
+    total: 92
+    artigos:
+      - titulo: "Como configurar um domínio personalizado?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-um-dominio-personalizado-1da00m/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/dominio
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como editar o e-mail de acesso e boas-vindas enviado aos alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-editar-o-e-mail-de-acesso-e-boas-vindas-enviado-aos-alunos-8ghao2/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/email-boas-vindas
+        estado: publicado
+        casado_por: antigos_id
+      - titulo: "Como fazer a integração com a Assiny?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-assiny-1eb5bqw/
+        subsecao: "Configurações do Dashboard"
+        novo: integracoes/assiny
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como configurar o primeiro acesso?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-primeiro-acesso-1e5mhyx/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/primeiro-acesso
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como corrigir o domínio ou SSL quando aparece como Não Seguro?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-corrigir-o-dominio-ou-ssl-quando-aparece-como-nao-seguro-1701hw4/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/dominio
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como personalizar o remetente do email de acesso?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-personalizar-o-remetente-do-email-de-acesso-1b74ul1/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/email-boas-vindas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Senha Padrão: O que é e como funciona?"
+        url: https://ajuda.themembers.com.br/pt-br/article/senha-padrao-o-que-e-e-como-funciona-4p0ejs/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/primeiro-acesso
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como configurar webhooks na Área de Membros / Plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-webhooks-na-area-de-membros-plataforma-100l7s8/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/webhooks
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar um token?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-um-token-1niokv0/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/tokens
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como alterar o subdomínio da minha plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-o-subdominio-da-minha-plataforma-oqii9c/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/subdominio
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como fazer a moderação dos comentários?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-moderacao-dos-comentarios-1b9jsfw/
+        subsecao: "Configurações do Dashboard"
+        novo: plataformas/comentarios
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como atualizar dados pessoais"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-atualizar-dados-pessoais-17k8yzf/
+        subsecao: "Configurações do Dashboard"
+        novo: conta/dados-da-conta
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como fazer a integração com a LIA?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-lia-xy8ahj/
+        subsecao: "Configurações do Dashboard"
+        novo: integracoes/lia
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Conteúdo e Produto: Qual a diferença?"
+        url: https://ajuda.themembers.com.br/pt-br/article/conteudo-e-produto-qual-a-diferenca-123yb3r/
+        subsecao: "Configurações do Dashboard"
+        novo: primeiros-passos/organizacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "IA TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/ia-themembers-bmkv1e/
+        subsecao: "Configurações do Dashboard"
+        novo: primeiros-passos/ia-themembers
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma aula?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-zdacp7/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/criar-aula
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como carregar um vídeo em aula usando o ThePlayer"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-carregar-um-video-em-aula-usando-o-theplayer-b88v22/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/criar-aula
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar um módulo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-modulo-19u5kce/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/criar-modulo
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como fazer uma transmissão ao vivo ou live na sua área de membros?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-uma-transmissao-ao-vivo-ou-live-na-sua-area-de-membros-1k3ttlp/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-ao-vivo
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma aula de avaliação?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-de-avaliacao-1e61tg8/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-avaliacao
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar certificado para seu curso?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-certificado-para-seu-curso-bzq89n/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/certificado-curso
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar um certificado para alunos aprovados em avaliação"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-certificado-para-alunos-aprovados-em-avaliacao-y86ydy/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/certificado-curso
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma aula de PDF com proteção (DRM)?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-de-pdf-com-protecao-drm-1j9urtr/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como transmitir uma live ou aula ao vivo pelo Youtube em sua área de membros incluindo o chat de interação e comentários"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-transmitir-uma-live-ou-aula-ao-vivo-pelo-youtube-em-sua-area-de-membros-incluindo-o-chat-de-interacao-e-comentarios-18cg4gn/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-ao-vivo
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar um curso ou conteúdo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-curso-ou-conteudo-1phwas3/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/criar-curso
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma aula utilizando códigos externos ou embed"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-utilizando-codigos-externos-ou-embed-irp4sa/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como duplicar ou copiar um conteúdo ou curso do seu dashboard"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-duplicar-ou-copiar-um-conteudo-ou-curso-do-seu-dashboard-ba9wwi/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/publicar-duplicar-curso
+        estado: publicado
+        casado_por: titulo
+      - titulo: "O que é e como habilitar a jornada obrigatória em seus conteúdos"
+        url: https://ajuda.themembers.com.br/pt-br/article/o-que-e-e-como-habilitar-a-jornada-obrigatoria-em-seus-conteudos-14rzwet/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/jornada-obrigatoria
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar um ebook na plataforma para os alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-ebook-na-plataforma-para-os-alunos-1aeypvn/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "O que é e como configurar a multidescrição nas aulas?"
+        url: https://ajuda.themembers.com.br/pt-br/article/o-que-e-e-como-configurar-a-multidescricao-nas-aulas-yvslg3/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/multidescricao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como habilitar a jornada obrigatória em seus conteúdos"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-habilitar-a-jornada-obrigatoria-em-seus-conteudos-gdgvh6/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/jornada-obrigatoria
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar um slide na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-slide-na-plataforma-id65t0/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar a validação do certificado do aluno?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-validacao-do-certificado-do-aluno-hf9iyc/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/certificado-curso
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar uma aula de link externo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-aula-de-link-externo-1p47a8b/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como publicar/despublicar conteúdos para alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-publicardespublicar-conteudos-para-alunos-8spwm7/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/publicar-duplicar-curso
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar mais de uma descrição em uma aula?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-mais-de-uma-descricao-em-uma-aula-149xkqh/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/multidescricao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Material complementar e Arquivo PDF na aula: Qual a diferença?"
+        url: https://ajuda.themembers.com.br/pt-br/article/material-complementar-e-arquivo-pdf-na-aula-qual-a-diferenca-1hnc5vf/
+        subsecao: "Conteúdos & Cursos"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar uma base de alunos por planilha?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-uma-base-de-alunos-por-planilha-fx4ibj/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/importar-alunos-csv
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como gerenciar seus alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-gerenciar-seus-alunos-1yel457/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/gerenciar-aluno
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como adicionar um aluno?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-aluno-ohgc6t/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/adicionar-alunos
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar ou editar um convite?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-ou-editar-um-convite-gx6n1x/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/convites
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como enviar o link mágico diretamente para o aluno"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-enviar-o-link-magico-diretamente-para-o-aluno-1sudnck/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como verificar os eventos ou logs de envio e disparo de e-mail?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-verificar-os-eventos-ou-logs-de-envio-e-disparo-de-e-mail-1kiuyvv/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como o aluno faz a redefinição de senha?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-faz-a-redefinicao-de-senha-x00w33/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Conteúdo que deveria estar liberado aparece como bloqueado para o aluno"
+        url: https://ajuda.themembers.com.br/pt-br/article/conteudo-que-deveria-estar-liberado-aparece-como-bloqueado-para-o-aluno-1lya2u1/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como ter a visão do aluno da sua plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-ter-a-visao-do-aluno-da-sua-plataforma-qwsa19/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/ver-como-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como responder dúvidas dos alunos nas aulas"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-responder-duvidas-dos-alunos-nas-aulas-18ye1bq/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/duvidas
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como reenviar o acesso aos alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-reenviar-o-acesso-aos-alunos-62nz9w/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como funcionam os tickets e o suporte para alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-funcionam-os-tickets-e-o-suporte-para-alunos-126vnv/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/suporte
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como o aluno pode alterar os dados pessoais?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-alterar-os-dados-pessoais-126x2u2/
+        subsecao: "Gestão de Alunos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno altera os próprios dados pessoais"
+      - titulo: "Como o aluno pode conferir seus certificados?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-conferir-seus-certificados-ym15e4/
+        subsecao: "Gestão de Alunos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Onde o aluno encontra os certificados dele"
+      - titulo: "Aluno cadastrou o e-mail errado: O que fazer?"
+        url: https://ajuda.themembers.com.br/pt-br/article/aluno-cadastrou-o-e-mail-errado-o-que-fazer-4qe5nz/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como o aluno pode abrir um ticket de suporte?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-abrir-um-ticket-de-suporte-o6zhwh/
+        subsecao: "Gestão de Alunos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno abre um ticket de suporte"
+      - titulo: "O que fazer se o aluno não receber o acesso?"
+        url: https://ajuda.themembers.com.br/pt-br/article/o-que-fazer-se-o-aluno-nao-receber-o-acesso-3ac94e/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como o aluno pode conferir suas recompensas?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-conferir-suas-recompensas-1y5896m/
+        subsecao: "Gestão de Alunos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Onde o aluno vê os pontos e as recompensas da gamificação"
+      - titulo: "Como gerenciar as denúncias de postagens na comunidade?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-gerenciar-as-denuncias-de-postagens-na-comunidade-1m0k8t9/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/moderar-comunidade
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como adicionar notas ou informações no perfil do aluno?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-notas-ou-informacoes-no-perfil-do-aluno-ydsstr/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/gerenciar-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como editar a assinatura/inscrição do aluno em algum produto"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-editar-a-assinaturainscricao-do-aluno-em-algum-produto-yp3gkc/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/gerenciar-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como o aluno pode adicionar o seu endereço?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-adicionar-o-seu-endereco-1879xpx/
+        subsecao: "Gestão de Alunos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno cadastra o endereço no perfil"
+      - titulo: "Como bloquear o acesso de um aluno"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-bloquear-o-acesso-de-um-aluno-qmb0j3/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/gerenciar-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como buscar/pesquisar um aluno na sua plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-buscarpesquisar-um-aluno-na-sua-plataforma-tfkvl2/
+        subsecao: "Gestão de Alunos"
+        novo: plataformas/gerenciar-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como visualizar as respostas das avaliações?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-visualizar-as-respostas-das-avaliacoes-7h56q4/
+        subsecao: "Gestão de Avaliações"
+        novo: plataformas/avaliacoes
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Novidade Upselling: Como adicionar anúncios na sua plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/novidade-upselling-como-adicionar-anuncios-na-sua-plataforma-l50pk0/
+        subsecao: "Gestão de Ferramentas"
+        novo: plataformas/anuncios-upselling
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como configurar o push notification no aplicativo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-push-notification-no-aplicativo-ub89vi/
+        subsecao: "Gestão de Ferramentas"
+        novo: plataformas/notificacao-de-app
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como configurar idiomas na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-idiomas-na-plataforma-12z2c3n/
+        subsecao: "Gestão de Ferramentas"
+        novo: plataformas/idiomas
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como configurar o gerenciador de anúncios da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-gerenciador-de-anuncios-da-themembers-1fbeune/
+        subsecao: "Gestão de Ferramentas"
+        novo: plataformas/funil-anuncios
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar um funil de anúncios para vender mais na TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-funil-de-anuncios-para-vender-mais-na-themembers-1qtaa6i/
+        subsecao: "Gestão de Ferramentas"
+        novo: plataformas/funil-anuncios
+        estado: publicado
+        casado_por: titulo
+      - titulo: "AGENTES IA: Conheça a nova inteligência integrada ao checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/agentes-ia-conheca-a-nova-inteligencia-integrada-ao-checkout-da-themembers-sn1i0f/
+        subsecao: "Gestão de Ferramentas"
+        novo: agentes-ia/visao-geral
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "MCP: Conheça o novo conector de I.As da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/mcp-conheca-o-novo-conector-de-ias-da-themembers-boxcti/
+        subsecao: "Gestão de Ferramentas"
+        novo: mcp/conectar-ia
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como exportar relatórios na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-exportar-relatorios-na-plataforma-8zfv28/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como emitir um relatório de consumo de conteúdo de alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-consumo-de-conteudo-de-alunos-14y7ko8/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/consumo-matriculas-acessos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de inscrições ativas ou inativas na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-inscricoes-ativas-ou-inativas-na-plataforma-xftfc0/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/consumo-matriculas-acessos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de logins/datas de acesso dos alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-loginsdatas-de-acesso-dos-alunos-1lhxjnl/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/consumo-matriculas-acessos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de aprovados ou reprovados em quiz ou avaliações?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-aprovados-ou-reprovados-em-quiz-ou-avaliacoes-1x69ch3/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-avaliacoes-certificados-convites
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório dos posts feitos nas comunidades?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-dos-posts-feitos-nas-comunidades-1n4xtt3/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-engajamento
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório dos convites e vouchers utilizados?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-dos-convites-e-vouchers-utilizados-qallmx/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-avaliacoes-certificados-convites
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como exportar um relatório de publicações da nova comunidade"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-exportar-um-relatorio-de-publicacoes-da-nova-comunidade-f9t5nn/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-engajamento
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de alunos mais engajados da sua plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-alunos-mais-engajados-da-sua-plataforma-1eo88wu/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-engajamento
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de aulas mais curtidas (Likes)"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-aulas-mais-curtidas-likes-sg3z23/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-engajamento
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de aulas menos curtidas (Deslikes)"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-aulas-menos-curtidas-deslikes-1kyc4ge/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/relatorios-engajamento
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como visualizar a porcentagem de consumo de um curso em um aluno específico"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-visualizar-a-porcentagem-de-consumo-de-um-curso-em-um-aluno-especifico-swkei3/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/consumo-matriculas-acessos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como emitir um relatório de consumo de um aluno específico"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-emitir-um-relatorio-de-consumo-de-um-aluno-especifico-n1p5s9/
+        subsecao: "Gestão de Relatórios"
+        novo: plataformas/consumo-matriculas-acessos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como alterar a cor ou tema do seu Dashboard"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-a-cor-ou-tema-do-seu-dashboard-1rvj83o/
+        subsecao: "Home do Dashboard"
+        novo: primeiros-passos/barra-superior
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Mentorias: Conheça o novo produto disponível no Dashboard para sua área de membros"
+        url: https://ajuda.themembers.com.br/pt-br/article/mentorias-conheca-o-novo-produto-disponivel-no-dashboard-para-sua-area-de-membros-mhu0fj/
+        subsecao: "Home do Dashboard"
+        novo: plataformas/mentorias
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Checkout: Como visualizar os dados cadastrados da sua conta"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-visualizar-os-dados-cadastrados-da-sua-conta-1dylb6w/
+        subsecao: "Meu Perfil"
+        novo: financeiro/conta-thebank
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como criar um produto ou oferta na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-produto-ou-oferta-na-plataforma-trmlmf/
+        subsecao: "Produtos & Ofertas"
+        novo: produtos/criar-produto
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como editar o entregável do seu produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-editar-o-entregavel-do-seu-produto-1dhgqm8/
+        subsecao: "Produtos & Ofertas"
+        novo: produtos/entregaveis
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como excluir um produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-excluir-um-produto-143pllr/
+        subsecao: "Produtos & Ofertas"
+        novo: produtos/editar-desativar-excluir-produto
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como editar um produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-editar-um-produto-8atx50/
+        subsecao: "Produtos & Ofertas"
+        novo: produtos/editar-desativar-excluir-produto
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como desativar ou inativar um produto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-desativar-ou-inativar-um-produto-15hbiky/
+        subsecao: "Produtos & Ofertas"
+        novo: produtos/editar-desativar-excluir-produto
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar produtos de eventos presenciais com o checkout TheMembers?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-produtos-de-eventos-presenciais-com-o-checkout-themembers-az1a1a/
+        subsecao: "Produtos & Ofertas"
+        novo: produtos/evento-presencial
+        estado: publicado
+        casado_por: titulo
+      - titulo: "ThePlayer: Como gerenciar o player de vídeos da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/theplayer-como-gerenciar-o-player-de-videos-da-themembers-h4tsuh/
+        subsecao: "ThePlayer - O player de vídeos da TheMembers"
+        novo: plataformas/theplayer-videos
+        estado: publicado
+        casado_por: titulo
+  - nome: "Integrações"
+    url: https://ajuda.themembers.com.br/pt-br/category/integracoes-1p1igx1/
+    total: 27
+    artigos:
+      - titulo: "Como fazer a integração com a Hotmart?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hotmart-uz7j8d/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/hotmart
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com o MyEduzz ou Órbita da Eduzz?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-myeduzz-ou-orbita-da-eduzz-z77nzr/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/eduzz
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Kirvano?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-kirvano-1nrq567/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/kirvano
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Hubla?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hubla-1ms3jg4/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/hubla
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Digital Manager Guru?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-digital-manager-guru-wh7312/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/guru
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com o Kiwify?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-kiwify-tgipi/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/kiwify
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Ticto?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-ticto-r7jvtz/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/ticto
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a PayT?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-payt-za8y6b/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/payt
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Greenn?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-greenn-1d9nhwc/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/greenn
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Perfect Pay?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-perfect-pay-918ex3/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/perfectpay
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Braip?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-braip-1e2ybel/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/braip
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a HeroSpark?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-herospark-1uce0p6/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/herospark
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Yampi?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-yampi-gyartr/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/yampi
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como configurar o TheAccess"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-o-theaccess-k8khe4/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: plataformas/theaccess
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com o DeveloperHub ou DevHub da Eduzz?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-developerhub-ou-devhub-da-eduzz-1pv6wt3/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/eduzz
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como fazer a integração com a Monetizze?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-monetizze-zhbm87/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/monetizze
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Appmax?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-appmax-bb09yw/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/appmax
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer integração com a Voomp?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-integracao-com-a-voomp-6fs3kc/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/voomp
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como configurar a integração com a OnProfit"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-integracao-com-a-onprofit-1up718/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/onprofit
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com a Doppus?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-doppus-1p9ib3m/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/doppus
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como integrar com a Celetus"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-com-a-celetus-1ycyvt8/
+        subsecao: "Checkouts ou Gateways de Pagamento Externos"
+        novo: integracoes/celetus
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como integrar o Tag Manager do Google"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-o-tag-manager-do-google-y0izwa/
+        subsecao: "Ferramentas de Tráfego"
+        novo: null
+        estado: falta
+        tema_sugerido: "Google Tag Manager na área de membros (fila: Pixel e login do Facebook e do Google)"
+      - titulo: "Como integrar o pixel do Facebook na plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-o-pixel-do-facebook-na-plataforma-ghx1je/
+        subsecao: "Ferramentas de Tráfego"
+        novo: null
+        estado: falta
+        tema_sugerido: "Pixel do Facebook na área de membros (fila: Pixel e login do Facebook e do Google)"
+      - titulo: "Como integrar com a Panda Vídeo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-com-a-panda-video-1rcie0g/
+        subsecao: "Players de Vídeos Externos"
+        novo: integracoes/pandavideo
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Como fazer a integração com o Vimeo?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-vimeo-cwmgwl/
+        subsecao: "Players de Vídeos Externos"
+        novo: integracoes/vimeo
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Smartplayer: Como adicionar um vídeo em aula"
+        url: https://ajuda.themembers.com.br/pt-br/article/smartplayer-como-adicionar-um-video-em-aula-3vp6u7/
+        subsecao: "Players de Vídeos Externos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aula com vídeo do Smartplayer (VTurb)"
+      - titulo: "Como fazer a integração com a Cloudflare?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-cloudflare-u6h8c5/
+        subsecao: "Players de Vídeos Externos"
+        novo: integracoes/cloudflare
+        estado: rascunho
+        casado_por: antigos
+  - nome: "Nossos Serviços"
+    url: https://ajuda.themembers.com.br/pt-br/category/nossos-servicos-1jrxnoh/
+    total: 12
+    subsecoes_vazias: ["Migração de Checkout"]
+    artigos:
+      - titulo: "Entenda a Inteligência Artificial da TheMembers!"
+        url: https://ajuda.themembers.com.br/pt-br/article/entenda-a-inteligencia-artificial-da-themembers-14nrpz8/
+        subsecao: "Inteligência Artificial"
+        novo: null
+        estado: falta
+        tema_sugerido: "O que a inteligência artificial da TheMembers faz, visão geral dos recursos de IA"
+      - titulo: "TheApps: Como criar conta desenvolvedora na Apple/App Store"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-criar-conta-desenvolvedora-na-appleapp-store-165d8fi/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: criar a conta de desenvolvedor da Apple"
+      - titulo: "TheApps: Como verificar ou solicitar o seu DUNS gratuitamente"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-verificar-ou-solicitar-o-seu-duns-gratuitamente-1a39lyw/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: conferir ou pedir o número DUNS"
+      - titulo: "TheApps: Como funciona o aplicativo da plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-funciona-o-aplicativo-da-plataforma-16ltzzt/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio (TheApps): como funciona e como contratar"
+      - titulo: "TheApps: Como criar conta desenvolvedora na Play Store/Google"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-criar-conta-desenvolvedora-na-play-storegoogle-c4wq9d/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: criar a conta de desenvolvedor do Google Play"
+      - titulo: "TheApps: Registrar na App Store Connect API"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-registrar-na-app-store-connect-api-u0eoup/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: registrar a chave da App Store Connect API"
+      - titulo: "TheApps: Como criar conta no Google Cloud Platform"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-criar-conta-no-google-cloud-platform-175xzh0/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: criar a conta no Google Cloud Platform"
+      - titulo: "TheApps: Como localizar o código ID do Projeto no Google Cloud Platform"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-localizar-o-codigo-id-do-projeto-no-google-cloud-platform-14rt29k/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: achar o ID do projeto no Google Cloud Platform"
+      - titulo: "TheApps: Como alterar o nome do seu projeto"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-como-alterar-o-nome-do-seu-projeto-7ypl82/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: mudar o nome do projeto"
+      - titulo: "TheApps: ID de Transação Google Play"
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-id-de-transacao-google-play-118r46i/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: achar o ID de transação do Google Play"
+      - titulo: "TheApps: Erro ao criar Apple ID ou iCloud."
+        url: https://ajuda.themembers.com.br/pt-br/article/theapps-erro-ao-criar-apple-id-ou-icloud-5wn3of/
+        subsecao: "Aplicativo Personalizado"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aplicativo próprio: erro ao criar o Apple ID ou iCloud"
+      - titulo: "Migração de Conteúdo: Como funciona?"
+        url: https://ajuda.themembers.com.br/pt-br/article/migracao-de-conteudo-como-funciona-qwxvrg/
+        subsecao: "Migração de Plataforma & Conteúdos"
+        novo: null
+        estado: falta
+        tema_sugerido: "Migração de conteúdo de outra plataforma: como funciona e como pedir"
+  - nome: "O Checkout da TheMembers"
+    url: https://ajuda.themembers.com.br/pt-br/category/o-checkout-da-themembers-15ijpf8/
+    total: 81
+    artigos:
+      - titulo: "Como visualizar as métricas e dados de performance e vendas da sua conta do Checkout"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-visualizar-as-metricas-e-dados-de-performance-e-vendas-da-sua-conta-do-checkout-q8dezv/
+        subsecao: "Financeiro"
+        novo: primeiros-passos/metricas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como acompanhar e gerenciar suas vendas no checkout próprio da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-acompanhar-e-gerenciar-suas-vendas-no-checkout-proprio-da-themembers-s8a3m3/
+        subsecao: "Financeiro"
+        novo: vendas/historico-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como alterar a conta recebedora/bancária do checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-a-conta-recebedorabancaria-do-checkout-themembers-z4qpl3/
+        subsecao: "Financeiro"
+        novo: financeiro/conta-recebedora
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como criar uma conta no checkout próprio da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-conta-no-checkout-proprio-da-themembers-mdiddc/
+        subsecao: "Financeiro"
+        novo: financeiro/cadastro-para-receber
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como gerenciar a carteira do checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-gerenciar-a-carteira-do-checkout-themembers-8qlzgr/
+        subsecao: "Financeiro"
+        novo: financeiro/saldo-e-extrato
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como gerenciar assinaturas atrasadas ou suspensas em seus produtos do checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-gerenciar-assinaturas-atrasadas-ou-suspensas-em-seus-produtos-do-checkout-da-themembers-6p6k8h/
+        subsecao: "Financeiro"
+        novo: vendas/assinaturas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como montar a resposta do chargeback"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-montar-a-resposta-do-chargeback-1xtirfp/
+        subsecao: "Financeiro"
+        novo: vendas/chargeback
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como visualizar a sua página de vendas ou carrinho no checkout próprio da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-visualizar-a-sua-pagina-de-vendas-ou-carrinho-no-checkout-proprio-da-themembers-18lfmil/
+        subsecao: "Financeiro"
+        novo: produtos/checkout-pagamento
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Entenda as regras de saque no checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/entenda-as-regras-de-saque-no-checkout-themembers-u0xyl6/
+        subsecao: "Financeiro"
+        novo: financeiro/sacar
+        estado: rascunho
+        casado_por: antigos
+      - titulo: "Entenda as taxas atuais do checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/entenda-as-taxas-atuais-do-checkout-themembers-19d8auq/
+        subsecao: "Financeiro"
+        novo: financeiro/conta-thebank
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "TheMembers Rewards: Jornada de Recompensas no checkout"
+        url: https://ajuda.themembers.com.br/pt-br/article/themembers-rewards-jornada-de-recompensas-no-checkout-1pgeiqu/
+        subsecao: "Financeiro"
+        novo: null
+        estado: falta
+        tema_sugerido: "TheMembers Rewards: as premiações por faturamento no checkout"
+      - titulo: "Upsell One Click: Entenda este lançamento do checkout"
+        url: https://ajuda.themembers.com.br/pt-br/article/upsell-one-click-entenda-este-lancamento-do-checkout-1914ibr/
+        subsecao: "Financeiro"
+        novo: produtos/instant-bump
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como integrar o seu checkout com a UTMify"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-o-seu-checkout-com-a-utmify-14klfvz/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/activecampaign-utmify
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a RD Station"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-rd-station-cl5103/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/integrar-crm
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar webhooks externos em produtos do checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-webhooks-externos-em-produtos-do-checkout-themembers-hijlh0/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/webhooks-checkout
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com eNotas"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-enotas-1fqylk9/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/nota-fiscal
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o BotConversa"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-botconversa-1escctj/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/whatsapp-grupos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Webhooks do Checkout"
+        url: https://ajuda.themembers.com.br/pt-br/article/webhooks-do-checkout-1adpcv1/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/webhooks-checkout
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com emissor de nota fiscal"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-emissor-de-nota-fiscal-msrbe/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/nota-fiscal
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a Lead Lovers"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-lead-lovers-1vfxuvq/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/integrar-crm
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a Active Campaign"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-active-campaign-j247iy/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/activecampaign-utmify
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Quais integrações estão disponíveis?"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-quais-integracoes-estao-disponiveis-fk7raf/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/ferramentas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como realizar a integração com a Spedy Notas"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-realizar-a-integracao-com-a-spedy-notas-vlg4oh/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/nota-fiscal
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como fazer automações"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-fazer-automacoes-vwddn9/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/automacoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com ferramentas de Whatsapp"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-ferramentas-de-whatsapp-1peu5tp/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/whatsapp-grupos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a Notazz"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-notazz-1v3fvaq/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/nota-fiscal
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o CRM da Clint"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-crm-da-clint-19gyfds/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/integrar-crm
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com Meu Grupo Vip"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-meu-grupo-vip-q4s59d/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/whatsapp-grupos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com N8N"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-n8n-hkp0al/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/automacoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com disparadores de e-mails"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-disparadores-de-e-mails-e2tv6s/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/automacoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a Pluga"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-pluga-ocbo68/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/automacoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o Make"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-make-x1xoua/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/automacoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o SendFlow"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-sendflow-11nkdt5/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/whatsapp-grupos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o Pipedrive"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-pipedrive-kdgjls/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/integrar-crm
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a Zapier"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-zapier-1b3u2rq/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/automacoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com CRM"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-crm-1bxgxwk/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/integrar-crm
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o HubSpot"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-hubspot-1me3skh/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/integrar-crm
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com a ZapFácil"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-a-zapfacil-1wfnh7v/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/whatsapp-grupos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: como gerar uma Chave de API"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-gerar-uma-chave-de-api-1q8g2f6/
+        subsecao: "Integrações + Webhooks"
+        novo: vendas/chaves-api
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Perguntas e dúvidas frequentes"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-perguntas-e-duvidas-frequentes-b6knsg/
+        subsecao: "Perguntas e dúvidas frequentes sobre o checkout TheMembers"
+        novo: null
+        estado: falta
+        tema_sugerido: "Perguntas frequentes do checkout (prazos, taxas, recebimento)"
+      - titulo: "Checkout TheMembers: Como o aluno pode realizar o cancelamento?"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-o-aluno-pode-realizar-o-cancelamento-zv3ppi/
+        subsecao: "Perguntas e dúvidas frequentes sobre o checkout TheMembers"
+        novo: vendas/cancelamento-comprador
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Carrinho abandonado: Quais ações fazer para recuperar uma possível venda perdida?"
+        url: https://ajuda.themembers.com.br/pt-br/article/carrinho-abandonado-quais-acoes-fazer-para-recuperar-uma-possivel-venda-perdida-jzrezb/
+        subsecao: "Perguntas e dúvidas frequentes sobre o checkout TheMembers"
+        novo: vendas/recovery-ai
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar pixels em produtos do checkout próprio da TheMembers?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-pixels-em-produtos-do-checkout-proprio-da-themembers-jqnicr/
+        subsecao: "Produtos"
+        novo: produtos/pixel-de-vendas
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como criar uma assinatura recorrente ou plano utilizando o checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-uma-assinatura-recorrente-ou-plano-utilizando-o-checkout-da-themembers-z10lmq/
+        subsecao: "Produtos"
+        novo: produtos/produto-recorrente
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar orderbump em seus produtos do checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-orderbump-em-seus-produtos-do-checkout-da-themembers-1u3v1z4/
+        subsecao: "Produtos"
+        novo: produtos/order-bump
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o pixel do Google Ads / Analytics"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-pixel-do-google-ads-analytics-4rh850/
+        subsecao: "Produtos"
+        novo: produtos/pixel-de-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar um produto utilizando o checkout próprio da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-produto-utilizando-o-checkout-proprio-da-themembers-1ijw6qu/
+        subsecao: "Produtos"
+        novo: produtos/criar-produto
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar produtos com período de teste gratuito ou trial utilizando o checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-produtos-com-periodo-de-teste-gratuito-ou-trial-utilizando-o-checkout-da-themembers-3tpae7/
+        subsecao: "Produtos"
+        novo: produtos/produto-recorrente
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como criar um produto utilizando o TheBank"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-produto-utilizando-o-thebank-13fe6we/
+        subsecao: "Produtos"
+        novo: produtos/criar-produto
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar uma página de obrigado/agradecimento em seu produto utilizando o checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-uma-pagina-de-obrigadoagradecimento-em-seu-produto-utilizando-o-checkout-da-themembers-1ixbas2/
+        subsecao: "Produtos"
+        novo: produtos/pagina-obrigado-exit-popup
+        estado: publicado
+        casado_por: titulo
+      - titulo: "O que é uma venda única e como criar um produto assim no checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/o-que-e-uma-venda-unica-e-como-criar-um-produto-assim-no-checkout-themembers-yprpz7/
+        subsecao: "Produtos"
+        novo: produtos/criar-produto
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o pixel do Facebook"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-pixel-do-facebook-qlchkn/
+        subsecao: "Produtos"
+        novo: produtos/pixel-de-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Como integrar com o TikTok Ads"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-como-integrar-com-o-tiktok-ads-10cd82c/
+        subsecao: "Produtos"
+        novo: produtos/pixel-de-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "O que é um produto de venda recorrente/assinatura?"
+        url: https://ajuda.themembers.com.br/pt-br/article/o-que-e-um-produto-de-venda-recorrenteassinatura-17o8uob/
+        subsecao: "Produtos"
+        novo: produtos/produto-recorrente
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como alterar data de cobrança ou o valor de suas ofertas utilizando o checkout da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-data-de-cobranca-ou-o-valor-de-suas-ofertas-utilizando-o-checkout-da-themembers-1w4yqmi/
+        subsecao: "Produtos"
+        novo: produtos/ofertas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Como criar diferentes ofertas para o mesmo produto"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-criar-diferentes-ofertas-para-o-mesmo-produto-17benx9/
+        subsecao: "Produtos"
+        novo: produtos/ofertas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Dashboard do aluno: O que é e como utilizar"
+        url: https://ajuda.themembers.com.br/pt-br/article/dashboard-do-aluno-o-que-e-e-como-utilizar-sm4tgl/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: null
+        estado: falta
+        tema_sugerido: "Área do comprador: acessar o que comprou, ver cobranças e cancelar (fila: onda 5, Comprador)"
+      - titulo: "Checkout: Como personalizar sua página de venda"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-personalizar-sua-pagina-de-venda-1dae7xy/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: produtos/templates-oferta
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Como criar e editar cupons de desconto em seus produtos"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-criar-e-editar-cupons-de-desconto-em-seus-produtos-zabclu/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/cupons
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Coprodutor: Convite e outras dúvidas"
+        url: https://ajuda.themembers.com.br/pt-br/article/coprodutor-convite-e-outras-duvidas-t3q0zj/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/coprodutores
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Como acompanhar os reembolsos das vendas pelo dashboard"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-acompanhar-os-reembolsos-das-vendas-pelo-dashboard-1454yvi/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/reembolsos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Lançamento Checkout: A Coprodução 🚀"
+        url: https://ajuda.themembers.com.br/pt-br/article/lancamento-checkout-a-coproducao-1gb9f6n/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/coprodutores
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Como exportar relatório das transações de sua conta"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-exportar-relatorio-das-transacoes-de-sua-conta-bbqr7t/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/historico-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Dúvidas e regras de parcelamento em produtos"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-duvidas-e-regras-de-parcelamento-em-produtos-ou6tg1/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: produtos/parcelamento-juros
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Parcelamento inteligente: como editar a assinatura após a venda"
+        url: https://ajuda.themembers.com.br/pt-br/article/parcelamento-inteligente-como-editar-a-assinatura-apos-a-venda-1qtnp8z/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: produtos/parcelamento-inteligente
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Coprodução: Dúvidas frequentes"
+        url: https://ajuda.themembers.com.br/pt-br/article/coproducao-duvidas-frequentes-8wxph1/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/coprodutores
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout TheMembers: Regras UTM"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-regras-utm-azvd3e/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: null
+        estado: falta
+        tema_sugerido: "Regras de UTM no link do checkout"
+      - titulo: "Checkout: Entenda a nova personalização de custos/juros do parcelamento nas vendas"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-entenda-a-nova-personalizacao-de-custosjuros-do-parcelamento-nas-vendas-1sby4jh/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: produtos/parcelamento-juros
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como solicitar o cancelamento da conta do checkout próprio da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-solicitar-o-cancelamento-da-conta-do-checkout-proprio-da-themembers-15ojd10/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como encerrar a conta do checkout TheMembers"
+      - titulo: "Parcelamento inteligente: como criar um link"
+        url: https://ajuda.themembers.com.br/pt-br/article/parcelamento-inteligente-como-criar-um-link-19r3nbq/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: produtos/parcelamento-inteligente
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Entenda a taxa de conversão das suas vendas"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-entenda-a-taxa-de-conversao-das-suas-vendas-1fh2cd8/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/historico-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Conheça o novo relatório de eventos de transações disponível no dashboard!"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-conheca-o-novo-relatorio-de-eventos-de-transacoes-disponivel-no-dashboard-p21qlr/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/historico-vendas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Recovery AI: Conheça a nova I.A de recuperação de vendas do checkout"
+        url: https://ajuda.themembers.com.br/pt-br/article/recovery-ai-conheca-a-nova-ia-de-recuperacao-de-vendas-do-checkout-ng8qhg/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/recovery-ai
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Como personalizar o nome na fatura dos seus compradores"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-como-personalizar-o-nome-na-fatura-dos-seus-compradores-1oxk8g4/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/nome-na-fatura
+        estado: publicado
+        casado_por: titulo
+      - titulo: "CRM da The Members: guia completo para organizar vendas, atendimento e recuperação"
+        url: https://ajuda.themembers.com.br/pt-br/article/crm-da-themembers-como-funciona-e-para-que-serve-1ag2r2r/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: null
+        estado: falta
+        tema_sugerido: "Visão geral do CRM: para que serve e por onde começar (a área crm tem 14 rascunhos, mas nenhum de entrada)"
+      - titulo: "Checkout TheMembers: Regularização Cadastral de Dados de Vendedor"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-themembers-regularizacao-cadastral-de-dados-de-vendedor-b96w1p/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: financeiro/regularizacao-cadastral
+        estado: rascunho
+        casado_por: antigos_id
+      - titulo: "Saiba como criar campos customizados em sua página de vendas do Checkout TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/checkout-campos-customizados-chjbmt/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/campos-customizados
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Checkout: Entenda o nosso sistema de Afiliados"
+        url: https://ajuda.themembers.com.br/pt-br/article/checlout-sistema-de-afiliacao-14vm5e1/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: null
+        estado: falta
+        tema_sugerido: "Sistema de afiliados e suas configurações (tema já está na fila, onda 4)"
+      - titulo: "Agentes de IA: visão geral e primeiros passos"
+        url: https://ajuda.themembers.com.br/pt-br/article/agentes-de-ia-visao-geral-e-primeiros-passos-1m8w1i3/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: agentes-ia/visao-geral
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Notificações Checkout: Como customizar o recebimento dos e-mails"
+        url: https://ajuda.themembers.com.br/pt-br/article/notificacoes-checkout-como-customizar-o-recebimento-dos-e-mails-1gsbvks/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: conta/notificacoes
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Saiba como acompanhar ao vivo a performance do seu checkout"
+        url: https://ajuda.themembers.com.br/pt-br/article/saiba-como-acompanhar-ao-vivo-a-performance-do-seu-checkout-1io6ims/
+        subsecao: "Sobre o checkout + Configurações"
+        novo: vendas/ao-vivo
+        estado: publicado
+        casado_por: titulo
+  - nome: "Suporte ao Administrador"
+    url: https://ajuda.themembers.com.br/pt-br/category/suporte-ao-administrador-xivp63/
+    total: 38
+    artigos:
+      - titulo: "Como utilizar a documentação API da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-utilizar-a-documentacao-api-da-themembers-1l581ci/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como usar a documentação da API da TheMembers"
+      - titulo: "Como localizar o link ou URL da sua plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-localizar-o-link-ou-url-da-sua-plataforma-1j1uwt1/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/subdominio
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Entenda a certificação do MEC - Curso de Extensão oferecida pela TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/entenda-a-certificacao-do-mec-curso-de-extensao-oferecida-pela-themembers-t32h22/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Certificação do MEC (curso de extensão): o que é e como contratar"
+      - titulo: "Entenda a estrutura da sua área de membros com a TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/entenda-a-estrutura-da-sua-area-de-membros-com-a-themembers-rox0v0/
+        subsecao: "Suporte ao Administrador"
+        novo: primeiros-passos/organizacao
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Quais as dimensões dos arquivos que preciso para montar a minha plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/quais-as-dimensoes-dos-arquivos-que-preciso-para-montar-a-minha-plataforma-bpalb2/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/aparencia
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Quais são as integrações de pagamento disponíveis na TheMembers?"
+        url: https://ajuda.themembers.com.br/pt-br/article/quais-sao-as-integracoes-de-pagamento-disponiveis-na-themembers-g5jxkr/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/integracoes
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como apontar domínio próprio na Hostgator?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-apontar-dominio-proprio-na-hostgator-r9hwpc/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/apontar-dominio
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar um BOTÃO DE COMPRA em seus conteúdos na VITRINE"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-botao-de-compra-em-seus-conteudos-na-vitrine-ijtmc9/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/conteudo-gratuito-botao-compra
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como posso fazer o cancelamento da minha conta?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-posso-fazer-o-cancelamento-da-minha-conta-hb0k67/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como cancelar a conta ou o plano da TheMembers"
+      - titulo: "Mapa mental de pré-lançamento da plataforma + Suporte rápido aos alunos"
+        url: https://ajuda.themembers.com.br/pt-br/article/mapa-mental-de-pre-lancamento-da-plataforma-suporte-rapido-aos-alunos-191eiid/
+        subsecao: "Suporte ao Administrador"
+        novo: primeiros-passos/antes-de-lancar
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como o admin pode alterar ou redefinir a própria senha?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-admin-pode-alterar-ou-redefinir-a-propria-senha-17yetxb/
+        subsecao: "Suporte ao Administrador"
+        novo: conta/recuperar-senha
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "E-mail Rejeitado: O que fazer?"
+        url: https://ajuda.themembers.com.br/pt-br/article/e-mail-rejeitado-o-que-fazer-10u8g31/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/email-boas-vindas
+        estado: publicado
+        casado_por: antigos
+      - titulo: "Como alterar o nome da organização da sua plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-o-nome-da-organizacao-da-sua-plataforma-11c053h/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como mudar o nome da organização"
+      - titulo: "Como fazer uma exportação da base de alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-uma-exportacao-da-base-de-alunos-15a7mbc/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/exportar-alunos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como apontar o domínio próprio dentro da Registro.br"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-apontar-o-dominio-proprio-dentro-da-registrobr-e0476w/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/apontar-dominio
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como exportar um relatório de certificados emitidos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-exportar-um-relatorio-de-certificados-emitidos-1yufii1/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/relatorios-avaliacoes-certificados-convites
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como oferecer conteúdos gratuitos em sua área de membros?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-oferecer-conteudos-gratuitos-em-sua-area-de-membros-193hggy/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/conteudo-gratuito-botao-compra
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Certificação do MEC: Dúvidas frequentes"
+        url: https://ajuda.themembers.com.br/pt-br/article/certificacao-do-mec-duvidas-frequentes-t3tb3x/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Certificação do MEC: perguntas frequentes"
+      - titulo: "Como alterar meu e-mail administrador da plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-meu-e-mail-administrador-da-plataforma-91qvcp/
+        subsecao: "Suporte ao Administrador"
+        novo: conta/dados-da-conta
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como apontar o domínio próprio dentro da GoDaddy?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-apontar-o-dominio-proprio-dentro-da-godaddy-1wzwo7o/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/apontar-dominio
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como configurar turmas para alunos no dashboard?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-turmas-para-alunos-no-dashboard-mgdo0g/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/turmas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como disponibilizar um formulário para os alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-disponibilizar-um-formulario-para-os-alunos-rbyhgo/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/avisos-formularios
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como fazer sugestões para a TheMembers?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-sugestoes-para-a-themembers-16678a6/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como enviar uma sugestão para a TheMembers"
+      - titulo: "Como realizar o cancelamento do ThePlayer?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-realizar-o-cancelamento-do-theplayer-1mk8kk3/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/theplayer-videos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como solicitar a nota fiscal da sua assinatura na TheMembers?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-solicitar-a-nota-fiscal-da-sua-assinatura-na-themembers-1gj9ie6/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como pedir a nota fiscal do plano da TheMembers"
+      - titulo: "Como visualizar os dados da sua assinatura/plano?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-visualizar-os-dados-da-sua-assinaturaplano-7yv5iz/
+        subsecao: "Suporte ao Administrador"
+        novo: conta/plano
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Como adicionar produto novo a um aluno já cadastrado?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-produto-novo-a-um-aluno-ja-cadastrado-1uns2db/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/adicionar-alunos
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como mostrar avisos, comunicados, lançamentos ou comerciais para alunos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-mostrar-avisos-comunicados-lancamentos-ou-comerciais-para-alunos-15p88rw/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/avisos-formularios
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Quais métricas estão disponíveis no dashboard?"
+        url: https://ajuda.themembers.com.br/pt-br/article/quais-metricas-estao-disponiveis-no-dashboard-ms5io7/
+        subsecao: "Suporte ao Administrador"
+        novo: primeiros-passos/metricas
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como adicionar um podcast ou playlist na plataforma?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-podcast-ou-playlist-na-plataforma-ky4kn1/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/aula-pdf-link-embed
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Link Mágico: O que fazer quando o aluno relata link inexistente?"
+        url: https://ajuda.themembers.com.br/pt-br/article/link-magico-o-que-fazer-quando-o-aluno-relata-link-inexistente-hzjn1k/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Link mágico que o aluno diz não existir ou ter expirado: o que conferir"
+      - titulo: "Como orientar o aluno a compartilhar o certificado no LinkedIn"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-orientar-o-aluno-a-compartilhar-o-certificado-no-linkedin-113xaqt/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno compartilha o certificado no LinkedIn"
+      - titulo: "Implantação: O que é este novo serviço da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/implantacao-o-que-e-este-novo-servico-da-themembers-1r1h5eg/
+        subsecao: "Suporte ao Administrador"
+        novo: null
+        estado: falta
+        tema_sugerido: "Serviço de Implantação: o que é e como contratar"
+      - titulo: "Como realizar a busca de um aluno?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-realizar-a-busca-de-um-aluno-1dawlz8/
+        subsecao: "Suporte ao Administrador"
+        novo: plataformas/gerenciar-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como limpar o cachê do seu navegador?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-limpar-o-cache-do-seu-navegador-1pc2dis/
+        subsecao: null
+        novo: null
+        estado: falta
+        tema_sugerido: "Como limpar o cache do navegador"
+      - titulo: "MEC: Como preencher corretamente o formulário"
+        url: https://ajuda.themembers.com.br/pt-br/article/mec-como-preencher-corretamente-o-formulario-7butb6/
+        subsecao: null
+        novo: null
+        estado: falta
+        tema_sugerido: "Certificação do MEC: como preencher o formulário"
+      - titulo: "Doxa: Conheça o novo sistema parceiro de Inteligência Artificial"
+        url: https://ajuda.themembers.com.br/pt-br/article/doxa-conheca-o-novo-sistema-parceiro-de-inteligencia-artificial-1f6gzp5/
+        subsecao: null
+        novo: null
+        estado: falta
+        tema_sugerido: "Doxa, parceiro de inteligência artificial: o que é"
+      - titulo: "Como solicitar a exclusão dos seus dados e conteúdos na TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-solicitar-a-exclusao-dos-seus-dados-e-conteudos-na-themembers-1q0593b/
+        subsecao: null
+        novo: null
+        estado: falta
+        tema_sugerido: "Como pedir a exclusão dos seus dados e conteúdos (LGPD)"
+  - nome: "Suporte ao Aluno"
+    url: https://ajuda.themembers.com.br/pt-br/category/suporte-ao-aluno-1lt88ih/
+    total: 11
+    artigos:
+      - titulo: "Como alterar o e-mail do aluno?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-alterar-o-e-mail-do-aluno-1gi3ing/
+        subsecao: "Suporte ao Aluno"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como o aluno faz a emissão do certificado?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-faz-a-emissao-do-certificado-18bo0i7/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno emite o certificado"
+      - titulo: "Como o aluno pode assistir aulas offline ou sem internet?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-assistir-aulas-offline-ou-sem-internet-fdddf1/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno assiste às aulas sem internet, pelo aplicativo"
+      - titulo: "Como orientar o aluno a fazer login através do link mágico"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-orientar-o-aluno-a-fazer-login-atraves-do-link-magico-z6l6b8/
+        subsecao: "Suporte ao Aluno"
+        novo: plataformas/acesso-aluno
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Aluno concluiu todo o curso mas não consegue baixar o certificado, o que fazer?"
+        url: https://ajuda.themembers.com.br/pt-br/article/aluno-concluiu-todo-o-curso-mas-nao-consegue-baixar-o-certificado-o-que-fazer-4mcg8f/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Aluno terminou o curso e não consegue baixar o certificado: o que conferir"
+      - titulo: "Lançamento: Painel do Aluno (Menu de Visualização Geral do Perfil)"
+        url: https://ajuda.themembers.com.br/pt-br/article/lancamento-painel-do-aluno-menu-de-visualizacao-geral-do-perfil-8tkiog/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Painel do aluno: o que o aluno vê no perfil"
+      - titulo: "Como o aluno pode habilitar as notificações da comunidade?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-habilitar-as-notificacoes-da-comunidade-ap7gru/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno liga as notificações da comunidade"
+      - titulo: "Como o aluno pode editar a própria senha?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-editar-a-propria-senha-avevtd/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno troca a própria senha"
+      - titulo: "Como o aluno pode conferir os resultados das avaliações ou exercícios concluídos na área de membros"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-conferir-os-resultados-das-avaliacoes-ou-exercicios-concluidos-na-area-de-membros-1p3li7r/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Onde o aluno vê o resultado das avaliações"
+      - titulo: "Como o aluno pode buscar ou pesquisar conteúdos?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-o-aluno-pode-buscar-ou-pesquisar-conteudos-cfw7ke/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "Como o aluno busca conteúdos na plataforma"
+      - titulo: "Conheça o novo e-mail de acesso para alunos que possuem vários cadastros em plataformas da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/conheca-o-novo-e-mail-de-acesso-para-alunos-que-possuem-varios-cadastros-em-plataformas-da-themembers-7gk7gl/
+        subsecao: "Suporte ao Aluno"
+        novo: null
+        estado: falta
+        tema_sugerido: "E-mail de acesso do aluno que tem cadastro em várias plataformas"
+  - nome: "Comece por aqui"
+    url: https://ajuda.themembers.com.br/pt-br/category/comece-por-aqui-10m9rqy/
+    total: 6
+    artigos:
+      - titulo: "Como adicionar um membro da equipe ou colaborador em sua área de membros?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-adicionar-um-membro-da-equipe-ou-colaborador-em-sua-area-de-membros-1yamn37/
+        subsecao: "Primeiros passos na TheMembers"
+        novo: conta/equipe
+        estado: rascunho
+        casado_por: titulo
+      - titulo: "Bem-vindo(a) Member! 😊"
+        url: https://ajuda.themembers.com.br/pt-br/article/bem-vindoa-member-1w3se3b/
+        subsecao: "Primeiros passos na TheMembers"
+        novo: null
+        estado: falta
+        tema_sugerido: "Boas-vindas: o que é a TheMembers e por onde começar"
+      - titulo: "Como criar um curso?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-criar-um-curso-1gw5crg/
+        subsecao: "Primeiros passos na TheMembers"
+        novo: plataformas/criar-curso
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Entenda os canais de atendimento da TheMembers"
+        url: https://ajuda.themembers.com.br/pt-br/article/entenda-os-canais-de-atendimento-da-themembers-1uip4rd/
+        subsecao: "Primeiros passos na TheMembers"
+        novo: null
+        estado: falta
+        tema_sugerido: "Canais de atendimento da TheMembers e horários"
+      - titulo: "4 Itens Importantes na Configuração da Plataforma"
+        url: https://ajuda.themembers.com.br/pt-br/article/4-itens-importantes-na-configuracao-da-plataforma-1wl9oof/
+        subsecao: "Primeiros passos na TheMembers"
+        novo: primeiros-passos/antes-de-lancar
+        estado: publicado
+        casado_por: titulo
+      - titulo: "Como customizar os recursos da plataforma de forma autoral?"
+        url: https://ajuda.themembers.com.br/pt-br/article/como-customizar-os-recursos-da-plataforma-de-forma-autoral-htetxp/
+        subsecao: "Primeiros passos na TheMembers"
+        novo: null
+        estado: falta
+        tema_sugerido: "Personalização avançada da plataforma com código próprio (CSS e scripts)"
