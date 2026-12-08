@@ -1,0 +1,179 @@
+slug: integracoes/hubla
+area: integracoes
+idioma: pt
+titulo: Como integrar a Hubla à área de membros
+resumo: Venda pela Hubla e libere o acesso na sua Área de membros. A conexão é feita no painel da Hubla, com o token da sua plataforma.
+resumo_busca: "Em Configurações › Integrações › Hubla: copie o token em Configurações › Tokens, cole no painel da Hubla e crie o produto com o mesmo ID da Hubla."
+palavras_chave:
+  - hubla
+  - integração
+  - integrar
+  - checkout de fora
+  - plataforma de pagamento
+  - token
+  - id do produto
+  - liberar acesso
+fatos:
+  - <b>1</b> token para copiar
+  - Conexão feita no <b>painel da Hubla</b>
+  - Produto com o <b>mesmo código</b> da Hubla
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>Hubla</strong>, seguir o quadro <strong>Checkout com Hubla</strong> e colar o token da sua plataforma no painel da Hubla.</p><p>Use quando você vende pela Hubla e entrega o conteúdo na TheMembers.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta na Hubla, com acesso às configurações dela.
+          - O código (ID) do produto que você vende na Hubla.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: hubla/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: hubla/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>Hubla</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o grupo <strong>Pagamento</strong> e clique no cartão <strong>Hubla</strong>. A página da integração abre.</p>
+              - tipo: figura
+                imagem: hubla/2
+                formato: jpg
+                alt: Grupo Pagamento com o cartão Hubla
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.25
+                    topo: 34.11
+                    largura: 15.8
+                    altura: 21.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Hubla</strong>.
+                claro: true
+          - titulo: Copie o token da sua plataforma
+            onde: Área de membros › Configurações › Tokens
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Configurações</strong>, clique em <strong>Tokens</strong> e copie o token. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+              - tipo: figura
+                imagem: hubla/3
+                formato: jpg
+                alt: Página Hubla com o quadro Checkout com Hubla
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.22
+                    topo: 38.56
+                    largura: 36.06
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A instrução no quadro <strong>Checkout com Hubla</strong>.
+                claro: true
+          - titulo: Cole o token no painel da Hubla
+            onde: Painel da Hubla
+            blocos:
+              - tipo: texto
+                html: <p>No painel da Hubla, abra a integração com a TheMembers e cole o token.</p>
+          - titulo: Crie o produto com o código da Hubla
+            onde: Integrações › Hubla
+            blocos:
+              - tipo: texto
+                html: <p>Crie um produto com o checkout <strong>Hubla</strong>. Em <strong>Id do produto no checkout</strong>, cole o código que o produto tem na Hubla. <a href="guia:produtos/criar-produto#checkout-externo">Veja como criar um produto com um checkout de fora</a>.</p>
+              - tipo: figura
+                imagem: hubla/3
+                formato: jpg
+                alt: Página Hubla com a instrução sobre o produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.22
+                    topo: 43.89
+                    largura: 35.53
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A instrução no quadro <strong>Checkout com Hubla</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A Hubla avisa a TheMembers a cada compra, e o aluno recebe o acesso ao produto.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A página não tem botão de salvar. Está certo?
+            html: <p>Sim. A página <strong>Hubla</strong> só mostra as instruções. A conexão é feita no painel da Hubla.</p>
+          - pergunta: Qual token eu uso?
+            html: <p>O token da sua Área de membros, em <strong>Configurações</strong> › <strong>Tokens</strong>. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+          - pergunta: Vendo mais de um produto na Hubla. O que muda?
+            html: <p>Crie um produto na TheMembers para cada produto da Hubla, cada um com o seu código. O token é o mesmo.</p>
+          - pergunta: Não achei o cartão da Hubla. E agora?
+            html: <p>O grupo <strong>Pagamento</strong> mostra só os checkouts liberados para a sua conta. Fale com o suporte para liberar a Hubla.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/tokens
+  - produtos/criar-produto
+  - produtos/entregaveis

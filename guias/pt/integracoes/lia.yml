@@ -1,0 +1,179 @@
+slug: integracoes/lia
+area: integracoes
+idioma: pt
+titulo: Como integrar a Lia à área de membros
+resumo: Venda pela Lia e libere o acesso na sua Área de membros. A conexão é feita no painel da Lia, com o token da sua plataforma.
+resumo_busca: "Em Configurações › Integrações › Lia: crie o produto com o mesmo ID da Lia e cole o token da sua plataforma no painel da Lia."
+palavras_chave:
+  - lia
+  - integração
+  - integrar
+  - checkout de fora
+  - plataforma de pagamento
+  - token
+  - id do produto
+  - liberar acesso
+fatos:
+  - <b>1</b> token para copiar
+  - Conexão feita no <b>painel da Lia</b>
+  - Produto com o <b>mesmo código</b> da Lia
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>Lia</strong>, seguir o quadro <strong>Checkout com Lia</strong> e colar o token da sua plataforma no painel da Lia.</p><p>Use quando você vende pela Lia e entrega o conteúdo na TheMembers.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta na Lia, com acesso às configurações dela.
+          - O código (ID) do produto que você vende na Lia.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: lia/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: lia/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>Lia</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o grupo <strong>Pagamento</strong> e clique no cartão <strong>Lia</strong>. A página da integração abre.</p>
+              - tipo: figura
+                imagem: lia/2
+                formato: jpg
+                alt: Grupo Pagamento com o cartão Lia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.17
+                    topo: 34.11
+                    largura: 15.8
+                    altura: 21.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Lia</strong>.
+                claro: true
+          - titulo: Crie o produto com o código da Lia
+            onde: Integrações › Lia
+            blocos:
+              - tipo: texto
+                html: <p>Crie um produto com o checkout <strong>Lia</strong>. Em <strong>Id do produto no checkout</strong>, cole o código que o produto tem na Lia. <a href="guia:produtos/criar-produto#checkout-externo">Veja como criar um produto com um checkout de fora</a>.</p>
+              - tipo: figura
+                imagem: lia/3
+                formato: jpg
+                alt: Página Lia com a instrução sobre o produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.22
+                    topo: 39.44
+                    largura: 31.59
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A instrução no quadro <strong>Checkout com Lia</strong>.
+                claro: true
+          - titulo: Copie o token da sua plataforma
+            onde: Área de membros › Configurações › Tokens
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Configurações</strong>, clique em <strong>Tokens</strong> e copie o token. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+              - tipo: figura
+                imagem: lia/3
+                formato: jpg
+                alt: Página Lia com o quadro Checkout com Lia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.22
+                    topo: 42.56
+                    largura: 37.63
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A instrução no quadro <strong>Checkout com Lia</strong>.
+                claro: true
+          - titulo: Cole o token no painel da Lia
+            onde: Painel da Lia
+            blocos:
+              - tipo: texto
+                html: <p>No painel da Lia, abra a integração com a TheMembers e cole o token.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A Lia avisa a TheMembers a cada compra, e o aluno recebe o acesso ao produto.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A página não tem botão de salvar. Está certo?
+            html: <p>Sim. A página <strong>Lia</strong> só mostra as instruções. A conexão é feita no painel da Lia.</p>
+          - pergunta: Qual token eu uso?
+            html: <p>O token da sua Área de membros, em <strong>Configurações</strong> › <strong>Tokens</strong>. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+          - pergunta: Vendo mais de um produto na Lia. O que muda?
+            html: <p>Crie um produto na TheMembers para cada produto da Lia, cada um com o seu código. O token é o mesmo.</p>
+          - pergunta: Não achei o cartão da Lia. E agora?
+            html: <p>O grupo <strong>Pagamento</strong> mostra só os checkouts liberados para a sua conta. Fale com o suporte para liberar a Lia.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/tokens
+  - produtos/criar-produto
+  - produtos/entregaveis

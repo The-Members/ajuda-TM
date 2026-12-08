@@ -209,6 +209,27 @@ areas:
     descricao: Ligue a The Members a outras plataformas de venda, vídeo e domínio.
     onde: Menu › Plataformas › Ferramentas
     guias:
+      - integracoes/hotmart
       - integracoes/pandavideo
       - integracoes/vimeo
       - integracoes/cloudflare
+      - integracoes/kiwify
+      - integracoes/eduzz
+      - integracoes/monetizze
+      - integracoes/ticto
+      - integracoes/kirvano
+      - integracoes/hubla
+      - integracoes/perfectpay
+      - integracoes/braip
+      - integracoes/guru
+      - integracoes/greenn
+      - integracoes/yampi
+      - integracoes/appmax
+      - integracoes/herospark
+      - integracoes/doppus
+      - integracoes/payt
+      - integracoes/lia
+      - integracoes/assiny
+      - integracoes/celetus
+      - integracoes/onprofit
+      - integracoes/voomp

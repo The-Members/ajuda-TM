@@ -808,3 +808,150 @@ conta/notificacoes:
   telas: []
   pedido_ia: null
   antigos: []
+integracoes/hotmart:
+  telas:
+    - admin:/configuracoes/integracoes/hotmart
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:hotmart
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hotmart-uz7j8d/
+integracoes/kiwify:
+  telas:
+    - admin:/configuracoes/integracoes/kiwify
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:kiwify
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-kiwify-tgipi/
+integracoes/eduzz:
+  telas:
+    - admin:/configuracoes/integracoes/eduzz
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:eduzz
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-o-myeduzz-ou-orbita-da-eduzz-z77nzr/
+integracoes/monetizze:
+  telas:
+    - admin:/configuracoes/integracoes/monetizze
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:monetizze
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-monetizze-zhbm87/
+integracoes/ticto:
+  telas:
+    - admin:/configuracoes/integracoes/ticto
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:ticto
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-ticto-r7jvtz/
+integracoes/kirvano:
+  telas:
+    - admin:/configuracoes/integracoes/kirvano
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:kirvano
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-kirvano-1nrq567/
+integracoes/hubla:
+  telas:
+    - admin:/configuracoes/integracoes/hubla
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:hubla
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-hubla-1ms3jg4/
+integracoes/perfectpay:
+  telas:
+    - admin:/configuracoes/integracoes/perfectpay
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:perfectPay
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-perfect-pay-918ex3/
+integracoes/braip:
+  telas:
+    - admin:/configuracoes/integracoes/braip
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:braip
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-braip-1e2ybel/
+integracoes/guru:
+  telas:
+    - admin:/configuracoes/integracoes/guru
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:guru
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-digital-manager-guru-wh7312/
+integracoes/greenn:
+  telas:
+    - admin:/configuracoes/integracoes/greenn
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:greenn
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-greenn-1d9nhwc/
+integracoes/yampi:
+  telas:
+    - admin:/configuracoes/integracoes/yampi
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:yampi
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-yampi-gyartr/
+integracoes/appmax:
+  telas:
+    - admin:/configuracoes/integracoes/appmax
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:appMax
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-appmax-bb09yw/
+integracoes/herospark:
+  telas:
+    - admin:/configuracoes/integracoes/herospark
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:herospark
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-herospark-1uce0p6/
+integracoes/doppus:
+  telas:
+    - admin:/configuracoes/integracoes/doppus
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:doppus
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-doppus-1p9ib3m/
+integracoes/payt:
+  telas:
+    - admin:/configuracoes/integracoes/payt
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:payT
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-payt-za8y6b/
+integracoes/lia:
+  telas:
+    - admin:/configuracoes/integracoes/lia
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:lia
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-lia-xy8ahj/
+integracoes/assiny:
+  telas:
+    - admin:/configuracoes/integracoes/assiny
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:assiny
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-assiny-1eb5bqw/
+integracoes/celetus:
+  telas:
+    - admin:/configuracoes/integracoes/celetus
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:celetus
+      url: https://ajuda.themembers.com.br/pt-br/article/como-integrar-com-a-celetus-1ycyvt8/
+integracoes/onprofit:
+  telas:
+    - admin:/configuracoes/integracoes/onprofit
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:onprofit
+      url: https://ajuda.themembers.com.br/pt-br/article/como-configurar-a-integracao-com-a-onprofit-1up718/
+integracoes/voomp:
+  telas:
+    - admin:/configuracoes/integracoes/voomp
+  pedido_ia: null
+  antigos:
+    - constante: admin-TM:voomp
+      url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-integracao-com-a-voomp-6fs3kc/
