@@ -170,6 +170,8 @@ areas:
       - financeiro/conta-recebedora
       - financeiro/saldo-e-extrato
       - financeiro/sacar
+      - financeiro/themembers-rewards
+      - financeiro/cancelar-conta-checkout
       - financeiro/conta-thebank
       - financeiro/auditoria-carteira
   - slug: crm
@@ -177,19 +179,58 @@ areas:
     titulo: CRM
     descricao: Organize os seus clientes e leads e acompanhe cada relacionamento.
     onde: Menu › Clientes › CRM
-    guias: []
+    guias:
+      - crm/ativar-crm
+      - crm/funil
+      - crm/trocar-funil
+      - crm/configurar-funil-campos
+      - crm/pagina-negocio
+      - crm/clientes
+      - crm/ficha-cliente
+      - crm/importar-exportar-clientes
+      - crm/conversas
+      - crm/nova-conversa
+      - crm/conectar-whatsapp
+      - crm/criar-automacao
+      - crm/automacoes-recuperar-vendas
+      - crm/automacoes-oferta-cupom
+      - crm/automacoes-depois-da-compra
+      - crm/automacoes-assinatura
+      - crm/campanha-whatsapp
+      - crm/campanha-email
+      - crm/relatorios
+      - crm/meta-do-mes
+      - crm/configuracoes
+      - crm/ia-regras-seguranca
+      - crm/aparencia-avisos
+      - crm/webhooks-leads
+      - crm/remetentes-email
+      - crm/agenda-reunioes
+      - crm/desenvolvedor
+      - crm/auditoria
   - slug: agentes-ia
     rotulo: Automação
     titulo: Agentes de IA
     descricao: Configure agentes que atendem e vendem por você, com base no seu conteúdo.
     onde: Menu › Automação › Agentes de IA
-    guias: []
+    guias:
+      - agentes-ia/agentes
+      - agentes-ia/configurar-agente
+      - agentes-ia/sentinela
+      - agentes-ia/assistente-checkout
+      - agentes-ia/base-de-conhecimento
+      - agentes-ia/criar-sdr
+      - agentes-ia/roteiro-sdr
+      - agentes-ia/desempenho
   - slug: mcp
     rotulo: Construir com IA
     titulo: MCP
     descricao: Conecte a sua conta TheMembers a assistentes de IA usando o MCP.
     onde: Menu › Construir com IA › MCP
-    guias: []
+    guias:
+      - mcp/conectar-ia
+      - mcp/acompanhar-ia
+      - mcp/desconectar-ia
   - slug: conta
     rotulo: Configurações
     titulo: Conta e equipe

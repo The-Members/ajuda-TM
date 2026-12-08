@@ -29,6 +29,10 @@ ondas:
         estado: publicado
       - slug: financeiro/sacar
         estado: publicado
+      - slug: financeiro/themembers-rewards
+        estado: publicado
+      - slug: financeiro/cancelar-conta-checkout
+        estado: publicado
       - slug: financeiro/conta-thebank
         estado: publicado
       - slug: financeiro/auditoria-carteira
@@ -112,40 +116,83 @@ ondas:
         area: vendas
         estado: falta
       - slug: crm/ativar-crm
-        estado: rascunho
-      - slug: crm/criar-funil
-        estado: rascunho
-      - slug: crm/etapas-funil
-        estado: rascunho
-      - slug: crm/negocios
-        estado: rascunho
-      - tema: Conectar o WhatsApp ao CRM
-        area: crm
-        estado: falta
-      - tema: Contatos e conversas
-        area: crm
-        estado: falta
-      - tema: Automações do CRM
-        area: crm
-        estado: falta
-      - slug: agentes-ia/visao-geral
-        estado: rascunho
-      - slug: agentes-ia/ligar-agente
-        estado: rascunho
-      - slug: agentes-ia/criar-sdr
-        estado: rascunho
-      - slug: agentes-ia/roteiro-sdr
-        estado: rascunho
-      - slug: agentes-ia/persona
-        estado: rascunho
-      - slug: agentes-ia/base-de-conhecimento
-        estado: rascunho
+        estado: publicado
+      - slug: crm/funil
+        estado: publicado
+      - slug: crm/trocar-funil
+        estado: publicado
+      - slug: crm/configurar-funil-campos
+        estado: publicado
+      - slug: crm/pagina-negocio
+        estado: publicado
+      - slug: crm/clientes
+        estado: publicado
+      - slug: crm/ficha-cliente
+        estado: publicado
+      - slug: crm/importar-exportar-clientes
+        estado: publicado
+      - slug: crm/conversas
+        estado: publicado
+      - slug: crm/nova-conversa
+        estado: publicado
+      - slug: crm/conectar-whatsapp
+        estado: publicado
+      - slug: crm/criar-automacao
+        estado: publicado
+      - slug: crm/automacoes-recuperar-vendas
+        estado: publicado
+      - slug: crm/automacoes-oferta-cupom
+        estado: publicado
+      - slug: crm/automacoes-depois-da-compra
+        estado: publicado
+      - slug: crm/automacoes-assinatura
+        estado: publicado
+      - slug: crm/campanha-whatsapp
+        estado: publicado
+      - slug: crm/campanha-email
+        estado: publicado
+      - slug: crm/relatorios
+        estado: publicado
+      - slug: crm/meta-do-mes
+        estado: publicado
+      - slug: crm/configuracoes
+        estado: publicado
+      - slug: crm/ia-regras-seguranca
+        estado: publicado
+      - slug: crm/aparencia-avisos
+        estado: publicado
+      - slug: crm/webhooks-leads
+        estado: publicado
+      - slug: crm/remetentes-email
+        estado: publicado
+      - slug: crm/agenda-reunioes
+        estado: publicado
+      - slug: crm/desenvolvedor
+        estado: publicado
+      - slug: crm/auditoria
+        estado: publicado
+      - slug: agentes-ia/agentes
+        estado: publicado
+      - slug: agentes-ia/configurar-agente
+        estado: publicado
+      - slug: agentes-ia/sentinela
+        estado: publicado
       - slug: agentes-ia/assistente-checkout
-        estado: rascunho
-      - slug: agentes-ia/notificacoes
-        estado: rascunho
+        estado: publicado
+      - slug: agentes-ia/base-de-conhecimento
+        estado: publicado
+      - slug: agentes-ia/criar-sdr
+        estado: publicado
+      - slug: agentes-ia/roteiro-sdr
+        estado: publicado
       - slug: agentes-ia/desempenho
-        estado: rascunho
+        estado: publicado
+      - slug: mcp/conectar-ia
+        estado: publicado
+      - slug: mcp/acompanhar-ia
+        estado: publicado
+      - slug: mcp/desconectar-ia
+        estado: publicado
   - nome: 6. Comprador
     motivo: "Rodapé do checkout e e-mails: tira do suporte as dúvidas de quem comprou."
     guias:
@@ -160,13 +207,7 @@ ondas:
         estado: falta
   - nome: 7. MCP (construir com IA)
     motivo: Público menor e mais técnico.
-    guias:
-      - slug: mcp/conectar-ia
-        estado: rascunho
-      - slug: mcp/acompanhar-ia
-        estado: rascunho
-      - slug: mcp/desconectar-ia
-        estado: rascunho
+    guias: []
   - nome: 8. Integrações com outras plataformas
     motivo: Por último, por decisão do Gabriel em 2026-12-07. Rascunhos já escritos; prints só depois das ondas acima.
     guias:

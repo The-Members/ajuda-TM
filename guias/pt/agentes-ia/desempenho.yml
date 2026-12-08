@@ -1,0 +1,249 @@
+slug: agentes-ia/desempenho
+area: agentes-ia
+idioma: pt
+titulo: Como ler o desempenho dos agentes de IA
+resumo: Veja quanto a IA ajudou a vender, quantas conversas ela atendeu e o que ela recuperou. Compare com o período anterior.
+resumo_busca: Em Agentes de IA › Desempenho, escolha 7, 30 ou 90 dias e veja as vendas com ajuda da IA, as conversas, o tempo de resposta e os carrinhos recuperados.
+palavras_chave:
+  - desempenho
+  - resultados da ia
+  - vendas com ajuda da ia
+  - valor vendido
+  - conversas atendidas
+  - ia resolveu sozinha
+  - passou para o time
+  - tempo de resposta
+  - recuperados
+  - carrinho abandonado
+  - réguas
+  - horário de pico
+  - por agente
+fatos:
+  - Períodos de <b>7, 30 ou 90 dias</b>
+  - Compara com o <b>período anterior</b>
+  - Vendas de teste <b>não entram</b> na conta
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a aba <strong>Desempenho</strong>, escolher um período e ler os números da IA. A tela é só para consulta. Nada aqui muda os seus agentes.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Pelo menos um agente ligado há alguns dias. <a href="guia:agentes-ia/configurar-agente">Veja como ligar um agente</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Desempenho</strong>
+            onde: Menu › Automação › Agentes de IA › Desempenho
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Desempenho</strong>. No canto direito, escolha <strong>7 dias</strong>, <strong>30 dias</strong> ou <strong>90 dias</strong>. A tela já abre em 30 dias.</p>
+              - tipo: figura
+                imagem: agentes-ia-desempenho/1
+                formato: jpg
+                alt: Aba Desempenho com os botões 7 dias, 30 dias e 90 dias e a seção Vendas com ajuda da IA (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24.24
+                    topo: 20.15
+                    largura: 7.05
+                    altura: 6.44
+                  - letra: B
+                    esquerda: 58.33
+                    topo: 31.07
+                    largura: 5.61
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Desempenho</strong>.
+                  - letra: B
+                    html: Botões do período.
+                claro: true
+          - titulo: Veja as <strong>Vendas com ajuda da IA</strong>
+            onde: Agentes de IA › Desempenho › Vendas com ajuda da IA
+            blocos:
+              - tipo: texto
+                html: <p><strong>Valor vendido</strong> soma as vendas pagas ligadas a uma conversa com a IA. A linha de baixo compara com o período anterior. <strong>Últimas vendas</strong> mostra o produto, o comprador e o agente.</p>
+              - tipo: figura
+                imagem: agentes-ia-desempenho/1
+                formato: jpg
+                alt: Seção Vendas com ajuda da IA com os cartões Valor vendido e Vendas e a lista Últimas vendas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.43
+                    topo: 42.57
+                    largura: 29.1
+                    altura: 3.17
+                  - letra: B
+                    esquerda: 39.03
+                    topo: 42.57
+                    largura: 29.1
+                    altura: 3.17
+                  - letra: C
+                    esquerda: 7.71
+                    topo: 54.3
+                    largura: 60.14
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: <strong>Valor vendido</strong>.
+                  - letra: B
+                    html: <strong>Vendas</strong>.
+                  - letra: C
+                    html: <strong>Últimas vendas</strong>.
+                claro: true
+          - titulo: Veja as <strong>Conversas</strong> e o tempo de resposta
+            onde: Agentes de IA › Desempenho › Conversas
+            blocos:
+              - tipo: texto
+                html: <p><strong>Atendidas pela IA</strong> conta as conversas em que a IA respondeu. <strong>IA resolveu sozinha</strong> e <strong>Passou para o time</strong> dividem esse total. Logo abaixo, <strong>Tempo típico</strong> mostra quanto a IA leva para dar a 1ª resposta.</p>
+              - tipo: figura
+                imagem: agentes-ia-desempenho/2
+                formato: jpg
+                alt: Seções Conversas e Tempo até a 1ª resposta da IA com os cartões de números (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.43
+                    topo: 19.35
+                    largura: 18.56
+                    altura: 3.17
+                  - letra: B
+                    esquerda: 28.5
+                    topo: 19.35
+                    largura: 18.56
+                    altura: 3.17
+                  - letra: C
+                    esquerda: 49.56
+                    topo: 19.35
+                    largura: 18.57
+                    altura: 3.17
+                  - letra: D
+                    esquerda: 7.43
+                    topo: 35.69
+                    largura: 29.1
+                    altura: 3.17
+                legenda:
+                  - letra: A
+                    html: <strong>Atendidas pela IA</strong>.
+                  - letra: B
+                    html: <strong>IA resolveu sozinha</strong>.
+                  - letra: C
+                    html: <strong>Passou para o time</strong>.
+                  - letra: D
+                    html: <strong>Tempo típico</strong>.
+                claro: true
+          - titulo: Veja o que foi recuperado
+            onde: Agentes de IA › Desempenho › Carrinhos, Pix e boletos recuperados
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra, por tipo, quantos casos abriram, quantos ainda estão abertos e quantos foram pagos. A coluna <strong>Taxa</strong> é a parte que virou venda.</p>
+              - tipo: figura
+                imagem: agentes-ia-desempenho/3
+                formato: jpg
+                alt: Seção Carrinhos, Pix e boletos recuperados com a tabela Tipo, Casos, Ainda abertos, Pagos e Taxa (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.71
+                    topo: 17.74
+                    largura: 60.14
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: O resumo do período.
+                claro: true
+          - titulo: Compare os agentes em <strong>Por agente</strong>
+            onde: Agentes de IA › Desempenho › Por agente
+            blocos:
+              - tipo: texto
+                html: <p>No fim da tela, a tabela <strong>Por agente</strong> mostra as conversas, as respostas da IA e as vendas ajudadas de cada agente. Antes dela ficam <strong>Réguas que viraram venda</strong>, <strong>Horário de pico</strong> e <strong>Produtos mais conversados</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-desempenho/4
+                formato: jpg
+                alt: Fim da aba Desempenho com o gráfico Horário de pico, a tabela Por agente e o quadro Como contamos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.71
+                    topo: 48.07
+                    largura: 60.14
+                    altura: 3.83
+                  - letra: B
+                    esquerda: 7.71
+                    topo: 95.02
+                    largura: 60.14
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: "<strong>Horário de pico</strong>: mensagens recebidas por hora do dia."
+                  - letra: B
+                    html: Tabela <strong>Por agente</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe quanto a IA vende, atende e recupera.</p>
+  - id: como-contamos
+    rotulo: Referência
+    titulo: O que cada número quer dizer
+    nota: null
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Número
+          - Como é contado
+        linhas:
+          - - <strong>Venda com ajuda da IA</strong>
+            - Venda paga no período ligada a uma conversa com a IA. Vendas de teste ficam de fora.
+          - - <strong>Atendida pela IA</strong>
+            - Conversa em que a IA mandou pelo menos uma resposta no período. Automações e campanhas não contam.
+          - - <strong>Passou para o time</strong>
+            - Conversa atendida pela IA em que alguém do time mandou mensagem, assumiu ou recebeu transferência, ou que está hoje com o time.
+          - - <strong>IA resolveu sozinha</strong>
+            - Atendidas pela IA que não passaram para o time.
+          - - <strong>Tempo típico</strong>
+            - O tempo do meio. Metade das conversas foi mais rápida, metade mais lenta.
+          - - <strong>Recuperados</strong>
+            - Casos de carrinho, Pix, boleto e cartão abertos no período. Pago quer dizer que a pessoa comprou depois que o caso abriu.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A tela está vazia. Por quê?
+            html: <p>A IA ainda não teve conversas nem vendas no período. Escolha <strong>90 dias</strong> ou veja se há um agente ligado.</p>
+          - pergunta: Dá para exportar esses números?
+            html: <p>Não. A aba <strong>Desempenho</strong> é só para consulta na tela.</p>
+          - pergunta: O que são as Réguas que viraram venda?
+            html: <p>São as 5 automações do CRM com mais compras no período. A tela mostra quantas pessoas entraram em cada uma e quantas compraram. <a href="guia:crm/criar-automacao">Veja como criar uma automação</a>.</p>
+          - pergunta: As Respostas da IA são as mesmas do limite mensal?
+            html: <p>São. As respostas da tabela <strong>Por agente</strong> são as mesmas que contam no limite mensal de cada tipo de agente.</p>
+relacionados:
+  - agentes-ia/agentes
+  - agentes-ia/configurar-agente
+  - crm/criar-automacao
+  - vendas/recovery-ai
+  - vendas/historico-vendas

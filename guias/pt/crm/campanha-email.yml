@@ -1,0 +1,441 @@
+slug: crm/campanha-email
+area: crm
+idioma: pt
+titulo: Como enviar uma campanha por e-mail
+resumo: Mande um e-mail de uma vez para um grupo de clientes, com o seu remetente. Veja como escolher o público, escrever a mensagem, testar e agendar.
+resumo_busca: Em CRM › Campanhas › E-mail, escolha o público, escreva o assunto, o texto e o botão, confira a prévia, mande um teste para você e agende a campanha.
+palavras_chave:
+  - campanha de e-mail
+  - e-mail marketing
+  - enviar e-mail
+  - disparo de e-mail
+  - newsletter
+  - assunto
+  - pré-cabeçalho
+  - agendar campanha
+  - enviar teste
+  - descadastro
+  - remetente
+  - CRM
+fatos:
+  - Sai pelo seu <b>remetente verificado</b>
+  - "Variáveis: <b>{nome}</b>, <b>{primeiro_nome}</b> e <b>{link}</b>"
+  - Todo e-mail leva um link para <b>sair da lista</b>
+  - Sai em <b>lotes</b>, no limite por hora da conta
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai montar uma campanha de e-mail no CRM: o público, o assunto, o texto e o botão. Depois, vai conferir a prévia, mandar um teste para você e agendar o envio.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um remetente verificado e marcado como padrão. <a href="guia:crm/remetentes-email">Veja como adicionar o seu remetente</a>.
+          - 'Para mandar para um grupo salvo: um segmento criado em <strong>Clientes</strong>. <a href="guia:crm/clientes">Veja como salvar o filtro como segmento</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar. Os textos da campanha nas imagens são de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Campanhas</strong>
+            onde: Menu › CRM › Campanhas
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique no ícone do <strong>CRM</strong>. Depois, clique na aba <strong>Campanhas</strong>.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/1
+                formato: jpg
+                alt: Aba Campanhas do CRM, com o canal E-mail escolhido e a parte Para quem preenchida com dados de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35
+                    topo: 22.6
+                    largura: 7.38
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Campanhas</strong>.
+          - titulo: Clique em <strong>E-mail</strong>
+            onde: CRM › Campanhas
+            blocos:
+              - tipo: texto
+                html: <p>A tela abre no <strong>WhatsApp</strong>. Clique em <strong>E-mail</strong> para montar uma campanha de e-mail.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/1
+                formato: jpg
+                alt: Botão E-mail escolhido ao lado do botão WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.38
+                    topo: 43
+                    largura: 5.88
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: O canal <strong>E-mail</strong>.
+          - titulo: Digite o <strong>Nome da campanha</strong>
+            onde: CRM › Campanhas › E-mail › Para quem
+            blocos:
+              - tipo: texto
+                html: '<p>Use um nome que ajude você a achar a campanha depois. Por exemplo: "Novidades de dezembro".</p>'
+              - tipo: figura
+                imagem: crm-campanha-email/1
+                formato: jpg
+                alt: Campo Nome da campanha preenchido com Novidades de dezembro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 58.4
+                    largura: 43.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Nome da campanha</strong>.
+          - titulo: Escolha quem vai receber
+            onde: CRM › Campanhas › E-mail › Para quem
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Segmento salvo</strong>, escolha um grupo salvo em <strong>Clientes</strong>. Em <strong>Momento</strong>, escolha a etapa da jornada. Em <strong>Busca</strong>, procure pelo nome, telefone ou e-mail. Você pode usar um, dois ou os três.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/1
+                formato: jpg
+                alt: Campos Segmento salvo, Momento e Busca na parte Para quem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.12
+                    topo: 58.4
+                    largura: 43.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 67.2
+                    largura: 43.62
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 52.12
+                    topo: 67.2
+                    largura: 43.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Segmento salvo</strong>: um grupo salvo em Clientes."
+                  - letra: B
+                    html: "<strong>Momento</strong>: a etapa da jornada, como <strong>Abandonou o checkout</strong>."
+                  - letra: C
+                    html: "<strong>Busca</strong>: nome, telefone ou e-mail."
+          - titulo: Confira quantas pessoas vão receber
+            onde: CRM › Campanhas › E-mail › Para quem
+            blocos:
+              - tipo: texto
+                html: <p>O número no canto mostra quantas pessoas vão receber. O texto embaixo dos campos diz quem fica de fora.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/1
+                formato: jpg
+                alt: Contador de pessoas e o texto sobre quem fica de fora da campanha de e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.12
+                    topo: 52
+                    largura: 5
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 73.4
+                    largura: 87.12
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Quantas pessoas vão receber.
+                  - letra: B
+                    html: Quem fica de fora.
+          - titulo: Confira o remetente em <strong>De quem</strong>
+            onde: CRM › Campanhas › E-mail › De quem
+            blocos:
+              - tipo: texto
+                html: <p>O e-mail sai pelo remetente padrão da sua conta. Se aparecer <strong>Falta um remetente verificado</strong>, clique em <strong>Configurar o e-mail</strong> e adicione o seu.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/2
+                formato: jpg
+                alt: Parte De quem com o aviso Falta um remetente verificado, e a parte O que dizer preenchida com um texto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 14.8
+                    largura: 87.12
+                    altura: 8.2
+                  - letra: B
+                    esquerda: 9.62
+                    topo: 22.8
+                    largura: 11.25
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: O aviso <strong>Falta um remetente verificado</strong>.
+                  - letra: B
+                    html: O link <strong>Configurar o e-mail</strong>.
+          - titulo: Digite o <strong>Assunto</strong>
+            onde: CRM › Campanhas › E-mail › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>O assunto é a primeira coisa que a pessoa vê na caixa de entrada. Use <strong>{primeiro_nome}</strong> para pôr o nome de cada pessoa.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/2
+                formato: jpg
+                alt: Campo Assunto com um assunto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 38.4
+                    largura: 87.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Assunto</strong>.
+          - titulo: Se quiser, digite o <strong>Pré-cabeçalho</strong>
+            onde: CRM › Campanhas › E-mail › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>É um texto curto que aparece ao lado do assunto na caixa de entrada. Ele é opcional.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/2
+                formato: jpg
+                alt: Campo Pré-cabeçalho (opcional) com um texto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 47.2
+                    largura: 87.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Pré-cabeçalho (opcional)</strong>.
+          - titulo: Escreva o <strong>Texto</strong>
+            onde: CRM › Campanhas › E-mail › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>Escreva a mensagem. Para destacar, use <strong>**negrito**</strong>, <strong>*itálico*</strong>, <strong>[link](https://...)</strong> e listas com <strong>-</strong>. As variáveis <strong>{nome}</strong> e <strong>{primeiro_nome}</strong> trocam pelo nome de cada pessoa.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/2
+                formato: jpg
+                alt: Campo Texto com uma mensagem de exemplo e a lista de variáveis embaixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 56
+                    largura: 87.12
+                    altura: 28.2
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 84
+                    largura: 87.12
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Texto</strong>.
+                  - letra: B
+                    html: As variáveis que você pode usar.
+              - tipo: aviso
+                estilo: info
+                html: <p>Não precisa pôr o link para sair da lista. Ele já vai no fim de todo e-mail.</p>
+          - titulo: Se quiser, adicione um botão
+            onde: CRM › Campanhas › E-mail › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Texto do botão (opcional)</strong>, digite o que o botão diz, como "Assistir agora". Em <strong>Link do botão</strong>, cole o endereço que ele abre. No texto, <strong>{link}</strong> mostra esse mesmo link.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/2
+                formato: jpg
+                alt: Campos Texto do botão (opcional) e Link do botão preenchidos com dados de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 89.6
+                    largura: 43.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 89.6
+                    largura: 43.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Texto do botão (opcional)</strong>.
+                  - letra: B
+                    html: <strong>Link do botão</strong>.
+          - titulo: Escolha <strong>Quando</strong> a campanha sai
+            onde: CRM › Campanhas › E-mail › Quando
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Agora</strong> para começar o envio assim que você agendar. Para outro dia, escolha a data e a hora no campo embaixo.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/3
+                formato: jpg
+                alt: Parte Quando com o botão Agora e o campo de data e hora, e os botões Enviar teste para mim e Agendar campanha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 14.8
+                    largura: 5.62
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 19.8
+                    largura: 87.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Agora</strong>.
+                  - letra: B
+                    html: A data e a hora do envio.
+          - titulo: Confira a prévia em <strong>Como vai chegar</strong>
+            onde: CRM › Campanhas › E-mail › Como vai chegar
+            blocos:
+              - tipo: texto
+                html: <p>A prévia mostra o e-mail como a pessoa vai receber, com os dados de um cliente do público. Ela muda enquanto você escreve.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/4
+                formato: jpg
+                alt: Prévia Como vai chegar com o assunto, o texto e o botão de exemplo, e o painel Últimas campanhas de e-mail vazio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 32.2
+                    largura: 87.88
+                    altura: 35.6
+                  - letra: B
+                    esquerda: 27.12
+                    topo: 61.8
+                    largura: 13.88
+                    altura: 3.4
+                legenda:
+                  - letra: A
+                    html: O e-mail como vai chegar.
+                  - letra: B
+                    html: O link para sair da lista, que vai em todo e-mail.
+          - titulo: Clique em <strong>Enviar teste para mim</strong>
+            onde: CRM › Campanhas › E-mail
+            blocos:
+              - tipo: texto
+                html: <p>Você recebe o e-mail no seu endereço. Abra e confira o texto, o botão e o link antes de agendar.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/3
+                formato: jpg
+                alt: Botão Enviar teste para mim
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.75
+                    topo: 32.4
+                    largura: 14.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Enviar teste para mim</strong>.
+          - titulo: Clique em <strong>Agendar campanha</strong>
+            onde: CRM › Campanhas › E-mail
+            blocos:
+              - tipo: texto
+                html: "<p>Ao lado, confira o resumo: quantos e-mails saem e quantas pessoas ficam de fora. Depois, clique em <strong>Agendar campanha</strong>.</p>"
+              - tipo: figura
+                imagem: crm-campanha-email/3
+                formato: jpg
+                alt: Resumo com o número de e-mails e de pessoas de fora, e o botão Agendar campanha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 33.6
+                    largura: 12.25
+                    altura: 4
+                  - letra: B
+                    esquerda: 82.5
+                    topo: 32.4
+                    largura: 13.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Quantos e-mails saem e quantos ficam de fora.
+                  - letra: B
+                    html: <strong>Agendar campanha</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Sem um remetente verificado, <strong>Enviar teste para mim</strong> e <strong>Agendar campanha</strong> ficam desativados.</p>
+          - titulo: Acompanhe em <strong>Últimas campanhas de e-mail</strong>
+            onde: CRM › Campanhas › E-mail
+            blocos:
+              - tipo: texto
+                html: <p>Depois do primeiro envio, a campanha aparece neste painel, no fim da tela.</p>
+              - tipo: figura
+                imagem: crm-campanha-email/4
+                formato: jpg
+                alt: Painel Últimas campanhas de e-mail, ainda sem campanhas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 74.6
+                    largura: 90.38
+                    altura: 21.2
+                legenda:
+                  - letra: A
+                    html: <strong>Últimas campanhas de e-mail</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua campanha de e-mail está agendada. Ela sai em lotes e aparece em <strong>Últimas campanhas de e-mail</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem fica de fora de uma campanha de e-mail?
+            html: <p>Quem não tem e-mail válido, quem pediu para não receber mensagens e quem já se descadastrou. Um endereço repetido recebe uma vez só.</p>
+          - pergunta: A campanha sai toda de uma vez?
+            html: <p>Não. Ela sai em lotes, respeitando o limite de e-mails por hora da sua conta.</p>
+          - pergunta: Como a pessoa deixa de receber os meus e-mails?
+            html: <p>Todo e-mail termina com o link <strong>Não quero receber mais e-mails</strong>. Quem clica nele fica de fora das próximas campanhas.</p>
+          - pergunta: Como começo uma campanha do zero?
+            html: <p>Clique em <strong>Limpar formulário</strong>, no canto de cima da tela. Os campos voltam a ficar vazios.</p>
+relacionados:
+  - crm/campanha-whatsapp
+  - crm/remetentes-email
+  - crm/clientes

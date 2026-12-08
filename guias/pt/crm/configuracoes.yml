@@ -1,0 +1,483 @@
+slug: crm/configuracoes
+area: crm
+idioma: pt
+titulo: Como usar as Configurações do CRM
+resumo: "Conheça cada parte das Configurações do CRM: canais, IA, regras de envio, funis, campos, avisos, uso, eventos do checkout, webhooks, agenda, remetentes e auditoria."
+resumo_busca: "Um passeio por CRM › Configurações: o que cada botão do topo abre (Canais, IA, Regras de segurança, Funil, Campos, Aparência e avisos, Desenvolvedor, Uso e limites, Eventos do checkout, Webhooks, Agenda e reuniões, Remetentes de e-mail, Auditoria)."
+palavras_chave:
+  - configurações do CRM
+  - CRM
+  - WhatsApp
+  - IA
+  - regras de segurança
+  - funil
+  - campos personalizados
+  - aparência
+  - lead score
+  - uso e limites
+  - eventos do checkout
+  - simular evento
+  - webhook
+  - leads
+  - Google Agenda
+  - Zoom
+  - remetente de e-mail
+  - auditoria
+fatos:
+  - <b>13</b> partes num só lugar
+  - "Tudo já vem <b>pronto</b>: mude só se precisar"
+  - Chaves e listas <b>salvam na hora</b>
+  - Uso da IA renova <b>todo mês</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai abrir as <strong>Configurações do CRM</strong> e ver o que cada parte faz. Tudo já vem pronto: use esta tela só quando quiser mudar algo.</p>"
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Conhecer as Configurações
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: aviso
+        estilo: warn
+        html: <p>Nesta tela, chaves, listas de opções e botões como <strong>Criar</strong> ou <strong>Adicionar</strong> salvam na hora. Para só conhecer, apenas olhe.</p>
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No topo da página fica uma fileira de botões. Cada botão abre uma parte das configurações. A tela abre em <strong>Canais</strong>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/1
+                formato: jpg
+                alt: Página Configurações do CRM com a fileira de botões das seções
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 7
+                    topo: 41.4
+                    largura: 82.75
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+                  - letra: B
+                    html: Os botões de cada parte, de <strong>Canais</strong> a <strong>Auditoria</strong>.
+          - titulo: Veja os <strong>Canais</strong>
+            onde: CRM › Configurações › Canais
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você vê por onde saem as mensagens. O <strong>Número da TheMembers</strong> já envia WhatsApp, sem configurar. Para usar o seu número, clique em <strong>Conectar API oficial</strong>. Veja <a href="guia:crm/conectar-whatsapp">como conectar o seu WhatsApp ao CRM</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/2
+                formato: jpg
+                alt: Seção Canais com o Número da TheMembers em uso, o botão Conectar API oficial e o remetente de e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 51.75
+                    topo: 60.4
+                    largura: 13.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 60.5
+                    topo: 84.6
+                    largura: 5.88
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Conectar API oficial</strong>: liga o seu próprio número."
+                  - letra: B
+                    html: "<strong>Configurar</strong>: abre os remetentes de e-mail."
+          - titulo: Confira a <strong>IA</strong>
+            onde: CRM › Configurações › IA
+            blocos:
+              - tipo: texto
+                html: <p>Os agentes de IA respondem os seus contatos. Eles já nascem ligados, com uma base gerada dos seus produtos. Veja <a href="guia:crm/ia-regras-seguranca">como configurar a IA</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/3
+                formato: jpg
+                alt: Seção IA e agentes com a base de conhecimento, as perguntas cobertas e os agentes Recuperação, Tutor e Vendas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 49.2
+                    largura: 28.88
+                    altura: 13
+                  - letra: B
+                    esquerda: 37.5
+                    topo: 49.2
+                    largura: 28.88
+                    altura: 13
+                  - letra: C
+                    esquerda: 8.62
+                    topo: 66.4
+                    largura: 3.88
+                    altura: 4
+                  - letra: D
+                    esquerda: 62.5
+                    topo: 66.4
+                    largura: 3.88
+                    altura: 4
+                  - letra: E
+                    esquerda: 57.88
+                    topo: 91.2
+                    largura: 8.5
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "<strong>Base de conhecimento</strong>: os temas que a IA conhece."
+                  - letra: B
+                    html: "<strong>Perguntas cobertas</strong>: clique para ver as que faltam e ensinar."
+                  - letra: C
+                    html: "A chave de cada agente: azul é ligado."
+                  - letra: D
+                    html: "<strong>Testar</strong>: experimente o agente."
+                  - letra: E
+                    html: <strong>Ver uso e limites</strong>.
+          - titulo: Veja as <strong>Regras de segurança</strong>
+            onde: CRM › Configurações › Regras de segurança
+            blocos:
+              - tipo: texto
+                html: <p>Estas regras valem para todas as automações e campanhas. Elas protegem o seu número de ser bloqueado. Veja <a href="guia:crm/ia-regras-seguranca#regras">como ajustar as regras</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/4
+                formato: jpg
+                alt: Seção Regras de segurança com Janela de envio, Teto por pessoa, Opt-out e Prioridade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.62
+                    topo: 49.2
+                    largura: 9.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 54.25
+                    topo: 58
+                    largura: 12.12
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 56.38
+                    topo: 66.8
+                    largura: 10
+                    altura: 5.6
+                  - letra: D
+                    esquerda: 53.75
+                    topo: 75.6
+                    largura: 12.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Janela de envio</strong>: o horário em que as mensagens saem."
+                  - letra: B
+                    html: "<strong>Teto por pessoa</strong>: quantas mensagens cada pessoa recebe por semana."
+                  - letra: C
+                    html: '<strong>Opt-out</strong>: quem responde "sair" não recebe mais.'
+                  - letra: D
+                    html: "<strong>Prioridade</strong>: qual régua vai primeiro."
+          - titulo: Veja os <strong>Funis</strong>
+            onde: CRM › Configurações › Funil
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra os funis da conta, com o número de etapas. Para mudar um funil, clique em <strong>Editar</strong>. Para criar outro, dê um nome, escolha um modelo e clique em <strong>Criar funil</strong> (guia <strong>Funil e Campos</strong>, em breve).</p>
+              - tipo: figura
+                imagem: crm-configuracoes/5
+                formato: jpg
+                alt: Seção Funis com a lista de funis, o link Editar e o formulário Novo funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.62
+                    topo: 49.4
+                    largura: 3.75
+                    altura: 4
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 87.8
+                    largura: 57.75
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: "<strong>Editar</strong>: muda as etapas do funil."
+                  - letra: B
+                    html: <strong>Novo funil</strong>, <strong>A partir do modelo</strong> e <strong>Criar funil</strong>.
+          - titulo: Veja os <strong>Campos</strong>
+            onde: CRM › Configurações › Campos
+            blocos:
+              - tipo: texto
+                html: <p>Campos personalizados guardam dados a mais. <strong>No contato</strong> vale para a pessoa em qualquer funil. <strong>No negócio de um funil</strong> vale só naquele funil. Cada lugar aceita até 8 campos.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/6
+                formato: jpg
+                alt: Seção Campos personalizados com No contato, No negócio de um funil e o botão Gerenciar campos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61
+                    topo: 50
+                    largura: 5.38
+                    altura: 4
+                  - letra: B
+                    esquerda: 59.88
+                    topo: 65
+                    largura: 5.5
+                    altura: 4
+                  - letra: C
+                    esquerda: 8.62
+                    topo: 91
+                    largura: 12.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar</strong> um campo no contato.
+                  - letra: B
+                    html: <strong>Adicionar</strong> um campo no negócio de um funil.
+                  - letra: C
+                    html: <strong>Gerenciar campos</strong>.
+          - titulo: Ajuste a <strong>Aparência e avisos</strong>
+            onde: CRM › Configurações › Aparência e avisos
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam os selos e avisos que o CRM mostra sozinho, como o Lead Score e o aviso de negócio parado. Ao lado de cada um há um exemplo. Desligue a chave do que atrapalhar. <a href="guia:crm/aparencia-avisos">Veja como ajustar os avisos e o Lead Score</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/7
+                formato: jpg
+                alt: Seção Aparência e avisos com os selos, os exemplos e as chaves
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 57.75
+                    topo: 51
+                    largura: 4.25
+                    altura: 3.8
+                  - letra: B
+                    esquerda: 62.25
+                    topo: 50.6
+                    largura: 3.75
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Ajustar</strong>: muda as faixas do Lead Score."
+                  - letra: B
+                    html: "A chave de cada aviso: azul é ligado."
+          - titulo: Veja a parte <strong>Desenvolvedor</strong>
+            onde: CRM › Configurações › Desenvolvedor
+            blocos:
+              - tipo: texto
+                html: <p>Mostra a chave de API e o webhook da conta, usados por quem integra sistemas. Se a conta ainda não tem uma chave, aparece só um aviso. Veja <a href="guia:crm/desenvolvedor#desenvolvedor">como ver a chave de API</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/8
+                formato: jpg
+                alt: Seção Desenvolvedor com o aviso de que a conta ainda não tem chave
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 37.8
+                    largura: 61
+                    altura: 17.2
+                legenda:
+                  - letra: A
+                    html: O quadro <strong>Desenvolvedor</strong>.
+          - titulo: Acompanhe o <strong>Uso e limites</strong>
+            onde: CRM › Configurações › Uso e limites
+            blocos:
+              - tipo: texto
+                html: '<p>Mostra quanto a conta usou no mês: respostas da IA por agente e mensagens de WhatsApp. Tudo renova no dia 1º. Mais abaixo, escolha quando receber um e-mail de aviso: <strong>70%</strong>, <strong>90%</strong> ou <strong>100%</strong>. Veja <a href="guia:crm/desenvolvedor#passo-a-passo">como acompanhar o uso</a>.</p>'
+              - tipo: figura
+                imagem: crm-configuracoes/9
+                formato: jpg
+                alt: Página Uso e limites com as respostas da IA por agente e os totais de WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 16.4
+                    largura: 9
+                    altura: 4
+                  - letra: B
+                    esquerda: 7
+                    topo: 29.2
+                    largura: 61
+                    altura: 34.2
+                  - letra: C
+                    esquerda: 7
+                    topo: 64.2
+                    largura: 61
+                    altura: 13
+                legenda:
+                  - letra: A
+                    html: "<strong>Configurações</strong>: volta para a página principal."
+                  - letra: B
+                    html: <strong>Respostas da IA</strong> de cada agente.
+                  - letra: C
+                    html: <strong>WhatsApp enviado</strong> e <strong>Templates</strong> no mês.
+          - titulo: Teste com os <strong>Eventos do checkout</strong>
+            onde: CRM › Configurações › Eventos do checkout
+            blocos:
+              - tipo: texto
+                html: <p>Lista o que o checkout mandou para o CRM nos últimos 30 dias. Em <strong>Simular um evento</strong>, escolha o evento e o produto e clique em <strong>Simular evento</strong>. O CRM age como numa compra real e manda o WhatsApp para o celular informado. O teste fica fora dos relatórios. Veja <a href="guia:crm/desenvolvedor#simular">como simular um evento</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/10
+                formato: jpg
+                alt: Página Eventos do checkout com o simulador e a lista Últimos eventos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 42.5
+                    topo: 64.4
+                    largura: 10.88
+                    altura: 6
+                  - letra: B
+                    esquerda: 50.38
+                    topo: 81.6
+                    largura: 26
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Simular evento</strong>.
+                  - letra: B
+                    html: Os filtros <strong>Todos</strong>, <strong>Processado</strong>, <strong>Ignorado</strong> e <strong>Falhou</strong>.
+          - titulo: Receba leads pelos <strong>Webhooks</strong>
+            onde: CRM › Configurações › Webhooks
+            blocos:
+              - tipo: texto
+                html: '<p>Um webhook é um link que outra ferramenta usa para mandar leads ao CRM, como um formulário do seu site. Crie um por ferramenta: digite o <strong>Nome</strong> e clique em <strong>Criar webhook</strong>. Veja <a href="guia:crm/desenvolvedor#webhook">como criar um webhook</a>.</p>'
+              - tipo: figura
+                imagem: crm-configuracoes/11
+                formato: jpg
+                alt: Página Webhooks com Para onde vão os leads, o formulário Novo webhook e os últimos leads recebidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 31.8
+                    largura: 71
+                    altura: 16.8
+                  - letra: B
+                    esquerda: 7
+                    topo: 49.4
+                    largura: 71
+                    altura: 21.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Para onde vão os leads</strong>: em quais funis o lead vira negócio."
+                  - letra: B
+                    html: "<strong>Novo webhook</strong>: o <strong>Nome</strong> e <strong>Criar webhook</strong>."
+          - titulo: Conecte a <strong>Agenda e reuniões</strong>
+            onde: CRM › Configurações › Agenda e reuniões
+            blocos:
+              - tipo: texto
+                html: <p>Conecte a sua agenda para a IA marcar calls nos seus horários livres. Cada pessoa do time conecta a própria conta. Esta conexão é separada da agenda da Mentoria. Veja <a href="guia:crm/agenda-reunioes">como conectar sua agenda e o Zoom ao CRM</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/12
+                formato: jpg
+                alt: Página Agenda e reuniões com os botões Conectar do Google Agenda e do Zoom
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.5
+                    topo: 33
+                    largura: 7.88
+                    altura: 6
+                  - letra: B
+                    esquerda: 58.5
+                    topo: 43.4
+                    largura: 7.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar</strong> o Google Agenda.
+                  - letra: B
+                    html: <strong>Conectar</strong> o Zoom.
+          - titulo: Veja os <strong>Remetentes de e-mail</strong>
+            onde: CRM › Configurações › Remetentes de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Os e-mails saem do <strong>Remetente The Members</strong>, já pronto. Para usar o seu domínio ou endereço, preencha <strong>Adicionar remetente</strong> (<a href="guia:crm/remetentes-email">veja o passo a passo</a>).</p>
+              - tipo: figura
+                imagem: crm-configuracoes/13
+                formato: jpg
+                alt: Página Remetentes de e-mail com o remetente padrão e o formulário Adicionar remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 31.8
+                    largura: 61
+                    altura: 19.4
+                  - letra: B
+                    esquerda: 7
+                    topo: 72.4
+                    largura: 61
+                    altura: 27.6
+                legenda:
+                  - letra: A
+                    html: O remetente <strong>Padrão</strong>.
+                  - letra: B
+                    html: "<strong>Adicionar remetente</strong>: escolha o <strong>Tipo</strong> e preencha os dados."
+          - titulo: Consulte a <strong>Auditoria</strong>
+            onde: CRM › Configurações › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Mostra quem fez o quê na conta e quando, como a exclusão de um negócio. Esses registros não podem ser apagados. Veja <a href="guia:crm/auditoria">como consultar a auditoria</a>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/14
+                formato: jpg
+                alt: Página Auditoria ainda sem registros
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 29.4
+                    largura: 70.75
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: A lista de registros.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você conhece todas as partes das Configurações do CRM e sabe onde mudar cada uma.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso configurar algo antes de usar o CRM?
+            html: <p>Não. Tudo já vem pronto, inclusive o WhatsApp pelo número da TheMembers. Mude só o que precisar.</p>
+          - pergunta: Como volto para a página principal das Configurações?
+            html: <p>Nas páginas Uso e limites, Eventos do checkout, Webhooks, Agenda e reuniões, Remetentes de e-mail e Auditoria, clique em <strong>← Configurações</strong>, no topo.</p>
+          - pergunta: O que acontece quando o limite da IA acaba?
+            html: <p>A IA para de responder e a mensagem fica para o seu time. Automações e campanhas continuam enviando normalmente.</p>
+relacionados:
+  - crm/conectar-whatsapp
+  - crm/ia-regras-seguranca
+  - crm/criar-automacao
+  - crm/campanha-whatsapp

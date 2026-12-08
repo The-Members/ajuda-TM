@@ -1,0 +1,253 @@
+slug: financeiro/themembers-rewards
+area: financeiro
+idioma: pt
+titulo: Como acompanhar o TheMembers Rewards
+resumo: Veja quanto você já faturou no checkout, quanto falta para a próxima fase e quais prêmios cada fase dá.
+resumo_busca: Em Vendas › Ao vivo, clique no selo TheMembers Rewards. Veja seu faturamento, quanto falta e o kit de cada uma das cinco fases.
+palavras_chave:
+  - themembers rewards
+  - rewards
+  - recompensas
+  - jornada de recompensas
+  - prêmios
+  - premiação
+  - kit
+  - placa de faturamento
+  - placa
+  - 100 mil
+  - 1 milhão
+  - meta de faturamento
+  - theadventure
+  - thechallenge
+  - themastermind
+  - thelegacy
+  - themastermind black
+  - mastermind
+  - themillion talk
+  - conquistas
+fatos:
+  - <b>5</b> fases, de <b>R$ 100 mil</b> a <b>R$ 12 milhões</b> por ano
+  - Conta o faturamento <b>líquido</b> no checkout
+  - "Bateu a meta: qualificação <b>automática</b>"
+  - Fases 3 e 5 valem <b>por ano</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir o <strong>TheMembers Rewards</strong>, o programa de prêmios do checkout da TheMembers. Vai ver quanto já faturou, quanto falta para a próxima fase e o kit de cada fase.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: As cinco fases
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Cada fase tem uma meta de faturamento e um kit de prêmios. Bateu a meta, você é qualificado automaticamente para o kit.</p>
+      - tipo: tabela
+        cabecalho:
+          - Fase
+          - Meta
+          - Kit
+        linhas:
+          - - 1 · <strong>TheAdventure</strong>
+            - R$ 100 mil acumulados
+            - Placa de Faturamento de 100 mil<br>Carta de Reconhecimento de 100 mil<br>Pulseira de silicone branca<br>Quadro personalizado exclusivo
+          - - 2 · <strong>TheChallenge</strong>
+            - R$ 1 milhão acumulados
+            - Placa de Faturamento de 1 milhão<br>Carta de Reconhecimento de 1 milhão<br>Pulseira de silicone black<br>Boné e camiseta black<br>Viagem para Alphaville, São Paulo<br>Gravação no podcast TheMillion Talk
+          - - 3 · <strong>TheMastermind</strong>
+            - R$ 2 milhões por ano
+            - Mastermind com 3 encontros anuais<br>Boné, camiseta e pulseira exclusivos
+          - - 4 · <strong>TheLegacy</strong>
+            - R$ 10 milhões acumulados
+            - Placa de Faturamento de 10 milhões<br>Carta de Reconhecimento de 10 milhões<br>Pulseira azul, boné e camiseta<br>Viagem ao Vale do Silício e Hollywood, EUA<br>Participação no TheMillion Talk v2
+          - - 5 · <strong>TheMastermind Black</strong>
+            - R$ 12 milhões por ano
+            - Mastermind Black com 3 encontros anuais<br>Boné, camiseta e pulseira exclusivos
+      - tipo: aviso
+        estilo: info
+        html: "<p>As fases 3 e 5 são <strong>anuais</strong>: contam o faturamento dos últimos 12 meses e renovam a cada ano batido.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma conta no checkout da TheMembers, com vendas. <a href="guia:financeiro/cadastro-para-receber">Veja como concluir o cadastro para receber</a>.
+          - A aba <strong>Ao vivo</strong> liberada na sua conta. <a href="guia:vendas/ao-vivo">Veja como acompanhar suas vendas ao vivo</a>.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Veja sua jornada no TheMembers Rewards
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Vendas</strong> no menu
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>É o ícone de recibo, no grupo <strong>Vender</strong> do menu à esquerda. A tela <strong>Checkout</strong> abre.</p>
+              - tipo: figura
+                imagem: ao-vivo/1
+                formato: jpg
+                alt: Tela Checkout aberta na aba Vendas, com o ícone Vendas destacado no menu da esquerda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.4
+                    largura: 3.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong> no menu.
+          - titulo: Clique na aba <strong>Ao vivo</strong>
+            onde: Vendas › Ao vivo
+            blocos:
+              - tipo: texto
+                html: <p>A tela <strong>Ao vivo</strong> abre, com os números de hoje.</p>
+              - tipo: figura
+                imagem: ao-vivo/1
+                formato: jpg
+                alt: Abas da tela Checkout, com a aba Ao vivo destacada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 23.8
+                    largura: 7.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Ao vivo</strong>.
+          - titulo: Clique no selo <strong>TheMembers Rewards</strong>
+            onde: Ao vivo › topo
+            blocos:
+              - tipo: texto
+                html: <p>Ele fica no topo, ao lado de <strong>Conquistas</strong>. O selo já mostra quanto falta para a próxima fase.</p>
+              - tipo: figura
+                imagem: ao-vivo/2
+                formato: jpg
+                alt: Topo da tela Ao vivo com o selo TheMembers Rewards destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.12
+                    topo: 17.4
+                    largura: 21.12
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: Selo <strong>TheMembers Rewards</strong>.
+          - titulo: Veja seu faturamento e a próxima fase
+            onde: TheMembers Rewards
+            blocos:
+              - tipo: texto
+                html: <p>O número grande é o seu <strong>faturamento líquido acumulado no checkout</strong>. Embaixo, você vê quanto falta e o kit da fase marcada como <strong>Próxima</strong>.</p>
+              - tipo: figura
+                imagem: themembers-rewards/1
+                formato: jpg
+                alt: Tela TheMembers Rewards com o faturamento, quanto falta e o kit da fase TheAdventure, marcada como Próxima
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.88
+                    topo: 27.4
+                    largura: 29.12
+                    altura: 22.8
+                  - letra: B
+                    esquerda: 8.88
+                    topo: 53.4
+                    largura: 29.12
+                    altura: 25.2
+                legenda:
+                  - letra: A
+                    html: Seu faturamento e a frase <strong>Faltam … para o …</strong>.
+                  - letra: B
+                    html: A próxima fase, com o selo <strong>Próxima</strong> e os prêmios do kit.
+          - titulo: Clique em uma fase
+            onde: TheMembers Rewards › fases
+            blocos:
+              - tipo: texto
+                html: <p>O kit dessa fase aparece à esquerda. Uma fase que você ainda não alcançou aparece como <strong>Bloqueada</strong>.</p>
+              - tipo: figura
+                imagem: themembers-rewards/2
+                formato: jpg
+                alt: Tela TheMembers Rewards com a fase TheChallenge escolhida e o kit dela, marcado como Bloqueada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52
+                    topo: 47.8
+                    largura: 11.62
+                    altura: 15.4
+                  - letra: B
+                    esquerda: 8.88
+                    topo: 53.4
+                    largura: 29.12
+                    altura: 34.4
+                legenda:
+                  - letra: A
+                    html: A fase <strong>TheChallenge</strong>.
+                  - letra: B
+                    html: O kit da fase, com o selo <strong>Bloqueada</strong>.
+          - titulo: Veja as fases anuais
+            onde: TheMembers Rewards › fases
+            blocos:
+              - tipo: texto
+                html: "<p>Clique em <strong>TheMastermind</strong> ou <strong>TheMastermind Black</strong>. Elas dizem <strong>anual</strong>: a meta vale por ano.</p>"
+              - tipo: figura
+                imagem: themembers-rewards/3
+                formato: jpg
+                alt: "Tela TheMembers Rewards com a fase TheMastermind escolhida: R$ 2 milhões por ano, recorrente"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.88
+                    topo: 53.4
+                    largura: 29.12
+                    altura: 20.6
+                  - letra: B
+                    esquerda: 63.88
+                    topo: 60.8
+                    largura: 13.5
+                    altura: 16
+                legenda:
+                  - letra: A
+                    html: <strong>Fase 3 · R$ 2 milhões por ano, recorrente</strong> e o kit, que renova a cada ano batido.
+                  - letra: B
+                    html: A fase <strong>TheMastermind</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quanto falta para a próxima fase e o que ganha em cada uma. Clique em <strong>✕</strong> para voltar ao Ao vivo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que querem dizer <strong>Próxima</strong>, <strong>Bloqueada</strong> e <strong>Conquistada</strong>?
+            html: "<p><strong>Próxima</strong> é a fase que você está buscando agora. <strong>Bloqueada</strong> é uma fase que vem depois. <strong>Conquistada</strong> é uma fase que você já alcançou: os prêmios dela ganham um ✓.</p>"
+          - pergunta: Diz faturamento <strong>bruto</strong>, não líquido. Por quê?
+            html: <p>O valor líquido ainda não está pronto para a sua conta. Enquanto isso, a tela mostra o bruto. Ela volta a mostrar o líquido sozinha.</p>
+          - pergunta: Como eu recebo o kit?
+            html: "<p>Bateu a meta, você é qualificado automaticamente. O envio do kit não aparece no painel: fale com o suporte para combinar a entrega.</p>"
+          - pergunta: Não vejo a aba <strong>Ao vivo</strong>. E agora?
+            html: <p>O Ao vivo chega aos poucos para todas as contas. <a href="guia:vendas/ao-vivo#duvidas">Veja as dúvidas sobre o Ao vivo</a>.</p>
+relacionados:
+  - vendas/ao-vivo
+  - financeiro/saldo-e-extrato
+  - financeiro/conta-thebank
+  - vendas/historico-vendas

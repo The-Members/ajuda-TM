@@ -1,0 +1,272 @@
+slug: crm/trocar-funil
+area: crm
+idioma: pt
+titulo: Como trocar de funil e conhecer os funis prontos
+resumo: Troque o funil que aparece no quadro do CRM e saiba para que serve cada um dos funis que já vêm na sua conta.
+resumo_busca: "Em CRM › Funil, abra a lista de funis, busque e escolha outro funil, e conheça os 5 funis prontos: Vendas, Pré-vendas, Recuperação, Suporte e CS / retenção."
+palavras_chave:
+  - trocar de funil
+  - mudar de funil
+  - escolher funil
+  - buscar funil
+  - funis prontos
+  - modelos de funil
+  - vendas
+  - pré-vendas
+  - recuperação
+  - suporte
+  - CS
+  - retenção
+  - churn
+  - retido
+  - resolvido
+  - encerrado
+  - recuperado
+  - origem
+  - CRM
+fatos:
+  - <b>5</b> funis prontos já vêm na conta
+  - Trocar de funil <b>só muda o que você vê</b>
+  - Cada funil tem suas <b>etapas</b> e seu jeito de fechar
+  - <b>Recuperação</b> mostra a origem de cada negócio
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai trocar o funil que aparece no quadro do CRM. Depois, vai conhecer os funis que já vêm prontos na sua conta.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Saber abrir e ler o quadro do funil. <a href="guia:crm/funil">Veja como usar o funil do CRM</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Trocar de funil
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no nome do funil
+            onde: Menu › CRM › Funil
+            blocos:
+              - tipo: texto
+                html: <p>O nome fica em cima do quadro, com uma seta ao lado. Por exemplo, <strong>Vendas</strong>.</p>
+              - tipo: figura
+                imagem: crm-trocar-funil/1
+                formato: jpg
+                alt: Quadro do funil Vendas com o nome do funil e a seta em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 16.2
+                    largura: 9.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Nome do funil, com a seta para trocar de funil.
+          - titulo: Escolha o funil na lista
+            onde: Menu › CRM › Funil › Trocar de funil
+            blocos:
+              - tipo: texto
+                html: <p>O funil aberto agora aparece em azul, com um ✓. Se a lista for grande, digite o nome em <strong>Buscar funil</strong>.</p>
+              - tipo: figura
+                imagem: crm-trocar-funil/2
+                formato: jpg
+                alt: Lista de funis aberta, com Buscar funil, os funis CS / retenção, Pré-vendas, Recuperação, Suporte e Vendas, e 5 funis nesta conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.75
+                    topo: 22.8
+                    largura: 24.5
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 29
+                    largura: 25.75
+                    altura: 24
+                  - letra: C
+                    esquerda: 8
+                    topo: 53.4
+                    largura: 10
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Buscar funil</strong>.
+                  - letra: B
+                    html: Os funis da conta. Clique no que você quer ver.
+                  - letra: C
+                    html: Quantos funis a conta tem.
+      - tipo: aviso
+        estilo: info
+        html: <p>Trocar de funil só muda o que você vê. Nenhum negócio muda de lugar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O quadro agora mostra as etapas e os negócios do funil escolhido.</p>
+  - id: funis-prontos
+    rotulo: Referência
+    titulo: Os funis prontos
+    nota: Os 5 funis nascem com a conta. Cada um tem suas etapas e seus nomes para o fim do negócio.
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Funil
+          - Para que serve
+          - Etapas
+          - Fim do negócio
+        linhas:
+          - - <strong>Vendas</strong>
+            - Levar a pessoa até a compra.
+            - <strong>Entrada</strong>, <strong>Contato feito</strong>, <strong>Proposta enviada</strong>, <strong>Esperando cliente</strong>
+            - <strong>Ganho</strong> ou <strong>Perdido</strong>
+          - - <strong>Pré-vendas</strong>
+            - Conhecer a pessoa e marcar uma conversa antes da venda.
+            - <strong>Entrada</strong>, <strong>Qualificação</strong>, <strong>Agendado</strong>
+            - <strong>Ganho</strong> ou <strong>Perdido</strong>
+          - - <strong>Recuperação</strong>
+            - Trazer de volta quem não terminou de pagar no checkout.
+            - <strong>Não pagou</strong>, <strong>IA tentando</strong>, <strong>Esperando pagamento</strong>, <strong>Precisa de humano</strong>
+            - <strong>Recuperado</strong> ou <strong>Perdido</strong>
+          - - <strong>Suporte</strong>
+            - Atender quem pediu ajuda.
+            - <strong>Aberto</strong>, <strong>Em atendimento</strong>, <strong>Aguardando</strong>
+            - <strong>Resolvido</strong> ou <strong>Encerrado</strong>
+          - - <strong>CS / retenção</strong>
+            - Acompanhar quem já comprou, para a pessoa continuar cliente.
+            - <strong>Onboarding</strong>, <strong>Acompanhamento</strong>, <strong>Em risco</strong>
+            - <strong>Retido</strong> ou <strong>Churn</strong> (a pessoa saiu)
+      - tipo: passos
+        itens:
+          - titulo: Veja o resumo do funil
+            onde: Menu › CRM › Funil
+            blocos:
+              - tipo: texto
+                html: <p>A linha acima das etapas usa os nomes de fim do funil. No <strong>Suporte</strong>, por exemplo, ela conta <strong>Resolvido</strong> e <strong>Encerrado</strong>.</p>
+              - tipo: figura
+                imagem: crm-trocar-funil/4
+                formato: jpg
+                alt: Quadro do funil Suporte com o resumo Resolvido e Encerrado e as etapas Aberto, Em atendimento e Aguardando
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 32.4
+                    largura: 31
+                    altura: 4
+                  - letra: B
+                    esquerda: 7
+                    topo: 37.4
+                    largura: 90.38
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: "O resumo: negócios, valor em aberto, <strong>Resolvido</strong>, <strong>Encerrado</strong> e parados."
+                  - letra: B
+                    html: As etapas do funil <strong>Suporte</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p>Você pode mudar as etapas, os nomes e de onde os negócios entram sozinhos. Veja <a href="guia:crm/configurar-funil-campos">como ajustar as etapas</a> e <a href="guia:crm/configurar-funil-campos">como mudar as regras do funil</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você já sabe qual funil usar em cada caso.</p>
+  - id: recuperacao
+    rotulo: Outra tarefa
+    titulo: Leia o funil Recuperação
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o funil <strong>Recuperação</strong>
+            onde: Menu › CRM › Funil › Trocar de funil › Recuperação
+            blocos:
+              - tipo: texto
+                html: <p>Só esse funil tem a faixa <strong>Origem</strong>. Ela mostra de onde veio cada pessoa que não pagou.</p>
+              - tipo: figura
+                imagem: crm-trocar-funil/3
+                formato: jpg
+                alt: Funil Recuperação com a faixa Origem, o total recuperado em 30 dias e as etapas Não pagou, IA tentando, Esperando pagamento e Precisa de humano (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 23.8
+                    largura: 82.88
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 7
+                    topo: 28.8
+                    largura: 26.75
+                    altura: 4
+                  - letra: C
+                    esquerda: 7
+                    topo: 47.4
+                    largura: 90.38
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Origem</strong>: <strong>Tudo</strong>, <strong>Carrinho</strong>, <strong>Pix</strong>, <strong>Boleto</strong>, <strong>Cartão recusado</strong>, <strong>Manual</strong>, <strong>Indicação</strong>, <strong>Instagram</strong>, <strong>WhatsApp</strong> e <strong>Webhook</strong>, com o número de negócios."
+                  - letra: B
+                    html: Quanto foi recuperado nos últimos 30 dias e a taxa de recuperação.
+                  - letra: C
+                    html: "As etapas: <strong>Não pagou</strong>, <strong>IA tentando</strong>, <strong>Esperando pagamento</strong> e <strong>Precisa de humano</strong>."
+          - titulo: Clique numa origem para ver só esses negócios
+            onde: Menu › CRM › Funil › Origem
+            blocos:
+              - tipo: texto
+                html: <p>Por exemplo, clique em <strong>Pix</strong> para ver só quem gerou um Pix e não pagou. Clique em <strong>Tudo</strong> para ver todos de novo.</p>
+              - tipo: figura
+                imagem: crm-trocar-funil/3
+                formato: jpg
+                alt: Faixa Origem do funil Recuperação com o filtro Pix (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.62
+                    topo: 23.8
+                    largura: 6.38
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 25.75
+                    topo: 23.8
+                    largura: 6.38
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Tudo</strong>: todos os negócios."
+                  - letra: B
+                    html: "<strong>Pix</strong>: só quem gerou um Pix e não pagou."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe de onde vêm os negócios que podem ser recuperados.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Trocar de funil apaga ou move algum negócio?
+            html: <p>Não. Só muda o funil que aparece no quadro.</p>
+          - pergunta: Posso criar outro funil?
+            html: <p>Sim, a partir de um dos funis prontos. Veja <a href="guia:crm/configurar-funil-campos">como criar um funil</a>.</p>
+          - pergunta: Um funil não aparece na lista. Por quê?
+            html: <p>Ele pode estar arquivado. Veja <a href="guia:crm/configurar-funil-campos">como arquivar um funil</a>.</p>
+relacionados:
+  - crm/funil
+  - crm/configurar-funil-campos
+  - crm/relatorios
+  - crm/criar-automacao

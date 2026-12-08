@@ -1,0 +1,44 @@
+# Construir com IA com uma IA (Claude) já conectada, atividade recente e uso da conta. Dados fictícios.
+respostas:
+  - rota: /api/auth/admin/mcp
+    metodo: GET
+    corpo:
+      liberado: true
+      endereco: https://api.themembers.com.br/mcp/themembers-ai
+      escopos:
+      - { id: conteudo, descricao: "Conteúdo: cursos, módulos, aulas, materiais, quiz, certificado, vitrine e visual" }
+      - { id: alunos, descricao: "Alunos: ver alunos, progresso e acesso" }
+      - { id: videos, descricao: "Vídeos do Player" }
+      - { id: vendas_ler, descricao: "Ler vendas e relatórios de venda" }
+      - { id: vendas, descricao: "Vendas: produtos, ofertas, checkout, links e upsell (nada de saque ou saldo)" }
+      - { id: comunidade, descricao: "Comunidade, comentários e dúvidas" }
+      - { id: relatorios, descricao: "Relatórios e métricas" }
+      - { id: configuracoes, descricao: "Configurações da plataforma" }
+      - { id: integracoes, descricao: "Integrações" }
+      - { id: mentoria, descricao: "Mentoria" }
+      - { id: agentes, descricao: "Agentes de IA" }
+      - { id: crm, descricao: "CRM" }
+      - { id: sensivel, descricao: "Ações sensíveis: mandar mensagem, mexer em domínio ou segurança, exportar dados em massa, gastar créditos e apagar" }
+      apps:
+        - id: 11
+          nome: Claude
+          escopos: [conteudo, videos, alunos, relatorios]
+          plataforma: { id: 10, nome: Escola de Violão }
+          pessoa: { id: 7, nome: Ana Souza }
+          conectado_em: "2026-12-07T13:10:00Z"
+          ultimo_uso: "2026-12-08T17:42:00Z"
+      atividade:
+        - { texto: Criou a aula Afinação do violão, ferramenta: criar_aula, quando: "2026-12-08T17:42:00Z", app_id: 11, status: feito }
+        - { texto: Criou o módulo Primeiros acordes, ferramenta: criar_modulo, quando: "2026-12-08T17:40:00Z", app_id: 11, status: feito }
+        - { texto: Listou os cursos, ferramenta: listar_cursos, quando: "2026-12-08T17:38:00Z", app_id: 11, status: feito }
+      uso:
+        janela: { usado: 42, limite: 300, libera_em_minutos: null }
+        ritmo: { por_minuto: 3, limite: 30, serie: [0, 0, 1, 2, 0, 0, 4, 6, 3, 1, 0, 2, 5, 3, 3] }
+        hoje: 57
+        por_app:
+          - { app_id: 11, usado: 42 }
+        pausado_ate: null
+      ao_vivo: null
+  - rota: /api/auth/admin/mcp/assistindo
+    metodo: POST
+    corpo: {}

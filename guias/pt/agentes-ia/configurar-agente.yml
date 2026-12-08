@@ -1,0 +1,646 @@
+slug: agentes-ia/configurar-agente
+area: agentes-ia
+idioma: pt
+titulo: Como configurar um agente de IA
+resumo: "Ajuste o nome, a base de conhecimento, a persona e o WhatsApp de um agente. Tudo já vem pronto: mude só o que quiser."
+resumo_busca: Na página do agente, em Configurações, abra cada área para mudar o nome e o contato de suporte, a base de conhecimento, a persona e o número de WhatsApp.
+palavras_chave:
+  - configurar agente
+  - editar agente
+  - agente de IA
+  - Autopilot
+  - nome do agente
+  - contato de suporte
+  - base de conhecimento
+  - temas
+  - Promessa
+  - Público-alvo
+  - Gerar com IA
+  - Gerar rascunho
+  - arquivo
+  - PDF
+  - persona
+  - personalidade
+  - tom de voz
+  - WhatsApp
+  - número próprio
+  - Liberar número
+  - Sentinela
+fatos:
+  - <b>4</b> áreas para ajustar
+  - Tudo já vem <b>Pronto</b>
+  - Cada tema aceita <b>texto</b>, <b>arquivo</b> ou <b>IA</b>
+  - O número da <b>The Members</b> já funciona
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai abrir a página de um agente de IA e ajustar o que ele sabe e como ele fala. Cada área já vem preenchida: abra só a que quiser mudar.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - "Nada para começar: o agente já funciona com o número de WhatsApp da The Members."
+          - 'Só se quiser usar o seu próprio número: ele conectado ao CRM. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Abrir as configurações
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: No cartão do agente, clique em <strong>Abrir</strong>
+            onde: Menu › Autopilot › Agentes
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o agente que quer ajustar. Veja <a href="guia:agentes-ia/agentes">como ver os seus agentes de IA</a>.</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/2
+                formato: jpg
+                alt: Links Abrir nos cartões Sentinela, Copiloto e Assistente do checkout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 46
+                    largura: 3.12
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 53.75
+                    topo: 46
+                    largura: 3.12
+                    altura: 3.6
+                  - letra: C
+                    esquerda: 8.5
+                    topo: 74.2
+                    largura: 3.12
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: <strong>Abrir</strong> do Sentinela.
+                  - letra: B
+                    html: <strong>Abrir</strong> do Copiloto.
+                  - letra: C
+                    html: <strong>Abrir</strong> do Assistente do checkout.
+          - titulo: Confira o agente aberto
+            onde: Autopilot › Edição do agente
+            blocos:
+              - tipo: texto
+                html: <p>O nome do agente aparece no alto. Em <strong>Status</strong>, você vê se ele está <strong>Ligado</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/1
+                formato: jpg
+                alt: Página Edição do agente do Sentinela, com o Status Ligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 18.8
+                    largura: 24.12
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 9
+                    topo: 57.6
+                    largura: 26.88
+                    altura: 14
+                legenda:
+                  - letra: A
+                    html: O agente aberto.
+                  - letra: B
+                    html: <strong>Status</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a chave de <strong>Status</strong> liga ou desliga o agente na hora.</p>
+          - titulo: Role até <strong>Configurações</strong>
+            onde: Autopilot › Edição do agente › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>São quatro áreas. Cada uma tem um <strong>Abrir</strong>. <strong>Pronto</strong> quer dizer que a área já está preenchida.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/2
+                formato: jpg
+                alt: Lista Configurações com Configurações do agente, Base de conhecimento, Persona e WhatsApp, todas Pronto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 35.6
+                    largura: 4.62
+                    altura: 4
+                  - letra: B
+                    esquerda: 89.38
+                    topo: 49.8
+                    largura: 4.62
+                    altura: 4
+                  - letra: C
+                    esquerda: 89.38
+                    topo: 64
+                    largura: 4.62
+                    altura: 4
+                  - letra: D
+                    esquerda: 89.38
+                    topo: 78.2
+                    largura: 4.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "<strong>Configurações do agente</strong>: nome e contato."
+                  - letra: B
+                    html: "<strong>Base de conhecimento</strong>: o que ele sabe."
+                  - letra: C
+                    html: "<strong>Persona</strong>: o jeito de falar."
+                  - letra: D
+                    html: "<strong>WhatsApp</strong>: o número."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você está nas configurações do agente. Agora abra a área que quer ajustar.</p>
+  - id: nome
+    rotulo: Outra tarefa
+    titulo: Mudar o nome e o contato de suporte
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Configurações do agente</strong>, clique em <strong>Abrir</strong>
+            onde: Autopilot › Edição do agente › Configurações do agente
+            blocos:
+              - tipo: texto
+                html: <p>Uma janela abre à direita.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/2
+                formato: jpg
+                alt: Link Abrir de Configurações do agente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 35.6
+                    largura: 4.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Abrir</strong>.
+          - titulo: Digite o <strong>Nome do agente</strong>
+            onde: Configurações do agente › Nome do agente
+            blocos:
+              - tipo: texto
+                html: <p>É o nome do agente no painel.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/3
+                formato: jpg
+                alt: Janela Configurações do agente com os campos Nome do agente e Contato de suporte
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 20.2
+                    largura: 37.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do agente</strong>.
+          - titulo: Digite o <strong>Contato de suporte</strong>
+            onde: Configurações do agente › Contato de suporte
+            blocos:
+              - tipo: texto
+                html: <p>Use o link da sua central de ajuda, um link do WhatsApp (<code>https://wa.me/55…</code>) ou um número com DDI, como +55 11 99999-9999. O agente só oferece esse contato quando precisa passar o cliente para alguém.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/3
+                formato: jpg
+                alt: Campo Contato de suporte vazio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 34.2
+                    largura: 37.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Contato de suporte</strong>.
+          - titulo: Clique em <strong>Salvar configurações</strong>
+            onde: Configurações do agente › Salvar configurações
+            blocos:
+              - tipo: texto
+                html: <p>Para sair sem mudar nada, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/3
+                formato: jpg
+                alt: Botão Salvar configurações no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.88
+                    topo: 92.2
+                    largura: 13.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar configurações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O agente tem um novo nome e sabe para onde mandar quem precisa de ajuda.</p>
+  - id: base
+    rotulo: Outra tarefa
+    titulo: Ajustar a base de conhecimento
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>A base de conhecimento é o que o agente sabe. Ela tem quatro temas, como <strong>Promessa</strong> e <strong>Público-alvo</strong>. Os temas mudam conforme o agente.</p>
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Base de conhecimento</strong>, clique em <strong>Abrir</strong>
+            onde: Autopilot › Edição do agente › Base de conhecimento
+            blocos:
+              - tipo: texto
+                html: <p>Uma janela grande abre no meio da tela.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/2
+                formato: jpg
+                alt: Link Abrir de Base de conhecimento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 49.8
+                    largura: 4.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Abrir</strong>.
+          - titulo: Se quiser, troque a base em <strong>Base da organização</strong>
+            onde: Base de conhecimento › Base da organização
+            blocos:
+              - tipo: texto
+                html: <p>Ao escolher outra base, os quatro temas são preenchidos com o conteúdo dela. Para manter a base atual, pule este passo.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/4
+                formato: jpg
+                alt: Janela Base de conhecimento com a lista Base da organização, o tema Promessa e a nota do agente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.25
+                    topo: 28.8
+                    largura: 83.88
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Base da organização</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Se você mudar o texto de uma base que não é deste agente e salvar, uma <strong>nova</strong> base é criada.</p>
+          - titulo: Em um tema, escolha <strong>Texto</strong>, <strong>Arquivo</strong> ou <strong>Gerar com IA</strong>
+            onde: Base de conhecimento › Tema
+            blocos:
+              - tipo: texto
+                html: <p>Cada tema é a soma de textos e arquivos. Os próximos passos mostram cada opção.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/4
+                formato: jpg
+                alt: Tema Promessa com os botões Texto, Arquivo e Gerar com IA
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.25
+                    topo: 65
+                    largura: 7.38
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 17.12
+                    topo: 65
+                    largura: 8.12
+                    altura: 6.2
+                  - letra: C
+                    esquerda: 53.5
+                    topo: 65
+                    largura: 10.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Texto</strong>.
+                  - letra: B
+                    html: <strong>Arquivo</strong>.
+                  - letra: C
+                    html: <strong>Gerar com IA</strong>.
+          - titulo: Com <strong>Texto</strong>, escreva no campo
+            onde: Base de conhecimento › Tema › Texto
+            blocos:
+              - tipo: texto
+                html: <p>Escreva o que o agente deve saber sobre o tema.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/5
+                formato: jpg
+                alt: Tema Promessa com Texto aberto e o campo de texto preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.62
+                    topo: 76.8
+                    largura: 51.38
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 51.75
+                    topo: 74
+                    largura: 11.38
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Texto</strong>.
+                  - letra: B
+                    html: <strong>Salva ao sair do campo</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o texto é salvo assim que você clica fora do campo.</p>
+          - titulo: Com <strong>Arquivo</strong>, envie um arquivo
+            onde: Base de conhecimento › Tema › Arquivo
+            blocos:
+              - tipo: texto
+                html: <p>Arraste o arquivo ou clique na área para escolher. Vale PDF, TXT ou MD. O envio começa assim que você escolhe o arquivo.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/6
+                formato: jpg
+                alt: Tema Promessa com Arquivo aberto e a área Arraste o arquivo aqui ou clique para selecionar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.25
+                    topo: 71.8
+                    largura: 54.12
+                    altura: 17
+                legenda:
+                  - letra: A
+                    html: <strong>Arraste o arquivo aqui ou clique para selecionar</strong>.
+          - titulo: Com <strong>Gerar com IA</strong>, conte o que sabe e clique em <strong>Gerar rascunho</strong>
+            onde: Base de conhecimento › Tema › Gerar com IA
+            blocos:
+              - tipo: texto
+                html: <p>Digite em <strong>Contexto para a IA</strong> o que você sabe sobre o tema, ou clique em <strong>Falar</strong> para dizer em voz alta. A IA usa isso para escrever o texto.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/7
+                formato: jpg
+                alt: "Tema Promessa com Gerar com IA aberto: campo Contexto para a IA e botões Falar e Gerar rascunho"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.62
+                    topo: 47.6
+                    largura: 51.38
+                    altura: 13.8
+                  - letra: B
+                    esquerda: 11.62
+                    topo: 62
+                    largura: 6.75
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 18
+                    topo: 62
+                    largura: 11.25
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Contexto para a IA</strong>.
+                  - letra: B
+                    html: <strong>Falar</strong>.
+                  - letra: C
+                    html: <strong>Gerar rascunho</strong>.
+          - titulo: Veja o que o agente consegue responder
+            onde: Base de conhecimento › Seu agente consegue responder…
+            blocos:
+              - tipo: texto
+                html: <p>À direita, a nota vai de 0 a 100 pontos. Embaixo, a lista mostra as perguntas que os clientes costumam fazer e quais a base já responde. A nota muda a cada texto ou arquivo novo.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/7
+                formato: jpg
+                alt: Painel com a nota da base e a lista Seu agente consegue responder
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.5
+                    topo: 24.2
+                    largura: 26.5
+                    altura: 63.6
+                legenda:
+                  - letra: A
+                    html: A nota e <strong>Seu agente consegue responder…</strong>
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Base de conhecimento › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>Para sair sem mudar nada, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/4
+                formato: jpg
+                alt: Botão Salvar no fim da janela Base de conhecimento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.5
+                    topo: 89.2
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O agente sabe mais sobre o seu produto e responde mais perguntas.</p>
+  - id: persona
+    rotulo: Outra tarefa
+    titulo: Ajustar a persona
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>A persona é o jeito de falar do agente: o tom de voz e o que ele faz ou evita na conversa.</p>"
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Persona</strong>, clique em <strong>Abrir</strong>
+            onde: Autopilot › Edição do agente › Persona
+            blocos:
+              - tipo: texto
+                html: <p>Uma janela abre à direita.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/2
+                formato: jpg
+                alt: Link Abrir de Persona
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 64
+                    largura: 4.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Abrir</strong>.
+          - titulo: Digite o <strong>Nome</strong> da persona
+            onde: Persona › Nome
+            blocos:
+              - tipo: texto
+                html: <p>Por exemplo, "Especialista em recuperação".</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/8
+                formato: jpg
+                alt: Janela Persona com os campos Nome e Personalidade preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 20.6
+                    largura: 37.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Descreva a <strong>Personalidade</strong>
+            onde: Persona › Personalidade
+            blocos:
+              - tipo: texto
+                html: '<p>Diga como o agente deve falar e o que ele deve evitar. Exemplo: "Retoma a conversa com empatia. Evita insistência."</p>'
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/8
+                formato: jpg
+                alt: Campo Personalidade com o tom de voz do agente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 31.2
+                    largura: 37.12
+                    altura: 28.6
+                legenda:
+                  - letra: A
+                    html: <strong>Personalidade</strong>.
+          - titulo: Clique em <strong>Salvar persona</strong>
+            onde: Persona › Salvar persona
+            blocos:
+              - tipo: texto
+                html: <p>Para sair sem mudar nada, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/8
+                formato: jpg
+                alt: Botão Salvar persona no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.75
+                    topo: 92.2
+                    largura: 10.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar persona</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O agente conversa do jeito que você descreveu.</p>
+  - id: whatsapp
+    rotulo: Outra tarefa
+    titulo: Usar o seu número de WhatsApp
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O agente já conversa pelo número da The Members. Com o seu próprio número, você vê e assume as conversas no painel. Esta área aparece nos agentes que falam pelo WhatsApp, como o Sentinela.</p>
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>WhatsApp</strong>, clique em <strong>Abrir</strong>
+            onde: Autopilot › Edição do agente › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Uma janela abre à direita.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/2
+                formato: jpg
+                alt: Link Abrir de WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 78.2
+                    largura: 4.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Abrir</strong>.
+          - titulo: Clique em <strong>Conectar conta WhatsApp própria</strong>
+            onde: WhatsApp › Conectar conta WhatsApp própria
+            blocos:
+              - tipo: texto
+                html: <p>O quadro verde diz que o agente já usa o número da The Members. O botão leva à página de canais do CRM, onde você conecta a sua conta do WhatsApp Business. Veja <a href="guia:crm/conectar-whatsapp">como conectar o seu WhatsApp</a>.</p>
+              - tipo: figura
+                imagem: agentes-ia-configurar-agente/9
+                formato: jpg
+                alt: Janela WhatsApp com o aviso do número da The Members e o botão Conectar conta WhatsApp própria
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 17.6
+                    largura: 37.12
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 62.75
+                    topo: 43.4
+                    largura: 20.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Você já pode usar o WhatsApp da The Members.</strong>
+                  - letra: B
+                    html: <strong>Conectar conta WhatsApp própria</strong>.
+          - titulo: Volte aqui e escolha o número do agente
+            onde: Autopilot › Edição do agente › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Depois de conectar a conta, abra de novo a área <strong>WhatsApp</strong> e escolha o número deste agente.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O agente responde pelo seu número, e você vê as conversas nas <a href="guia:crm/conversas">Conversas</a> do CRM.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso preencher tudo antes de usar o agente?
+            html: <p>Não. Cada área já vem <strong>Pronto</strong>, com um conteúdo inicial. A nota da base é só uma orientação e não bloqueia o agente.</p>
+          - pergunta: Como tiro o meu número de um agente?
+            html: <p>Na área <strong>WhatsApp</strong>, use <strong>Liberar número</strong> e confirme. O número fica livre para ser ligado a outro agente.</p>
+          - pergunta: Por que o Copiloto e o Assistente do checkout têm outros campos?
+            html: "<p>Cada agente tem o seu trabalho. Os dois não falam pelo WhatsApp, e em <strong>Configurações do agente</strong> pedem também a plataforma ou os produtos e a aparência do chat. Os temas da base também mudam: o Copiloto tem temas sobre os alunos, como <strong>Perfil dos alunos</strong>.</p>"
+          - pergunta: Onde crio uma base de conhecimento nova?
+            html: <p>Na aba <strong>Base de conhecimento</strong> do Autopilot. Veja <a href="guia:agentes-ia/base-de-conhecimento">como acompanhar as bases de conhecimento</a>.</p>
+relacionados:
+  - agentes-ia/sentinela
+  - agentes-ia/base-de-conhecimento
+  - crm/conectar-whatsapp
+  - crm/conversas

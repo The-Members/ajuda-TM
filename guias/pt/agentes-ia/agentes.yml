@@ -1,0 +1,314 @@
+slug: agentes-ia/agentes
+area: agentes-ia
+idioma: pt
+titulo: Como ver os seus agentes de IA
+resumo: "Conheça a aba Agentes do Autopilot: quantas respostas você já usou, o que faz cada agente, se ele está ligado e onde abrir as configurações."
+resumo_busca: Em Autopilot › Agentes, veja as respostas usadas, os agentes Sentinela, Copiloto, Assistente do checkout e SDR, a base de conhecimento e os atalhos para o CRM.
+palavras_chave:
+  - agentes
+  - agentes de IA
+  - Autopilot
+  - Sentinela
+  - Copiloto
+  - Assistente do checkout
+  - SDR
+  - recuperação
+  - tutor
+  - pré-vendas
+  - respostas usadas
+  - uso no mês
+  - base de conhecimento
+  - inteligência artificial
+  - IA
+fatos:
+  - <b>4</b> agentes de IA
+  - <b>750</b> respostas para todos os agentes
+  - Até <b>250</b> respostas por agente no mês
+  - Eles respondem nas <b>Conversas</b> do CRM
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a aba <strong>Agentes</strong> e ver o que cada agente de IA faz. Um agente de IA é um assistente que conversa com os seus clientes e alunos por você.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ver os agentes
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Agentes</strong>
+            onde: Menu › Autopilot › Agentes
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique no ícone do robô (<strong>Autopilot</strong>). A tela abre na aba <strong>Agentes</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/1
+                formato: jpg
+                alt: Tela Autopilot com a aba Agentes aberta, o total de respostas usadas e os cartões Sentinela e Copiloto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 56.8
+                    largura: 3.88
+                    altura: 6
+                  - letra: B
+                    esquerda: 7
+                    topo: 22.6
+                    largura: 5.38
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: <strong>Autopilot</strong>, no menu.
+                  - letra: B
+                    html: A aba <strong>Agentes</strong>.
+          - titulo: Veja as <strong>Respostas usadas</strong>
+            onde: Autopilot › Agentes › Respostas usadas
+            blocos:
+              - tipo: texto
+                html: <p>Mostra quantas respostas os agentes já deram, somando todos eles. Embaixo, você vê quantas ainda restam e quando o total renova.</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/1
+                formato: jpg
+                alt: Quadro Respostas usadas com 0 de 750 e a data de renovação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 41
+                    largura: 90.12
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Respostas usadas</strong>: usadas, restantes e <strong>renova em</strong>."
+          - titulo: Veja o <strong>Sentinela</strong>
+            onde: Autopilot › Agentes › Recuperação
+            blocos:
+              - tipo: texto
+                html: "<p>O <strong>Sentinela</strong> fala com quem não pagou: carrinho abandonado, Pix ou boleto em aberto e cartão recusado. No canto, o estado diz se ele está <strong>Ligado</strong> ou <strong>Desligado</strong>. <strong>Uso no mês</strong> mostra quantas respostas ele já deu.</p>"
+              - tipo: figura
+                imagem: agentes-ia-agentes/1
+                formato: jpg
+                alt: Cartão Sentinela, do tipo Recuperação, ligado, com o uso no mês em 0 de 250
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 62
+                    largura: 6.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 45.75
+                    topo: 58.2
+                    largura: 4.88
+                    altura: 4.2
+                  - letra: C
+                    esquerda: 8.5
+                    topo: 70.2
+                    largura: 42.12
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: <strong>Sentinela</strong>.
+                  - letra: B
+                    html: "O estado: <strong>Ligado</strong>."
+                  - letra: C
+                    html: <strong>Uso no mês</strong>.
+          - titulo: Veja o <strong>Copiloto</strong>
+            onde: Autopilot › Agentes › Tutor
+            blocos:
+              - tipo: texto
+                html: <p>O <strong>Copiloto</strong> ajuda o aluno a entender o conteúdo que ele já pode ver, dentro da plataforma.</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/1
+                formato: jpg
+                alt: Cartão Copiloto, do tipo Tutor, desligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.38
+                    topo: 55.8
+                    largura: 45
+                    altura: 27.8
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Copiloto</strong>.
+          - titulo: Veja o <strong>Assistente do checkout</strong>
+            onde: Autopilot › Agentes › Checkout
+            blocos:
+              - tipo: texto
+                html: <p>Role a tela para baixo. O <strong>Assistente do checkout</strong> conversa com quem tem interesse e ajuda a pessoa a escolher o produto.</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/2
+                formato: jpg
+                alt: Cartões Assistente do checkout, do tipo Checkout, e SDR, do tipo Pré-vendas, ambos desligados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 52.8
+                    largura: 45.12
+                    altura: 27.6
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Assistente do checkout</strong>.
+          - titulo: Veja o <strong>SDR</strong>
+            onde: Autopilot › Agentes › Pré-vendas
+            blocos:
+              - tipo: texto
+                html: '<p>O <strong>SDR</strong> conversa com o contato no WhatsApp, vê se ele tem perfil para comprar e marca uma conversa com o seu time. Ele não vem pronto: para ter um, use <strong>Criar SDR</strong> (veja <a href="guia:agentes-ia/criar-sdr">como criar um SDR</a>).</p>'
+              - tipo: figura
+                imagem: agentes-ia-agentes/2
+                formato: jpg
+                alt: Cartão SDR com o link Criar SDR
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.38
+                    topo: 52.8
+                    largura: 45
+                    altura: 22.6
+                  - letra: B
+                    esquerda: 53.75
+                    topo: 69.2
+                    largura: 5.12
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>SDR</strong>.
+                  - letra: B
+                    html: <strong>Criar SDR</strong>.
+          - titulo: Veja a <strong>Base de conhecimento</strong>
+            onde: Autopilot › Agentes › Base de conhecimento
+            blocos:
+              - tipo: texto
+                html: <p>Role até o fim. A base de conhecimento é o que os agentes sabem, criada dos textos que você guarda para eles. <strong>Perguntas cobertas</strong> mostra quantas perguntas eles já sabem responder. Os dois links abrem a aba <strong>Base de conhecimento</strong> (veja <a href="guia:agentes-ia/base-de-conhecimento">como acompanhar as bases de conhecimento</a>).</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/3
+                formato: jpg
+                alt: Cartão Base de conhecimento com 16 de 32 temas com fonte, 7 de 75 perguntas cobertas e os links Ver as 65 que faltam e Adicionar textos meus
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 69.8
+                    largura: 21.12
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 29.5
+                    topo: 69.8
+                    largura: 21.12
+                    altura: 9.8
+                  - letra: C
+                    esquerda: 8.5
+                    topo: 80.4
+                    largura: 10.5
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: <strong>Temas com fonte</strong>.
+                  - letra: B
+                    html: <strong>Perguntas cobertas</strong> e <strong>Ver as 65 que faltam</strong>.
+                  - letra: C
+                    html: <strong>Adicionar textos meus</strong>.
+          - titulo: Use os atalhos de <strong>A IA dentro do CRM</strong>
+            onde: Autopilot › Agentes › A IA dentro do CRM
+            blocos:
+              - tipo: texto
+                html: <p>Os agentes respondem nas <a href="guia:crm/conversas">Conversas</a> do CRM, e você pode assumir a conversa quando quiser. Clique em <strong>Ir</strong> para abrir <strong>Conversas</strong>, o <a href="guia:crm/funil">Funil</a> ou as <a href="guia:crm/criar-automacao">Automações</a>.</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/3
+                formato: jpg
+                alt: Cartão A IA dentro do CRM com as linhas Conversas, Funil e Automações, cada uma com o link Ir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.38
+                    topo: 68.2
+                    largura: 44.88
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 76.4
+                    largura: 44.88
+                    altura: 10
+                  - letra: C
+                    esquerda: 52.38
+                    topo: 84.8
+                    largura: 44.88
+                    altura: 10
+                legenda:
+                  - letra: A
+                    html: <strong>Conversas</strong>.
+                  - letra: B
+                    html: <strong>Funil</strong>.
+                  - letra: C
+                    html: <strong>Automações</strong>.
+          - titulo: Clique em <strong>Abrir</strong> no agente que quer ajustar
+            onde: Autopilot › Agentes › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página do agente. Lá você vê se ele está respondendo e ajusta as configurações, a base de conhecimento, a persona (o jeito de falar) e o WhatsApp (veja <a href="guia:agentes-ia/configurar-agente">como configurar um agente de IA</a>).</p>
+              - tipo: figura
+                imagem: agentes-ia-agentes/2
+                formato: jpg
+                alt: Links Abrir nos cartões Sentinela, Copiloto e Assistente do checkout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 46
+                    largura: 3.12
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 53.75
+                    topo: 46
+                    largura: 3.12
+                    altura: 3.6
+                  - letra: C
+                    esquerda: 8.5
+                    topo: 74.2
+                    largura: 3.12
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: <strong>Abrir</strong> do Sentinela.
+                  - letra: B
+                    html: <strong>Abrir</strong> do Copiloto.
+                  - letra: C
+                    html: <strong>Abrir</strong> do Assistente do checkout.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe o que cada agente faz, se ele está ligado e quantas respostas já usou.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde o agente conversa com as pessoas?
+            html: <p>Nas <a href="guia:crm/conversas">Conversas</a> do CRM. Lá você vê o que a IA respondeu e pode assumir a conversa.</p>
+          - pergunta: Posso ligar ou desligar um agente por aqui?
+            html: '<p>Não nesta tela: <strong>Ligado</strong> e <strong>Desligado</strong> só mostram o estado. Clique em <strong>Abrir</strong> no agente, ou use as chaves em <a href="guia:crm/ia-regras-seguranca">CRM › Configurações › IA</a>.</p>'
+          - pergunta: O que acontece quando as respostas acabam?
+            html: <p>O quadro <strong>Respostas usadas</strong> mostra quantas restam e a data em que o total renova. Acompanhe esse número para não ficar sem respostas.</p>
+relacionados:
+  - agentes-ia/configurar-agente
+  - agentes-ia/sentinela
+  - agentes-ia/base-de-conhecimento
+  - crm/conversas

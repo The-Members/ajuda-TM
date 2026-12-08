@@ -1,0 +1,387 @@
+slug: crm/criar-automacao
+area: crm
+idioma: pt
+titulo: Como criar uma automação no CRM
+resumo: "Crie uma automação para uma etapa do funil: escolha quando ela age e o que ela faz. Veja também como mover negócios com o que chega pelo webhook."
+resumo_busca: Em CRM › Automações › Nova automação, escolha o funil e a etapa, o gatilho em Quando, as ações em Faça e clique em Criar automação. Para o webhook, use Chegou pelo webhook.
+palavras_chave:
+  - nova automação
+  - criar automação
+  - automação do funil
+  - gatilho
+  - quando
+  - faça
+  - ação
+  - criar tarefa
+  - mover etapa
+  - marcar como ganho
+  - notificar
+  - chamar webhook
+  - agente de IA
+  - webhook
+  - CRM
+fatos:
+  - <b>1</b> gatilho por automação
+  - <b>1 ou mais</b> ações, em ordem
+  - <b>9</b> gatilhos e <b>11</b> ações
+  - Nada salva até <b>Criar automação</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar uma automação em uma etapa do funil. Ela funciona como uma frase: <strong>quando</strong> algo acontece, o CRM <strong>faz</strong> uma ação sozinho, como criar uma tarefa ou mudar o negócio de etapa.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um funil com etapas. <a href="guia:crm/configurar-funil-campos">Veja como criar um funil e as etapas</a>.
+          - Para mandar WhatsApp pela automação, o seu número conectado. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.
+          - Para mover negócios pelo webhook, um webhook criado. <a href="guia:crm/desenvolvedor#webhook">Veja como criar um webhook</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Criar uma automação da etapa
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Nova automação</strong>
+            onde: Menu › CRM › Automações › Nova automação
+            blocos:
+              - tipo: texto
+                html: <p>Abre o quadro <strong>O que dispara a automação?</strong>.</p>
+              - tipo: figura
+                imagem: crm-criar-automacao/1
+                formato: jpg
+                alt: Tela Automações do CRM com o botão Nova automação e o quadro O que dispara a automação aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.5
+                    topo: 31.8
+                    largura: 13.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+          - titulo: Escolha o funil e a etapa
+            onde: CRM › Automações › Nova automação › Uma etapa do funil
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Funil</strong>, escolha o funil. Em <strong>Etapa</strong>, escolha a etapa onde a automação vai agir.</p>
+              - tipo: figura
+                imagem: crm-criar-automacao/1
+                formato: jpg
+                alt: Campos Funil e Etapa no quadro Uma etapa do funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 75.2
+                    largura: 43.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 75.2
+                    largura: 43.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Funil</strong>.
+                  - letra: B
+                    html: <strong>Etapa</strong>.
+          - titulo: Clique em <strong>Continuar</strong>
+            onde: CRM › Automações › Nova automação › Continuar
+            blocos:
+              - tipo: texto
+                html: <p>Abre a tela <strong>Automações da etapa</strong>, com as automações que a etapa já tem.</p>
+              - tipo: figura
+                imagem: crm-criar-automacao/1
+                formato: jpg
+                alt: Botão Continuar abaixo dos campos Funil e Etapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 82.2
+                    largura: 8.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Continuar</strong>.
+          - titulo: Clique em <strong>Nova automação</strong> na etapa
+            onde: CRM › Automações da etapa › Nova automação
+            blocos:
+              - tipo: texto
+                html: "<p>Embaixo aparecem duas colunas: <strong>Quando</strong> e <strong>Faça</strong>.</p>"
+              - tipo: figura
+                imagem: crm-criar-automacao/2
+                formato: jpg
+                alt: Tela Automações da etapa Onboarding com o botão Nova automação e as colunas Quando e Faça
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 39.8
+                    largura: 29.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 83.5
+                    topo: 39.8
+                    largura: 13.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A etapa escolhida.
+                  - letra: B
+                    html: <strong>Nova automação</strong>.
+          - titulo: Em <strong>Quando</strong>, escolha o gatilho
+            onde: CRM › Automações da etapa › Quando
+            blocos:
+              - tipo: texto
+                html: <p>O gatilho é o que faz a automação começar. Escolha só um. Em <strong>Fica parado por 7 dias</strong> e <strong>O cliente não responde em X</strong>, você muda o tempo. <strong>Um campo muda de valor</strong> e <strong>Chega uma data</strong> usam um campo criado em <a href="guia:crm/configurar-funil-campos">Configurações › Campos</a>.</p>
+              - tipo: figura
+                imagem: crm-criar-automacao/3
+                formato: jpg
+                alt: Coluna Quando com os gatilhos, Entra nesta etapa escolhido, e a coluna Faça
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 22.2
+                    largura: 30.5
+                    altura: 51.6
+                legenda:
+                  - letra: A
+                    html: "Os gatilhos: <strong>Entra nesta etapa</strong>, <strong>Sai desta etapa</strong>, <strong>Fica parado por 7 dias</strong>, <strong>O cliente responde</strong>, <strong>O cliente não responde em X</strong>, <strong>Tarefa concluída</strong>, <strong>Tarefa vencida</strong>, <strong>Um campo muda de valor</strong> e <strong>Chega uma data</strong>."
+          - titulo: Se quiser, abra <strong>Só se… (opcional)</strong>
+            onde: CRM › Automações da etapa › Quando › Só se…
+            blocos:
+              - tipo: texto
+                html: "<p>Aqui você limita a automação. Ela só roda se todas as condições preenchidas forem verdadeiras: <strong>Produto</strong>, <strong>Valor mínimo</strong>, <strong>Dono</strong> e <strong>Faixa do Lead Score</strong>.</p>"
+              - tipo: figura
+                imagem: crm-criar-automacao/4
+                formato: jpg
+                alt: Só se aberto com Produto, Valor mínimo, Dono e Faixa do Lead Score
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 10.4
+                    largura: 30.5
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 16.4
+                    largura: 30.5
+                    altura: 43.6
+                legenda:
+                  - letra: A
+                    html: <strong>Só se… (opcional)</strong>.
+                  - letra: B
+                    html: As condições.
+          - titulo: Em <strong>Faça</strong>, clique nas ações
+            onde: CRM › Automações da etapa › Faça
+            blocos:
+              - tipo: texto
+                html: "<p>Pode escolher mais de uma. Em <strong>Mexer no negócio</strong> ficam <strong>Criar tarefa</strong>, <strong>Mover para outra etapa</strong>, <strong>Marcar como ganho</strong>, <strong>Mover para outro funil</strong>, <strong>Trocar o dono</strong> e <strong>Mudar um campo</strong>. Cada ação escolhida fica azul e ganha um número: <strong>1ª ação</strong>, <strong>2ª ação</strong>… Elas rodam nessa ordem. <strong>Mandar WhatsApp</strong> só aparece com o seu número conectado.</p>"
+              - tipo: figura
+                imagem: crm-criar-automacao/3
+                formato: jpg
+                alt: Coluna Faça com Mandar WhatsApp bloqueado e as ações de Mexer no negócio, com Criar tarefa escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.88
+                    topo: 24.6
+                    largura: 55.88
+                    altura: 16.6
+                  - letra: B
+                    esquerda: 39.88
+                    topo: 46
+                    largura: 28
+                    altura: 12.8
+                  - letra: C
+                    esquerda: 67.62
+                    topo: 46
+                    largura: 28.12
+                    altura: 12.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Mandar WhatsApp: conecte seu número para usar</strong>."
+                  - letra: B
+                    html: <strong>Criar tarefa</strong>, escolhida como <strong>1ª ação</strong>.
+                  - letra: C
+                    html: "<strong>Mover para outra etapa</strong>: clique para somar mais uma ação."
+          - titulo: Preencha os campos de cada ação
+            onde: CRM › Automações da etapa › Faça
+            blocos:
+              - tipo: texto
+                html: "<p>Cada ação mostra os seus campos. Em <strong>Criar tarefa</strong>: <strong>Tarefa criada</strong>, <strong>Prazo</strong> e <strong>Para quem</strong>. Mais abaixo ficam <strong>Avisar o time</strong> (<strong>Notificar no painel</strong>, <strong>E-mail interno</strong>) e <strong>Sair da TheMembers</strong> (<strong>Chamar webhook</strong>, <strong>Acionar o agente de IA</strong>).</p>"
+              - tipo: figura
+                imagem: crm-criar-automacao/4
+                formato: jpg
+                alt: Campos da ação Criar tarefa e os grupos Avisar o time e Sair da TheMembers
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.88
+                    topo: 21.4
+                    largura: 55.88
+                    altura: 22.4
+                  - letra: B
+                    esquerda: 39.88
+                    topo: 45.2
+                    largura: 55.88
+                    altura: 14.8
+                  - letra: C
+                    esquerda: 39.88
+                    topo: 61.4
+                    largura: 55.88
+                    altura: 15.2
+                legenda:
+                  - letra: A
+                    html: Os campos de <strong>Criar tarefa</strong>.
+                  - letra: B
+                    html: <strong>Avisar o time</strong>.
+                  - letra: C
+                    html: <strong>Sair da TheMembers</strong>.
+          - titulo: Clique em <strong>Criar automação</strong>
+            onde: CRM › Automações da etapa › Criar automação
+            blocos:
+              - tipo: texto
+                html: "<p>As <strong>Regras de segurança</strong> também valem aqui: horário, limite por pessoa e quem pediu para sair. Para desistir, clique em <strong>Cancelar</strong>.</p>"
+              - tipo: figura
+                imagem: crm-criar-automacao/4
+                formato: jpg
+                alt: Aviso das regras de segurança e os botões Cancelar e Criar automação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.88
+                    topo: 80
+                    largura: 55.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 75.88
+                    topo: 86.8
+                    largura: 8.12
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 83.88
+                    topo: 86.8
+                    largura: 11.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O aviso das regras de segurança.
+                  - letra: B
+                    html: <strong>Cancelar</strong>.
+                  - letra: C
+                    html: <strong>Criar automação</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A automação aparece na lista da etapa e em <strong>Automações › Por etapa do funil</strong>. Para ligar, editar ou excluir, veja <a href="guia:crm/criar-automacao">como gerenciar as automações de uma etapa</a>.</p>
+  - id: webhook
+    rotulo: Outra tarefa
+    titulo: Mover negócios pelo webhook
+    nota: Use quando outro sistema (Zapier, RD Station, um formulário do site…) manda a situação do negócio, como “pagamento aprovado”.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Chegou pelo webhook</strong>, clique em <strong>Abrir</strong>
+            onde: CRM › Automações › Nova automação › Chegou pelo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Abre a tela <strong>Mover o negócio pelo webhook</strong>.</p>
+              - tipo: figura
+                imagem: crm-criar-automacao/1
+                formato: jpg
+                alt: Opção Chegou pelo webhook com o link Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 53.8
+                    largura: 87.12
+                    altura: 11
+                  - letra: B
+                    esquerda: 91.12
+                    topo: 55.8
+                    largura: 3.25
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Chegou pelo webhook</strong>.
+                  - letra: B
+                    html: <strong>Abrir</strong>.
+          - titulo: Sem webhook ainda? Clique em <strong>Ir para Webhooks</strong>
+            onde: CRM › Automações › Mover o negócio pelo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Crie o webhook da sua ferramenta e mande um lead de teste (<a href="guia:crm/desenvolvedor#webhook">veja como criar um webhook</a>). Depois volte a esta tela.</p>
+              - tipo: figura
+                imagem: crm-criar-automacao/5
+                formato: jpg
+                alt: Tela Mover o negócio pelo webhook com o aviso Nenhum webhook criado ainda e o link Ir para Webhooks
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 50
+                    largura: 71
+                    altura: 16.8
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 59.6
+                    largura: 9
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Nenhum webhook criado ainda</strong>.
+                  - letra: B
+                    html: <strong>Ir para Webhooks</strong>.
+          - titulo: Diga para qual etapa vai cada situação
+            onde: CRM › Automações › Mover o negócio pelo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Com o lead de teste recebido, a tela mostra o seu webhook. Para cada valor que ele manda (por exemplo <strong>status = aprovado</strong>), escolha a etapa do funil.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cada valor vira uma automação no grupo <strong>Pelo webhook</strong> da aba <strong>Automações</strong>, com frase própria e chave de ligar e desligar.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso usar mais de um gatilho na mesma automação?
+            html: <p>Não. É só um gatilho por automação. Para outro gatilho, crie outra automação na mesma etapa.</p>
+          - pergunta: Por que não consigo escolher Mandar WhatsApp?
+            html: <p>As mensagens da etapa saem pelo seu próprio WhatsApp. Clique em <strong>Conectar meu WhatsApp</strong> e conecte o seu número (<a href="guia:crm/conectar-whatsapp">veja como</a>).</p>
+          - pergunta: O que acontece com Mover para outra etapa ou Marcar como ganho?
+            html: <p>O negócio muda de lugar e as automações da etapa nova (ou de ganho) rodam em seguida. Em <strong>Mover para outro funil</strong>, o negócio vai para a etapa de entrada do outro funil.</p>
+          - pergunta: E as automações de carrinho abandonado, Pix e boleto?
+            html: <p>Elas já vêm prontas no grupo <strong>Antes da compra</strong>. Você só ajusta e liga (<a href="guia:crm/automacoes-recuperar-vendas">veja como recuperar vendas com as automações</a>).</p>
+relacionados:
+  - crm/funil
+  - crm/conectar-whatsapp

@@ -1,0 +1,266 @@
+slug: crm/clientes
+area: crm
+idioma: pt
+titulo: Como ver, filtrar e importar seus clientes
+resumo: A aba Clientes junta todo mundo que comprou, conversou ou acessou. Filtre a lista, salve segmentos, abra a ficha de cada pessoa e importe contatos por CSV.
+resumo_busca: Em CRM › Clientes, use Busca e Momento para filtrar e Salvar filtro para criar um segmento. Clique em uma linha para abrir a ficha. Use Importar CSV e Exportar CSV.
+palavras_chave:
+  - clientes
+  - contatos
+  - lista de contatos
+  - ficha do cliente
+  - segmento
+  - salvar filtro
+  - momento
+  - busca
+  - importar csv
+  - importar contatos
+  - exportar csv
+  - editar cliente
+  - excluir cliente
+  - score
+fatos:
+  - Arquivo CSV de até <b>50 MB</b>
+  - Os contatos entram <b>sozinhos</b> ou por CSV
+  - Até <b>10 filtros</b> de campo ao mesmo tempo
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a aba <strong>Clientes</strong>, filtrar a lista, salvar o filtro como segmento e abrir a ficha de uma pessoa. Depois, vai ver como importar e exportar contatos.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O CRM ativado. <a href="guia:crm/ativar-crm">Veja como ativar o CRM</a>.
+          - Para importar, um arquivo CSV com as colunas <code>nome</code>, <code>telefone</code> e <code>email</code>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Clientes</strong>
+            onde: Menu › Clientes › CRM › Clientes
+            blocos:
+              - tipo: texto
+                html: <p>No CRM, clique na aba <strong>Clientes</strong>. A lista mostra o nome, o <strong>Score</strong>, os <strong>Negócios</strong>, quanto a pessoa <strong>Já pagou</strong> e a <strong>Última interação</strong>.</p>
+              - tipo: figura
+                imagem: crm-clientes/1
+                formato: jpg
+                alt: Aba Clientes com os filtros Busca e Momento, a lista de clientes e os botões Exportar CSV e Importar CSV (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.73
+                    topo: 20.15
+                    largura: 4.72
+                    altura: 6.44
+                  - letra: B
+                    esquerda: 6.25
+                    topo: 39.49
+                    largura: 16.74
+                    altura: 5.78
+                  - letra: C
+                    esquerda: 22.99
+                    topo: 39.49
+                    largura: 15.28
+                    altura: 5.78
+                  - letra: D
+                    esquerda: 88.56
+                    topo: 28.38
+                    largura: 9.08
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Clientes</strong>.
+                  - letra: B
+                    html: Campo <strong>Busca</strong>.
+                  - letra: C
+                    html: Lista <strong>Momento</strong>.
+                  - letra: D
+                    html: Botão <strong>Importar CSV</strong>.
+                claro: true
+          - titulo: Filtre a lista
+            onde: CRM › Clientes
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Busca</strong>, digite o nome, o telefone ou o e-mail. Em <strong>Momento</strong>, escolha a etapa da jornada da pessoa. O momento muda sozinho conforme ela conversa, abandona ou compra.</p>
+              - tipo: figura
+                imagem: crm-clientes/1
+                formato: jpg
+                alt: Filtros Busca e Momento da aba Clientes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.25
+                    topo: 39.49
+                    largura: 16.74
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 22.99
+                    topo: 39.49
+                    largura: 15.28
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Busca</strong>.
+                  - letra: B
+                    html: Lista <strong>Momento</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> clique no título da coluna <strong>Score</strong> para colocar na frente quem tem a maior nota.</p>
+          - titulo: Clique em <strong>Salvar filtro</strong>
+            onde: CRM › Clientes
+            blocos:
+              - tipo: texto
+                html: <p>Com um filtro ligado, digite um nome em <strong>Nome do segmento</strong> e clique em <strong>Salvar filtro</strong>. Aparece <strong>Segmento salvo.</strong> O segmento vira um botão acima da lista e pode ser usado nas campanhas.</p>
+              - tipo: figura
+                imagem: crm-clientes/2
+                formato: jpg
+                alt: Aba Clientes com um filtro de momento ligado, o campo Nome do segmento e o link Salvar filtro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.25
+                    topo: 45.26
+                    largura: 17.72
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 23.69
+                    topo: 45.32
+                    largura: 4.42
+                    altura: 5.67
+                  - letra: C
+                    esquerda: 27.83
+                    topo: 46.38
+                    largura: 6.66
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do segmento</strong>.
+                  - letra: B
+                    html: <strong>Salvar filtro</strong>.
+                  - letra: C
+                    html: <strong>Limpar filtros</strong>.
+                claro: true
+          - titulo: Clique em um cliente para abrir a ficha
+            onde: CRM › Clientes › Ficha
+            blocos:
+              - tipo: texto
+                html: <p>A ficha mostra o <strong>Resumo</strong>, os <strong>Negócios</strong>, as <strong>Conversas</strong> e os <strong>Dados</strong> da pessoa. Para corrigir nome, e-mail ou telefone, clique em <strong>Editar</strong> e depois em <strong>Salvar</strong>. Aparece <strong>Ficha atualizada.</strong></p>
+              - tipo: figura
+                imagem: crm-clientes/3
+                formato: jpg
+                alt: Ficha de um cliente com as seções Resumo, Negócios, Conversas, Dados e Ações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.51
+                    topo: 49.6
+                    largura: 7.09
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 93.07
+                    topo: 68.43
+                    largura: 3.25
+                    altura: 3.5
+                  - letra: C
+                    esquerda: 82.85
+                    topo: 85.26
+                    largura: 8.79
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Bloco <strong>Conversas</strong>, com o total, a última e quem atendeu.
+                  - letra: B
+                    html: <strong>Editar</strong>, na seção <strong>Dados</strong>.
+                  - letra: C
+                    html: "<strong>Novo negócio</strong>: cria um negócio para a pessoa no funil que você escolher."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe achar um cliente, guardar um grupo como segmento e ver o histórico de cada pessoa.</p>
+  - id: importar
+    rotulo: Outra tarefa
+    titulo: Importe contatos de um arquivo CSV
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Importar CSV</strong>
+            onde: CRM › Clientes › Importar CSV
+            blocos:
+              - tipo: texto
+                html: <p>Abre o painel <strong>Importar contatos</strong>. Em <strong>Arquivo CSV</strong>, escolha o arquivo e clique em <strong>Iniciar importação</strong>. Aparece <strong>Importação iniciada. Você pode continuar usando o sistema.</strong></p>
+              - tipo: figura
+                imagem: crm-clientes/4
+                formato: jpg
+                alt: Painel Importar contatos com a caixa Como preparar o arquivo, o campo Arquivo CSV e os botões Cancelar e Iniciar importação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.32
+                    topo: 27.67
+                    largura: 6.59
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 87.64
+                    topo: 93.11
+                    largura: 11.11
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Arquivo CSV</strong>.
+                  - letra: B
+                    html: Botão <strong>Iniciar importação</strong>.
+                claro: true
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "A primeira linha do arquivo é o cabeçalho: <code>nome,telefone,email</code>. Vale vírgula ou ponto e vírgula."
+                  - Cada linha precisa de telefone ou e-mail. Linha sem os dois é pulada.
+                  - Quem já existe, com o mesmo telefone ou e-mail, é atualizado. Não duplica.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> escreva o telefone completo, com o <strong>55</strong> e o DDD. A importação não coloca o 55 sozinha.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A importação roda em segundo plano. Quando termina, o painel mostra quantos contatos são novos, atualizados e pulados.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como adiciono um cliente à mão?
+            html: <p>A aba <strong>Clientes</strong> não tem esse botão. As pessoas entram sozinhas quando conversam, abandonam o checkout ou compram, ou pelo CSV. Para uma pessoa só, crie um negócio com <strong>Nova pessoa…</strong> <a href="guia:crm/funil">Veja como criar um negócio</a>.</p>
+          - pergunta: O que o Exportar CSV traz?
+            html: <p>Um arquivo com nome, telefone, e-mail, produto, momento e última interação. Ele segue só a <strong>Busca</strong> e o <strong>Momento</strong>. Os outros filtros não entram.</p>
+          - pergunta: Não vejo o filtro por campo. Por quê?
+            html: <p>O filtro <strong>Campo</strong> só aparece quando existe um campo personalizado marcado para servir de filtro em Clientes.</p>
+          - pergunta: Como excluo um cliente?
+            html: <p>Na ficha, clique em <strong>Excluir cliente</strong>, digite <strong>excluir</strong> e confirme. Os negócios da pessoa são excluídos junto. As conversas e as vendas ficam. Não dá para desfazer. Só o dono da conta e a diretoria veem esse link.</p>
+          - pergunta: Posso importar duas planilhas ao mesmo tempo?
+            html: <p>Não. Uma importação por vez. Espere a primeira terminar.</p>
+relacionados:
+  - crm/campanha-whatsapp
+  - crm/funil
+  - crm/conversas
+  - crm/aparencia-avisos

@@ -4,6 +4,7 @@
  *   yarn publicar financeiro/sacar financeiro/saldo-e-extrato
  *   yarn publicar financeiro            (todos os rascunhos prontos da área)
  *   yarn publicar financeiro --conferir (só diz o que falta, não mexe em nada)
+ *   yarn publicar crm/funil --so-escuro  (guia vindo do material: os prints só existem no tema escuro)
  *
  * Um guia só é publicado quando todo print pedido existe em `img/` nos dois temas (escuro e claro) e toda figura com legenda tem marcas.
  * O que o comando faz: tira os pedidos de captura do guia, grava em `guias/<idioma>/<area>/<slug>.yml`,
@@ -28,6 +29,7 @@ const AREAS: Record<string, { rotulo: string; titulo: string; descricao: string;
 
 const args = process.argv.slice(2);
 const conferir = args.includes('--conferir');
+const soEscuro = args.includes('--so-escuro');
 const idioma = 'pt';
 const pedidos = args.filter((a) => !a.startsWith('--'));
 if (pedidos.length === 0) {
@@ -61,7 +63,7 @@ function pendencias(guia: Guia): string[] {
   for (const f of guia.secoes.flatMap((s) => figuras(s.blocos))) {
     const base = path.join(RAIZ, 'img', `${f.imagem}.${idioma}`);
     if (!existsSync(`${base}.${f.formato || 'jpg'}`)) faltas.push(`sem print: ${f.imagem}`);
-    else if (!existsSync(`${base}.claro.${f.formato || 'jpg'}`)) faltas.push(`sem print claro: ${f.imagem}`);
+    else if (!soEscuro && !existsSync(`${base}.claro.${f.formato || 'jpg'}`)) faltas.push(`sem print claro: ${f.imagem}`);
     else if ((f.legenda?.length ?? 0) > 0 && (f.marcas?.length ?? 0) < f.legenda.length) faltas.push(`marcas faltando: ${f.imagem} (${f.marcas?.length ?? 0} de ${f.legenda.length})`);
   }
   return [...new Set(faltas)];

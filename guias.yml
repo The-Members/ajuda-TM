@@ -955,3 +955,222 @@ integracoes/voomp:
   antigos:
     - constante: admin-TM:voomp
       url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-integracao-com-a-voomp-6fs3kc/
+financeiro/themembers-rewards:
+  telas:
+    - admin:/checkout/ao-vivo
+  pedido_ia: null
+  antigos: []
+financeiro/cancelar-conta-checkout:
+  telas:
+    - admin:/minhaconta#thebank
+  pedido_ia: null
+  antigos: []
+crm/funil:
+  telas:
+    - ai:/crm/funis
+  pedido_ia: null
+  antigos: []
+crm/trocar-funil:
+  telas:
+    - ai:/crm/funis
+  pedido_ia: null
+  antigos: []
+crm/ficha-cliente:
+  telas:
+    - ai:/crm/clientes
+  pedido_ia: null
+  antigos: []
+crm/importar-exportar-clientes:
+  telas:
+    - ai:/crm/clientes
+  pedido_ia: null
+  antigos: []
+crm/nova-conversa:
+  telas:
+    - ai:/crm/conversas
+  pedido_ia: null
+  antigos: []
+crm/conectar-whatsapp:
+  telas:
+    - ai:/crm/configuracoes/canais
+    - ai:/crm/configuracoes#canais
+  pedido_ia: null
+  antigos: []
+crm/criar-automacao:
+  telas:
+    - ai:/crm/automacoes
+    - ai:/crm/funis/:id/etapas/:id/automacoes
+    - ai:/crm/automacoes/webhook
+  pedido_ia: null
+  antigos: []
+crm/automacoes-recuperar-vendas:
+  telas:
+    - ai:/crm/automacoes/tipos/:id
+    - ai:/crm/automacoes/:id/editar
+    - ai:/crm/automacoes/:id/historico
+  pedido_ia: null
+  antigos: []
+crm/automacoes-depois-da-compra:
+  telas:
+    - ai:/crm/automacoes/tipos/:id
+  pedido_ia: null
+  antigos: []
+crm/automacoes-assinatura:
+  telas:
+    - ai:/crm/automacoes/tipos/:id
+  pedido_ia: null
+  antigos: []
+crm/campanha-email:
+  telas:
+    - ai:/crm/campanhas/email
+  pedido_ia: null
+  antigos: []
+crm/meta-do-mes:
+  telas:
+    - ai:/crm/relatorios
+  pedido_ia: null
+  antigos: []
+crm/configuracoes:
+  telas:
+    - ai:/crm/configuracoes
+  pedido_ia: null
+  antigos: []
+crm/ia-regras-seguranca:
+  telas:
+    - ai:/crm/configuracoes#ia
+    - ai:/crm/configuracoes#seguranca
+  pedido_ia: null
+  antigos: []
+crm/aparencia-avisos:
+  telas:
+    - ai:/crm/configuracoes#aparencia
+    - ai:/crm/configuracoes/lead-score
+  pedido_ia: null
+  antigos: []
+crm/remetentes-email:
+  telas:
+    - ai:/crm/configuracoes/email
+  pedido_ia: null
+  antigos: []
+crm/agenda-reunioes:
+  telas:
+    - ai:/crm/configuracoes/agenda
+  pedido_ia: null
+  antigos: []
+crm/desenvolvedor:
+  telas:
+    - ai:/crm/configuracoes/uso
+    - ai:/crm/configuracoes/eventos
+  pedido_ia: null
+  antigos: []
+agentes-ia/agentes:
+  telas:
+    - ai:/ai/agentes
+    - ai:/ai
+  pedido_ia: null
+  antigos: []
+agentes-ia/configurar-agente:
+  telas:
+    - ai:/ai/configurar/:id
+    - ai:/ai/configurar
+  pedido_ia: null
+  antigos: []
+agentes-ia/sentinela:
+  telas:
+    - ai:/ai/configurar/:id
+  pedido_ia: null
+  antigos: []
+agentes-ia/base-de-conhecimento:
+  telas:
+    - ai:/ai/base
+  pedido_ia: null
+  antigos: []
+crm/ativar-crm:
+  telas:
+    - ai:/crm/ativar
+  pedido_ia: null
+  antigos: []
+crm/pagina-negocio:
+  telas:
+    - ai:/crm/cards/:id
+  pedido_ia: null
+  antigos: []
+crm/clientes:
+  telas:
+    - ai:/crm/clientes
+  pedido_ia: null
+  antigos: []
+crm/conversas:
+  telas:
+    - ai:/crm/conversas
+  pedido_ia: null
+  antigos: []
+crm/relatorios:
+  telas:
+    - ai:/crm/relatorios
+  pedido_ia: null
+  antigos: []
+crm/webhooks-leads:
+  telas:
+    - ai:/crm/configuracoes/integracoes
+  pedido_ia: null
+  antigos: []
+agentes-ia/assistente-checkout:
+  telas:
+    - ai:/ai/configurar/:id
+  pedido_ia: null
+  antigos: []
+agentes-ia/criar-sdr:
+  telas:
+    - ai:/ai/configurar/:id
+  pedido_ia: null
+  antigos: []
+agentes-ia/roteiro-sdr:
+  telas:
+    - ai:/ai/configurar/:id/roteiro
+  pedido_ia: null
+  antigos: []
+agentes-ia/desempenho:
+  telas:
+    - ai:/ai/desempenho
+  pedido_ia: null
+  antigos: []
+mcp/conectar-ia:
+  telas:
+    - admin:/construir-com-ia/mcp
+    - admin:/configuracoes/mcp/autorizar
+  pedido_ia: null
+  antigos: []
+mcp/acompanhar-ia:
+  telas:
+    - admin:/construir-com-ia/mcp
+  pedido_ia: null
+  antigos: []
+mcp/desconectar-ia:
+  telas:
+    - admin:/construir-com-ia/mcp
+  pedido_ia: null
+  antigos: []
+crm/configurar-funil-campos:
+  telas:
+    - ai:/crm/funis/:id/editar
+    - ai:/crm/configuracoes#funis
+    - ai:/crm/configuracoes#campos
+    - ai:/crm/configuracoes/campos
+  pedido_ia: null
+  antigos: []
+crm/automacoes-oferta-cupom:
+  telas:
+    - ai:/crm/automacoes/tipos/:id
+  pedido_ia: null
+  antigos: []
+crm/auditoria:
+  telas:
+    - ai:/crm/configuracoes/auditoria
+  pedido_ia: null
+  antigos: []
+crm/campanha-whatsapp:
+  telas:
+    - ai:/crm/campanhas
+  pedido_ia: null
+  antigos: []

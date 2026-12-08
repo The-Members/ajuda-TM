@@ -1,0 +1,305 @@
+slug: agentes-ia/roteiro-sdr
+area: agentes-ia
+idioma: pt
+titulo: Como escrever o roteiro do SDR
+resumo: O roteiro é a sequência de passos que o SDR segue na conversa. Monte as perguntas, dê pontos a cada resposta e diga o que a IA faz depois.
+resumo_busca: No SDR, clique em O que descobrir › Abrir roteiro. Escolha um modelo, edite os passos e as respostas e clique em Publicar.
+palavras_chave:
+  - roteiro
+  - roteiro do sdr
+  - o que descobrir
+  - abrir roteiro
+  - passos do roteiro
+  - pergunta
+  - marcar call
+  - passar para o time
+  - encerrar
+  - esperar
+  - trocar modelo
+  - bant
+  - spin
+  - publicar
+  - pontos
+  - lead score
+fatos:
+  - <b>6</b> tipos de passo
+  - Nada muda para os leads <b>até você publicar</b>
+  - Até <b>10 respostas</b> por pergunta
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir o roteiro do SDR, escolher um modelo pronto e ajustar as perguntas. Você trabalha em um rascunho. Os leads só veem o roteiro novo depois de <strong>Publicar</strong>.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um SDR criado. <a href="guia:agentes-ia/criar-sdr">Veja como criar um SDR</a>.
+          - As perguntas que o seu time faz para saber se o lead tem perfil.
+  - id: tipos
+    rotulo: Entenda
+    titulo: Os tipos de passo
+    nota: null
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Passo
+          - O que faz
+        linhas:
+          - - <strong>Pergunta</strong>
+            - Descobre algo sobre o lead.
+          - - <strong>Ação</strong>
+            - Oferta, material ou aviso.
+          - - <strong>Marcar call</strong>
+            - Oferece horários e marca.
+          - - <strong>Esperar</strong>
+            - Pausa e retoma a conversa depois.
+          - - <strong>Passar para o time</strong>
+            - Uma pessoa do time assume.
+          - - <strong>Encerrar</strong>
+            - Despede e fecha como perdido.
+      - tipo: aviso
+        estilo: info
+        html: <p><strong>Marcar call</strong>, <strong>Passar para o time</strong> e <strong>Encerrar</strong> terminam o roteiro. Nada pode vir depois deles.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Abrir roteiro</strong>
+            onde: Menu › Automação › Agentes de IA › SDR › O que descobrir
+            blocos:
+              - tipo: texto
+                html: <p>Abra o SDR. Na lista <strong>Configurações</strong>, ache a linha <strong>O que descobrir</strong> e clique em <strong>Abrir roteiro</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/1
+                formato: jpg
+                alt: Edição do SDR com a linha O que descobrir e a ação Abrir roteiro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 42.92
+                    topo: 60.22
+                    largura: 7.97
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 38.13
+                    topo: 58.33
+                    largura: 57.78
+                    altura: 12.61
+                legenda:
+                  - letra: A
+                    html: Linha <strong>O que descobrir</strong>.
+                  - letra: B
+                    html: <strong>Abrir roteiro</strong>.
+                claro: true
+          - titulo: Escolha um modelo em <strong>Trocar modelo</strong>
+            onde: SDR › Roteiro › Trocar modelo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Trocar modelo</strong> e escolha um dos modelos. O roteiro já vem com o modelo <strong>Sessão estratégica</strong>. Pule este passo se ele serve para você.</p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/2
+                formato: jpg
+                alt: Janela Escolha um modelo com as opções Sessão estratégica, BANT, ANUM, SPIN, GPCTBA/C&I e MEDDIC
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.04
+                    topo: 23.11
+                    largura: 30.8
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Os modelos de roteiro.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o clique troca o roteiro inteiro do rascunho, sem pedir confirmação. O que está publicado não muda.</p>
+          - titulo: Clique em um passo para editar
+            onde: SDR › Roteiro › Passos do roteiro
+            blocos:
+              - tipo: texto
+                html: <p>À esquerda ficam os <strong>Passos do roteiro</strong>. Clique em uma pergunta. À direita, mude o título e o texto em <strong>A IA pergunta algo como</strong>. Um exemplo basta. A IA adapta ao jeito da conversa.</p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/3
+                formato: jpg
+                alt: Tela do roteiro com a lista Passos do roteiro à esquerda e uma pergunta aberta à direita (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.32
+                    topo: 36.5
+                    largura: 60.51
+                    altura: 6.67
+                  - letra: B
+                    esquerda: 69.19
+                    topo: 41.83
+                    largura: 26.99
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 69.19
+                    topo: 50.94
+                    largura: 26.99
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: <strong>Passos do roteiro</strong>.
+                  - letra: B
+                    html: "<strong>Tipo</strong>: <strong>Aberta</strong> ou <strong>Com opções</strong>."
+                  - letra: C
+                    html: Campo <strong>A IA pergunta algo como</strong>.
+                claro: true
+          - titulo: Preencha as respostas e os pontos
+            onde: SDR › Roteiro › Pergunta › Se responder
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Se responder</strong>, escreva cada resposta possível e dê os pontos dela, de 0 a 100. Clique em <strong>+ Resposta</strong> para mais uma. Os pontos somam no Lead Score do lead.</p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/6
+                formato: jpg
+                alt: Pergunta aberta no roteiro com a lista Se responder, os pontos de cada resposta e o link + Resposta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.19
+                    topo: 62.06
+                    largura: 26.99
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Uma resposta e os pontos dela.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> em <strong>Com opções</strong>, o lead toca na resposta no WhatsApp. Até 3 respostas viram botões. De 4 a 10 viram lista.</p>
+          - titulo: Diga o que acontece depois de uma resposta
+            onde: SDR › Roteiro › Pergunta › Se responder › Então
+            blocos:
+              - tipo: texto
+                html: <p>Clique na faixa abaixo da resposta, onde está <strong>→ segue o roteiro</strong>. Em <strong>Adicionar</strong>, escolha o que a IA faz, como <strong>Marcar call</strong> ou <strong>Encerrar</strong>. Sem nada, a conversa segue para o próximo passo.</p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/4
+                formato: jpg
+                alt: Caminho de uma resposta aberto com o título Se responder, a lista Então e as opções de Adicionar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.19
+                    topo: 40.39
+                    largura: 26.99
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 69.19
+                    topo: 62.83
+                    largura: 26.99
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: "<strong>Então</strong>: o que a IA faz nesse caminho."
+                  - letra: B
+                    html: "<strong>Adicionar</strong>: Ação, Marcar call, Esperar, Passar para o time ou Encerrar."
+                claro: true
+          - titulo: Clique em <strong>Adicionar passo</strong>
+            onde: SDR › Roteiro › Passos do roteiro
+            blocos:
+              - tipo: texto
+                html: <p>No fim da lista, clique em <strong>Adicionar passo</strong> e escolha o tipo. Para colocar um passo no meio, passe o mouse entre dois passos e clique no <strong>+</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/5
+                formato: jpg
+                alt: Painel Novo passo com os seis tipos de passo como botões
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.01
+                    topo: 36.94
+                    largura: 59.12
+                    altura: 6.44
+                  - letra: B
+                    esquerda: 69.19
+                    topo: 40.39
+                    largura: 26.99
+                    altura: 7.78
+                legenda:
+                  - letra: A
+                    html: Lugar onde o <strong>Novo passo</strong> entra no roteiro.
+                  - letra: B
+                    html: "Tipos de passo: <strong>Pergunta</strong>, <strong>Ação</strong>, <strong>Marcar call</strong>, <strong>Esperar</strong>, <strong>Passar para o time</strong> e <strong>Encerrar</strong>."
+                claro: true
+          - titulo: Clique em <strong>Publicar</strong>
+            onde: SDR › Roteiro › barra de baixo
+            blocos:
+              - tipo: texto
+                html: <p>A barra de baixo mostra <strong>Alterações não publicadas</strong>. Clique em <strong>Publicar</strong>. Aparece <strong>Publicado. Conversas novas seguem este roteiro.</strong></p>
+              - tipo: figura
+                imagem: agentes-ia-roteiro-sdr/3
+                formato: jpg
+                alt: Barra de baixo do roteiro com o botão Cancelar, o aviso Alterações não publicadas e o botão Publicar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 42.46
+                    topo: 94.67
+                    largura: 15.61
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 70.45
+                    topo: 93.56
+                    largura: 6.63
+                    altura: 5.78
+                  - letra: C
+                    esquerda: 22.92
+                    topo: 93.56
+                    largura: 7.16
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Estado do roteiro. Depois de mexer, aparece <strong>Alterações não publicadas</strong>.
+                  - letra: B
+                    html: Botão <strong>Publicar</strong>.
+                  - letra: C
+                    html: "<strong>Cancelar</strong>: volta ao que está publicado, sem pedir confirmação."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O roteiro está publicado. As conversas novas já seguem os seus passos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: E se o lead perguntar algo fora do roteiro?
+            html: <p>A IA responde pela base de conhecimento e volta para o passo. <a href="guia:agentes-ia/base-de-conhecimento">Veja como preencher a base de conhecimento</a>.</p>
+          - pergunta: Qual modelo de roteiro devo escolher?
+            html: "<p><strong>Sessão estratégica</strong>: mentoria e high-ticket. <strong>BANT</strong>: venda direta. <strong>ANUM</strong>: quando quem decide pesa mais. <strong>SPIN</strong>: venda consultiva. <strong>GPCTBA/C&amp;I</strong>: consultoria. <strong>MEDDIC</strong>: empresas com vários decisores.</p>"
+          - pergunta: Apareceu Revise os campos destacados. O que faço?
+            html: <p>A tela pula para o primeiro campo com problema. Leia a mensagem em vermelho, corrija e clique em <strong>Publicar</strong> de novo.</p>
+          - pergunta: Como apago um passo?
+            html: <p>Clique no passo e, no fim do painel, em <strong>Apagar passo</strong>. Não pede confirmação, mas só muda o rascunho. Para desfazer, clique em <strong>Cancelar</strong> na barra de baixo.</p>
+          - pergunta: Onde defino os horários da call?
+            html: <p>Na área <strong>Calls</strong> do SDR. O passo <strong>Marcar call</strong> segue os horários e a duração de lá. <a href="guia:agentes-ia/criar-sdr">Veja como configurar as calls</a>.</p>
+relacionados:
+  - agentes-ia/criar-sdr
+  - agentes-ia/base-de-conhecimento
+  - agentes-ia/configurar-agente
+  - crm/aparencia-avisos

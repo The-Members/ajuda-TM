@@ -1,0 +1,808 @@
+slug: crm/configurar-funil-campos
+area: crm
+idioma: pt
+titulo: Como configurar os funis e os campos do CRM
+resumo: Crie um funil a partir de um modelo, ajuste as etapas e as regras, arquive ou exclua um funil e crie campos personalizados.
+resumo_busca: Em CRM › Configurações › Funil e Campos, crie um funil, edite as etapas e as regras, arquive ou exclua um funil e crie um campo personalizado.
+palavras_chave:
+  - configurações do CRM
+  - funil
+  - novo funil
+  - criar funil
+  - editar funil
+  - etapa
+  - nova etapa
+  - apagar etapa
+  - prazo
+  - chance de ganho
+  - tarefa obrigatória
+  - ganho
+  - perdido
+  - motivo de perda
+  - SLA
+  - rodízio
+  - parados
+  - arquivar funil
+  - excluir funil
+  - campos personalizados
+  - campo personalizado
+  - novo campo
+  - lead score
+  - CRM
+fatos:
+  - <b>5</b> modelos prontos de funil
+  - As etapas <b>salvam na hora</b>; as regras pedem <b>Salvar</b>
+  - Até <b>8</b> campos no contato e <b>8</b> por funil
+  - <b>6</b> tipos de campo
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um funil novo nas <strong>Configurações</strong> do CRM. Depois, vai ver como ajustar as etapas e as regras do funil e como criar campos para guardar dados a mais.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Tudo aqui já vem pronto. Mude só o que precisar.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Criar um funil
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/1
+                formato: jpg
+                alt: Configurações do CRM com a aba Configurações e o botão Funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Funil</strong>
+            onde: CRM › Configurações › Funil
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a lista <strong>Funis</strong>, com o número de etapas de cada um.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/1
+                formato: jpg
+                alt: Botão Funil nas Configurações do CRM e a lista Funis
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 41.4
+                    largura: 5.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Funil</strong>.
+          - titulo: Digite o nome em <strong>Novo funil</strong>
+            onde: CRM › Configurações › Funil › Novo funil
+            blocos:
+              - tipo: texto
+                html: <p>O campo fica no fim da lista.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/2
+                formato: jpg
+                alt: Lista Funis e, embaixo, os campos Novo funil, A partir do modelo e o botão Criar funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 87.4
+                    largura: 35.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Novo funil</strong>.
+          - titulo: Escolha um modelo em <strong>A partir do modelo</strong>
+            onde: CRM › Configurações › Funil › A partir do modelo
+            blocos:
+              - tipo: texto
+                html: <p>Os modelos são <strong>Vendas</strong>, <strong>Pré-vendas</strong>, <strong>Suporte</strong>, <strong>CS / retenção</strong> e <strong>Recuperação</strong>. O funil novo começa com as etapas do modelo.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/2
+                formato: jpg
+                alt: Lista A partir do modelo, com Escolha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.62
+                    topo: 87.8
+                    largura: 16
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>A partir do modelo</strong>.
+          - titulo: Clique em <strong>Criar funil</strong>
+            onde: CRM › Configurações › Funil › Criar funil
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/2
+                formato: jpg
+                alt: Botão Criar funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.25
+                    topo: 87.8
+                    largura: 7.12
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Criar funil</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu funil foi criado com as etapas do modelo. Veja como usar o quadro no guia <a href="guia:crm/funil">Como usar o funil do CRM</a>.</p>
+  - id: etapas
+    rotulo: Outra tarefa
+    titulo: Ajustar as etapas
+    nota: Cada etapa é uma coluna do quadro do funil.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong> ao lado do funil
+            onde: CRM › Configurações › Funil › Editar
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/2
+                formato: jpg
+                alt: Link Editar na linha do funil Vendas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.38
+                    topo: 77.6
+                    largura: 4.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Ajuste a etapa na linha dela
+            onde: CRM › Editar funil › Etapas
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo que quer mudar. Cada mudança é salva na hora.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/3
+                formato: jpg
+                alt: "Tela Editar funil · Vendas com a lista Etapas: cor, nome, estado, prazo, chance e tarefa"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.62
+                    topo: 38.8
+                    largura: 4.5
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 15.38
+                    topo: 38.2
+                    largura: 16.62
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 31.88
+                    topo: 38.2
+                    largura: 12.75
+                    altura: 6.4
+                  - letra: D
+                    esquerda: 44.62
+                    topo: 38.2
+                    largura: 10.38
+                    altura: 6.4
+                  - letra: E
+                    esquerda: 54.88
+                    topo: 38.2
+                    largura: 9.62
+                    altura: 6.4
+                  - letra: F
+                    esquerda: 64.38
+                    topo: 39.4
+                    largura: 3.88
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Cor</strong>: clique na bolinha e escolha outra cor."
+                  - letra: B
+                    html: "<strong>Nome</strong>: digite o novo nome."
+                  - letra: C
+                    html: "<strong>Estado</strong>: <strong>Time atuando</strong> ou <strong>Esperando</strong> (o cliente)."
+                  - letra: D
+                    html: "<strong>Prazo</strong>: o tempo máximo na etapa. Passou disso, o negócio fica amarelo e aparece em Parados."
+                  - letra: E
+                    html: "<strong>Chance</strong>: a chance de ganhar nesta etapa, usada na previsão dos relatórios."
+                  - letra: F
+                    html: "<strong>Tarefa obrigatória</strong>: liga ou desliga."
+          - titulo: Clique em <strong>Nova etapa</strong> para criar uma etapa
+            onde: CRM › Editar funil › Nova etapa
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/3
+                formato: jpg
+                alt: Botão Nova etapa embaixo da lista Etapas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 62.8
+                    largura: 9.75
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova etapa</strong>.
+          - titulo: Arraste a etapa para mudar a ordem
+            onde: CRM › Editar funil › Etapas
+            blocos:
+              - tipo: texto
+                html: <p>Segure os pontinhos no começo da linha e arraste. A etapa de entrada fica sempre em primeiro.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/3
+                formato: jpg
+                alt: Pontinhos para arrastar no começo da linha da etapa Contato feito
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 39.6
+                    largura: 2.25
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: Os pontinhos para arrastar.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As etapas do funil estão do seu jeito.</p>
+  - id: apagar-etapa
+    rotulo: Outra tarefa
+    titulo: Apagar uma etapa
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no <strong>X</strong> no fim da linha da etapa
+            onde: CRM › Editar funil › Etapas
+            blocos:
+              - tipo: texto
+                html: "<p>A etapa de entrada tem um cadeado: ela não pode ser apagada.</p>"
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/3
+                formato: jpg
+                alt: Botão X no fim da linha da etapa Contato feito
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 93.38
+                    topo: 39.4
+                    largura: 2.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: O <strong>X</strong> da etapa.
+          - titulo: Clique em <strong>Apagar etapa</strong>
+            onde: CRM › Editar funil › Apagar etapa
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/4
+                formato: jpg
+                alt: Janela Apagar etapa com os botões Cancelar e Apagar etapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 55.62
+                    topo: 59.6
+                    largura: 10.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Apagar etapa</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>Só funciona com a etapa vazia. Mova os negócios dela antes. As automações da etapa também são apagadas.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A etapa saiu do funil.</p>
+  - id: regras
+    rotulo: Outra tarefa
+    titulo: Mudar as regras do funil
+    nota: "Aqui nada salva sozinho: no fim, clique em <strong>Salvar</strong>."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Dê nomes ao ganho e à perda
+            onde: CRM › Editar funil › Fechamento
+            blocos:
+              - tipo: texto
+                html: <p>Ganhar ou perder não é uma etapa. O negócio fica na etapa onde fechou e sai do quadro.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/5
+                formato: jpg
+                alt: Seção Fechamento com Ganho e Perdido e a seção Regras do funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.25
+                    topo: 15.6
+                    largura: 16.62
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 10.25
+                    topo: 23
+                    largura: 16.62
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: O nome do ganho, como <strong>Ganho</strong>.
+                  - letra: B
+                    html: O nome da perda, como <strong>Perdido</strong>.
+          - titulo: Ligue ou desligue as regras
+            onde: CRM › Editar funil › Regras do funil
+            blocos:
+              - tipo: texto
+                html: <p>Azul é ligada. Em <strong>Motivo obrigatório ao perder</strong>, clique em <strong>Editar</strong> para mudar a lista de motivos, separados por vírgula.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/5
+                formato: jpg
+                alt: "Regras do funil: SLA de primeiro contato, Campos obrigatórios para ganhar, Motivo obrigatório ao perder, Negócio sem tarefa aparece em Parados e Distribuição de novos negócios"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.75
+                    topo: 44.2
+                    largura: 3.88
+                    altura: 4
+                  - letra: B
+                    esquerda: 46.75
+                    topo: 53.4
+                    largura: 3.88
+                    altura: 4
+                  - letra: C
+                    esquerda: 46.75
+                    topo: 61.4
+                    largura: 3.88
+                    altura: 4.2
+                  - letra: D
+                    esquerda: 46.75
+                    topo: 70
+                    largura: 3.88
+                    altura: 4.2
+                  - letra: E
+                    esquerda: 46.75
+                    topo: 78.6
+                    largura: 3.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "<strong>SLA de primeiro contato</strong>: o prazo para o primeiro contato com o lead."
+                  - letra: B
+                    html: "<strong>Campos obrigatórios para ganhar</strong>: pede produto e valor."
+                  - letra: C
+                    html: "<strong>Motivo obrigatório ao perder</strong>: pede um motivo da lista."
+                  - letra: D
+                    html: "<strong>Negócio sem tarefa aparece em Parados</strong>: escolha depois de quantos dias."
+                  - letra: E
+                    html: "<strong>Distribuição de novos negócios</strong>: divide os negócios novos entre a equipe, um de cada vez."
+          - titulo: Marque de onde os negócios entram sozinhos
+            onde: CRM › Editar funil › Negócios entram sozinhos quando…
+            blocos:
+              - tipo: texto
+                html: <p>Sem nada marcado, os negócios só entram à mão ou por automação. Em algumas opções você escolhe a etapa de entrada.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/6
+                formato: jpg
+                alt: Opções Não pagou no checkout, Mandou mensagem, Comprou, Foi ganho em outro funil, Chegou por webhook e o filtro Só de alguns produtos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 6.4
+                    largura: 44.88
+                    altura: 62
+                  - letra: B
+                    esquerda: 37.38
+                    topo: 25.4
+                    largura: 12.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Negócios entram sozinhos quando…</strong> e o filtro <strong>Só de alguns produtos</strong>.
+                  - letra: B
+                    html: <strong>Entra na etapa</strong>.
+          - titulo: Escolha se o funil aparece no quadro
+            onde: CRM › Editar funil › Quem vê este funil
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/6
+                formato: jpg
+                alt: Chave Quem vê este funil, Visível no quadro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.75
+                    topo: 69.6
+                    largura: 3.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Quem vê este funil</strong>.
+          - titulo: Volte ao topo e clique em <strong>Salvar</strong>
+            onde: CRM › Editar funil › Salvar
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/3
+                formato: jpg
+                alt: Botão Salvar no topo da tela Editar funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.88
+                    topo: 8
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As regras do funil foram salvas.</p>
+  - id: arquivar
+    rotulo: Outra tarefa
+    titulo: Arquivar um funil
+    nota: O funil some do quadro, dos relatórios e das listas, mas os negócios e o histórico ficam guardados.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: No fim da tela, clique em <strong>Arquivar funil</strong>
+            onde: CRM › Editar funil › Arquivar funil
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/7
+                formato: jpg
+                alt: Fim da tela Editar funil com Arquivar funil e Excluir funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.62
+                    topo: 91.8
+                    largura: 7
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Arquivar funil</strong>.
+          - titulo: Clique em <strong>Arquivar funil</strong> para confirmar
+            onde: CRM › Editar funil › Arquivar funil?
+            blocos:
+              - tipo: texto
+                html: <p>Novos leads deixam de entrar no funil.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/i1
+                formato: jpg
+                alt: Janela Arquivar funil? com os botões Cancelar e Arquivar funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.4
+                    topo: 55.63
+                    largura: 9
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: <strong>Arquivar funil</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O funil foi arquivado. Para trazer ele de volta, desarquive na mesma tela.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Excluir um funil
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: No fim da tela, clique em <strong>Excluir funil</strong>
+            onde: CRM › Editar funil › Excluir funil
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/7
+                formato: jpg
+                alt: Botão Excluir funil no fim da tela Editar funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.25
+                    topo: 91.8
+                    largura: 6.12
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir funil</strong>.
+          - titulo: Escolha o que fazer com os negócios abertos
+            onde: CRM › Editar funil › Excluir funil
+            blocos:
+              - tipo: texto
+                html: <p>Esta parte só aparece se o funil tiver negócios abertos.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/8
+                formato: jpg
+                alt: Janela Excluir funil com as opções para os negócios abertos, o campo de confirmação e o botão Excluir funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.88
+                    topo: 42.4
+                    largura: 30.62
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 36.88
+                    topo: 47.4
+                    largura: 30.62
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Mover para a entrada do funil</strong>: escolha o funil que recebe os negócios."
+                  - letra: B
+                    html: "<strong>Excluir junto</strong>: os negócios abertos são excluídos."
+          - titulo: Digite o nome do funil para confirmar
+            onde: CRM › Editar funil › Excluir funil
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/8
+                formato: jpg
+                alt: Campo Para confirmar, digite o nome do funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.88
+                    topo: 71.4
+                    largura: 32.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo de confirmação.
+          - titulo: Clique em <strong>Excluir funil</strong>
+            onde: CRM › Editar funil › Excluir funil
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/8
+                formato: jpg
+                alt: Botão Excluir funil na janela de confirmação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.38
+                    topo: 78.4
+                    largura: 9.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir funil</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>Não dá para desfazer. As automações do funil são desligadas. As pessoas, as conversas e as vendas continuam no CRM. Para guardar os negócios, use <strong>Arquivar funil</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O funil foi excluído. A exclusão fica registrada em <strong>Configurações › Auditoria</strong> (<a href="guia:crm/auditoria">veja como consultar</a>).</p>
+  - id: campos
+    rotulo: Outra tarefa
+    titulo: Criar um campo personalizado
+    nota: Um campo guarda um dado a mais, como a cidade da pessoa ou o orçamento do negócio.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Nas <strong>Configurações</strong>, clique em <strong>Campos</strong>
+            onde: CRM › Configurações › Campos
+            blocos:
+              - tipo: texto
+                html: <p>Você vê quantos campos já existem em cada lugar, como <strong>0 de 8</strong>.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/9
+                formato: jpg
+                alt: Aba Campos das Configurações do CRM com No contato, No negócio de um funil e Gerenciar campos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 22.6
+                    largura: 7
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Campos</strong>.
+          - titulo: Clique em <strong>Gerenciar campos</strong>
+            onde: CRM › Configurações › Campos › Gerenciar campos
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/9
+                formato: jpg
+                alt: Botão Gerenciar campos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 87.8
+                    largura: 12.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Gerenciar campos</strong>.
+          - titulo: Clique em <strong>Novo campo</strong>
+            onde: CRM › Configurações › Campos personalizados › Novo campo
+            blocos:
+              - tipo: texto
+                html: <p>O formulário abre no fim da tela.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/10
+                formato: jpg
+                alt: Tela Campos personalizados com o botão Novo campo e as listas No negócio e No contato
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.88
+                    topo: 36.8
+                    largura: 11.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Novo campo</strong>.
+          - titulo: Escolha <strong>Onde fica o campo</strong>
+            onde: CRM › Campos personalizados › Novo campo
+            blocos:
+              - tipo: texto
+                html: <p>No negócio, escolha também o funil.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/11
+                formato: jpg
+                alt: Formulário Novo campo com Onde fica o campo, Nome, Tipo, Para que serve e Criar campo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 13
+                    largura: 87.12
+                    altura: 8.2
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 20.6
+                    largura: 87.12
+                    altura: 8.2
+                legenda:
+                  - letra: A
+                    html: "<strong>No contato</strong>: dados da pessoa, em todos os funis."
+                  - letra: B
+                    html: "<strong>No negócio de um funil</strong>: dados do negócio, só naquele funil."
+          - titulo: Digite o <strong>Nome</strong> do campo
+            onde: CRM › Campos personalizados › Novo campo › Nome
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/11
+                formato: jpg
+                alt: Campo Nome com o exemplo Cidade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 31.8
+                    largura: 87.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Escolha o <strong>Tipo</strong>
+            onde: CRM › Campos personalizados › Novo campo › Tipo
+            blocos:
+              - tipo: texto
+                html: <p>Os tipos são <strong>Texto curto</strong>, <strong>Número</strong>, <strong>Moeda</strong>, <strong>Lista</strong>, <strong>Data</strong> e <strong>Sim ou não</strong>.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/11
+                formato: jpg
+                alt: Lista Tipo com Texto curto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 41.2
+                    largura: 87.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Tipo</strong>.
+          - titulo: Marque pelo menos um uso em <strong>Para que serve</strong>
+            onde: CRM › Campos personalizados › Novo campo › Para que serve
+            blocos:
+              - tipo: texto
+                html: <p>Sem um uso marcado, o campo não pode ser criado.</p>
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/11
+                formato: jpg
+                alt: "Opções de Para que serve: Aparece no negócio no kanban, Serve de filtro em Clientes, Entra no Lead Score e É obrigatório para sair de uma etapa"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 48.2
+                    largura: 87.12
+                    altura: 39.4
+                legenda:
+                  - letra: A
+                    html: <strong>Aparece no negócio no kanban</strong> (só no negócio), <strong>Serve de filtro em Clientes</strong>, <strong>Entra no Lead Score</strong> ou <strong>É obrigatório para sair de uma etapa</strong>.
+          - titulo: Clique em <strong>Criar campo</strong>
+            onde: CRM › Campos personalizados › Novo campo › Criar campo
+            blocos:
+              - tipo: figura
+                imagem: crm-configurar-funil-campos/11
+                formato: jpg
+                alt: Botão Criar campo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.12
+                    topo: 88
+                    largura: 43.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Criar campo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O campo foi criado e aparece na lista do lugar que você escolheu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quantos campos posso criar?
+            html: <p>Até 8 no contato e até 8 no negócio de cada funil. O Lead Score aceita até 3 campos.</p>
+          - pergunta: Posso criar um campo de fórmula?
+            html: <p>Não. O CRM não tem campo de fórmula, relação entre objetos nem objeto novo. Quem precisa disso usa a API.</p>
+          - pergunta: Dá para copiar um funil?
+            html: <p>Sim. No topo da tela <strong>Editar funil</strong>, clique em <strong>Duplicar funil</strong>.</p>
+          - pergunta: O que é o “0 automações” na linha da etapa?
+            html: <p>São as automações que rodam quando um negócio chega naquela etapa. Clique no número para ver essas automações (veja <a href="guia:crm/criar-automacao">como gerenciar as automações de uma etapa</a>).</p>
+relacionados:
+  - crm/funil
+  - crm/trocar-funil
+  - crm/criar-automacao
+  - crm/relatorios

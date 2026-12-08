@@ -1,0 +1,31 @@
+# Página Permitir: o Claude pede acesso à conta. Pedido e plataformas fictícios.
+respostas:
+  - rota: /api/auth/admin/mcp/autorizacoes/exemplo
+    metodo: GET
+    corpo:
+      pedido: exemplo
+      app: { id: c1, nome: Claude, endereco_de_retorno: claude.ai }
+      escopos:
+      - { id: conteudo, descricao: "Conteúdo: cursos, módulos, aulas, materiais, quiz, certificado, vitrine e visual" }
+      - { id: alunos, descricao: "Alunos: ver alunos, progresso e acesso" }
+      - { id: videos, descricao: "Vídeos do Player" }
+      - { id: vendas_ler, descricao: "Ler vendas e relatórios de venda" }
+      - { id: vendas, descricao: "Vendas: produtos, ofertas, checkout, links e upsell (nada de saque ou saldo)" }
+      - { id: comunidade, descricao: "Comunidade, comentários e dúvidas" }
+      - { id: relatorios, descricao: "Relatórios e métricas" }
+      - { id: configuracoes, descricao: "Configurações da plataforma" }
+      - { id: integracoes, descricao: "Integrações" }
+      - { id: mentoria, descricao: "Mentoria" }
+      - { id: agentes, descricao: "Agentes de IA" }
+      - { id: crm, descricao: "CRM" }
+      - { id: sensivel, descricao: "Ações sensíveis: mandar mensagem, mexer em domínio ou segurança, exportar dados em massa, gastar créditos e apagar" }
+      organizacoes:
+        - id: 1
+          nome: Escola de Música
+          plataformas:
+            - { id: 10, nome: Escola de Violão }
+            - { id: 20, nome: Academia de Canto }
+  - rota: /api/auth/admin/mcp/autorizacoes/exemplo/aprovar
+    metodo: POST
+    corpo:
+      redirect_url: ""

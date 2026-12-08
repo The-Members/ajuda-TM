@@ -1,0 +1,147 @@
+slug: crm/auditoria
+area: crm
+idioma: pt
+titulo: Como consultar a auditoria do CRM
+resumo: Veja quem excluiu um negócio, um funil ou um cliente no CRM, e quando.
+resumo_busca: Em CRM › Configurações › Auditoria, veja o registro de quem excluiu negócios, funis e clientes, e quando. Os registros não podem ser apagados.
+palavras_chave:
+  - auditoria
+  - registro
+  - histórico
+  - log
+  - quem excluiu
+  - quem apagou
+  - negócio excluído
+  - funil excluído
+  - cliente excluído
+  - exclusão
+  - segurança
+  - equipe
+  - configurações do CRM
+  - CRM
+fatos:
+  - Registra a exclusão de <b>negócios, funis e clientes</b>
+  - Mostra <b>quem</b>, <b>o quê</b> e <b>quando</b>
+  - Os registros <b>não podem ser apagados</b>
+  - "Só para consulta: <b>nada muda</b> nesta tela"
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a <strong>Auditoria</strong> do CRM. Ela mostra quem excluiu um negócio, um funil ou um cliente, e quando.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Esta tela é só para consulta. Nada do que você fizer aqui muda os seus dados.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong> do CRM
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Aparecem as configurações do CRM, com uma fileira de botões no topo.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/1
+                formato: jpg
+                alt: Configurações do CRM com a aba Configurações e a fileira de botões das seções
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Auditoria</strong>
+            onde: CRM › Configurações › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>É o último botão da fileira.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/1
+                formato: jpg
+                alt: Botão Auditoria no fim da fileira de botões das Configurações do CRM
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.25
+                    topo: 46.4
+                    largura: 7.12
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Auditoria</strong>.
+          - titulo: Veja a lista de registros
+            onde: CRM › Configurações › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Se ninguém excluiu nada ainda, aparece <strong>Nada registrado ainda</strong>.</p>
+              - tipo: figura
+                imagem: crm-configuracoes/14
+                formato: jpg
+                alt: Página Auditoria com a mensagem Nada registrado ainda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 29.4
+                    largura: 70.75
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: A lista de registros, ainda vazia.
+          - titulo: Leia cada registro
+            onde: CRM › Configurações › Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Quando alguém excluir um negócio, um funil ou um cliente, aparece uma linha na lista. Ela diz quem excluiu, o que foi excluído e quando.</p>
+              - tipo: figura
+                imagem: crm-auditoria/i1
+                formato: jpg
+                alt: Lista Auditoria com três registros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.82
+                    topo: 41.63
+                    largura: 49.03
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: "Um registro: quem excluiu, o que foi excluído e quando."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quem excluiu o quê no CRM, e quando.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que fica registrado na Auditoria?
+            html: '<p>A exclusão de um negócio, de um funil (<a href="guia:crm/configurar-funil-campos">veja como excluir um funil</a>) ou de um cliente (<a href="guia:crm/ficha-cliente#excluir">veja como excluir um cliente</a>). A janela de cada exclusão avisa: <strong>Fica registrado em Configurações › Auditoria</strong>.</p>'
+          - pergunta: Posso apagar um registro?
+            html: <p>Não. Os registros da Auditoria não podem ser apagados, nem por você, nem pela sua equipe.</p>
+          - pergunta: Dá para recuperar o que foi excluído?
+            html: <p>Não. A exclusão não pode ser desfeita. A Auditoria só mostra quem excluiu e quando.</p>
+relacionados:
+  - crm/configuracoes
+  - crm/configurar-funil-campos
+  - crm/clientes
+  - crm/funil

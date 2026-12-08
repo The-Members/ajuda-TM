@@ -1,0 +1,574 @@
+slug: crm/automacoes-depois-da-compra
+area: crm
+idioma: pt
+titulo: Como entregar um bônus e oferecer o próximo produto depois da compra
+resumo: Mande pelo WhatsApp um bônus ou a oferta de outro produto para quem acabou de comprar.
+resumo_busca: Em CRM › Automações › Depois da compra, configure a Entrega de bônus (produto comprado, bônus, cupom) e o Próximo produto, uma régua por produto, e ligue cada uma.
+palavras_chave:
+  - depois da compra
+  - pós-compra
+  - pós-venda
+  - bônus
+  - entrega de bônus
+  - entregar um bônus
+  - próximo produto
+  - oferecer o próximo produto
+  - upsell
+  - cupom
+  - compra aprovada
+  - marcador
+  - bonus_enviado
+  - régua
+  - construtor
+  - automações
+  - WhatsApp
+  - CRM
+fatos:
+  - "<b>2</b> automações: Próximo produto e Entrega de bônus"
+  - Começam na <b>Compra aprovada</b>
+  - <b>Uma régua</b> por produto comprado
+  - O cupom é <b>opcional</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai configurar as mensagens que o CRM manda logo depois de uma compra. Elas saem pelo WhatsApp e entregam um bônus ou oferecem outro produto.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Entenda as automações
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>O grupo <strong>Depois da compra</strong> tem duas automações. Cada uma tem uma <strong>régua</strong> por produto comprado: as mensagens que saem depois daquela compra.</p>"
+      - tipo: pilares
+        itens:
+          - titulo: Entrega de bônus
+            html: <p>Manda um produto ou oferta de presente para quem comprou.</p>
+          - titulo: Próximo produto
+            html: <p>Oferece um produto que a pessoa ainda não tem.</p>
+      - tipo: texto
+        html: <p>A régua de bônus funciona assim:</p>
+      - tipo: sequencia
+        itens:
+          - "A pessoa compra o produto (o <strong>gatilho</strong>: <strong>Compra aprovada</strong>)."
+          - O CRM manda uma mensagem com o bônus e, se você escolher, um cupom.
+          - Ele marca a pessoa com <strong>bonus_enviado</strong>.
+      - tipo: texto
+        html: <p>A régua do próximo produto já vem com estas etapas:</p>
+      - tipo: sequencia
+        itens:
+          - A pessoa compra o produto (<strong>Compra aprovada</strong>) e o CRM espera 30 segundos.
+          - Se ela não pediu para não receber mensagens, o CRM manda a oferta.
+          - Um dia depois, se ela ainda não comprou, manda a oferta de novo.
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O produto que a pessoa compra e o produto do bônus, vendidos pelo checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - 'Opcional: um cupom de desconto. <a href="guia:vendas/cupons">Veja como criar um cupom</a>.'
+          - 'Opcional: o seu número de WhatsApp conectado, para usar os seus próprios textos. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Configurar a entrega de bônus
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> ao lado de <strong>Entrega de bônus</strong>
+            onde: Menu › CRM › Automações › Depois da compra
+            blocos:
+              - tipo: texto
+                html: <p>A chave à esquerda liga a automação. Ela fica cinza até você escolher um produto, e o estado mostra <strong>Desligada · falta escolher produto</strong>.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/1
+                formato: jpg
+                alt: Grupo Depois da compra com Próximo produto e Entrega de bônus, cada um com uma chave, o estado e o link Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 54.8
+                    largura: 90.38
+                    altura: 23.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 71.4
+                    largura: 3.88
+                    altura: 4.2
+                  - letra: C
+                    esquerda: 73
+                    topo: 71.6
+                    largura: 16.75
+                    altura: 4
+                  - letra: D
+                    esquerda: 89.88
+                    topo: 71.6
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: O grupo <strong>Depois da compra</strong>.
+                  - letra: B
+                    html: A chave da <strong>Entrega de bônus</strong>.
+                  - letra: C
+                    html: O estado.
+                  - letra: D
+                    html: <strong>Configurar</strong>.
+          - titulo: Encontre a régua na lista
+            onde: CRM › Automações › Entregar um bônus
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é a régua de um produto comprado. Embaixo do nome aparecem o <strong>Destino</strong> (o bônus) e o cupom. Se a lista estiver vazia, clique em <strong>Nova automação</strong> para criar uma régua.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/2
+                formato: jpg
+                alt: Tela Entregar um bônus com o botão Nova automação e uma régua com Produto não definido, Destino e cupom não definidos, status Desligada e o botão Ações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.38
+                    topo: 34.2
+                    largura: 12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 62.6
+                    largura: 37.62
+                    altura: 9.4
+                  - letra: C
+                    esquerda: 54
+                    topo: 65.2
+                    largura: 6.75
+                    altura: 4.6
+                  - letra: D
+                    esquerda: 88.25
+                    topo: 64.4
+                    largura: 7.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+                  - letra: B
+                    html: O produto comprado, o destino e o cupom.
+                  - letra: C
+                    html: O status.
+                  - letra: D
+                    html: <strong>Ações</strong>.
+          - titulo: Clique em <strong>Ações</strong> e depois em <strong>Editar</strong>
+            onde: CRM › Automações › Entregar um bônus › Ações › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Abre o <strong>Construtor</strong>, a tela da régua. Clicar no nome do produto também abre.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/3
+                formato: jpg
+                alt: Menu Ações aberto com Ativar, Editar, Histórico e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 74.6
+                    largura: 15.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Em <strong>Produto comprado</strong>, escolha o produto
+            onde: CRM › Automações › Entregar um bônus › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecionar produto</strong> e escolha na lista. Quem comprar esse produto recebe o bônus. Use <strong>Buscar produto…</strong> para achar mais rápido.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/4
+                formato: jpg
+                alt: Caixa Produto comprado aberta, com a busca e a lista de produtos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 21
+                    largura: 37.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 34
+                    topo: 28
+                    largura: 36.38
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 33.38
+                    topo: 34.2
+                    largura: 37.62
+                    altura: 29.6
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar produto</strong>.
+                  - letra: B
+                    html: <strong>Buscar produto…</strong>
+                  - letra: C
+                    html: A lista de produtos.
+          - titulo: Em <strong>Destino</strong>, escolha o bônus e clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor › Produto ou oferta
+            blocos:
+              - tipo: texto
+                html: <p>O destino é o produto ou a oferta que a pessoa ganha. Use o <strong>Salvar</strong> ao lado da caixa.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/5
+                formato: jpg
+                alt: Caixas Produto ou oferta, com Destino Nenhum produto adicional, e Cupom existente, com Nenhum cupom, cada uma com o botão Salvar, e o Gatilho Compra aprovada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 24
+                    largura: 31.25
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 64.5
+                    topo: 23.8
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Destino</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+          - titulo: Se quiser dar um desconto, escolha o <strong>Cupom</strong> e clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor › Cupom existente
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra os cupons que você já criou. Sem cupom, deixe <strong>Nenhum cupom</strong>.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/5
+                formato: jpg
+                alt: Caixa Cupom existente com a lista Cupom e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 51
+                    largura: 31.25
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 64.5
+                    topo: 50.8
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cupom</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+          - titulo: Role a tela e confira as etapas
+            onde: CRM › Automações › Construtor
+            blocos:
+              - tipo: texto
+                html: "<p>As etapas já vêm prontas: o <strong>Gatilho</strong> <strong>Compra aprovada</strong>, <strong>Enviar mensagem</strong> e <strong>Aplicar marcador</strong>. A mensagem sai com o texto pronto da TheMembers. Para escolher um template seu, conecte o seu WhatsApp.</p>"
+              - tipo: figura
+                imagem: crm-depois-da-compra/6
+                formato: jpg
+                alt: "Etapas da régua: Gatilho Compra aprovada, Enviar mensagem e Aplicar marcador bonus_enviado, e o rodapé com Etapas configuradas e Salvar"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 40.8
+                    largura: 41
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 29.25
+                    topo: 54
+                    largura: 46
+                    altura: 10.8
+                  - letra: C
+                    esquerda: 29.25
+                    topo: 67.2
+                    largura: 46
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Gatilho</strong>: <strong>Compra aprovada</strong>."
+                  - letra: B
+                    html: <strong>Enviar mensagem</strong>.
+                  - letra: C
+                    html: "<strong>Aplicar marcador</strong>: <strong>bonus_enviado</strong>."
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no rodapé. Ao lado, <strong>Etapas configuradas</strong> mostra quantas etapas estão prontas. <strong>Cancelar</strong> desfaz o que você mudou.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/6
+                formato: jpg
+                alt: Rodapé do Construtor com Faltam configurações, Etapas configuradas 1/4 e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40.62
+                    topo: 94
+                    largura: 24.75
+                    altura: 4
+                  - letra: B
+                    esquerda: 76.12
+                    topo: 92.8
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Etapas configuradas</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+          - titulo: Volte para a lista e clique em <strong>Ações</strong> › <strong>Ativar</strong>
+            onde: CRM › Automações › Entregar um bônus › Ações › Ativar
+            blocos:
+              - tipo: texto
+                html: <p>Se a régua já estiver ligada, o menu mostra <strong>Pausar</strong> no lugar. A mudança salva na hora.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/3
+                formato: jpg
+                alt: Opção Ativar no menu Ações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 70
+                    largura: 15.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A régua aparece como <strong>Ligada</strong>. Quem comprar o produto recebe o bônus pelo WhatsApp.</p>
+  - id: proximo-produto
+    rotulo: Outra tarefa
+    titulo: Oferecer o próximo produto
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> ao lado de <strong>Próximo produto</strong>
+            onde: Menu › CRM › Automações › Depois da compra
+            blocos:
+              - tipo: figura
+                imagem: crm-depois-da-compra/1
+                formato: jpg
+                alt: Link Configurar na linha Próximo produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.88
+                    topo: 63.4
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Nova automação</strong>
+            onde: CRM › Automações › Oferecer o próximo produto
+            blocos:
+              - tipo: texto
+                html: <p>O CRM cria uma régua nova, ainda sem produto, e abre o <strong>Construtor</strong>. Se já houver réguas na lista, use <strong>Ações</strong> › <strong>Editar</strong> na do produto.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/7
+                formato: jpg
+                alt: Tela Oferecer o próximo produto com o botão Nova automação e a lista vazia, Nenhuma automação cadastrada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.38
+                    topo: 34.2
+                    largura: 12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 65.2
+                    largura: 90.12
+                    altura: 14.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+                  - letra: B
+                    html: A lista de réguas. Vazia, ela mostra <strong>Nenhuma automação cadastrada.</strong>
+          - titulo: Em <strong>Produto comprado</strong>, escolha o produto
+            onde: CRM › Automações › Oferecer o próximo produto › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecionar produto</strong> e escolha na lista. Quem comprar esse produto recebe a oferta. Use <strong>Buscar produto…</strong> para achar mais rápido.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/8
+                formato: jpg
+                alt: Caixa Produto comprado aberta no Construtor do próximo produto, com a busca e a lista de produtos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 19
+                    largura: 37.62
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 34
+                    topo: 26.2
+                    largura: 36.38
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 33.38
+                    topo: 32.4
+                    largura: 37.62
+                    altura: 29.6
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar produto</strong>.
+                  - letra: B
+                    html: <strong>Buscar produto…</strong>
+                  - letra: C
+                    html: A lista de produtos.
+          - titulo: Confira as etapas
+            onde: CRM › Automações › Oferecer o próximo produto › Construtor
+            blocos:
+              - tipo: texto
+                html: "<p>As etapas já vêm prontas. As mensagens saem com o texto pronto da TheMembers: <strong>Escolha um template</strong> só aparece para quem conectou o próprio WhatsApp.</p>"
+              - tipo: figura
+                imagem: crm-depois-da-compra/9
+                formato: jpg
+                alt: "Etapas da régua do próximo produto: Gatilho Compra aprovada, Esperar 30 segundos, Pediu para não receber mensagens?, Enviar mensagem, Esperar 1 dia e Comprou o produto?"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 11
+                    largura: 41
+                    altura: 11
+                  - letra: B
+                    esquerda: 29.25
+                    topo: 24.4
+                    largura: 46
+                    altura: 10.6
+                  - letra: C
+                    esquerda: 29.25
+                    topo: 37.4
+                    largura: 46
+                    altura: 10.6
+                  - letra: D
+                    esquerda: 52.12
+                    topo: 49.4
+                    largura: 23.12
+                    altura: 12
+                  - letra: E
+                    esquerda: 29.25
+                    topo: 77
+                    largura: 46
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Gatilho</strong>: <strong>Compra aprovada</strong>."
+                  - letra: B
+                    html: <strong>Esperar</strong> 30 segundos.
+                  - letra: C
+                    html: <strong>Pediu para não receber mensagens?</strong> Se sim, a régua para.
+                  - letra: D
+                    html: "<strong>Enviar mensagem</strong>: a oferta."
+                  - letra: E
+                    html: <strong>Comprou o produto?</strong> Se não, a oferta sai de novo.
+          - titulo: Se quiser, mude o tempo de espera e clique em <strong>Salvar etapa</strong>
+            onde: CRM › Automações › Oferecer o próximo produto › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Configurar</strong> no bloco <strong>Esperar</strong>. Escolha o número e a unidade (segundos, minutos, horas, dias, semanas ou meses).</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/10
+                formato: jpg
+                alt: Painel Configurar etapa com Tempo de espera 30 segundos e o botão Salvar etapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 13.8
+                    largura: 24
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 85.12
+                    topo: 13.8
+                    largura: 13.5
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 89
+                    topo: 92.2
+                    largura: 9.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Tempo de espera</strong>.
+                  - letra: B
+                    html: A unidade.
+                  - letra: C
+                    html: <strong>Salvar etapa</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Oferecer o próximo produto › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>Se aparecer a janela <strong>Faltam configurações</strong>, clique em <strong>Salvar mesmo assim</strong> para usar os textos prontos. Depois, volte para a lista e ligue a régua em <strong>Ações</strong> › <strong>Ativar</strong>.</p>
+              - tipo: figura
+                imagem: crm-depois-da-compra/9
+                formato: jpg
+                alt: Rodapé do Construtor com Faltam configurações, Etapas configuradas 6/9 e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38
+                    topo: 93.8
+                    largura: 25.38
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 74
+                    topo: 92.6
+                    largura: 6.5
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: <strong>Etapas configuradas</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quem comprar o produto recebe a oferta do próximo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que não consigo ligar a chave da Entrega de bônus?
+            html: <p>A chave fica bloqueada até uma régua ter um produto. Escolha o <strong>Produto comprado</strong> no Construtor e salve.</p>
+          - pergunta: O que é a janela “Faltam configurações”?
+            html: <p>Ela aparece ao clicar em <strong>Salvar</strong> quando alguma etapa não está pronta. Clique em <strong>Voltar</strong> para completar, ou em <strong>Salvar mesmo assim</strong>.</p>
+          - pergunta: Como vejo quem recebeu o bônus ou excluo uma régua?
+            html: '<p>Use <strong>Ações</strong> › <strong>Histórico</strong> ou <strong>Ações</strong> › <strong>Excluir</strong> na lista. Funcionam como nas réguas de recuperação: <a href="guia:crm/automacoes-recuperar-vendas#historico">veja o histórico</a> e <a href="guia:crm/automacoes-recuperar-vendas#excluir">como excluir uma régua</a>.</p>'
+relacionados:
+  - crm/criar-automacao
+  - crm/automacoes-recuperar-vendas
+  - vendas/cupons
+  - crm/conectar-whatsapp

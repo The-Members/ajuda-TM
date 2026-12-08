@@ -1,0 +1,148 @@
+slug: financeiro/cancelar-conta-checkout
+area: financeiro
+idioma: pt
+titulo: Como cancelar a conta do checkout
+resumo: Peça o cancelamento da sua conta no checkout da TheMembers. O pedido é feito por e-mail, com os dados do titular da conta.
+resumo_busca: Encontre o nome e o e-mail do titular em Minha conta › Conta TheBank e peça o cancelamento por e-mail para suporte@thebank.com.br.
+palavras_chave:
+  - cancelar
+  - cancelamento
+  - cancelar conta
+  - encerrar conta
+  - fechar conta
+  - excluir conta do checkout
+  - conta do checkout
+  - conta thebank
+  - thebank
+  - suporte@thebank.com.br
+  - gerente de contas
+  - desativar checkout
+fatos:
+  - "Pedido por <b>e-mail</b>: suporte@thebank.com.br"
+  - Só o <b>dono</b> ou um <b>administrador</b> pode pedir
+  - Retorno em até <b>1 dia útil</b>
+  - Sua <b>plataforma</b> continua funcionando
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai encontrar os dados do titular da sua conta no checkout. Depois, vai pedir o cancelamento por e-mail.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Ser o dono ou um administrador da conta. Só essas pessoas podem pedir o cancelamento.
+          - Para ver os dados em <strong>Minha conta</strong>, ser <strong>Admin</strong> ou <strong>Diretoria</strong> da empresa.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Peça o cancelamento
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Minha conta</strong>
+            onde: Barra superior › nome da conta › Minha conta
+            blocos:
+              - tipo: texto
+                html: <p>No topo, à direita, clique no nome da sua conta. No menu, clique em <strong>Minha conta</strong>.</p>
+              - tipo: figura
+                imagem: barra-superior/4
+                formato: jpg
+                alt: Menu da conta aberto com Minha conta, Equipe da empresa, Notificações, Acessar plataforma, Tema e Desconectar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 12.8
+                    largura: 19
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Minha conta</strong>.
+          - titulo: Clique na aba <strong>Conta TheBank</strong>
+            onde: Minha conta › Conta TheBank
+            blocos:
+              - tipo: texto
+                html: <p>A aba mostra os dados da sua conta no checkout.</p>
+              - tipo: figura
+                imagem: cancelar-conta-checkout/1
+                formato: jpg
+                alt: "Minha conta, aba Conta TheBank, com Dados pessoais: Nome Completo e E-mail (dados de exemplo, outros dados ocultos)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.25
+                    topo: 19.4
+                    largura: 8.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Conta TheBank</strong>.
+          - titulo: Anote o nome e o e-mail do titular
+            onde: Minha conta › Conta TheBank › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Dados pessoais</strong>, anote o <strong>Nome Completo</strong> e o <strong>E-mail</strong>. Você vai usá-los no pedido.</p>
+              - tipo: figura
+                imagem: cancelar-conta-checkout/1
+                formato: jpg
+                alt: "Minha conta, aba Conta TheBank, com Dados pessoais: Nome Completo e E-mail (dados de exemplo, outros dados ocultos)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.5
+                    topo: 44.8
+                    largura: 12.62
+                    altura: 14.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome Completo</strong> e <strong>E-mail</strong> do titular da conta.
+          - titulo: Envie o pedido por e-mail
+            onde: Seu e-mail › suporte@thebank.com.br
+            blocos:
+              - tipo: texto
+                html: <p>Escreva para <strong>suporte@thebank.com.br</strong>. No e-mail, coloque:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "<strong>Nome do administrador</strong>: quem está pedindo."
+                  - "<strong>E-mail do titular da conta cadastrada</strong>: o e-mail que você anotou."
+                  - <strong>Motivo do cancelamento</strong>.
+                  - "<strong>Contato</strong>: um telefone ou e-mail para falar com você."
+          - titulo: Aguarde o contato
+            onde: Seu e-mail ou telefone
+            blocos:
+              - tipo: texto
+                html: <p>O seu gerente de contas fala com você em até 1 dia útil.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu pedido de cancelamento foi enviado. Agora é só aguardar o contato do gerente de contas.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso cancelar pelo painel?
+            html: <p>Não. O painel não tem um botão para isso. O pedido é feito só por e-mail.</p>
+          - pergunta: O que acontece com a minha plataforma?
+            html: '<p>Nada muda na plataforma: cursos e alunos continuam como estão. Você só não consegue mais ligar o checkout da TheMembers nos seus produtos. Para continuar vendendo, <a href="guia:produtos/criar-produto#checkout-externo">veja como usar um checkout de fora</a>.</p>'
+          - pergunta: Outra pessoa da equipe pode pedir?
+            html: <p>Não. O pedido precisa vir do dono ou de um administrador da conta.</p>
+relacionados:
+  - financeiro/sacar
+  - financeiro/conta-recebedora
+  - financeiro/conta-thebank
+  - produtos/criar-produto

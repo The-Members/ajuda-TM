@@ -1,0 +1,236 @@
+slug: mcp/acompanhar-ia
+area: mcp
+idioma: pt
+titulo: Como acompanhar o que a IA conectada faz e os limites de uso
+resumo: Veja, ao vivo, o que a IA conectada está fazendo na sua plataforma. Confira também quanto ela já usou e quais regras ela segue.
+resumo_busca: Em Construir com IA › MCP, veja a IA ao vivo, a Janela de 5 horas, as IAs conectadas e os Limites e segurança.
+palavras_chave:
+  - mcp
+  - ao vivo
+  - ias conectadas
+  - janela de 5 horas
+  - limite de uso
+  - mudanças
+  - ações hoje
+  - limites e segurança
+  - ritmo
+  - bloqueio
+  - registro
+  - o que a ia pode fazer
+  - construir com ia
+fatos:
+  - A tela atualiza <b>sozinha</b>
+  - Até <b>120 ações por minuto</b> por pessoa
+  - Um volume de mudanças a cada <b>5 horas</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ler a tela <strong>MCP</strong> depois de conectar uma IA. Ela mostra o que a IA faz, quanto já usou do limite e quais são as regras de segurança.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma IA conectada à sua conta. <a href="guia:mcp/conectar-ia">Veja como conectar o Claude, o ChatGPT ou o Cursor</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Veja a IA <strong>Ao vivo</strong>
+            onde: Menu › Construir com IA › MCP
+            blocos:
+              - tipo: texto
+                html: <p>Com uma IA conectada, a tela mostra <strong>Ao vivo</strong> e uma frase com o nome dela. Embaixo aparece a última coisa que ela fez, ou quando foi o último uso.</p>
+              - tipo: figura
+                imagem: acompanhar-ia/1
+                formato: jpg
+                alt: Tela MCP com a etiqueta Ao vivo, a frase O Claude está conectado à sua plataforma e a barra de uso no rodapé (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.14
+                    topo: 31.88
+                    largura: 83.61
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 10.14
+                    topo: 44.56
+                    largura: 62.04
+                    altura: 8.73
+                  - letra: C
+                    esquerda: 10.14
+                    topo: 64.62
+                    largura: 7.56
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: "<strong>Ao vivo</strong>: a tela atualiza sozinha."
+                  - letra: B
+                    html: O que a IA está fazendo agora.
+                  - letra: C
+                    html: "<strong>Conectar outra</strong>: liga mais um app de IA."
+                claro: true
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "<strong>acabou de se conectar à sua plataforma</strong>: a IA foi conectada agora."
+                  - "<strong>está trabalhando na sua plataforma</strong>: a IA fez algo nos últimos 2 minutos."
+                  - "<strong>está conectado à sua plataforma</strong>: a IA está ligada, mas parada."
+                  - "<strong>atingiu o limite da janela</strong>: as mudanças voltam aos poucos."
+          - titulo: Confira a <strong>Janela de 5 horas</strong>
+            onde: MCP › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>No rodapé, a barra <strong>Janela de 5 horas</strong> mostra quantas mudanças as IAs já fizeram e qual é o limite. Ao lado, você vê o ritmo por minuto e as <strong>ações hoje</strong>.</p>
+              - tipo: figura
+                imagem: acompanhar-ia/1
+                formato: jpg
+                alt: Rodapé da tela MCP com a barra Janela de 5 horas, o ritmo por minuto e o total de ações hoje (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.14
+                    topo: 91.5
+                    largura: 8.24
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 50.57
+                    topo: 92.51
+                    largura: 3.32
+                    altura: 5.38
+                  - letra: C
+                    esquerda: 57.34
+                    topo: 94.87
+                    largura: 14.9
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: "<strong>Janela de 5 horas</strong>: mudanças usadas e o limite."
+                  - letra: B
+                    html: Ritmo de ações por minuto.
+                  - letra: C
+                    html: "<strong>ações hoje</strong>: o total do dia."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> a mensagem <strong>Vai se renovando aos poucos. Você está tranquilo.</strong> quer dizer que há folga. Perto do limite, ela muda para <strong>Quase no limite</strong>.</p>
+          - titulo: Clique em <strong>IAs conectadas</strong>
+            onde: MCP › rodapé › IAs conectadas
+            blocos:
+              - tipo: texto
+                html: <p>Abre a lista de todas as IAs ligadas à conta. Cada linha mostra o app, a pessoa que conectou, a plataforma, as áreas liberadas e o último uso.</p>
+              - tipo: figura
+                imagem: acompanhar-ia/2
+                formato: jpg
+                alt: Painel IAs conectadas aberto com o título Uso por IA na janela de 5 horas e duas IAs na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.91
+                    topo: 92.75
+                    largura: 7.32
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 14.34
+                    topo: 37.16
+                    largura: 19.47
+                    altura: 8.73
+                  - letra: C
+                    esquerda: 84.12
+                    topo: 79.72
+                    largura: 7.9
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>IAs conectadas</strong>.
+                  - letra: B
+                    html: Uma IA conectada, com a pessoa, a plataforma, as áreas e o último uso.
+                  - letra: C
+                    html: "<strong>Desconectar</strong>: corta o acesso dessa IA."
+                claro: true
+          - titulo: Clique em <strong>Limites e segurança</strong>
+            onde: MCP › rodapé › Limites e segurança
+            blocos:
+              - tipo: texto
+                html: <p>Abre as 6 regras que toda IA conectada segue. Para fechar, clique fora do painel ou aperte <strong>Esc</strong>.</p>
+              - tipo: figura
+                imagem: acompanhar-ia/3
+                formato: jpg
+                alt: Painel Limites e segurança aberto com as regras Ritmo, Janela de 5 horas, Bloqueio, Dinheiro, Permissão e Registro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.89
+                    topo: 92.75
+                    largura: 10.86
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 11.88
+                    topo: 69.39
+                    largura: 25.79
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Limites e segurança</strong>.
+                  - letra: B
+                    html: As regras.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que a IA faz, quanto ela já usou e quais regras ela segue.</p>
+  - id: regras
+    rotulo: Referência
+    titulo: As regras de Limites e segurança
+    nota: null
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Regra
+          - O que quer dizer
+        linhas:
+          - - <strong>Ritmo</strong>
+            - Até 120 ações por minuto por pessoa e um limite por conta. Passou disso, a IA espera um pouco antes de continuar.
+          - - <strong>Janela de 5 horas</strong>
+            - Cada conta tem um volume de mudanças a cada 5 horas, que vai se renovando.
+          - - <strong>Bloqueio</strong>
+            - Uso fora do normal bloqueia a conexão na hora. A TheMembers pode desligar o acesso de qualquer IA.
+          - - <strong>Dinheiro</strong>
+            - Nenhuma IA saca, estorna ou muda preço já vendido. Ofertas criadas por ela nascem desligadas.
+          - - <strong>Permissão</strong>
+            - A IA só vê as áreas que você liberou. Apagar e mandar mensagem exigem permissão extra.
+          - - <strong>Registro</strong>
+            - Toda mudança fica registrada com quem pediu e por qual IA.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que a IA conectada pode fazer?
+            html: "<p>Só o que você liberou ao conectar. As áreas são: <strong>Conteúdo</strong>, <strong>Vídeos</strong>, <strong>Alunos</strong>, <strong>Relatórios</strong>, <strong>Ver vendas</strong>, <strong>Produtos e ofertas</strong>, <strong>Comunidade</strong>, <strong>Configurações</strong>, <strong>Integrações</strong>, <strong>Mentoria</strong>, <strong>Agentes de IA</strong> e <strong>CRM</strong>. As áreas que aparecem dependem da sua conta.</p>"
+          - pergunta: Apareceu Janela cheia. O que faço?
+            html: <p>Espere. As mudanças voltam aos poucos, e a tela mostra em quantos minutos a próxima leva libera. As consultas continuam funcionando.</p>
+          - pergunta: Apareceu Mudanças pausadas. Por quê?
+            html: <p>Muita coisa foi apagada em pouco tempo. Por segurança, as mudanças param até o horário que a tela mostra. As consultas continuam.</p>
+          - pergunta: Não vejo a barra de uso no rodapé. É normal?
+            html: <p>É. A barra só aparece com uma IA conectada e quando há dados de uso para mostrar.</p>
+relacionados:
+  - mcp/conectar-ia
+  - mcp/desconectar-ia
+  - primeiros-passos/ia-themembers
