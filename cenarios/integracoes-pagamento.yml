@@ -1,0 +1,30 @@
+# Grupo Pagamento com todos os checkouts liberados, e link de webhook com o endereço de produção no lugar do local.
+# Use como primeiro cenário da lista: a regra de encaminhar é genérica e as dos outros cenários passam na frente.
+ambiente:
+  NEXT_PUBLIC_API_URL: https://api.themembers.com.br
+respostas:
+  - rota: https://api.themembers.com.br/
+    encaminhar: http://localhost:8001
+  - rota: /api/auth/admin/organizations/checkoutsAvailable/
+    corpo:
+      - { id: 1, name: Appmax }
+      - { id: 2, name: Assiny }
+      - { id: 3, name: Braip }
+      - { id: 4, name: Celetus }
+      - { id: 5, name: Doppus }
+      - { id: 6, name: Eduzz }
+      - { id: 7, name: Greenn }
+      - { id: 8, name: GURU }
+      - { id: 9, name: HeroSpark }
+      - { id: 10, name: Hotmart }
+      - { id: 11, name: Hubla }
+      - { id: 12, name: Kirvano }
+      - { id: 13, name: Kiwify }
+      - { id: 14, name: Lia }
+      - { id: 15, name: Monetizze }
+      - { id: 16, name: OnProfit }
+      - { id: 17, name: PayT }
+      - { id: 18, name: Perfectpay }
+      - { id: 19, name: Ticto }
+      - { id: 20, name: Voomp }
+      - { id: 21, name: Yampi }

@@ -49,7 +49,7 @@ ondas:
         area: theapps
         estado: falta
       - slug: integracoes/hotmart
-        estado: rascunho
+        estado: publicado
   - nome: 3. Entregar o conteúdo
     motivo: "Prioridade do Gabriel: o aluno precisa receber e acessar o que comprou. Completa os guias de Plataformas da head de atendimento."
     guias:
@@ -177,42 +177,42 @@ ondas:
         area: integracoes
         estado: falta
       - slug: integracoes/kiwify
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/eduzz
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/monetizze
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/ticto
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/kirvano
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/hubla
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/perfectpay
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/braip
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/guru
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/greenn
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/yampi
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/appmax
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/herospark
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/doppus
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/payt
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/lia
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/assiny
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/celetus
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/onprofit
-        estado: rascunho
+        estado: publicado
       - slug: integracoes/voomp
-        estado: rascunho
+        estado: publicado

@@ -1,0 +1,184 @@
+slug: integracoes/celetus
+area: integracoes
+idioma: pt
+titulo: Como integrar a Celetus à área de membros
+resumo: Venda pela Celetus e libere o acesso na sua Área de membros. A conexão é feita no painel da Celetus, com o token da sua plataforma.
+resumo_busca: "Em Configurações › Integrações › Celetus: copie o token em Configurações › Tokens, cole em Apps › TheMembers no painel da Celetus, escolha TheMembers no produto da Celetus e crie o produto com o mesmo ID."
+palavras_chave:
+  - celetus
+  - integração
+  - integrar
+  - checkout de fora
+  - plataforma de pagamento
+  - token
+  - id do produto
+  - liberar acesso
+fatos:
+  - <b>1</b> token para copiar
+  - Conexão feita no <b>painel da Celetus</b>
+  - Produto com o <b>mesmo código</b> da Celetus
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>Celetus</strong>, seguir o quadro <strong>Checkout com Celetus</strong> e colar o token da sua plataforma no painel da Celetus.</p><p>Use quando você vende pela Celetus e entrega o conteúdo na TheMembers.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta na Celetus, com acesso às configurações dela.
+          - O código (ID) do produto que você vende na Celetus.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: celetus/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: celetus/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>Celetus</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o grupo <strong>Pagamento</strong> e clique no cartão <strong>Celetus</strong>. A página da integração abre.</p>
+              - tipo: figura
+                imagem: celetus/2
+                formato: jpg
+                alt: Grupo Pagamento com o cartão Celetus
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.33
+                    topo: 72.22
+                    largura: 15.8
+                    altura: 21.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Celetus</strong>.
+                claro: true
+          - titulo: Copie o token da sua plataforma
+            onde: Área de membros › Configurações › Tokens
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Configurações</strong>, clique em <strong>Tokens</strong> e copie o token. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+              - tipo: figura
+                imagem: celetus/3
+                formato: jpg
+                alt: Página Celetus com o quadro Checkout com Celetus
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.22
+                    topo: 38.56
+                    largura: 35.76
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A instrução no quadro <strong>Checkout com Celetus</strong>.
+                claro: true
+          - titulo: Cole o token no painel da Celetus
+            onde: Painel da Celetus
+            blocos:
+              - tipo: texto
+                html: <p>No painel da Celetus, clique em <strong>Apps</strong> › <strong>TheMembers</strong> e cole o token.</p>
+          - titulo: Escolha a TheMembers no produto da Celetus
+            onde: Painel da Celetus
+            blocos:
+              - tipo: texto
+                html: <p>Na edição do produto, na seção de Área de Membros, escolha <strong>API pré-cadastrada</strong> › <strong>TheMembers</strong>.</p>
+          - titulo: Crie o produto com o código da Celetus
+            onde: Integrações › Celetus
+            blocos:
+              - tipo: texto
+                html: <p>Crie um produto com o checkout <strong>Celetus</strong>. Em <strong>Id do produto no checkout</strong>, cole o código que o produto tem na Celetus. <a href="guia:produtos/criar-produto#checkout-externo">Veja como criar um produto com um checkout de fora</a>.</p>
+              - tipo: figura
+                imagem: celetus/3
+                formato: jpg
+                alt: Página Celetus com a instrução sobre o produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.22
+                    topo: 46.56
+                    largura: 36.36
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A instrução no quadro <strong>Checkout com Celetus</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A Celetus avisa a TheMembers a cada compra, e o aluno recebe o acesso ao produto.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A página não tem botão de salvar. Está certo?
+            html: <p>Sim. A página <strong>Celetus</strong> só mostra as instruções. A conexão é feita no painel da Celetus.</p>
+          - pergunta: Qual token eu uso?
+            html: <p>O token da sua Área de membros, em <strong>Configurações</strong> › <strong>Tokens</strong>. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+          - pergunta: Vendo mais de um produto na Celetus. O que muda?
+            html: <p>Crie um produto na TheMembers para cada produto da Celetus, cada um com o seu código. O token é o mesmo.</p>
+          - pergunta: Não achei o cartão da Celetus. E agora?
+            html: <p>O grupo <strong>Pagamento</strong> mostra só os checkouts liberados para a sua conta. Fale com o suporte para liberar a Celetus.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/tokens
+  - produtos/criar-produto
+  - produtos/entregaveis
