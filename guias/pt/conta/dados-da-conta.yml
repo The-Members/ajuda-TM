@@ -1,0 +1,286 @@
+slug: conta/dados-da-conta
+area: conta
+idioma: pt
+titulo: Como editar os dados da sua conta
+resumo: Atualize a sua foto, o seu nome, o seu e-mail, o seu celular, o seu documento e o seu endereço.
+resumo_busca: Em Minha conta › Dados da conta, mude a foto de perfil, os dados gerais, os dados pessoais e o endereço. Trocar e-mail ou celular pede um código.
+palavras_chave:
+  - minha conta
+  - dados da conta
+  - perfil
+  - foto de perfil
+  - trocar e-mail
+  - mudar e-mail
+  - trocar celular
+  - mudar telefone
+  - nome
+  - CPF
+  - CNPJ
+  - razão social
+  - endereço
+  - CEP
+  - confirme a alteração
+  - código de segurança
+fatos:
+  - Foto de <b>180 x 180</b>
+  - Trocar e-mail ou celular pede <b>código</b>
+  - "<b>3</b> blocos: gerais, pessoais e endereço"
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir <strong>Minha conta</strong> e atualizar os seus dados. Se trocar o e-mail ou o celular, vai confirmar com um código.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso à caixa de entrada do seu e-mail atual, se for trocar o e-mail ou o celular.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Minha conta</strong>
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto superior direito. Depois, clique em <strong>Minha conta</strong>. A página abre na aba <strong>Dados da conta</strong>.</p>
+              - tipo: figura
+                imagem: dados-da-conta/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Minha conta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 11.72
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Minha conta</strong>.
+                claro: true
+          - titulo: Troque a <strong>Foto de perfil</strong>, se quiser
+            onde: Barra superior › nome da conta › Minha conta › Dados da conta
+            blocos:
+              - tipo: texto
+                html: <p>Arraste a imagem para o quadro da foto ou clique nele e escolha o arquivo. O tamanho recomendado é 180 x 180.</p>
+              - tipo: figura
+                imagem: dados-da-conta/2
+                formato: jpg
+                alt: "Minha conta na aba Dados da conta com a Foto de perfil e os Dados gerais: Nome, Sobrenome, Email, Celular e Website (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.46
+                    topo: 44.78
+                    largura: 30.72
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Foto de perfil</strong>.
+                claro: true
+          - titulo: Atualize os <strong>Dados gerais</strong>
+            onde: Barra superior › nome da conta › Minha conta › Dados da conta
+            blocos:
+              - tipo: texto
+                html: <p>Corrija <strong>Nome</strong>, <strong>Sobrenome</strong>, <strong>Email</strong>, <strong>Celular</strong> e <strong>Website</strong>.</p>
+              - tipo: figura
+                imagem: dados-da-conta/6
+                formato: jpg
+                alt: "Minha conta na aba Dados da conta com a Foto de perfil e os Dados gerais: Nome, Sobrenome, Email, Celular e Website (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.49
+                    topo: 25.33
+                    largura: 23.04
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 46.49
+                    topo: 36.22
+                    largura: 46.36
+                    altura: 5.78
+                  - letra: C
+                    esquerda: 46.49
+                    topo: 47.11
+                    largura: 46.36
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campos <strong>Nome</strong> e <strong>Sobrenome</strong>.
+                  - letra: B
+                    html: Campo <strong>Email</strong>.
+                  - letra: C
+                    html: Campo <strong>Celular</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Use um e-mail e um celular válidos. É por eles que a TheMembers fala com você e envia os códigos de acesso.</p>
+          - titulo: Atualize os <strong>Dados pessoais</strong>
+            onde: Barra superior › nome da conta › Minha conta › Dados da conta
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Sou pessoa física</strong> ou <strong>Sou pessoa jurídica</strong>. Preencha <strong>CPF/CNPJ</strong>. Se for pessoa jurídica, preencha também a <strong>Razão social</strong>.</p>
+              - tipo: figura
+                imagem: dados-da-conta/3
+                formato: jpg
+                alt: Aba Dados da conta rolada até Dados pessoais e Endereço, com o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.42
+                    topo: 16.61
+                    largura: 0.9
+                    altura: 1.44
+                  - letra: B
+                    esquerda: 46.49
+                    topo: 29.78
+                    largura: 46.36
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: <strong>Sou pessoa física</strong> ou <strong>Sou pessoa jurídica</strong>.
+                  - letra: B
+                    html: Campo <strong>CPF/CNPJ</strong>.
+                claro: true
+          - titulo: Atualize o <strong>Endereço</strong>
+            onde: Barra superior › nome da conta › Minha conta › Dados da conta
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>CEP</strong>. Confira <strong>Rua</strong>, <strong>Bairro</strong>, <strong>Estado</strong> e <strong>Cidade</strong>. Preencha <strong>Número</strong> e <strong>Complemento</strong>.</p>
+              - tipo: figura
+                imagem: dados-da-conta/3
+                formato: jpg
+                alt: Aba Dados da conta rolada até Dados pessoais e Endereço, com o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.49
+                    topo: 47.11
+                    largura: 46.36
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>CEP</strong>.
+                claro: true
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Barra superior › nome da conta › Minha conta › Dados da conta
+            blocos:
+              - tipo: texto
+                html: <p>No fim da página, clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: dados-da-conta/5
+                formato: jpg
+                alt: Aba Dados da conta rolada até Dados pessoais e Endereço, com o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.64
+                    topo: 90.44
+                    largura: 11.94
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Dados Atualizados com sucesso</strong>. Se você trocou o e-mail ou o celular, siga a seção abaixo.</p>
+  - id: confirmar
+    rotulo: Confirmar
+    titulo: Confirme a troca de e-mail ou celular
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Pegue o código no seu e-mail
+            onde: Sua caixa de entrada
+            blocos:
+              - tipo: texto
+                html: <p>Ao salvar, abre a janela <strong>Confirme a alteração</strong>. O painel envia um código de 6 dígitos para o seu e-mail atual.</p>
+              - tipo: figura
+                imagem: dados-da-conta/4
+                formato: jpg
+                alt: Janela Confirme a alteração com o campo do código de 6 dígitos e os botões Reenviar código e Confirmar (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.1
+                    topo: 34.83
+                    largura: 31.81
+                    altura: 7.44
+                legenda:
+                  - letra: A
+                    html: Janela <strong>Confirme a alteração</strong>, com o e-mail que recebeu o código.
+                claro: true
+          - titulo: Digite o código e clique em <strong>Confirmar</strong>
+            onde: Barra superior › nome da conta › Minha conta › Dados da conta › Confirme a alteração
+            blocos:
+              - tipo: texto
+                html: <p>Digite os 6 dígitos e clique em <strong>Confirmar</strong>. Se o código não chegou, clique em <strong>Reenviar código</strong>.</p>
+              - tipo: figura
+                imagem: dados-da-conta/4
+                formato: jpg
+                alt: Janela Confirme a alteração com o campo do código de 6 dígitos e os botões Reenviar código e Confirmar (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.78
+                    topo: 57.17
+                    largura: 10.08
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 56.58
+                    topo: 57.17
+                    largura: 7.65
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: <strong>Reenviar código</strong>.
+                  - letra: B
+                    html: Botão <strong>Confirmar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O novo e-mail ou celular foi salvo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que o painel pediu um código para salvar?
+            html: <p>Porque você trocou o e-mail ou o celular. O código vai para o seu e-mail atual e protege a sua conta.</p>
+          - pergunta: Apareceu “CPF inválido!” ou “CNPJ inválido!”. O que faço?
+            html: <p>Confira os números do documento e salve de novo.</p>
+          - pergunta: Apareceu “CEP não encontrado”. O que faço?
+            html: <p>Confira o CEP. Se estiver certo, preencha a rua, o bairro, o estado e a cidade à mão.</p>
+          - pergunta: Esses dados são os mesmos do cadastro para receber?
+            html: <p>Não. Os dados para receber ficam na aba <strong>Conta TheBank</strong>. <a href="guia:financeiro/conta-thebank">Veja os dados da sua Conta TheBank</a>.</p>
+          - pergunta: Onde mudo o nome da minha organização?
+            html: <p>Na aba <strong>Plano</strong>. <a href="guia:conta/plano">Veja como ver o seu plano</a>.</p>
+relacionados:
+  - conta/plano
+  - conta/entrar-com-codigo
+  - conta/notificacoes
+  - financeiro/conta-thebank

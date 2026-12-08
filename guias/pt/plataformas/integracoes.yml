@@ -1,0 +1,280 @@
+slug: plataformas/integracoes
+area: plataformas
+idioma: pt
+titulo: Como conectar uma integração à área de membros
+resumo: Ligue a sua Área de membros a outras ferramentas, como Hotmart, Eduzz ou Panda Video.
+resumo_busca: "Em Configurações › Integrações, escolha a ferramenta e siga as instruções da página dela: copie o link ou preencha os dados e salve."
+palavras_chave:
+  - integrações
+  - integração
+  - conectar
+  - hotmart
+  - eduzz
+  - kiwify
+  - greenn
+  - guru
+  - digital manager guru
+  - hubla
+  - doppus
+  - lia
+  - ticto
+  - cloudflare
+  - panda video
+  - vimeo
+  - theaccess
+  - webhook
+  - link de webhook
+  - plataforma de pagamento
+  - plataforma de vídeo
+fatos:
+  - <b>13</b> ferramentas
+  - "<b>3</b> grupos: Integrações internas, Pagamento e Plataformas de vídeo"
+  - Cada ferramenta tem a <b>sua página</b> de instruções
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a tela <strong>Integrações</strong>, escolher a ferramenta que usa e seguir as instruções dela.</p><p>Use quando vende por outra plataforma, como Hotmart, ou guarda os vídeos fora da TheMembers.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta na outra ferramenta, com acesso às configurações dela.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: integracoes/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 23
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: integracoes/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 34.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+          - titulo: Encontre a ferramenta
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>As ferramentas ficam em três grupos. Desça a tela para ver todos.</p>
+              - tipo: figura
+                imagem: integracoes/2
+                formato: jpg
+                alt: Lista de integrações nos grupos Pagamento e Plataformas de vídeo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 10
+                    largura: 7.25
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 28.62
+                    topo: 89.6
+                    largura: 14.5
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Pagamento</strong>: plataformas onde você vende, como Hotmart, Eduzz e Kiwify."
+                  - letra: B
+                    html: "<strong>Plataformas de vídeo</strong>: CloudFlare, Panda Video e Vimeo."
+              - tipo: tabela
+                cabecalho:
+                  - Grupo
+                  - Ferramentas
+                linhas:
+                  - - <strong>Integrações internas</strong>
+                    - TheAccess
+                  - - <strong>Pagamento</strong>
+                    - Doppus, Eduzz, Greenn, GURU, Hotmart, Hubla, Kiwify, Lia, Ticto
+                  - - <strong>Plataformas de vídeo</strong>
+                    - CloudFlare, Panda Video, Vimeo
+              - tipo: aviso
+                estilo: info
+                html: "<p>No topo, em <strong>Integrações internas</strong>, fica o <strong>TheAccess</strong>: ele deixa os alunos entrarem com o login do seu próprio site.</p>"
+          - titulo: Clique no cartão da ferramenta
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: "<p>Clique no cartão da ferramenta que você usa. Exemplo: <strong>Hotmart</strong>. A página dela abre.</p>"
+              - tipo: figura
+                imagem: integracoes/2
+                formato: jpg
+                alt: Grupo Pagamento com o cartão da Hotmart
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.88
+                    topo: 38.4
+                    largura: 22
+                    altura: 24
+                legenda:
+                  - letra: A
+                    html: Cartão da <strong>Hotmart</strong>.
+          - titulo: Leia as instruções da ferramenta
+            onde: Integrações › Hotmart
+            blocos:
+              - tipo: texto
+                html: <p>Cada ferramenta tem as suas instruções. Siga os passos do quadro, na ordem.</p>
+              - tipo: figura
+                imagem: integracoes/3
+                formato: jpg
+                alt: Página da Hotmart com o quadro de instruções
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 37.2
+                    largura: 45
+                    altura: 26.8
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Checkout com Hotmart</strong>, com os passos.
+              - tipo: aviso
+                estilo: info
+                html: <p>Precisa de mais ajuda? No quadro, clique em <strong>Clique aqui</strong> para abrir o tutorial da ferramenta.</p>
+          - titulo: Copie o link, se a página mostrar um
+            onde: Integrações › Hotmart
+            blocos:
+              - tipo: texto
+                html: <p>Clique no ícone de copiar no fim do campo. Cole o link nas configurações da outra ferramenta.</p>
+              - tipo: figura
+                imagem: integracoes/3
+                formato: jpg
+                alt: Página da Hotmart com o link para copiar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.62
+                    topo: 47.4
+                    largura: 42.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Link da sua plataforma e ícone de copiar.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Na Hotmart, crie antes um plano com o mesmo código de produto (SKU) da Hotmart, como pede o quadro.</p>
+          - titulo: Ou preencha os dados e clique em <strong>Salvar</strong>
+            onde: Integrações › CloudFlare
+            blocos:
+              - tipo: texto
+                html: <p>Algumas ferramentas, como <strong>CloudFlare</strong> e <strong>TheAccess</strong>, pedem dados da sua conta nela. Copie esses dados da outra ferramenta, cole nos campos e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: integracoes/4
+                formato: jpg
+                alt: Página do CloudFlare com os campos Token e Id da conta e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 43
+                    largura: 87.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 52.8
+                    largura: 87.62
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 89.38
+                    topo: 64.8
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Token</strong>.
+                  - letra: B
+                    html: Campo <strong>Id da conta</strong>.
+                  - letra: C
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Clique em <strong>Voltar</strong>
+            onde: Integrações › CloudFlare
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Voltar</strong> para ver a lista de novo e conectar outra ferramenta.</p>
+              - tipo: figura
+                imagem: integracoes/4
+                formato: jpg
+                alt: Página do CloudFlare com o link Voltar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 10.4
+                    largura: 5.62
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Link <strong>Voltar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A sua Área de membros está conectada à ferramenta.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Tenho mais de uma Área de membros. Preciso conectar em cada uma?
+            html: <p>Sim. Cada Área de membros tem a sua tela <strong>Integrações</strong> e o seu próprio link. Repita os passos em cada uma.</p>
+          - pergunta: Não achei a ferramenta que eu uso. E agora?
+            html: <p>Só as ferramentas da lista podem ser conectadas por esta tela. Fale com o suporte para saber se há outro caminho.</p>
+          - pergunta: Cliquei em uma ferramenta por engano. Mudou alguma coisa?
+            html: <p>Não. Abrir a página não muda nada. Só copiar o link para a outra ferramenta ou clicar em <strong>Salvar</strong> faz a conexão.</p>
+relacionados:
+  - plataformas/idiomas
+  - plataformas/dominio
+  - plataformas/area-de-membros
+  - primeiros-passos/antes-de-lancar

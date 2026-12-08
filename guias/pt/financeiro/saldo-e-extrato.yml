@@ -1,0 +1,323 @@
+slug: financeiro/saldo-e-extrato
+area: financeiro
+idioma: pt
+titulo: Como ver o seu saldo e o histórico de saques
+resumo: Veja quanto você pode sacar, quanto ainda vai receber e todos os saques que você já pediu.
+resumo_busca: Em Vendas › Carteira, veja o saldo disponível para saque, o valor a receber, a reserva de segurança e o histórico de saques, e exporte o relatório.
+palavras_chave:
+  - saldo
+  - carteira
+  - extrato
+  - histórico de saques
+  - disponível para saque
+  - saldo total
+  - valor a receber
+  - reserva de segurança
+  - status do saque
+  - em aprovação
+  - exportar relatório
+  - relatório de saques
+  - saldo nacional
+  - saldo internacional
+fatos:
+  - "<b>2</b> valores: disponível e a receber"
+  - <b>4</b> status de saque
+  - Relatório em <b>CSV</b> e <b>XLSX</b> por e-mail
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a <strong>Carteira</strong> e entender cada valor do seu saldo. Depois, vai ver os saques que já pediu e exportar um relatório.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cadastro do checkout concluído. <a href="guia:financeiro/cadastro-para-receber">Veja como concluir o cadastro</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Carteira</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Carteira</strong>.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/1
+                formato: jpg
+                alt: Aba Carteira com os cartões Disponível para saque, Valor a receber e Conta recebedora (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.58
+                    topo: 20.89
+                    largura: 6.65
+                    altura: 6.67
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Carteira</strong>.
+                claro: true
+          - titulo: Veja o <strong>Disponível para saque</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>O primeiro cartão mostra quanto você pode sacar agora. Passe o mouse no <strong>i</strong> para ver a explicação do valor.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/1
+                formato: jpg
+                alt: Aba Carteira com os cartões Disponível para saque, Valor a receber e Conta recebedora (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 54
+                    largura: 14.04
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 16.6
+                    topo: 61.11
+                    largura: 14.04
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 16.6
+                    topo: 63.33
+                    largura: 14.04
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: "<strong>Disponível para saque</strong>: o valor que você pode sacar agora."
+                  - letra: B
+                    html: "<strong>Reserva de segurança</strong>: parte do saldo guardada por segurança."
+                  - letra: C
+                    html: "<strong>Saldo total</strong>: todo o saldo da sua conta."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O <strong>Disponível para saque</strong> pode ser menor que o <strong>Saldo total</strong>. A diferença vem da reserva de segurança e dos saques em aberto.</p>
+          - titulo: Veja o <strong>Valor a receber</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>O segundo cartão mostra o dinheiro de vendas que ainda não foi liberado para saque.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/1
+                formato: jpg
+                alt: Aba Carteira com os cartões Disponível para saque, Valor a receber e Conta recebedora (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 80.44
+                    largura: 9.8
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: <strong>Valor a receber</strong>.
+                claro: true
+          - titulo: Confira o <strong>Histórico de saques</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>Role a página. Cada linha é um saque. Ela mostra <strong>Solicitado em</strong>, <strong>ID</strong>, <strong>Conta</strong>, <strong>Valor</strong>, <strong>Status</strong> e <strong>Liberação</strong>.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/2
+                formato: jpg
+                alt: Aba Carteira rolada até o Histórico de saques, com a busca, os filtros, o botão Exportar relatório e a lista de saques (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 47.89
+                    largura: 70.69
+                    altura: 4.44
+                  - letra: B
+                    esquerda: 63.32
+                    topo: 65.72
+                    largura: 12.96
+                    altura: 6.67
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Histórico de saques</strong>.
+                  - letra: B
+                    html: Coluna <strong>Status</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Sem saques, a lista mostra <strong>Nenhum saque para mostrar</strong>.</p>
+          - titulo: Veja o <strong>Status</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>O status diz em que ponto está cada saque:</p>
+              - tipo: estados
+                itens:
+                  - estilo: neutro
+                    titulo: Em andamento
+                    itens:
+                      - "<strong>Em aprovação</strong>: o pedido está em análise."
+                      - "<strong>Processando</strong>: o dinheiro está a caminho da sua conta."
+                  - estilo: ok
+                    titulo: Deu certo
+                    itens:
+                      - "<strong>Concluído</strong>: o dinheiro foi enviado para a sua conta."
+                  - estilo: bad
+                    titulo: Não deu certo
+                    itens:
+                      - "<strong>Negado</strong>: o saque não foi aprovado."
+              - tipo: figura
+                imagem: saldo-e-extrato/2
+                formato: jpg
+                alt: Aba Carteira rolada até o Histórico de saques, com a busca, os filtros, o botão Exportar relatório e a lista de saques (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.32
+                    topo: 65.72
+                    largura: 12.96
+                    altura: 6.67
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Status</strong>.
+                claro: true
+          - titulo: Filtre a lista
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>Use <strong>Buscar saques...</strong> para procurar um saque. Use <strong>Filtrar período</strong>, <strong>Conta</strong> e <strong>Status</strong> para ver só uma parte da lista. Para tirar os filtros, clique em <strong>Limpar</strong>.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/2
+                formato: jpg
+                alt: Aba Carteira rolada até o Histórico de saques, com a busca, os filtros, o botão Exportar relatório e a lista de saques (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 52.78
+                    largura: 17.5
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 16.6
+                    topo: 59
+                    largura: 17.5
+                    altura: 6.22
+                  - letra: C
+                    esquerda: 36.67
+                    topo: 60.33
+                    largura: 3.57
+                    altura: 3.56
+                  - letra: D
+                    esquerda: 43.71
+                    topo: 60.33
+                    largura: 3.67
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar saques...</strong>.
+                  - letra: B
+                    html: <strong>Filtrar período</strong>.
+                  - letra: C
+                    html: Filtro <strong>Conta</strong>.
+                  - letra: D
+                    html: Filtro <strong>Status</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe quanto tem para sacar e como estão os seus saques.</p>
+  - id: exportar
+    rotulo: Exportar
+    titulo: Exporte o histórico de saques
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Exportar relatório</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No quadro <strong>Histórico de saques</strong>, clique em <strong>Exportar relatório</strong>. O relatório usa os filtros que estão na lista.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/2
+                formato: jpg
+                alt: Aba Carteira rolada até o Histórico de saques, com a busca, os filtros, o botão Exportar relatório e a lista de saques (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.63
+                    topo: 52.78
+                    largura: 12.58
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Exportar relatório</strong>.
+                claro: true
+          - titulo: Confira os filtros e confirme
+            onde: Menu › Vendas › Carteira › Exportar relatório
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Filtros aplicados</strong>, veja a busca, o período, a conta, o status e a ordenação. Depois, clique em <strong>Exportar relatório</strong>.</p>
+              - tipo: figura
+                imagem: saldo-e-extrato/3
+                formato: jpg
+                alt: Janela Exportar relatório com os Filtros aplicados e os botões Cancelar e Exportar relatório
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.49
+                    topo: 34.56
+                    largura: 39.03
+                    altura: 4
+                  - letra: B
+                    esquerda: 58.74
+                    topo: 71.22
+                    largura: 10.77
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: "<strong>Filtros aplicados</strong>: o que vai entrar no relatório."
+                  - letra: B
+                    html: Botão <strong>Exportar relatório</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Relatório de saques solicitado</strong>. Você recebe no e-mail de cadastro os links para baixar os arquivos CSV e XLSX.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que o Disponível para saque é menor que o Saldo total?
+            html: <p>Parte do saldo pode estar na <strong>Reserva de segurança</strong> ou em saques em aberto. Passe o mouse no <strong>i</strong> para ver a explicação. Para ver a conta completa, clique em <strong>Ver detalhes de Auditoria</strong>. <a href="guia:financeiro/auditoria-carteira">Veja como conferir a reserva de segurança</a>.</p>
+          - pergunta: O botão Quero receber agora está cinza. Por quê?
+            html: <p>Esse botão ainda não está disponível. O valor a receber entra no saldo disponível quando as vendas são liberadas.</p>
+          - pergunta: Vejo Saldo Nacional e Saldo Internacional. O que é isso?
+            html: <p>Aparece quando a venda internacional está ativa na sua conta. O <strong>Saldo Internacional</strong> fica separado do <strong>Saldo Nacional</strong>.</p>
+          - pergunta: Apareceu “Não foi possível exibir o saldo”. O que faço?
+            html: <p>Recarregue a página e tente de novo. Se continuar, fale com o atendimento pelo chat do painel.</p>
+          - pergunta: Já pedi um relatório e não consigo pedir outro. Por quê?
+            html: <p>O painel gera um relatório por vez. A mensagem <strong>Já existe um relatório sendo gerado</strong> some quando o relatório anterior fica pronto.</p>
+relacionados:
+  - financeiro/sacar
+  - financeiro/auditoria-carteira
+  - financeiro/conta-recebedora
+  - vendas/historico-vendas

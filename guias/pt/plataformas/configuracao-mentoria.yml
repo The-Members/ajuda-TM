@@ -1,0 +1,247 @@
+slug: plataformas/configuracao-mentoria
+area: plataformas
+idioma: pt
+titulo: Como editar os dados de um programa de mentoria
+resumo: Mude o nome, a descrição, o estado e as imagens do portal de um programa de mentoria já criado.
+resumo_busca: "Edite um programa em Mentorias › Editar (aba Configuração): nome, descrição, estado e imagens."
+palavras_chave:
+  - mentoria
+  - mentorias
+  - configuração
+  - editar mentoria
+  - editar programa
+  - nome da mentoria
+  - descrição
+  - estado
+  - rascunho
+  - ativa
+  - arquivada
+  - arquivar mentoria
+  - capa do portal
+  - logótipo
+  - logo
+  - remover imagem
+  - salvar alterações
+fatos:
+  - Só o <b>nome</b> é obrigatório
+  - "Estados: <b>Rascunho</b>, <b>Ativa</b> e <b>Arquivada</b>"
+  - Imagens de até <b>2 MB</b>
+  - Nada muda até <b>Salvar alterações</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai mudar os dados de um programa de mentoria: nome, descrição, estado e imagens do portal do aluno.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria criado. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - Se for trocar imagens, os arquivos em JPEG, PNG, WebP ou GIF, com até 2 MB cada.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Editar
+            onde: Mentorias › Mentorias › Lista de mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Na <strong>Lista de mentorias</strong>, clique em <strong>Editar</strong> na linha do programa.</p>
+              - tipo: figura
+                imagem: abas-mentorias/1
+                formato: jpg
+                alt: Lista de mentorias com o botão Editar em cada linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87
+                    topo: 49.4
+                    largura: 4.75
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Editar</strong>: abre a aba <strong>Configuração</strong> do programa."
+              - tipo: aviso
+                estilo: info
+                html: <p>Já está dentro do programa? Clique na aba <strong>Configuração</strong>.</p>
+          - titulo: Mude o nome
+            onde: Mentorias › programa › Configuração › Dados da mentoria
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, apague o nome atual e digite o novo.</p>
+              - tipo: figura
+                imagem: configuracao-mentoria/1
+                formato: jpg
+                alt: Aba Configuração do programa com o campo Nome e Opções avançadas fechado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44
+                    topo: 39
+                    largura: 10.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 61.8
+                    largura: 87.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configuração</strong>.
+                  - letra: B
+                    html: "<strong>Nome</strong>: o único campo obrigatório."
+          - titulo: Abra as opções avançadas
+            onde: Mentorias › programa › Configuração › Dados da mentoria
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Opções avançadas</strong>. Ali ficam a descrição, o estado e as imagens.</p>
+              - tipo: figura
+                imagem: configuracao-mentoria/1
+                formato: jpg
+                alt: Aba Configuração com Opções avançadas fechado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 71.8
+                    largura: 87.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Opções avançadas</strong>: mostra os outros campos."
+          - titulo: Mude a descrição
+            onde: Mentorias › programa › Configuração › Opções avançadas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição</strong>, escreva em poucas linhas o que o programa oferece.</p>
+              - tipo: figura
+                imagem: configuracao-mentoria/2
+                formato: jpg
+                alt: Opções avançadas abertas com os campos Descrição e Estado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 22
+                    largura: 85.12
+                    altura: 18.8
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição</strong> do programa.
+          - titulo: Escolha o estado
+            onde: Mentorias › programa › Configuração › Opções avançadas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Estado</strong>, escolha <strong>Rascunho</strong>, <strong>Ativa</strong> ou <strong>Arquivada</strong>.</p>
+              - tipo: figura
+                imagem: configuracao-mentoria/2
+                formato: jpg
+                alt: Campo Estado com a opção Ativa escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 41.2
+                    largura: 85.12
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Estado</strong>: <strong>Rascunho</strong>, <strong>Ativa</strong> ou <strong>Arquivada</strong>. Ele aparece na coluna <strong>Estado</strong> da <strong>Lista de mentorias</strong>."
+          - titulo: Troque ou remova uma imagem
+            onde: Mentorias › programa › Configuração › Opções avançadas › Imagens para o portal do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Para trocar, clique no botão abaixo da caixa e escolha a nova imagem.</p>
+              - tipo: texto
+                html: <p>Se abrir a janela <strong>Recortar imagem</strong>, ajuste e clique em <strong>Aplicar recorte</strong>.</p>
+              - tipo: texto
+                html: <p>Para tirar a imagem, clique em <strong>Remover imagem</strong>.</p>
+              - tipo: figura
+                imagem: configuracao-mentoria/3
+                formato: jpg
+                alt: Capa do portal com a medida recomendada, o botão de escolher arquivo e Remover imagem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 8.6
+                    largura: 71
+                    altura: 52.2
+                  - letra: B
+                    esquerda: 9.62
+                    topo: 60.6
+                    largura: 8.25
+                    altura: 5.2
+                  - letra: C
+                    esquerda: 45.62
+                    topo: 60.4
+                    largura: 11.62
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Capa do portal</strong>: formato 5:2, recomendado 1500 × 600 px."
+                  - letra: B
+                    html: Botão para escolher a nova imagem.
+                  - letra: C
+                    html: "<strong>Remover imagem</strong>: tira a imagem ao salvar. Mudou de ideia? Clique em <strong>Desfazer remoção</strong>."
+              - tipo: aviso
+                estilo: info
+                html: "<p>Role a página para ver as outras imagens: <strong>Logótipo</strong>, <strong>Imagem quadrada (1:1)</strong>, <strong>Imagem panorâmica (16:9)</strong> e <strong>Imagem vertical (9:16)</strong>. Todas funcionam do mesmo jeito.</p>"
+          - titulo: Clique em Salvar alterações
+            onde: Mentorias › programa › Configuração
+            blocos:
+              - tipo: texto
+                html: <p>No fim da página, clique em <strong>Salvar alterações</strong>.</p>
+              - tipo: figura
+                imagem: configuracao-mentoria/4
+                formato: jpg
+                alt: Fim da aba Configuração com Imagem vertical e os botões Cancelar e Salvar alterações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 86
+                    largura: 12.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Salvar alterações</strong>: grava tudo o que você mudou."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os novos dados do programa estão salvos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: E se eu clicar em Cancelar?
+            html: <p>Você volta para a <strong>Lista de mentorias</strong>. Nada do que você mudou é salvo.</p>
+          - pergunta: Onde vejo o estado de cada programa?
+            html: <p>Na <strong>Lista de mentorias</strong>, na coluna <strong>Estado</strong>.</p>
+          - pergunta: Posso apagar o programa por aqui?
+            html: <p>Não. A aba <strong>Configuração</strong> só edita os dados. Para apagar, use <strong>Remover</strong> na <strong>Lista de mentorias</strong>. Só clique se tiver certeza.</p>
+relacionados:
+  - plataformas/alunos-mentoria
+  - plataformas/criar-mentoria
+  - plataformas/entregaveis-mentoria
+  - plataformas/abas-mentorias

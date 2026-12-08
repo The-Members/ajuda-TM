@@ -1,0 +1,558 @@
+slug: plataformas/entregaveis-mentoria
+area: plataformas
+idioma: pt
+titulo: Como configurar os entregáveis da mentoria
+resumo: "Entregáveis são o que o aluno recebe no portal da mentoria: reuniões, tarefas e um grupo no WhatsApp. Veja onde ficam e como criar cada um."
+resumo_busca: "A aba Entregáveis do programa de mentoria: reuniões, tarefas e grupo do WhatsApp."
+palavras_chave:
+  - entregáveis
+  - entregável
+  - mentoria
+  - programa de mentoria
+  - tarefa
+  - nova tarefa
+  - gerenciar tarefas
+  - envios
+  - grupo whatsapp
+  - whatsapp
+  - reunião em grupo
+  - reunião individual
+  - portal do aluno
+fatos:
+  - <b>4</b> tipos de entregável
+  - "Tarefas: <b>quantas quiser</b>"
+  - O tipo <b>não muda</b> depois de criado
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ver os entregáveis de um programa de mentoria. Depois, vai criar uma tarefa e o grupo do WhatsApp.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria criado. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - 'Para o grupo do WhatsApp: um número conectado. <a href="guia:plataformas/grupos-abas">Veja as abas de Grupos</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ver os entregáveis
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o programa
+            onde: Mentorias › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Na lista de mentorias, clique no nome do programa.</p>
+              - tipo: figura
+                imagem: abas-mentorias/1
+                formato: jpg
+                alt: Lista de mentorias com o nome de um programa em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.75
+                    topo: 49.8
+                    largura: 10.88
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: O nome abre o programa.
+          - titulo: Veja as reuniões
+            onde: Mentorias › programa › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>O programa abre na aba <strong>Entregáveis</strong>. No topo ficam as reuniões.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/1
+                formato: jpg
+                alt: Aba Entregáveis com os cartões Reunião em grupo e Reunião individual (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.75
+                    topo: 39
+                    largura: 9.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 55.6
+                    largura: 45.5
+                    altura: 31.6
+                  - letra: C
+                    esquerda: 52.5
+                    topo: 55.6
+                    largura: 45.5
+                    altura: 31.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Entregáveis</strong>.
+                  - letra: B
+                    html: "<strong>Reunião em grupo</strong>: uma turma com horários fixos."
+                  - letra: C
+                    html: "<strong>Reunião individual</strong>: o aluno escolhe o mentor e o horário."
+              - tipo: aviso
+                estilo: info
+                html: <p>Cada botão de reunião abre uma página própria. Veja <a href="guia:plataformas/reuniao-em-grupo">como criar uma reunião em grupo</a>. Veja também <a href="guia:plataformas/reuniao-individual">como criar uma reunião individual</a>.</p>
+          - titulo: Veja o grupo e as tarefas
+            onde: Mentorias › programa › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Role a página para baixo. Clique em <strong>Ver lista</strong> para ver o que já foi criado.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/2
+                formato: jpg
+                alt: Cartões Grupo WhatsApp e Tarefas com as listas abertas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 48.2
+                    largura: 45.5
+                    altura: 47.6
+                  - letra: B
+                    esquerda: 52.5
+                    topo: 48.2
+                    largura: 45.5
+                    altura: 47.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Grupo WhatsApp</strong>: a comunidade da mentoria no WhatsApp."
+                  - letra: B
+                    html: "<strong>Tarefas</strong>: o que o aluno entrega no portal. Pode ter várias."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que a mentoria oferece. Veja abaixo como criar cada entregável.</p>
+  - id: criar-tarefa
+    rotulo: Outra tarefa
+    titulo: Criar uma tarefa
+    nota: "Peça ao aluno uma entrega: um texto, um link, um arquivo ou um formulário."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Nova tarefa
+            onde: Entregáveis › Tarefas
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Tarefas</strong>, clique em <strong>Nova tarefa</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/2
+                formato: jpg
+                alt: Cartão Tarefas com o botão Nova tarefa em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.12
+                    topo: 86.6
+                    largura: 6.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Nova tarefa</strong>: abre o painel <strong>Criar tarefa</strong>."
+          - titulo: Digite o título
+            onde: Entregáveis › Nova tarefa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Título</strong>, escreva o que o aluno deve entregar.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/3
+                formato: jpg
+                alt: Painel Criar tarefa com o campo Título em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 22.6
+                    largura: 49.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: '<strong>Título</strong>: por exemplo, "Entregar plano de ação da semana".'
+          - titulo: Escolha o formato da resposta
+            onde: Entregáveis › Nova tarefa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Formato da resposta</strong>, escolha como o aluno responde.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/3
+                formato: jpg
+                alt: Painel Criar tarefa com o campo Formato da resposta em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 33
+                    largura: 49.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>Texto</strong>, <strong>URL</strong>, <strong>Arquivo</strong> ou <strong>Formulário</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Com <strong>Formulário</strong>, escolha um formulário em <strong>Formulário vinculado</strong>. Cada formulário só pode ser usado em uma tarefa da mentoria. Veja <a href="guia:plataformas/formularios-mentoria">como criar formulários da mentoria</a>.</p>
+          - titulo: Escolha como a tarefa é concluída
+            onde: Entregáveis › Nova tarefa
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Como a tarefa é concluída?</strong>, escolha se o mentor revisa a entrega.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/3
+                formato: jpg
+                alt: Painel Criar tarefa com a forma de conclusão e as opções de reenvio em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 43.6
+                    largura: 49.62
+                    altura: 9.6
+                  - letra: B
+                    esquerda: 49
+                    topo: 54
+                    largura: 49.62
+                    altura: 22.6
+                legenda:
+                  - letra: A
+                    html: <strong>Exigir revisão do mentor</strong> ou <strong>Aprovar automaticamente ao enviar</strong>.
+                  - letra: B
+                    html: Marque se o aluno pode corrigir a resposta antes da revisão ou refazer depois de reprovado.
+          - titulo: Clique em Criar tarefa
+            onde: Entregáveis › Nova tarefa
+            blocos:
+              - tipo: texto
+                html: <p>Se quiser, abra <strong>Descrição (opcional)</strong> e explique a tarefa. Depois, clique em <strong>Criar tarefa</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/3
+                formato: jpg
+                alt: Painel Criar tarefa com o botão Criar tarefa em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 88.4
+                    largura: 9.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar tarefa</strong>: salva a tarefa."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tarefa aparece no portal do aluno assim que estiver ativa.</p>
+  - id: gerenciar-tarefas
+    rotulo: Outra tarefa
+    titulo: Acompanhar e editar tarefas
+    nota: Veja todas as tarefas, o que falta revisar e mude o título de uma tarefa.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Gerenciar tarefas
+            onde: Entregáveis › Tarefas
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Tarefas</strong>, clique em <strong>Gerenciar tarefas</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/2
+                formato: jpg
+                alt: Cartão Tarefas com o botão Gerenciar tarefas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.12
+                    topo: 86.6
+                    largura: 12.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Gerenciar tarefas</strong>: abre a lista de tarefas."
+          - titulo: Abra uma tarefa
+            onde: Entregáveis › Gerenciar tarefas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Todas</strong>, clique em <strong>Abrir</strong> na tarefa.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/4
+                formato: jpg
+                alt: Painel Gestão de tarefas com a lista Todas e a lista A revisar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 24.6
+                    largura: 45.25
+                    altura: 11.8
+                  - letra: B
+                    esquerda: 94
+                    topo: 29.4
+                    largura: 4.12
+                    altura: 5.2
+                  - letra: C
+                    esquerda: 49
+                    topo: 36.8
+                    largura: 49.62
+                    altura: 11.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Todas</strong>: cada tarefa mostra o status, o formato e quantos envios recebeu."
+                  - letra: B
+                    html: "<strong>Abrir</strong>: abre a tarefa."
+                  - letra: C
+                    html: "<strong>A revisar</strong>: as entregas que esperam a revisão do mentor."
+          - titulo: Mude o título e salve
+            onde: Entregáveis › Gerenciar tarefas › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Dados</strong>, mude o <strong>Título</strong>. Depois, clique em <strong>Salvar</strong>.</p>
+              - tipo: texto
+                html: <p>A aba <strong>Envios</strong> mostra as entregas recentes da tarefa.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/5
+                formato: jpg
+                alt: Painel da tarefa com as abas Dados e Envios, o campo Título e o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 20
+                    largura: 6
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 54.38
+                    topo: 20
+                    largura: 6.12
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 49
+                    topo: 42.6
+                    largura: 49.62
+                    altura: 9.6
+                  - letra: D
+                    esquerda: 92
+                    topo: 61.4
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Dados</strong>: o tipo e o título da tarefa."
+                  - letra: B
+                    html: "<strong>Envios</strong>: as entregas dos alunos."
+                  - letra: C
+                    html: "<strong>Título</strong>: o nome que o aluno vê."
+                  - letra: D
+                    html: "<strong>Salvar</strong>: guarda a mudança."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Excluir entregável</strong> apaga a tarefa. Só clique se quiser apagá-la.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tarefa aparece com o título novo na lista e no portal do aluno.</p>
+  - id: grupo-whatsapp
+    rotulo: Outra tarefa
+    titulo: Criar o grupo do WhatsApp
+    nota: Crie a comunidade da mentoria no WhatsApp. Em geral, uma por mentoria.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Criar grupo WhatsApp
+            onde: Entregáveis › Grupo WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Grupo WhatsApp</strong>, clique em <strong>Criar grupo WhatsApp</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/2
+                formato: jpg
+                alt: Cartão Grupo WhatsApp com o botão Criar grupo WhatsApp em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 86.6
+                    largura: 14.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar grupo WhatsApp</strong>: abre o painel do grupo."
+          - titulo: Digite o nome do grupo
+            onde: Entregáveis › Criar grupo WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do grupo</strong>, escreva o nome que os alunos vão ver no WhatsApp.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/6
+                formato: jpg
+                alt: Painel Criar grupo WhatsApp com o campo Nome do grupo em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 22.6
+                    largura: 49.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: '<strong>Nome do grupo</strong>: por exemplo, "Comunidade Mentoria 2026".'
+          - titulo: Escolha o número
+            onde: Entregáveis › Criar grupo WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Número do WhatsApp</strong>, escolha o número que vai criar o grupo.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/6
+                formato: jpg
+                alt: Painel Criar grupo WhatsApp com o aviso, Conectar número e a lista de números em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 35.6
+                    largura: 49.62
+                    altura: 18.2
+                  - letra: B
+                    esquerda: 90.12
+                    topo: 55.4
+                    largura: 8.5
+                    altura: 3.6
+                  - letra: C
+                    esquerda: 49
+                    topo: 57.8
+                    largura: 49.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O número escolhido cria o grupo e fica como administrador.
+                  - letra: B
+                    html: "<strong>Conectar número</strong>: liga um número novo."
+                  - letra: C
+                    html: A lista de números da organização.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Use um número só para automações. Um número pessoal pode ser limitado ou banido pelo WhatsApp.</p>
+          - titulo: Escolha como o aluno entra
+            onde: Entregáveis › Criar grupo WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Como o aluno entra</strong>, escolha uma opção.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/6
+                formato: jpg
+                alt: Painel Criar grupo WhatsApp com o campo Como o aluno entra em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 67.8
+                    largura: 49.62
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>É adicionado automaticamente</strong> ou <strong>Recebe o link de convite</strong>.
+          - titulo: Clique em Criar grupo
+            onde: Entregáveis › Criar grupo WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Se quiser, abra <strong>Opções avançadas</strong> para o limite de membros e a descrição. Depois, clique em <strong>Criar grupo</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/6
+                formato: jpg
+                alt: Painel Criar grupo WhatsApp com Opções avançadas e o botão Criar grupo em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49
+                    topo: 80.8
+                    largura: 49.62
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 89.38
+                    topo: 91.8
+                    largura: 9.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Opções avançadas</strong>: limite de membros (até 250) e descrição do grupo."
+                  - letra: B
+                    html: "<strong>Criar grupo</strong>: cria o grupo no WhatsApp."
+          - titulo: Confira o grupo
+            onde: Entregáveis › Grupo WhatsApp › Ver lista › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Ver lista</strong>, clique em <strong>Gerenciar</strong> no grupo. Depois, clique na aba <strong>Grupo</strong>.</p>
+              - tipo: figura
+                imagem: entregaveis-mentoria/7
+                formato: jpg
+                alt: Painel do grupo do WhatsApp na aba Grupo, com Status, Configuração, Membros e Sync (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.38
+                    topo: 20
+                    largura: 6
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 49.38
+                    topo: 28.2
+                    largura: 28.88
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 50.88
+                    topo: 38
+                    largura: 45.75
+                    altura: 16.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Grupo</strong>.
+                  - letra: B
+                    html: "<strong>Status</strong>, <strong>Configuração</strong>, <strong>Membros</strong> e <strong>Sync</strong>: o estado do grupo, as regras de entrada e os alunos liberados."
+                  - letra: C
+                    html: <strong>Status do grupo no WhatsApp</strong> e o <strong>Link de convite</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Excluir entregável</strong> apaga o grupo da mentoria. Só clique se quiser apagá-lo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O grupo da mentoria está criado. Os alunos entram pela regra que você escolheu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso mudar o tipo de um entregável?
+            html: <p>Não. O tipo é definido na criação. Para mudar, exclua o entregável e crie outro.</p>
+          - pergunta: O número aparece como desconectado. O que faço?
+            html: <p>Clique em <strong>Conectar número</strong> no painel do grupo, ou em <strong>Gerenciar números em Integrações</strong>.</p>
+          - pergunta: Apareceu "Limite de grupos do plano atingido". E agora?
+            html: <p>Seu plano já usa todos os grupos. Exclua um grupo ou mude de plano para criar outro.</p>
+          - pergunta: Onde o aluno vê os entregáveis?
+            html: <p>No portal da mentoria. Reuniões, tarefas e o grupo aparecem lá para ele.</p>
+relacionados:
+  - plataformas/reuniao-em-grupo
+  - plataformas/reuniao-individual
+  - plataformas/formularios-mentoria
+  - plataformas/revisar-tarefas

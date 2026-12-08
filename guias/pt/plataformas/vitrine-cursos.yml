@@ -1,0 +1,368 @@
+slug: plataformas/vitrine-cursos
+area: plataformas
+idioma: pt
+titulo: Como colocar cursos na vitrine e mudar a ordem
+resumo: Mostre os seus cursos na página inicial do aluno e escolha em que ordem eles aparecem.
+resumo_busca: Em Edição › Vitrine, crie um carrossel com Apenas cursos, marque os cursos e salve. Para mudar a ordem, use Ordenar vitrine e arraste.
+palavras_chave:
+  - vitrine
+  - carrossel
+  - carrosséis
+  - colocar curso na vitrine
+  - mostrar curso
+  - adicionar curso
+  - página inicial
+  - home
+  - Novo carrossel
+  - Apenas cursos
+  - ordenar vitrine
+  - ordem dos carrosséis
+  - ordenar itens
+  - ordem dos cursos
+  - arrastar
+  - Edição
+  - modo edição
+fatos:
+  - Fica em <b>Edição › Vitrine</b>, na plataforma do aluno
+  - Cada fileira da vitrine é um <b>carrossel</b>
+  - Nome com pelo menos <b>3 letras</b> e <b>1 curso</b>
+  - A ordem nova é salva quando você <b>solta</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma fileira de cursos na vitrine, a página que o aluno vê ao entrar. Depois, vai escolher a ordem das fileiras e dos cursos.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso publicado. Curso não publicado fica escondido dos alunos. <a href="guia:plataformas/publicar-duplicar-curso">Veja como publicar um curso</a>.
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Na vitrine, os cursos ficam em fileiras chamadas <strong>carrosséis</strong>. Você cria um carrossel e coloca os cursos nele.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/1
+                formato: jpg
+                alt: Página inicial da plataforma do aluno com o botão Edição no alto, à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Vitrine</strong>
+            onde: Edição › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/2
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Vitrine
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 51.8
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Vitrine</strong>.
+          - titulo: Clique em <strong>Novo carrossel</strong>
+            onde: Edição › Vitrine › Carrosséis
+            blocos:
+              - tipo: texto
+                html: <p>Desça até <strong>Carrosséis</strong>. Abaixo do botão fica a lista dos carrosséis que já existem.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/3
+                formato: jpg
+                alt: Menu Vitrine aberto na parte Carrosséis, com os botões Ordenar vitrine e Novo carrossel
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 30.8
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo carrossel</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Já tem um carrossel?</strong> Clique em <strong>⋯</strong> ao lado dele, depois em <strong>Editar</strong>, e siga do passo 5.</p>
+          - titulo: Digite o nome do carrossel
+            onde: Criar Carrossel › Dados do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do carrossel</strong>, digite o título que o aluno vai ver acima dos cursos. Use pelo menos 3 letras.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/4
+                formato: jpg
+                alt: Janela Criar Carrossel na aba Dados do carrossel, com o nome Meus cursos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 30
+                    largura: 54.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do carrossel</strong>.
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Criar Carrossel › Dados do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>A janela passa para a aba <strong>Conteúdo do carrossel</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/4
+                formato: jpg
+                alt: Janela Criar Carrossel com o botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.88
+                    topo: 86.6
+                    largura: 8.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+          - titulo: Deixe <strong>Apenas cursos</strong> marcado
+            onde: Criar Carrossel › Conteúdo do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Assim, o carrossel mostra cursos inteiros.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/5
+                formato: jpg
+                alt: Aba Conteúdo do carrossel com Apenas cursos marcado e a lista de cursos aberta (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 24.6
+                    largura: 18.5
+                    altura: 12.2
+                legenda:
+                  - letra: A
+                    html: <strong>Apenas cursos</strong>.
+          - titulo: Marque os cursos
+            onde: Criar Carrossel › Conteúdo do carrossel › Selecione os cursos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione os cursos</strong> e marque cada curso que vai aparecer. Os cursos marcados aparecem no alto do campo.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/5
+                formato: jpg
+                alt: Lista de cursos aberta com o primeiro curso marcado (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24
+                    topo: 52.6
+                    largura: 12
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Curso marcado.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Criar Carrossel › Conteúdo do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Confira os cursos no campo e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/6
+                formato: jpg
+                alt: Aba Conteúdo do carrossel com um curso escolhido e o botão Salvar (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 44
+                    largura: 54.75
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 29.88
+                    topo: 58
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Cursos escolhidos.
+                  - letra: B
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O carrossel aparece na vitrine com os cursos que você escolheu.</p>
+  - id: ordenar
+    rotulo: Outra tarefa
+    titulo: Mudar a ordem da vitrine
+    nota: Mude a posição dos carrosséis e a ordem dos cursos dentro de cada um.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ordenar vitrine</strong>
+            onde: Edição › Vitrine › Carrosséis
+            blocos:
+              - tipo: texto
+                html: <p>O menu fecha e a vitrine entra no modo de ordenar.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/3
+                formato: jpg
+                alt: Menu Vitrine com o botão Ordenar vitrine
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 22.8
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Ordenar vitrine</strong>.
+          - titulo: Arraste o carrossel
+            onde: Vitrine › modo de ordenar
+            blocos:
+              - tipo: texto
+                html: <p>Cada carrossel ganha um botão de mover, à esquerda do nome. Segure esse botão e arraste o carrossel para cima ou para baixo.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/7
+                formato: jpg
+                alt: Vitrine no modo de ordenar, com o botão de mover ao lado do nome do carrossel
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 2.12
+                    topo: 16.4
+                    largura: 3.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Botão de mover o carrossel.
+              - tipo: aviso
+                estilo: warn
+                html: <p>A posição nova é salva assim que você solta o carrossel.</p>
+          - titulo: Clique em <strong>Ordenar itens</strong>
+            onde: Vitrine › modo de ordenar › Ordenar itens
+            blocos:
+              - tipo: texto
+                html: <p>Use este botão no carrossel cujos cursos você quer reordenar.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/7
+                formato: jpg
+                alt: Carrossel no modo de ordenar com o botão Ordenar itens
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 16.8
+                    largura: 11.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Ordenar itens</strong>.
+          - titulo: Arraste os cursos
+            onde: Vitrine › modo de ordenar › Ordenar itens
+            blocos:
+              - tipo: texto
+                html: <p>Segure um card e arraste para o lado. A ordem nova é salva quando você solta. Depois, clique em <strong>Ver como o aluno vê</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/8
+                formato: jpg
+                alt: Carrossel com os cards prontos para arrastar e o botão Ver como o aluno vê
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.25
+                    topo: 16.8
+                    largura: 15.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 2.75
+                    topo: 23
+                    largura: 33.5
+                    altura: 50.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Ver como o aluno vê</strong>.
+                  - letra: B
+                    html: Cards do carrossel.
+          - titulo: Clique no <strong>✓</strong>
+            onde: Vitrine › modo de ordenar
+            blocos:
+              - tipo: texto
+                html: <p>Quando terminar, clique no botão com o <strong>✓</strong> (<strong>Salvar</strong>), no alto da página. A vitrine volta ao normal.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/7
+                formato: jpg
+                alt: Topo da vitrine no modo de ordenar, com os botões de check e de fechar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 2.8
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>✓</strong> (<strong>Salvar</strong>).
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A vitrine mostra os carrosséis e os cursos na ordem nova.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O <strong>✕</strong> desfaz a ordem nova?
+            html: <p>Não. Cada mudança é salva quando você solta o carrossel ou o curso. O <strong>✕</strong> só fecha o modo de ordenar.</p>
+          - pergunta: Dá para ordenar sem sair do menu?
+            html: <p>Sim. Em <strong>Vitrine › Carrosséis</strong>, arraste o carrossel pelas três barrinhas (<strong>≡</strong>). A ordem nova é salva na hora.</p>
+          - pergunta: O aluno não vê o curso na vitrine. Por quê?
+            html: <p>Veja se o curso está publicado e se ele está em um carrossel. <a href="guia:plataformas/publicar-duplicar-curso">Veja como publicar um curso</a>.</p>
+          - pergunta: Posso mostrar módulos ou aulas em vez de cursos?
+            html: <p>Sim. Em <strong>Conteúdo do carrossel</strong>, escolha <strong>Apenas módulos</strong> ou <strong>Apenas aulas</strong>. Os outros tipos de carrossel estão no guia <a href="guia:plataformas/carrosseis">Como criar e editar os carrosséis da vitrine</a>.</p>
+relacionados:
+  - plataformas/carrosseis
+  - plataformas/publicar-duplicar-curso
+  - plataformas/ver-como-aluno
+  - primeiros-passos/organizacao

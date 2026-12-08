@@ -1,0 +1,330 @@
+slug: plataformas/alunos-mentoria
+area: plataformas
+idioma: pt
+titulo: Como adicionar alunos e filtrar por tag na mentoria
+resumo: Veja como colocar alunos num programa de mentoria, marcar cada um com tags e encontrar quem você procura.
+resumo_busca: Adicione alunos a um programa de mentoria, marque-os com tags e filtre a lista da aba Alunos por tag.
+palavras_chave:
+  - alunos
+  - aluno
+  - mentoria
+  - adicionar aluno
+  - tags
+  - tag
+  - etiqueta
+  - filtrar
+  - filtro
+  - buscar aluno
+  - editar tags
+  - marcações
+  - mentorado
+fatos:
+  - Alunos entram pela <b>Área de membros</b>
+  - Busca por <b>nome, e-mail ou telefone</b>
+  - Filtro por <b>tag</b>
+  - Recurso em <b>BETA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai colocar alunos num programa de mentoria. Depois, vai marcar cada aluno com tags e filtrar a lista por tag.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - A mentoria ligada a um produto, na aba <strong>Mentorias</strong> do produto. Quem tem o produto ganha acesso à mentoria. <a href="guia:produtos/mentorias-produto">Veja como liberar uma mentoria no produto</a>.
+          - 'Para filtrar por tag: tags criadas na aba <strong>Tags</strong> de Mentorias. <a href="guia:plataformas/tags-mentoria">Veja como criar e gerenciar tags</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o programa
+            onde: Mentorias › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Mentorias</strong>, clique no nome do programa.</p>
+              - tipo: figura
+                imagem: agenda-reservas/1
+                formato: jpg
+                alt: Aba Mentorias com a lista de programas de mentoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.62
+                    topo: 22
+                    largura: 6.62
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 7.75
+                    topo: 61
+                    largura: 10.88
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mentorias</strong>.
+                  - letra: B
+                    html: O nome abre o programa.
+          - titulo: Abra a aba Alunos
+            onde: Mentorias › Mentorias › programa › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>No programa, clique na aba <strong>Alunos</strong>. A lista mostra quem já tem acesso à mentoria.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/1
+                formato: jpg
+                alt: Aba Alunos de um programa de mentoria com o botão Adicionar aluno e a lista de alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.75
+                    topo: 39
+                    largura: 7
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+          - titulo: Clique em Adicionar aluno
+            onde: Mentorias › Mentorias › programa › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar aluno</strong>. A <strong>Área de membros</strong> da sua plataforma abre.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/1
+                formato: jpg
+                alt: Aba Alunos de um programa de mentoria com o botão Adicionar aluno e a lista de alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.75
+                    topo: 45.6
+                    largura: 11.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar aluno</strong>.
+          - titulo: Cadastre o aluno na Área de membros
+            onde: Plataforma › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Alunos</strong>, clique em <strong>Novo</strong> e escolha um produto com a mentoria. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.</p>
+              - tipo: figura
+                imagem: adicionar-alunos/1
+                formato: jpg
+                alt: Aba Alunos da Área de membros com o botão Novo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.5
+                    topo: 23.6
+                    largura: 6
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 88.12
+                    topo: 36.6
+                    largura: 7.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Botão <strong>Novo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno aparece sozinho na aba <strong>Alunos</strong> da mentoria.</p>
+  - id: tags
+    rotulo: Outra tarefa
+    titulo: Marcar o aluno com tags
+    nota: Tags separam os alunos em grupos, como turma ou nível.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Gerenciar
+            onde: Mentorias › Mentorias › programa › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do aluno, clique em <strong>Gerenciar</strong>.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/1
+                formato: jpg
+                alt: Aba Alunos de um programa de mentoria com o botão Adicionar aluno e a lista de alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.75
+                    topo: 75
+                    largura: 5.88
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: <strong>Gerenciar</strong> abre a página do aluno.
+          - titulo: Clique em Editar tags
+            onde: Mentorias › Mentorias › programa › Alunos › Gerenciar
+            blocos:
+              - tipo: texto
+                html: <p>No quadro <strong>Marcações do aluno</strong>, clique em <strong>Editar tags</strong>.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/3
+                formato: jpg
+                alt: Página do aluno na mentoria com o quadro Marcações do aluno e o botão Editar tags (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.12
+                    topo: 77.2
+                    largura: 8.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar tags</strong>.
+          - titulo: Marque as tags
+            onde: Mentorias › Mentorias › programa › Alunos › Gerenciar › Editar tags
+            blocos:
+              - tipo: texto
+                html: <p>Marque a caixa de cada tag do aluno. Desmarque para tirar uma tag.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/4
+                formato: jpg
+                alt: Painel Editar tags com as caixas das tags e o botão Salvar tags (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.38
+                    topo: 19.4
+                    largura: 12.38
+                    altura: 7.8
+                legenda:
+                  - letra: A
+                    html: As tags da organização.
+              - tipo: aviso
+                estilo: info
+                html: <p>Falta uma tag? Clique em <strong>Gerenciar tags da organização</strong> para criar.</p>
+          - titulo: Clique em Salvar tags
+            onde: Mentorias › Mentorias › programa › Alunos › Gerenciar › Editar tags
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar tags</strong>.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/4
+                formato: jpg
+                alt: Painel Editar tags com as caixas das tags e o botão Salvar tags (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.75
+                    topo: 92.2
+                    largura: 8.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar tags</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As tags aparecem no quadro <strong>Marcações do aluno</strong>. O <strong>Histórico de tags</strong> guarda cada mudança.</p>
+  - id: filtrar
+    rotulo: Outra tarefa
+    titulo: Buscar e filtrar alunos
+    nota: Encontre um aluno pelo nome ou veja só os alunos de uma tag.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Busque o aluno
+            onde: Mentorias › Mentorias › programa › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Buscar aluno</strong>, digite o nome, o e-mail ou o telefone.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/2
+                formato: jpg
+                alt: Aba Alunos com os campos Buscar aluno e Filtrar por tag e o botão Filtrar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 58
+                    largura: 59.25
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar aluno</strong>.
+          - titulo: Escolha a tag
+            onde: Mentorias › Mentorias › programa › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Filtrar por tag</strong>, escolha uma tag. Para ver todos, deixe <strong>Todas as tags</strong>.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/2
+                formato: jpg
+                alt: Aba Alunos com os campos Buscar aluno e Filtrar por tag e o botão Filtrar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.62
+                    topo: 58.4
+                    largura: 26
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Filtrar por tag</strong>.
+          - titulo: Clique em Filtrar
+            onde: Mentorias › Mentorias › programa › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Filtrar</strong>.</p>
+              - tipo: figura
+                imagem: alunos-mentoria/2
+                formato: jpg
+                alt: Aba Alunos com os campos Buscar aluno e Filtrar por tag e o botão Filtrar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.5
+                    topo: 61
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Filtrar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A lista mostra só os alunos que você buscou. Para voltar à lista completa, clique em <strong>Limpar</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que o aluno não é cadastrado direto na mentoria?
+            html: <p>O acesso vem da TheMembers. Quem tem acesso à mentoria aparece na lista sozinho.</p>
+          - pergunta: O que quer dizer “Vinculado à The Members”?
+            html: <p>Quer dizer que o acesso do aluno segue a regra da TheMembers. Não é uma liberação manual na mentoria.</p>
+          - pergunta: O que o botão Excluir faz?
+            html: <p>Tira o aluno da mentoria. O painel pede confirmação antes.</p>
+relacionados:
+  - plataformas/tags-mentoria
+  - produtos/mentorias-produto
+  - plataformas/criar-mentoria
+  - plataformas/adicionar-alunos

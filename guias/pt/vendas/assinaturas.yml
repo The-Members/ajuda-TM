@@ -1,0 +1,701 @@
+slug: vendas/assinaturas
+area: vendas
+idioma: pt
+titulo: Como gerenciar as assinaturas
+resumo: Encontre uma assinatura, mude a data ou o preço das cobranças, personalize os ciclos, envie o link de pagamento ou cancele.
+resumo_busca: "Em Vendas › Assinaturas: filtre e abra uma assinatura, mude a data ou o preço, personalize os ciclos, envie o link de pagamento ou cancele."
+palavras_chave:
+  - assinatura
+  - assinaturas
+  - recorrência
+  - recorrente
+  - plano
+  - atrasada
+  - suspensa
+  - inadimplente
+  - link de pagamento
+  - cobrança
+  - próxima cobrança
+  - data de cobrança
+  - alterar valor
+  - preço base
+  - ciclos
+  - personalizar ciclos
+  - pular cobrança
+  - acesso vitalício
+  - cancelar assinatura
+  - estornar
+  - churn
+fatos:
+  - "<b>4</b> abas: Detalhes, Comprador, Histórico e Ciclos"
+  - Preço entre <b>R$ 5,00</b> e <b>R$ 200.000,00</b>
+  - Link de pagamento em <b>Atrasada</b> e <b>Suspensa</b>
+  - Mudanças valem a partir da <b>próxima cobrança</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai achar uma assinatura e abrir o painel dela. No painel, você muda a data ou o preço das cobranças, personaliza os ciclos, envia o link de pagamento ou cancela.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma oferta com cobrança recorrente vendida pelo checkout da TheMembers. <a href="guia:produtos/produto-recorrente">Veja como vender por assinatura</a>.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Abra uma assinatura
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Assinaturas</strong>
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Assinaturas</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.88
+                    topo: 23.4
+                    largura: 9.38
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Assinaturas</strong>.
+          - titulo: Confira os números do período
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Os quadros mostram quantas assinaturas começaram e quantas foram canceladas. Para mudar as datas, clique em <strong>Filtrar período</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.25
+                    topo: 36.4
+                    largura: 19.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 52.38
+                    topo: 49.6
+                    largura: 20.62
+                    altura: 24
+                  - letra: C
+                    esquerda: 73.25
+                    topo: 49.6
+                    largura: 20.75
+                    altura: 24
+                legenda:
+                  - letra: A
+                    html: "<strong>Filtrar período</strong>: escolha as datas."
+                  - letra: B
+                    html: <strong>Novas assinaturas</strong> e quantas estão ativas.
+                  - letra: C
+                    html: "<strong>Cancelamentos</strong> e o churn: a parte das assinaturas canceladas no período."
+          - titulo: Clique em <strong>Status</strong>
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Acima da lista, clique no filtro <strong>Status</strong>. Os filtros <strong>Ofertas</strong> e <strong>Pagamento</strong> funcionam do mesmo jeito.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 77.2
+                    largura: 26.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Filtros <strong>Status</strong>, <strong>Ofertas</strong> e <strong>Pagamento</strong>.
+          - titulo: Marque um status
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Marque o status que você quer ver. A lista mostra só as assinaturas com esse status. Para cobrar quem está devendo, marque <strong>Atrasada</strong> e <strong>Suspensa</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/2
+                formato: jpg
+                alt: Filtro Status aberto, com a lista de status da assinatura (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.38
+                    topo: 57.4
+                    largura: 25.25
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Atrasada</strong> e <strong>Suspensa</strong>: assinaturas com pagamento pendente."
+          - titulo: Busque o comprador
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Se você sabe quem é o comprador, digite o nome ou o e-mail em <strong>Buscar assinaturas...</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65
+                    topo: 77.2
+                    largura: 16.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar assinaturas...</strong>.
+          - titulo: Clique na assinatura
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha da assinatura. O painel dela abre à direita.</p>
+              - tipo: figura
+                imagem: assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com os números do período, os filtros e a lista de assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 90.8
+                    largura: 79.62
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: Linha da assinatura.
+          - titulo: Confira os <strong>Detalhes</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>A aba <strong>Detalhes</strong> mostra o status, a oferta, de quanto em quanto tempo o comprador paga, a data da próxima cobrança e o valor.</p>
+              - tipo: figura
+                imagem: assinaturas/3
+                formato: jpg
+                alt: Painel da assinatura na aba Detalhes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 18.2
+                    largura: 26.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 25.8
+                    largura: 35.25
+                    altura: 4.2
+                  - letra: C
+                    esquerda: 63.38
+                    topo: 48.4
+                    largura: 35.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Detalhes</strong>, <strong>Comprador</strong>, <strong>Histórico</strong> e <strong>Ciclos</strong>.
+                  - letra: B
+                    html: <strong>Status</strong> da assinatura.
+                  - letra: C
+                    html: "<strong>Próxima cobrança</strong>: a data em que o comprador será cobrado."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A assinatura está aberta. Agora escolha o que fazer nas seções abaixo.</p>
+  - id: dados
+    rotulo: Outra tarefa
+    titulo: Ver o comprador, o histórico e os ciclos
+    nota: Use as outras abas do painel da assinatura.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Comprador</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>Veja o nome, o e-mail, o celular e o documento de quem comprou. Clique no celular para abrir uma conversa no WhatsApp.</p>
+              - tipo: figura
+                imagem: assinaturas/4
+                formato: jpg
+                alt: Painel da assinatura na aba Comprador (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.88
+                    topo: 18.2
+                    largura: 8.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 25.8
+                    largura: 35.25
+                    altura: 18
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Comprador</strong>.
+                  - letra: B
+                    html: Dados do comprador.
+          - titulo: Clique em <strong>Histórico</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: "<p>Veja tudo o que aconteceu na assinatura, por data: cobranças e avisos enviados para outros sistemas (webhooks). Clique em <strong>Ver detalhes</strong> para abrir um envio.</p>"
+              - tipo: figura
+                imagem: assinaturas/5
+                formato: jpg
+                alt: Painel da assinatura na aba Histórico, com os envios do dia (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.62
+                    topo: 18.2
+                    largura: 7.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 44.4
+                    largura: 35.25
+                    altura: 45
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Histórico</strong>.
+                  - letra: B
+                    html: Acontecimentos de um dia.
+          - titulo: Clique em <strong>Ciclos</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>Cada ciclo é uma cobrança. Veja a data, o valor e se ela já foi paga. As que ainda vão acontecer ficam em <strong>Próximas Cobranças</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/6
+                formato: jpg
+                alt: Painel da assinatura na aba Ciclos, com as próximas cobranças (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 18.2
+                    largura: 6
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 63.38
+                    topo: 40.4
+                    largura: 35.25
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Ciclos</strong>.
+                  - letra: B
+                    html: Quantas cobranças a assinatura tem, quando há um limite.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você viu os dados do comprador, o histórico e as cobranças da assinatura.</p>
+  - id: data
+    rotulo: Outra tarefa
+    titulo: Mudar a data da próxima cobrança
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Alterar</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Detalhes</strong>, ao lado da <strong>Próxima cobrança</strong>, clique em <strong>Alterar</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/3
+                formato: jpg
+                alt: Painel da assinatura na aba Detalhes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.62
+                    topo: 48.4
+                    largura: 4.38
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Alterar</strong>.
+          - titulo: Escolha a nova data
+            onde: Vendas › Assinaturas › assinatura › Alterar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Selecione uma nova data</strong>, escolha o dia da próxima cobrança.</p>
+              - tipo: figura
+                imagem: assinaturas/7
+                formato: jpg
+                alt: Janela Alterar data da próxima cobrança (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.5
+                    topo: 42.8
+                    largura: 31.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 40.25
+                    topo: 52.2
+                    largura: 26.12
+                    altura: 14.8
+                legenda:
+                  - letra: A
+                    html: Campo da nova data.
+                  - letra: B
+                    html: Aviso <strong>Importante!</strong>
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> a nova data pode mudar o valor da cobrança. Combine com o comprador como acertar a diferença.</p>
+          - titulo: Clique em <strong>Salvar alteração</strong>
+            onde: Vendas › Assinaturas › assinatura › Alterar
+            blocos:
+              - tipo: texto
+                html: <p>A próxima cobrança passa a ser feita na nova data.</p>
+              - tipo: figura
+                imagem: assinaturas/7
+                formato: jpg
+                alt: Janela Alterar data da próxima cobrança (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.38
+                    topo: 72
+                    largura: 11.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alteração</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A data da próxima cobrança foi alterada.</p>
+  - id: preco
+    rotulo: Outra tarefa
+    titulo: Mudar o preço da assinatura
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Alterar preço base</strong>
+            onde: Vendas › Assinaturas › assinatura › Ciclos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Ciclos</strong>, clique em <strong>Alterar preço base</strong>, no rodapé do painel.</p>
+              - tipo: figura
+                imagem: assinaturas/6
+                formato: jpg
+                alt: Painel da assinatura na aba Ciclos, com as próximas cobranças (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 70
+                    topo: 91.8
+                    largura: 14.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Alterar preço base</strong>.
+          - titulo: Digite o novo preço
+            onde: Vendas › Assinaturas › assinatura › Ciclos › Alterar preço base
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Definir novo preço base</strong>, digite o valor. Ele precisa ficar entre R$ 5,00 e R$ 200.000,00.</p>
+              - tipo: figura
+                imagem: assinaturas/8
+                formato: jpg
+                alt: Janela Alterar preço base da assinatura (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.5
+                    topo: 45.8
+                    largura: 31.38
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Definir novo preço base</strong>.
+          - titulo: Clique em <strong>Alterar preço base</strong>
+            onde: Vendas › Assinaturas › assinatura › Ciclos › Alterar preço base
+            blocos:
+              - tipo: texto
+                html: <p>O novo preço vale a partir da próxima cobrança. Ciclos com valor personalizado continuam com o valor deles.</p>
+              - tipo: figura
+                imagem: assinaturas/8
+                formato: jpg
+                alt: Janela Alterar preço base da assinatura (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 55.12
+                    topo: 70.8
+                    largura: 12.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Alterar preço base</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As próximas cobranças usam o novo preço.</p>
+  - id: ciclos
+    rotulo: Outra tarefa
+    titulo: Personalizar os ciclos
+    nota: Limite o número de cobranças, dê um valor diferente a uma cobrança ou pule uma cobrança.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Personalizar ciclos</strong>
+            onde: Vendas › Assinaturas › assinatura › Ciclos
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Ciclos</strong>, clique em <strong>Personalizar ciclos</strong>, no rodapé do painel.</p>
+              - tipo: figura
+                imagem: assinaturas/6
+                formato: jpg
+                alt: Painel da assinatura na aba Ciclos, com as próximas cobranças (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.5
+                    topo: 91.8
+                    largura: 14.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Personalizar ciclos</strong>.
+          - titulo: Defina quantas cobranças a assinatura tem
+            onde: Vendas › Assinaturas › assinatura › Ciclos › Personalizar ciclos
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Limitar número de ciclos</strong> e digite o número de cobranças. Depois da última, ninguém é cobrado. Ligue <strong>Acesso vitalício após o último ciclo</strong> para o comprador manter o acesso para sempre.</p>
+              - tipo: figura
+                imagem: assinaturas/9
+                formato: jpg
+                alt: Janela Personalizar ciclos da assinatura, com dois ciclos personalizados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.5
+                    topo: 22.8
+                    largura: 16.88
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 36.5
+                    topo: 30.8
+                    largura: 31.38
+                    altura: 7
+                  - letra: C
+                    esquerda: 36.5
+                    topo: 38.2
+                    largura: 21.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Limitar número de ciclos</strong>.
+                  - letra: B
+                    html: Número de cobranças.
+                  - letra: C
+                    html: <strong>Acesso vitalício após o último ciclo</strong>.
+          - titulo: Dê outro valor a uma cobrança
+            onde: Vendas › Assinaturas › assinatura › Ciclos › Personalizar ciclos
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Personalizar valor dos ciclos</strong>. Em cada linha, digite o número do ciclo e o valor dele (a partir de R$ 5,00). Use <strong>Adicionar ciclo a personalizar</strong> para outra linha.</p>
+              - tipo: figura
+                imagem: assinaturas/9
+                formato: jpg
+                alt: Janela Personalizar ciclos da assinatura, com dois ciclos personalizados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.5
+                    topo: 44.2
+                    largura: 18.88
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 36.5
+                    topo: 59
+                    largura: 7.88
+                    altura: 7
+                  - letra: C
+                    esquerda: 44.62
+                    topo: 59
+                    largura: 14.88
+                    altura: 7
+                  - letra: D
+                    esquerda: 59.75
+                    topo: 59
+                    largura: 4.38
+                    altura: 7
+                  - letra: E
+                    esquerda: 63.5
+                    topo: 59
+                    largura: 4.38
+                    altura: 7
+                  - letra: F
+                    esquerda: 36.5
+                    topo: 75
+                    largura: 20
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Personalizar valor dos ciclos</strong>.
+                  - letra: B
+                    html: Número do ciclo.
+                  - letra: C
+                    html: Valor dessa cobrança.
+                  - letra: D
+                    html: "Lixeira: tira a linha."
+                  - letra: E
+                    html: Pular a cobrança desse ciclo (valor zerado).
+                  - letra: F
+                    html: <strong>Adicionar ciclo a personalizar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Ciclos já pagos, ou que já têm Pix ou boleto gerado, não aparecem aqui. A 1ª cobrança não pode ser pulada.</p>
+          - titulo: Clique em <strong>Aplicar personalizações</strong>
+            onde: Vendas › Assinaturas › assinatura › Ciclos › Personalizar ciclos
+            blocos:
+              - tipo: texto
+                html: <p>As mudanças passam a valer na hora. Confira na aba <strong>Ciclos</strong>.</p>
+              - tipo: figura
+                imagem: assinaturas/9
+                formato: jpg
+                alt: Janela Personalizar ciclos da assinatura, com dois ciclos personalizados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.5
+                    topo: 82
+                    largura: 15.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Aplicar personalizações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os ciclos da assinatura estão personalizados.</p>
+  - id: link
+    rotulo: Outra tarefa
+    titulo: Enviar o link de pagamento
+    nota: Para quem está com a assinatura <strong>Atrasada</strong> ou <strong>Suspensa</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Filtre por <strong>Atrasada</strong> e <strong>Suspensa</strong>
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Status</strong>, marque os dois. Depois clique na assinatura do comprador.</p>
+              - tipo: figura
+                imagem: assinaturas/2
+                formato: jpg
+                alt: Filtro Status aberto, com a lista de status da assinatura (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.38
+                    topo: 57.4
+                    largura: 25.25
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Atrasada</strong> e <strong>Suspensa</strong>.
+          - titulo: Clique em <strong>Enviar link de pagamento</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica na aba <strong>Detalhes</strong>, só nessas assinaturas. O WhatsApp abre com uma mensagem pronta para o celular do comprador, já com o link.</p>
+          - titulo: Envie a mensagem no WhatsApp
+            onde: WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Envie a mensagem. Pelo link, o comprador paga de novo ou troca o cartão da assinatura.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O comprador recebeu o link para pagar a assinatura.</p>
+  - id: cancelar
+    rotulo: Outra tarefa
+    titulo: Cancelar ou estornar uma assinatura
+    nota: Os botões aparecem no rodapé do painel, conforme o status.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Cancelar</strong>
+            onde: Vendas › Assinaturas › assinatura
+            blocos:
+              - tipo: texto
+                html: <p>O botão aparece em assinaturas <strong>Ativa</strong>, <strong>Teste gratuito</strong> ou <strong>Atrasada</strong>. A janela <strong>Cancelar assinatura</strong> abre.</p>
+          - titulo: Escolha se devolve a última cobrança
+            onde: Vendas › Assinaturas › assinatura › Cancelar
+            blocos:
+              - tipo: texto
+                html: <p>Para devolver ao comprador o valor da última cobrança, marque <strong>Reembolsar última cobrança</strong>.</p>
+          - titulo: Clique em <strong>Cancelar assinatura</strong>
+            onde: Vendas › Assinaturas › assinatura › Cancelar
+            blocos:
+              - tipo: texto
+                html: <p>O comprador não recebe novas cobranças. Ele ainda acessa o conteúdo até o dia que a janela mostra.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A assinatura foi cancelada.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Em assinaturas <strong>Aguardando Cancelamento</strong>, <strong>Cancelada</strong> ou <strong>Suspensa</strong>, pode aparecer <strong>Estornar</strong>. Ele devolve a última cobrança paga e encerra a assinatura como reembolsada. O reembolso é confirmado em até 48 horas.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>O comprador pediu para cancelar? Veja <a href="guia:vendas/cancelamento-comprador">Como atender um pedido de cancelamento do comprador</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que o valor da lista é diferente do valor do painel?
+            html: <p>A lista mostra o último valor pago. O painel mostra o valor das próximas cobranças.</p>
+          - pergunta: Mudar o preço altera cobranças já feitas?
+            html: <p>Não. O novo preço vale a partir da próxima cobrança.</p>
+          - pergunta: Posso pular a primeira cobrança?
+            html: <p>Não. Para o comprador experimentar a oferta antes de pagar, use um período de teste na oferta.</p>
+relacionados:
+  - vendas/ao-vivo
+  - vendas/historico-vendas
+  - plataformas/gerenciar-aluno
+  - vendas/reembolsos

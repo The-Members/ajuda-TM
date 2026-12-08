@@ -1,0 +1,247 @@
+slug: conta/plano
+area: conta
+idioma: pt
+titulo: Como ver o seu plano e a sua assinatura
+resumo: Veja o plano contratado, o status da assinatura e mude o nome da organização e da plataforma.
+resumo_busca: Em Minha conta › Plano, veja as informações do plano e os dados da assinatura, mude o nome da organização e da plataforma e fale com o suporte para renovar.
+palavras_chave:
+  - plano
+  - meu plano
+  - assinatura
+  - cobrança
+  - renovar plano
+  - reativar plano
+  - trocar de plano
+  - assinatura em atraso
+  - assinatura cancelada
+  - plano expirado
+  - nome da organização
+  - nome da plataforma
+  - período de teste
+  - contatar suporte
+fatos:
+  - "<b>2</b> partes: plano e assinatura"
+  - "Renovar ou trocar de plano: <b>pelo suporte</b>"
+  - Você muda o <b>nome</b> da organização
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a aba <strong>Plano</strong> e ver o que contratou e como está a sua assinatura da TheMembers.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso ao painel da organização.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Minha conta</strong>
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto superior direito. Depois, clique em <strong>Minha conta</strong>.</p>
+              - tipo: figura
+                imagem: plano/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Minha conta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 11.72
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Minha conta</strong>.
+                claro: true
+          - titulo: Clique na aba <strong>Plano</strong>
+            onde: Barra superior › nome da conta › Minha conta › Plano
+            blocos:
+              - tipo: texto
+                html: <p>No topo da página, clique em <strong>Plano</strong>. A tela abre em <strong>Informações do plano</strong>.</p>
+              - tipo: figura
+                imagem: plano/2
+                formato: jpg
+                alt: Minha conta na aba Plano, em Informações do plano, com Nome da organização, Nome da plataforma, Status e o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.49
+                    topo: 17.33
+                    largura: 3.3
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 9.31
+                    topo: 35.22
+                    largura: 12.7
+                    altura: 5.89
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Plano</strong>.
+                  - letra: B
+                    html: <strong>Informações do plano</strong>.
+                claro: true
+          - titulo: Confira o plano
+            onde: Barra superior › nome da conta › Minha conta › Plano
+            blocos:
+              - tipo: texto
+                html: <p>Veja o plano contratado, o <strong>Nome da organização</strong>, o <strong>Nome da plataforma</strong> e o <strong>Status</strong> da plataforma.</p>
+              - tipo: figura
+                imagem: plano/2
+                formato: jpg
+                alt: Minha conta na aba Plano, em Informações do plano, com Nome da organização, Nome da plataforma, Status e o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.49
+                    topo: 48.11
+                    largura: 46.36
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 46.49
+                    topo: 57.22
+                    largura: 23.04
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome da organização</strong>.
+                  - letra: B
+                    html: Campo <strong>Nome da plataforma</strong>.
+                claro: true
+          - titulo: Mude os nomes, se quiser
+            onde: Barra superior › nome da conta › Minha conta › Plano
+            blocos:
+              - tipo: texto
+                html: <p>Corrija o <strong>Nome da organização</strong> ou o <strong>Nome da plataforma</strong> e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: plano/2
+                formato: jpg
+                alt: Minha conta na aba Plano, em Informações do plano, com Nome da organização, Nome da plataforma, Status e o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.64
+                    topo: 76.56
+                    largura: 11.94
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Depois de salvar, aparece <strong>Informações atualizadas com sucesso!</strong></p>
+          - titulo: Clique em <strong>Dados da assinatura</strong>
+            onde: Barra superior › nome da conta › Minha conta › Plano
+            blocos:
+              - tipo: texto
+                html: <p>Veja o <strong>Status da assinatura</strong>, as <strong>Informações do cliente</strong> e o <strong>Pagamento</strong>.</p>
+              - tipo: figura
+                imagem: plano/3
+                formato: jpg
+                alt: Aba Plano em Dados da assinatura, com Status da assinatura, Informações do cliente e Pagamento (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 21.78
+                    topo: 35.22
+                    largura: 12.06
+                    altura: 5.89
+                  - letra: B
+                    esquerda: 11.04
+                    topo: 45.22
+                    largura: 13.25
+                    altura: 4
+                  - letra: C
+                    esquerda: 11.04
+                    topo: 67.11
+                    largura: 81.81
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Dados da assinatura</strong>.
+                  - letra: B
+                    html: <strong>Status da assinatura</strong>.
+                  - letra: C
+                    html: "<strong>Pagamento</strong>: a situação da cobrança."
+                claro: true
+          - titulo: Entenda o <strong>Status da assinatura</strong>
+            onde: Barra superior › nome da conta › Minha conta › Plano
+            blocos:
+              - tipo: texto
+                html: <p>O status diz como está a sua assinatura:</p>
+              - tipo: estados
+                itens:
+                  - estilo: ok
+                    titulo: Tudo certo
+                    itens:
+                      - "<strong>Ativa</strong>: a assinatura está em dia."
+                      - "<strong>Período de teste</strong>: a cobrança só começa depois do teste."
+                  - estilo: warn
+                    titulo: Precisa de atenção
+                    itens:
+                      - "<strong>Em atraso</strong>: há uma fatura sem pagamento."
+                  - estilo: bad
+                    titulo: Parada
+                    itens:
+                      - "<strong>Cancelado</strong>: a assinatura foi cancelada."
+                      - "<strong>Expirada</strong>: o plano terminou."
+                      - "<strong>Inativa</strong>: a assinatura não está ativa."
+              - tipo: figura
+                imagem: plano/3
+                formato: jpg
+                alt: Aba Plano em Dados da assinatura, com Status da assinatura, Informações do cliente e Pagamento (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 45.22
+                    largura: 13.25
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Status da assinatura</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe qual é o seu plano e como está a sua assinatura.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como renovo ou troco de plano?
+            html: <p>Pelo suporte. Em <strong>Dados da assinatura</strong>, clique em <strong>Contatar suporte</strong>.</p>
+          - pergunta: A minha assinatura está em atraso. O que faço?
+            html: <p>Clique em <strong>Contatar suporte</strong> para fazer o pagamento. Com a fatura em atraso, a plataforma pode ser desativada.</p>
+          - pergunta: Por que o painel sempre me leva para a aba Plano?
+            html: <p>Isso acontece quando a assinatura está em atraso, cancelada ou expirada. Fale com o suporte para regularizar.</p>
+          - pergunta: A plataforma foi desativada. Como reativo?
+            html: <p>Clique em <strong>Reativar plano</strong> ou em <strong>Contatar suporte</strong>. O suporte faz a reativação.</p>
+relacionados:
+  - conta/dados-da-conta
+  - conta/equipe
+  - plataformas/nome-descricao-termos
+  - primeiros-passos/barra-superior

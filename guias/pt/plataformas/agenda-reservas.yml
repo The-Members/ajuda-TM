@@ -1,0 +1,438 @@
+slug: plataformas/agenda-reservas
+area: plataformas
+idioma: pt
+titulo: Como abrir horários e acompanhar reservas
+resumo: Abra horários na agenda do programa para os alunos reservarem. Depois, acompanhe as reservas.
+resumo_busca: Abra horários na aba Agenda de um programa de mentoria e acompanhe os pedidos na aba Reservas.
+palavras_chave:
+  - agenda
+  - horários
+  - abrir horário
+  - publicar horários
+  - disponibilidade
+  - slot
+  - faixa de horários
+  - recorrência
+  - reservas
+  - agendamento
+  - mentoria
+  - mentor
+  - calendário
+fatos:
+  - Reuniões de <b>30 a 120 min</b>
+  - Repete <b>todo dia, toda semana</b> ou em dias úteis
+  - <b>6</b> status de reserva
+  - Recurso em <b>BETA</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir horários na agenda de um programa. Os alunos reservam esses horários. Depois, você acompanha as reservas.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um programa de mentoria. <a href="guia:plataformas/criar-mentoria">Veja como criar um programa de mentoria</a>.
+          - Um entregável de reunião ativo no programa, para os alunos reservarem. Veja <a href="guia:plataformas/reuniao-em-grupo">como criar uma reunião em grupo</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o programa
+            onde: Mentorias › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Mentorias</strong>, clique no nome do programa.</p>
+              - tipo: figura
+                imagem: agenda-reservas/1
+                formato: jpg
+                alt: Aba Mentorias com a lista de programas de mentoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.62
+                    topo: 22
+                    largura: 6.62
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 7.75
+                    topo: 61
+                    largura: 10.88
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mentorias</strong>.
+                  - letra: B
+                    html: O nome abre o programa.
+          - titulo: Abra a aba Agenda
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Agenda</strong>. O calendário mostra os horários desta mentoria.</p>
+              - tipo: figura
+                imagem: agenda-reservas/2
+                formato: jpg
+                alt: Aba Agenda do programa com os filtros e o calendário
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.25
+                    topo: 39
+                    largura: 7.38
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 10
+                    topo: 68
+                    largura: 84.38
+                    altura: 9.4
+                  - letra: C
+                    esquerda: 80.62
+                    topo: 91
+                    largura: 13.5
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Agenda</strong>.
+                  - letra: B
+                    html: Para ver só um mentor ou entregável, escolha em <strong>Mentor</strong> e <strong>Entregável</strong>. Depois, clique em <strong>Aplicar filtros</strong>.
+                  - letra: C
+                    html: "<strong>Dia</strong>, <strong>Semana</strong> ou <strong>Mês</strong>: muda a visão do calendário."
+          - titulo: Clique num horário vazio
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o calendário. Clique num horário vazio, na área cinza. Abre o painel <strong>Horário fechado</strong>.</p>
+              - tipo: figura
+                imagem: agenda-reservas/3
+                formato: jpg
+                alt: Painel Horário fechado aberto ao lado do calendário, com as opções de reunião e Só abrir horário
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.12
+                    topo: 66.6
+                    largura: 9.62
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: O horário que você clicou.
+              - tipo: aviso
+                estilo: info
+                html: <p>Na visão <strong>Mês</strong>, clique num dia.</p>
+          - titulo: Clique em Só abrir horário
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Só abrir horário</strong>. Esse horário fica livre para os alunos reservarem depois.</p>
+              - tipo: figura
+                imagem: agenda-reservas/3
+                formato: jpg
+                alt: Painel Horário fechado aberto ao lado do calendário, com as opções de reunião e Só abrir horário
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.12
+                    topo: 74.4
+                    largura: 32.88
+                    altura: 13
+                legenda:
+                  - letra: A
+                    html: <strong>Só abrir horário</strong>.
+          - titulo: Vincule o horário a um entregável
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Vincular a mentoria, entregável ou mentor</strong>. Em <strong>Entregável</strong>, escolha a reunião do programa. Assim, ela conta na cota do aluno.</p>
+              - tipo: figura
+                imagem: agenda-reservas/5
+                formato: jpg
+                alt: Seção Vincular a mentoria, entregável ou mentor aberta, com Mentoria, Entregável e Mentor responsável (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.12
+                    topo: 39.4
+                    largura: 30.75
+                    altura: 9.2
+                  - letra: B
+                    esquerda: 67.12
+                    topo: 48.8
+                    largura: 30.75
+                    altura: 9.2
+                  - letra: C
+                    esquerda: 67.12
+                    topo: 60.8
+                    largura: 30.75
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Mentoria</strong>: o programa."
+                  - letra: B
+                    html: "<strong>Entregável</strong>: a reunião que conta na cota."
+                  - letra: C
+                    html: "<strong>Mentor responsável</strong>: quem atende."
+              - tipo: aviso
+                estilo: info
+                html: <p>Esta parte é opcional. Sem entregável, a reunião é livre e não consome cota.</p>
+          - titulo: Preencha o horário
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Confira a data e o horário de início. Escolha quanto tempo dura cada reunião.</p>
+              - tipo: figura
+                imagem: agenda-reservas/4
+                formato: jpg
+                alt: Formulário Abrir horário com nome, data, início, duração, repetição e o botão Publicar na agenda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66
+                    topo: 37.6
+                    largura: 33
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 66
+                    topo: 50.8
+                    largura: 33
+                    altura: 9.4
+                  - letra: C
+                    esquerda: 66.12
+                    topo: 63.2
+                    largura: 32.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome da reunião</strong>: opcional. Aparece na agenda e para o aluno."
+                  - letra: B
+                    html: <strong>Data</strong> e <strong>Início</strong>.
+                  - letra: C
+                    html: "<strong>Duração</strong>: de 30 a 120 min."
+          - titulo: Escolha a repetição
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Repetição</strong>, escolha <strong>Não se repete</strong>, <strong>Todos os dias</strong>, <strong>Semanal</strong> ou <strong>Todos os dias da semana</strong>.</p>
+              - tipo: figura
+                imagem: agenda-reservas/4
+                formato: jpg
+                alt: Formulário Abrir horário com nome, data, início, duração, repetição e o botão Publicar na agenda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.12
+                    topo: 73.2
+                    largura: 32.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Repetição</strong>.
+          - titulo: Escolha um horário ou uma faixa
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Horário único</strong> para um horário só. Para vários seguidos, clique em <strong>Faixa de horários</strong> e escolha o início e o fim.</p>
+              - tipo: figura
+                imagem: agenda-reservas/6
+                formato: jpg
+                alt: Opção Faixa de horários com Início da faixa, Fim da faixa e o botão Publicar na agenda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.12
+                    topo: 69.4
+                    largura: 32.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 66.12
+                    topo: 76.2
+                    largura: 32.88
+                    altura: 9.4
+                legenda:
+                  - letra: A
+                    html: <strong>Horário único</strong> ou <strong>Faixa de horários</strong>.
+                  - letra: B
+                    html: <strong>Início da faixa</strong> e <strong>Fim da faixa</strong>. O painel mostra os horários que serão criados.
+          - titulo: Publique na agenda
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: "<p>Clique em <strong>Publicar na agenda</strong>. O horário fica verde: <strong>Horário aberto</strong>.</p>"
+              - tipo: figura
+                imagem: agenda-reservas/6
+                formato: jpg
+                alt: Opção Faixa de horários com Início da faixa, Fim da faixa e o botão Publicar na agenda
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.12
+                    topo: 91.8
+                    largura: 32.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Publicar na agenda</strong>.
+          - titulo: Confira em Agendas salvas
+            onde: Mentorias › Mentorias › programa › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Desça até <strong>Agendas salvas</strong>. Cada agenda que se repete aparece ali, com o estado <strong>Ativa</strong>.</p>
+              - tipo: figura
+                imagem: agenda-reservas/7
+                formato: jpg
+                alt: Agendas salvas com as recorrências ativas e o botão Cancelar recorrência (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 24.4
+                    largura: 38.88
+                    altura: 11.6
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 41
+                    largura: 23.12
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Os dias, o horário, a duração e o mentor.
+                  - letra: B
+                    html: Para parar a repetição, escreva a <strong>Justificativa</strong> e clique em <strong>Cancelar recorrência</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Só clique em <strong>Cancelar recorrência</strong> se quiser parar essa agenda.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu horário está aberto na agenda. Os alunos já podem reservar.</p>
+  - id: reservas
+    rotulo: Outra tarefa
+    titulo: Acompanhar as reservas
+    nota: Veja quem reservou cada horário e em que pé está cada pedido.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Reservas
+            onde: Mentorias › Mentorias › programa › Reservas
+            blocos:
+              - tipo: texto
+                html: <p>No programa, clique na aba <strong>Reservas</strong>.</p>
+              - tipo: figura
+                imagem: agenda-reservas/8
+                formato: jpg
+                alt: Aba Reservas com os filtros Status, Entregável e Mentor e a lista de reservas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 21.88
+                    topo: 39
+                    largura: 8
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Reservas</strong>.
+          - titulo: Filtre as reservas
+            onde: Mentorias › Mentorias › programa › Reservas
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>Status</strong>, <strong>Entregável</strong> ou <strong>Mentor</strong>. Depois, clique em <strong>Filtrar</strong>.</p>
+              - tipo: figura
+                imagem: agenda-reservas/8
+                formato: jpg
+                alt: Aba Reservas com os filtros Status, Entregável e Mentor e a lista de reservas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 59.2
+                    largura: 88.38
+                    altura: 9.4
+                legenda:
+                  - letra: A
+                    html: Os filtros e <strong>Filtrar</strong>.
+          - titulo: Veja a lista
+            onde: Mentorias › Mentorias › programa › Reservas
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra o status, o aluno, o mentor, o entregável e a data com o horário.</p>
+              - tipo: figura
+                imagem: agenda-reservas/8
+                formato: jpg
+                alt: Aba Reservas com os filtros Status, Entregável e Mentor e a lista de reservas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.12
+                    topo: 69
+                    largura: 88.12
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: A lista de reservas.
+      - tipo: texto
+        html: <p>Os status de uma reserva:</p>
+      - tipo: estados
+        itens:
+          - estilo: warn
+            titulo: Esperando você
+            itens:
+              - <strong>Aguardando aprovação</strong>
+          - estilo: ok
+            titulo: Marcada
+            itens:
+              - <strong>Confirmado</strong>
+              - <strong>Realizada</strong>
+          - estilo: bad
+            titulo: Não vai acontecer
+            itens:
+              - <strong>Recusado</strong>
+              - <strong>Cancelado pela administração</strong>
+              - <strong>Não compareceu</strong>
+      - tipo: aviso
+        estilo: info
+        html: <p>Para achar reservas e criar reuniões, veja <a href="guia:plataformas/reunioes-mentoria">como criar uma reunião e enviar o bot de gravação</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe em que pé está cada reserva.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é um horário fechado?
+            html: <p>Por padrão, todo horário fica fechado. Só um horário aberto, verde, pode ser reservado.</p>
+          - pergunta: Posso marcar uma reunião direto, sem esperar a reserva?
+            html: <p>Sim. No painel do horário, escolha <strong>Nova reunião individual</strong> ou <strong>Nova reunião em grupo</strong>.</p>
+          - pergunta: A reunião conta na cota do aluno?
+            html: <p>Só quando você escolhe um <strong>Entregável</strong>. Sem entregável, ela é livre.</p>
+          - pergunta: Onde vejo a agenda de todos os mentores?
+            html: <p>Na aba <strong>Agenda</strong> do topo de Mentorias. <a href="guia:plataformas/abas-mentorias">Veja as abas de Mentorias</a>.</p>
+relacionados:
+  - plataformas/reunioes-mentoria
+  - plataformas/formularios-mentoria
+  - plataformas/criar-mentoria
+  - plataformas/abas-mentorias

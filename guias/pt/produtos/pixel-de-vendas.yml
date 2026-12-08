@@ -1,0 +1,528 @@
+slug: produtos/pixel-de-vendas
+area: produtos
+idioma: pt
+titulo: Como adicionar o pixel de vendas (Meta, Google e TikTok)
+resumo: Coloque o pixel da sua plataforma de anúncios no produto. Assim a Meta, o Google ou o TikTok ficam sabendo de cada venda que veio de um anúncio.
+resumo_busca: Adicione o pixel da Meta, do Google Ads, do Google Analytics ou do TikTok em Produtos › Editar › Configurações › Pixel de vendas. Cada pixel é salvo na hora.
+palavras_chave:
+  - pixel
+  - pixel de vendas
+  - pixel do facebook
+  - pixel da meta
+  - api de conversões
+  - token
+  - google ads
+  - label de conversão
+  - google analytics
+  - tracking id
+  - tiktok ads
+  - purchase
+  - complete payment
+  - rastrear vendas
+  - anúncios
+fatos:
+  - Salva na hora, <b>sem Salvar produto</b>
+  - "Meta e TikTok: até <b>50</b> pixels"
+  - "Google Ads: até <b>5</b> pixels"
+  - Só no <b>checkout da TheMembers</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir as <strong>Configurações</strong> do produto e colar o código do seu pixel. O pixel avisa a plataforma de anúncios quando alguém compra. Assim ela mede quais anúncios vendem.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com o checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - O ID do pixel, copiado da sua plataforma de anúncios. Na Meta, também o token da API de Conversões. <a href="#onde-achar">Veja onde achar</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo (Meta)
+    nota: O destaque laranja mostra onde olhar ou clicar. Os códigos nos prints são de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong> no produto
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página do produto.</p>
+              - tipo: figura
+                imagem: lista-produtos/1
+                formato: jpg
+                alt: Lista de produtos com o botão Editar de um produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 59
+                    largura: 6
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Editar</strong>.
+          - titulo: Clique na aba <strong>Configurações</strong>
+            onde: Produtos › Produto
+            blocos:
+              - tipo: figura
+                imagem: configuracoes-produto/1
+                formato: jpg
+                alt: Página do produto com a aba Configurações aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17
+                    topo: 23.4
+                    largura: 10.75
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Role até <strong>Pixel de vendas</strong> e clique em <strong>Meta</strong>
+            onde: Configurações › Pixel de vendas
+            blocos:
+              - tipo: texto
+                html: "<p>Fica no fim da página. Cada aba é uma plataforma: <strong>Meta</strong>, <strong>Ads</strong> (Google Ads), <strong>Analytics</strong> (Google Analytics) e <strong>TikTok</strong>.</p>"
+              - tipo: figura
+                imagem: pixel-de-vendas/1
+                formato: jpg
+                alt: Seção Pixel de vendas com as abas Meta, Ads, Analytics e TikTok, com a aba Meta aberta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.75
+                    topo: 10.6
+                    largura: 12
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 27
+                    largura: 20.62
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Pixel de vendas</strong>.
+                  - letra: B
+                    html: Aba <strong>Meta</strong> (Facebook e Instagram).
+          - titulo: Cole o <strong>ID do pixel</strong> e o <strong>Token da API de Conversão</strong>
+            onde: Pixel de vendas › Meta
+            blocos:
+              - tipo: texto
+                html: <p>Os dois são obrigatórios. O <strong>Domínio</strong> já vem preenchido e não muda.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/2
+                formato: jpg
+                alt: Aba Meta com ID do pixel e Token da API de Conversão preenchidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 38
+                    largura: 37.5
+                    altura: 7
+                  - letra: B
+                    esquerda: 50.12
+                    topo: 38
+                    largura: 37.62
+                    altura: 7
+                  - letra: C
+                    esquerda: 12.38
+                    topo: 48
+                    largura: 40
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>ID do pixel</strong>.
+                  - letra: B
+                    html: "<strong>Domínio</strong>: o endereço do checkout, já preenchido."
+                  - letra: C
+                    html: <strong>Token da API de Conversão</strong>.
+          - titulo: Clique em <strong>Adicionar pixel</strong>
+            onde: Pixel de vendas › Meta
+            blocos:
+              - tipo: texto
+                html: <p>O pixel é salvo na hora. Aparece o aviso <strong>Configuração do Meta salva com sucesso</strong>. Ao lado, você vê quantos pixels ainda cabem.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/2
+                formato: jpg
+                alt: Botão Adicionar pixel e o contador 50 de 50 restantes
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 61.4
+                    largura: 10.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar pixel</strong>.
+              - tipo: aviso
+                estilo: info
+                html: "<p>Não precisa clicar em <strong>Salvar produto</strong>: tudo em <strong>Pixel de vendas</strong> é salvo assim que você clica.</p>"
+          - titulo: Ligue os eventos de Pix e boleto, se quiser
+            onde: Pixel de vendas › Meta
+            blocos:
+              - tipo: texto
+                html: <p>O pixel aparece na lista. Ligadas (azul), as chaves contam como compra o Pix ou o boleto gerado, mesmo antes do pagamento. Cada chave é salva na hora.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/3
+                formato: jpg
+                alt: Pixel da Meta salvo na lista e as duas chaves de evento ligadas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 46
+                    largura: 77.88
+                    altura: 13
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 71
+                    largura: 23.5
+                    altura: 4.6
+                  - letra: C
+                    esquerda: 12.38
+                    topo: 75.4
+                    largura: 25
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: O pixel salvo.
+                  - letra: B
+                    html: <strong>Disparar evento "Purchase" ao gerar um Pix</strong>.
+                  - letra: C
+                    html: <strong>Disparar evento "Purchase" ao gerar um boleto</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O pixel da Meta está no produto. As próximas vendas já são enviadas para a Meta.</p>
+  - id: google-ads
+    rotulo: Outra tarefa
+    titulo: Adicionar um pixel do Google Ads
+    nota: Faça os passos 1 a 3 acima para chegar ao <strong>Pixel de vendas</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Ads</strong> e em <strong>Adicionar pixel</strong>
+            onde: Pixel de vendas › Ads
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Adicionar pixel do Google Ads</strong>. Cabem até 5 pixels.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/4
+                formato: jpg
+                alt: Aba Ads sem pixels, com o botão Adicionar pixel e o contador 5 de 5 restantes
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 32
+                    topo: 51.8
+                    largura: 20.75
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 73
+                    largura: 20
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Ads</strong>.
+                  - letra: B
+                    html: <strong>Adicionar pixel</strong>.
+          - titulo: Preencha o <strong>ID do pixel</strong> e o <strong>Label de conversão</strong>
+            onde: Adicionar pixel do Google Ads
+            blocos:
+              - tipo: texto
+                html: "<p>Os dois são obrigatórios. As três chaves já vêm ligadas: desligue o que você não quer medir.</p>"
+              - tipo: figura
+                imagem: pixel-de-vendas/5
+                formato: jpg
+                alt: Janela Adicionar pixel do Google Ads com ID do pixel, Label de conversão e três chaves ligadas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.25
+                    topo: 43.4
+                    largura: 41.88
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 31.25
+                    topo: 54
+                    largura: 41.88
+                    altura: 6.8
+                  - letra: C
+                    esquerda: 31.25
+                    topo: 61.2
+                    largura: 41.88
+                    altura: 13.8
+                legenda:
+                  - letra: A
+                    html: <strong>ID do pixel</strong>.
+                  - letra: B
+                    html: <strong>Label de conversão</strong>.
+                  - letra: C
+                    html: As chaves <strong>Disparar ao visitar a página de venda</strong>, <strong>Disparar ao aprovar com cartão ou Pix</strong> e <strong>Disparar ao gerar boleto</strong>.
+          - titulo: Clique em <strong>Adicionar</strong>
+            onde: Adicionar pixel do Google Ads
+            blocos:
+              - tipo: texto
+                html: <p>O pixel é salvo e aparece na lista. Aparece o aviso <strong>Pixel do Google Ads salvo com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/5
+                formato: jpg
+                alt: Botão Adicionar na janela do Google Ads
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.12
+                    topo: 77.2
+                    largura: 8
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O pixel do Google Ads está no produto.</p>
+  - id: google-analytics
+    rotulo: Outra tarefa
+    titulo: Ligar o Google Analytics
+    nota: O produto aceita um código do Google Analytics. Faça os passos 1 a 3 acima para chegar ao <strong>Pixel de vendas</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Na aba <strong>Analytics</strong>, cole o código do Google Analytics
+            onde: Pixel de vendas › Analytics
+            blocos:
+              - tipo: texto
+                html: <p>Use o ID da sua propriedade, que começa com <code>G-</code>.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/7
+                formato: jpg
+                alt: Aba Analytics com o campo Informe o Tracking ID do Google Analytics preenchido (dado de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 62.4
+                    largura: 79.75
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Informe o Tracking ID do Google Analytics</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Pixel de vendas › Analytics
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>Configuração do Google Analytics foi salva com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/7
+                formato: jpg
+                alt: Botão Salvar da aba Analytics
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.5
+                    topo: 73
+                    largura: 6.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Google Analytics está ligado ao produto.</p>
+  - id: tiktok
+    rotulo: Outra tarefa
+    titulo: Adicionar um pixel do TikTok
+    nota: Faça os passos 1 a 3 acima para chegar ao <strong>Pixel de vendas</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Na aba <strong>TikTok</strong>, cole o <strong>ID do pixel</strong>
+            onde: Pixel de vendas › TikTok
+            blocos:
+              - tipo: figura
+                imagem: pixel-de-vendas/8
+                formato: jpg
+                alt: Aba TikTok com o ID do pixel preenchido (dado de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 49
+                    largura: 76.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>ID do pixel</strong>.
+          - titulo: Clique em <strong>Adicionar pixel</strong>
+            onde: Pixel de vendas › TikTok
+            blocos:
+              - tipo: texto
+                html: <p>O pixel é salvo na hora e aparece na lista. Cabem até 50 pixels.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/8
+                formato: jpg
+                alt: Botão Adicionar pixel da aba TikTok
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 61.4
+                    largura: 21
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar pixel</strong> e quantos pixels ainda cabem.
+          - titulo: Ligue os eventos de Pix e boleto, se quiser
+            onde: Pixel de vendas › TikTok
+            blocos:
+              - tipo: texto
+                html: <p>As chaves só funcionam depois que há um pixel na lista. Cada chave é salva na hora.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/8
+                formato: jpg
+                alt: Chaves de evento Complete Payment para Pix e boleto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 71.4
+                    largura: 79.75
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Disparar evento "Complete Payment" ao gerar um Pix</strong> e <strong>Disparar evento "Complete Payment" ao gerar um boleto</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O pixel do TikTok está no produto.</p>
+  - id: editar-excluir
+    rotulo: Outra tarefa
+    titulo: Editar ou excluir um pixel
+    nota: Os pixels salvos aparecem na aba de cada plataforma.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Na Meta, use o lápis ou a lixeira do pixel
+            onde: Pixel de vendas › Meta
+            blocos:
+              - tipo: texto
+                html: <p>O lápis libera os campos. Depois, clique no ✓ para salvar ou no ✕ para desistir. No TikTok, cada pixel tem só a lixeira.</p>
+              - tipo: figura
+                imagem: pixel-de-vendas/3
+                formato: jpg
+                alt: Pixel da Meta na lista com os botões de lápis e lixeira (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.62
+                    topo: 46
+                    largura: 4.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 56.38
+                    topo: 46
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "Lápis: editar o pixel."
+                  - letra: B
+                    html: "Lixeira: excluir o pixel."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a lixeira apaga o pixel na hora, sem pedir confirmação.</p>
+          - titulo: No Google Ads, clique em <strong>⋮</strong> e escolha <strong>Editar</strong> ou <strong>Excluir</strong>
+            onde: Pixel de vendas › Ads
+            blocos:
+              - tipo: texto
+                html: "<p><strong>Editar</strong> abre a janela do pixel: mude o que precisar e clique em <strong>Salvar</strong>. <strong>Excluir</strong> apaga na hora.</p>"
+              - tipo: figura
+                imagem: pixel-de-vendas/6
+                formato: jpg
+                alt: Pixel do Google Ads na lista com o menu aberto em Editar e Excluir (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.62
+                    topo: 66.4
+                    largura: 3.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 84.12
+                    topo: 70.2
+                    largura: 10.5
+                    altura: 10.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋮</strong>.
+                  - letra: B
+                    html: <strong>Editar</strong> e <strong>Excluir</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O pixel foi alterado ou removido. No Google Analytics, mude o código no campo e clique em <strong>Salvar</strong>.</p>
+  - id: onde-achar
+    rotulo: Referência
+    titulo: Onde achar o ID do pixel
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Os menus abaixo são de cada plataforma, não da TheMembers, e podem mudar. Na dúvida, procure "pixel" na ajuda da plataforma.</p>
+      - tipo: tabela
+        cabecalho:
+          - Plataforma
+          - O que copiar e onde
+        linhas:
+          - - <strong>Meta</strong>
+            - "No <strong>Gerenciador de Eventos</strong>, abra o seu pixel (conjunto de dados) e copie o ID, só números. Para o token: <strong>Configurações</strong> › <strong>API de Conversões</strong> › <strong>Gerar token de acesso</strong>."
+          - - <strong>Google Ads</strong>
+            - "Em <strong>Metas</strong> › <strong>Conversões</strong>, crie ou abra uma ação de conversão do site e veja a tag. Copie o ID de conversão (começa com <code>AW-</code>) e o rótulo de conversão: é o <strong>Label de conversão</strong>."
+          - - <strong>Google Analytics</strong>
+            - Em <strong>Administrador</strong> › <strong>Fluxos de dados</strong>, abra o fluxo do site. Copie o ID que começa com <code>G-</code>.
+          - - <strong>TikTok</strong>
+            - No TikTok Ads Manager, abra <strong>Ferramentas</strong> › <strong>Eventos</strong>. Crie ou abra um pixel da web e copie o ID que aparece abaixo do nome.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso clicar em Salvar produto depois?
+            html: <p>Não. Cada pixel, chave ou exclusão em <strong>Pixel de vendas</strong> é salvo na hora. <strong>Salvar produto</strong> só salva o resto da aba.</p>
+          - pergunta: Não vejo o Pixel de vendas no meu produto. Por quê?
+            html: <p>Ele aparece só em produtos com o checkout da TheMembers. Em produtos de checkout de fora (Hotmart, Eduzz…), configure o pixel no próprio checkout.</p>
+          - pergunta: Posso usar mais de um pixel no mesmo produto?
+            html: <p>Sim. Até 50 na Meta, 50 no TikTok e 5 no Google Ads. O Google Analytics aceita um código por produto.</p>
+          - pergunta: O pixel vale para todas as ofertas do produto?
+            html: <p>Sim. O pixel fica no produto, então vale para as vendas de todas as ofertas dele. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.</p>
+relacionados:
+  - produtos/configuracoes-produto
+  - produtos/ofertas
+  - vendas/activecampaign-utmify
+  - vendas/ferramentas

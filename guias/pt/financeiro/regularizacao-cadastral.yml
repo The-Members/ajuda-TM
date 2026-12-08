@@ -1,0 +1,288 @@
+slug: financeiro/regularizacao-cadastral
+area: financeiro
+idioma: pt
+titulo: Como atualizar os seus dados de vendedor (regularização cadastral)
+resumo: Quando o painel pedir, revise o seu faturamento anual e o seu endereço e envie dentro do prazo.
+resumo_busca: Na faixa Atualização de cadastro necessária, abra o formulário, informe o faturamento anual e o endereço e clique em Submeter antes do prazo.
+palavras_chave:
+  - regularização cadastral
+  - atualização de cadastro
+  - atualização cadastral
+  - dados de vendedor
+  - revisão de dados
+  - faturamento anual
+  - receita anual
+  - endereço
+  - prazo de regularização
+  - ACI
+  - ACP
+  - provedor de pagamentos
+  - bloqueio
+  - submeter
+fatos:
+  - Tem <b>prazo</b> para enviar
+  - Só <b>Admin</b> e <b>Diretoria</b> veem o aviso
+  - Pede <b>faturamento</b> e <b>endereço</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O provedor de pagamentos pede, de tempos em tempos, que você confirme os seus dados de vendedor. Você vai revisar o faturamento anual e o endereço e enviar tudo dentro do prazo.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cargo <strong>Admin</strong> ou <strong>Diretoria</strong> na organização.
+          - O seu faturamento anual, mínimo e máximo.
+          - O seu endereço com CEP. Se a conta for de empresa, também o endereço da empresa.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>formulário</strong>
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Na faixa amarela <strong>Atualização de cadastro necessária</strong>, clique em <strong>formulário</strong>. A página abre em outra aba.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/1
+                formato: jpg
+                alt: Tela Vendas com a faixa amarela Atualização de cadastro necessária e o link formulário
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.23
+                    topo: 28
+                    largura: 5.38
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 74.81
+                    topo: 27.94
+                    largura: 8.34
+                    altura: 3.67
+                legenda:
+                  - letra: A
+                    html: Link <strong>formulário</strong>.
+                  - letra: B
+                    html: Link <strong>Central de ajuda</strong>.
+                claro: true
+          - titulo: Confira o prazo
+            onde: Regularização cadastral de dados de vendedor
+            blocos:
+              - tipo: texto
+                html: <p>A página mostra o tipo da revisão e o status. O quadro amarelo mostra o <strong>Prazo de regularização</strong>.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/2
+                formato: jpg
+                alt: Página Regularização cadastral de dados de vendedor com o status da revisão, o prazo de regularização, os dados do vendedor e da organização e o botão Atualizar cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.64
+                    topo: 28.33
+                    largura: 26.94
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "<strong>Prazo de regularização</strong>: o último dia para enviar."
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> depois do prazo, a sua conta de checkout pode sofrer penalidades, como o bloqueio de entradas e saídas de dinheiro.</p>
+          - titulo: Veja o status da revisão
+            onde: Regularização cadastral de dados de vendedor
+            blocos:
+              - tipo: texto
+                html: <p>O status diz em que ponto está a sua regularização:</p>
+              - tipo: estados
+                itens:
+                  - estilo: warn
+                    titulo: Esperando você
+                    itens:
+                      - "<strong>Atualização Cadastral por Inconsistência requerida</strong>: o provedor encontrou um dado para corrigir."
+                      - "<strong>Atualização Cadastral Periódica requerida</strong>: é a revisão de rotina."
+                  - estilo: neutro
+                    titulo: Em análise
+                    itens:
+                      - "<strong>Revisão em andamento</strong>: você já enviou os dados."
+                  - estilo: ok
+                    titulo: Tudo certo
+                    itens:
+                      - "<strong>Finalizada</strong>: a revisão terminou."
+              - tipo: figura
+                imagem: regularizacao-cadastral/2
+                formato: jpg
+                alt: Página Regularização cadastral de dados de vendedor com o status da revisão, o prazo de regularização, os dados do vendedor e da organização e o botão Atualizar cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.82
+                    topo: 17.78
+                    largura: 11.33
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: O tipo da revisão e o status.
+                claro: true
+          - titulo: Revise os dados atuais
+            onde: Regularização cadastral de dados de vendedor
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Vendedor</strong> e <strong>Organização</strong>, veja o endereço e a receita anual que estão no cadastro hoje.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/2
+                formato: jpg
+                alt: Página Regularização cadastral de dados de vendedor com o status da revisão, o prazo de regularização, os dados do vendedor e da organização e o botão Atualizar cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.31
+                    topo: 59.44
+                    largura: 30.83
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: Dados do <strong>Vendedor</strong>. Os da <strong>Organização</strong> ficam logo abaixo.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Na revisão por inconsistência, a página também mostra os <strong>Campos solicitados pelo provedor de pagamentos</strong>.</p>
+          - titulo: Clique em <strong>Atualizar cadastro</strong>
+            onde: Regularização cadastral de dados de vendedor
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Atualizar cadastro</strong> para abrir o formulário.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/2
+                formato: jpg
+                alt: Página Regularização cadastral de dados de vendedor com o status da revisão, o prazo de regularização, os dados do vendedor e da organização e o botão Atualizar cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.95
+                    topo: 87.44
+                    largura: 12.75
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Atualizar cadastro</strong>.
+                claro: true
+          - titulo: Informe o faturamento anual
+            onde: Regularização cadastral de dados de vendedor › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Qual seu faturamento anual?</strong>, digite o <strong>Mínimo</strong> e o <strong>Máximo</strong>. Se a conta for de empresa, preencha também <strong>Qual o faturamento anual de sua organização?</strong>.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/3
+                formato: jpg
+                alt: Formulário da regularização com o faturamento anual (Mínimo e Máximo) e o endereço (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.31
+                    topo: 31.33
+                    largura: 15.83
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 49.86
+                    topo: 31.33
+                    largura: 15.83
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Mínimo</strong>.
+                  - letra: B
+                    html: Campo <strong>Máximo</strong>.
+                claro: true
+          - titulo: Confira o endereço
+            onde: Regularização cadastral de dados de vendedor › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Endereço</strong>, digite o <strong>CEP</strong>. Confira <strong>Logradouro</strong>, <strong>Bairro</strong>, <strong>Cidade</strong> e <strong>Estado</strong>. Digite o <strong>Número</strong> ou marque <strong>Sem número</strong>.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/3
+                formato: jpg
+                alt: Formulário da regularização com o faturamento anual (Mínimo e Máximo) e o endereço (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.31
+                    topo: 44.67
+                    largura: 16.74
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 34.31
+                    topo: 71.33
+                    largura: 15.56
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>CEP</strong>.
+                  - letra: B
+                    html: Campo <strong>Número</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O endereço da empresa é o mesmo? Marque <strong>Usar o mesmo endereço residencial</strong>.</p>
+          - titulo: Clique em <strong>Submeter</strong>
+            onde: Regularização cadastral de dados de vendedor › formulário
+            blocos:
+              - tipo: texto
+                html: <p>Confira tudo e clique em <strong>Submeter</strong>.</p>
+              - tipo: figura
+                imagem: regularizacao-cadastral/4
+                formato: jpg
+                alt: Fim do formulário da regularização com o botão Submeter
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.28
+                    topo: 88.22
+                    largura: 7.41
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Submeter</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Dados enviados com sucesso</strong>. O status muda para <strong>Revisão em andamento</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que acontece se eu perder o prazo?
+            html: <p>A sua conta de checkout fica sujeita a penalidades. Elas podem incluir o bloqueio de entradas e saídas de dinheiro. Envie os dados o quanto antes.</p>
+          - pergunta: Não vejo a faixa amarela. Por quê?
+            html: <p>A faixa só aparece para os cargos <strong>Admin</strong> e <strong>Diretoria</strong>, e só quando há uma atualização pendente.</p>
+          - pergunta: O botão Atualizar cadastro está cinza. Por quê?
+            html: <p>Porque os dados já foram enviados. O status mostra <strong>Revisão em andamento</strong> ou <strong>Finalizada</strong>.</p>
+          - pergunta: Apareceu “Houve um erro ao enviar os dados”. O que faço?
+            html: <p>Tente de novo. Se o erro continuar, fale com o atendimento pelo chat do painel.</p>
+relacionados:
+  - financeiro/cadastro-para-receber
+  - financeiro/conta-thebank
+  - financeiro/saldo-e-extrato
+  - financeiro/sacar

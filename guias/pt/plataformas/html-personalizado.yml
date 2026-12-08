@@ -1,0 +1,296 @@
+slug: plataformas/html-personalizado
+area: plataformas
+idioma: pt
+titulo: Como adicionar um HTML personalizado na plataforma
+resumo: Cole um código HTML, como um botão do WhatsApp ou um aviso de cookies, e escolha em quais páginas da plataforma ele aparece.
+resumo_busca: Em Edição › HTML personalizado clique em Novo, dê um título, escolha a página (e o curso ou módulo), cole o código, confira em Pré-visualizar e clique em Salvar.
+palavras_chave:
+  - html personalizado
+  - html
+  - código
+  - código html
+  - script
+  - botão do whatsapp
+  - whatsapp
+  - cookies
+  - aviso de cookies
+  - pop-up
+  - termos de uso
+  - personalizar
+  - customizar
+  - personalização
+  - edição
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição</b>
+  - Título com até <b>50</b> caracteres
+  - <b>9</b> tipos de página para escolher
+  - Confira antes em <b>Pré-visualizar</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai colocar um código HTML na sua plataforma. Ele aparece para os alunos nas páginas que você escolher.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - O código HTML que você quer usar. Ele costuma vir pronto da ferramenta que você usa, como o WhatsApp ou um aviso de cookies.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>HTML personalizado</strong>
+            onde: Edição › HTML personalizado
+            blocos:
+              - tipo: texto
+                html: <p>No menu <strong>Você está no modo edição</strong>, desça até o fim e clique em <strong>HTML personalizado</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/1
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção HTML personalizado no fim
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 89.4
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>HTML personalizado</strong>.
+          - titulo: Clique em <strong>Novo</strong>
+            onde: Edição › HTML personalizado
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam os seus códigos. Na primeira vez a lista está vazia. Clique em <strong>Novo</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/2
+                formato: jpg
+                alt: HTML personalizado sem nenhum código e o botão Novo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 32.4
+                    largura: 35.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo</strong>.
+          - titulo: Digite um título
+            onde: Edição › HTML personalizado › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Título do HTML</strong>, digite um nome para achar o código na lista depois. Use até 50 caracteres.</p>
+              - tipo: figura
+                imagem: html-personalizado/3
+                formato: jpg
+                alt: Janela Novo com título, página, curso, módulo e código preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.38
+                    topo: 24.2
+                    largura: 26
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Título do HTML</strong>.
+          - titulo: Escolha a página
+            onde: Edição › HTML personalizado › Novo
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Selecione a página</strong>, escolha onde o código aparece: <strong>Página inicial</strong>, <strong>Curso</strong>, <strong>Módulo</strong>, <strong>Aula</strong>, <strong>Toda a comunidade</strong>, <strong>Canais da comunidade</strong>, <strong>Favoritos</strong>, <strong>Perfil do aluno</strong> ou <strong>Página de busca</strong>.</p>"
+              - tipo: figura
+                imagem: html-personalizado/3
+                formato: jpg
+                alt: Janela Novo com título, página, curso, módulo e código preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.62
+                    topo: 24.2
+                    largura: 16.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Selecione a página</strong>: no exemplo, <strong>Aula</strong>."
+          - titulo: Escolha o curso e o módulo
+            onde: Edição › HTML personalizado › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Com <strong>Curso</strong>, <strong>Módulo</strong> ou <strong>Aula</strong>, aparecem mais listas. Escolha <strong>Todos os cursos</strong> ou um curso só. Com um curso escolhido, faça o mesmo em <strong>Módulo</strong> e depois em <strong>Aula</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/3
+                formato: jpg
+                alt: Janela Novo com título, página, curso, módulo e código preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.75
+                    topo: 24.2
+                    largura: 16.75
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 71.75
+                    topo: 24.2
+                    largura: 16.88
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Curso</strong>: um curso ou <strong>Todos os cursos</strong>."
+                  - letra: B
+                    html: "<strong>Módulo</strong>: um módulo ou <strong>Todos os módulos</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p>Escolheu <strong>Canais da comunidade</strong>? Marque os canais em <strong>Selecione os canais</strong>.</p>
+          - titulo: Cole o código
+            onde: Edição › HTML personalizado › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Código HTML</strong> e cole o seu código. O exemplo é um botão do WhatsApp.</p>
+              - tipo: figura
+                imagem: html-personalizado/3
+                formato: jpg
+                alt: Janela Novo com título, página, curso, módulo e código preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.5
+                    topo: 37
+                    largura: 77
+                    altura: 41.6
+                legenda:
+                  - letra: A
+                    html: <strong>Código HTML</strong>.
+          - titulo: Clique em <strong>Pré-visualizar</strong>
+            onde: Edição › HTML personalizado › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Pré-visualizar</strong> para ver o código funcionando antes de salvar.</p>
+              - tipo: figura
+                imagem: html-personalizado/3
+                formato: jpg
+                alt: Janela Novo com título, página, curso, módulo e código preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.38
+                    topo: 81.6
+                    largura: 38.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Pré-visualizar</strong>.
+          - titulo: Confira o resultado
+            onde: Edição › HTML personalizado › Novo › Pré-visualizar
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Visualização HTML personalizado</strong> mostra o código. Se estiver certo, feche no <strong>X</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/4
+                formato: jpg
+                alt: Janela Visualização HTML personalizado com o botão do WhatsApp no canto de baixo (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 95.62
+                    topo: 0.6
+                    largura: 3.75
+                    altura: 6
+                  - letra: B
+                    esquerda: 75.62
+                    topo: 90.4
+                    largura: 23
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: <strong>X</strong> para fechar.
+                  - letra: B
+                    html: "O código funcionando: no exemplo, o botão do WhatsApp."
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › HTML personalizado › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>. Aparece a mensagem <strong>HTML personalizado criado com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: html-personalizado/3
+                formato: jpg
+                alt: Janela Novo com título, página, curso, módulo e código preenchidos (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.5
+                    topo: 81.6
+                    largura: 38.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> use só códigos de quem você confia. Eles rodam na tela dos seus alunos.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O código entra na lista e aparece para os alunos nas páginas que você escolheu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como mudo ou apago um código?
+            html: <p>Em <strong>Edição › HTML personalizado</strong>, cada código da lista tem um lápis e uma lixeira. O lápis abre a janela <strong>Editar</strong>. A lixeira pergunta se você quer excluir e apaga quando você clica em <strong>Sim, desejo excluir</strong>.</p>
+          - pergunta: Posso usar o mesmo código em vários tipos de página?
+            html: <p>Cada código fica em um tipo de página. Para outro tipo, clique em <strong>Novo</strong> de novo e cole o mesmo código.</p>
+          - pergunta: O que dá para colocar com HTML?
+            html: '<p>Os mais usados são um botão do WhatsApp, um aviso de cookies e um aviso para aceitar os termos de uso. Os seus termos de uso ficam em outro lugar: <a href="guia:plataformas/nome-descricao-termos">veja como colocar os termos de uso</a>.</p>'
+          - pergunta: Como deixo a plataforma toda com a cara da minha marca?
+            html: <p>Mude também o <a href="guia:plataformas/nome-descricao-termos">nome e a descrição</a>, as <a href="guia:plataformas/aparencia">logos e as cores</a>, os <a href="guia:plataformas/banners-principais">banners</a>, os <a href="guia:plataformas/vitrine-menu-cabecalho-rodape">links do cabeçalho e o rodapé</a>, a <a href="guia:plataformas/pagina-login">página de login</a>, o <a href="guia:plataformas/dominio">domínio</a> e o <a href="guia:plataformas/email-boas-vindas">e-mail de boas-vindas</a>. A lista completa está em <a href="guia:primeiros-passos/antes-de-lancar">como preparar a plataforma para o lançamento</a>.</p>
+relacionados:
+  - plataformas/nome-descricao-termos
+  - plataformas/vitrine-menu-cabecalho-rodape
+  - plataformas/aparencia
+  - plataformas/aula-pdf-link-embed

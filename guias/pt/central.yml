@@ -1,0 +1,214 @@
+idioma: pt
+comece_por_aqui:
+  - primeiros-passos/inicio
+  - plataformas/visao-geral
+  - produtos/criar-produto
+  - primeiros-passos/antes-de-lancar
+  - primeiros-passos/organizacao
+areas:
+  - slug: primeiros-passos
+    rotulo: Começar
+    titulo: Primeiros passos
+    descricao: O checklist da tela Início, a navegação do painel e o que fazer antes da primeira venda.
+    onde: Menu › Início
+    guias:
+      - primeiros-passos/inicio
+      - primeiros-passos/ia-themembers
+      - primeiros-passos/barra-superior
+      - primeiros-passos/antes-de-lancar
+      - primeiros-passos/organizacao
+      - primeiros-passos/metricas
+  - slug: plataformas
+    rotulo: Área de membros
+    titulo: Plataformas
+    descricao: Crie e personalize a área de membros onde os seus alunos acessam o conteúdo.
+    onde: Menu › Plataformas
+    guias:
+      - plataformas/visao-geral
+      - plataformas/area-de-membros
+      - plataformas/criar-curso
+      - plataformas/criar-modulo
+      - plataformas/criar-aula
+      - plataformas/aula-pdf-link-embed
+      - plataformas/aula-ao-vivo
+      - plataformas/aula-avaliacao
+      - plataformas/multidescricao
+      - plataformas/jornada-obrigatoria
+      - plataformas/publicar-duplicar-curso
+      - plataformas/certificado-curso
+      - plataformas/conteudo-gratuito-botao-compra
+      - plataformas/vitrine-cursos
+      - plataformas/aparencia
+      - plataformas/letreiro
+      - plataformas/adicionar-alunos
+      - plataformas/gerenciar-aluno
+      - plataformas/acesso-aluno
+      - plataformas/turmas
+      - plataformas/exportar-alunos
+      - plataformas/importar-alunos-csv
+      - plataformas/menu-alunos
+      - plataformas/convites
+      - plataformas/comentarios
+      - plataformas/duvidas
+      - plataformas/suporte
+      - plataformas/integracoes
+      - plataformas/idiomas
+      - plataformas/dominio
+      - plataformas/apontar-dominio
+      - plataformas/subdominio
+      - plataformas/tokens
+      - plataformas/primeiro-acesso
+      - plataformas/email-boas-vindas
+      - plataformas/marca-dagua
+      - plataformas/relatorios
+      - plataformas/consumo-matriculas-acessos
+      - plataformas/relatorios-avaliacoes-certificados-convites
+      - plataformas/relatorios-engajamento
+      - plataformas/avaliacoes
+      - plataformas/ferramentas
+      - plataformas/anuncios-upselling
+      - plataformas/funil-anuncios
+      - plataformas/webhooks
+      - plataformas/ver-como-aluno
+      - plataformas/carrosseis
+      - plataformas/banners-principais
+      - plataformas/vitrine-menu-cabecalho-rodape
+      - plataformas/pagina-login
+      - plataformas/nome-descricao-termos
+      - plataformas/html-personalizado
+      - plataformas/comunidade
+      - plataformas/moderar-comunidade
+      - plataformas/gamificacao
+      - plataformas/avisos-formularios
+      - plataformas/notificacoes-lembrete
+      - plataformas/mentorias
+      - plataformas/abas-mentorias
+      - plataformas/criar-mentoria
+      - plataformas/entregaveis-mentoria
+      - plataformas/reuniao-em-grupo
+      - plataformas/reuniao-individual
+      - plataformas/agenda-reservas
+      - plataformas/formularios-mentoria
+      - plataformas/alunos-mentoria
+      - plataformas/configuracao-mentoria
+      - plataformas/reunioes-mentoria
+      - plataformas/personalizar-bot
+      - plataformas/ver-reuniao
+      - plataformas/conectar-google-calendar
+      - plataformas/tags-mentoria
+      - plataformas/revisar-tarefas
+      - plataformas/grupos
+      - plataformas/grupos-abas
+      - plataformas/grupos-mensagem
+      - plataformas/grupos-numero
+      - plataformas/videos
+      - plataformas/theplayer-videos
+      - plataformas/editar-modulo
+      - plataformas/acesso-facil-sms
+      - plataformas/notificacao-de-app
+      - plataformas/theaccess
+  - slug: vendas
+    rotulo: Vender
+    titulo: Vendas
+    descricao: Acompanhe pedidos, status de pagamento e o desempenho das suas vendas.
+    onde: Menu › Vender › Vendas
+    guias:
+      - vendas/ao-vivo
+      - vendas/historico-vendas
+      - vendas/detalhes-pedido
+      - vendas/assinaturas
+      - vendas/coprodutores
+      - vendas/ferramentas
+      - vendas/nome-na-fatura
+      - vendas/checkout-builder
+      - vendas/campos-customizados
+      - vendas/cupons
+      - vendas/webhooks-checkout
+      - vendas/automacoes
+      - vendas/integrar-crm
+      - vendas/whatsapp-grupos
+      - vendas/nota-fiscal
+      - vendas/activecampaign-utmify
+      - vendas/recovery-ai
+      - vendas/chaves-api
+      - vendas/reembolsos
+      - vendas/cancelamento-comprador
+      - vendas/chargeback
+  - slug: produtos
+    rotulo: Vender
+    titulo: Produtos e checkout
+    descricao: Cadastre produtos e ofertas e configure o checkout e os meios de pagamento.
+    onde: Menu › Vender › Produtos
+    guias:
+      - produtos/lista-produtos
+      - produtos/criar-produto
+      - produtos/ofertas
+      - produtos/produto-recorrente
+      - produtos/checkout-pagamento
+      - produtos/parcelamento-juros
+      - produtos/parcelamento-inteligente
+      - produtos/templates-oferta
+      - produtos/order-bump
+      - produtos/instant-bump
+      - produtos/pagina-obrigado-exit-popup
+      - produtos/configuracoes-produto
+      - produtos/pixel-de-vendas
+      - produtos/editar-desativar-excluir-produto
+      - produtos/evento-presencial
+      - produtos/entregaveis
+      - produtos/mentorias-produto
+  - slug: financeiro
+    rotulo: Dinheiro
+    titulo: Financeiro
+    descricao: Conclua o cadastro para receber, acompanhe o saldo e faça saques.
+    onde: Menu › Dinheiro › Financeiro
+    guias:
+      - financeiro/cadastro-para-receber
+      - financeiro/verificar-identidade
+      - financeiro/identidade-nao-confirmada
+      - financeiro/regularizacao-cadastral
+      - financeiro/conta-recebedora
+      - financeiro/saldo-e-extrato
+      - financeiro/sacar
+      - financeiro/conta-thebank
+      - financeiro/auditoria-carteira
+  - slug: crm
+    rotulo: Clientes
+    titulo: CRM
+    descricao: Organize os seus clientes e leads e acompanhe cada relacionamento.
+    onde: Menu › Clientes › CRM
+    guias: []
+  - slug: agentes-ia
+    rotulo: Automação
+    titulo: Agentes de IA
+    descricao: Configure agentes que atendem e vendem por você, com base no seu conteúdo.
+    onde: Menu › Automação › Agentes de IA
+    guias: []
+  - slug: mcp
+    rotulo: Construir com IA
+    titulo: MCP
+    descricao: Conecte a sua conta TheMembers a assistentes de IA usando o MCP.
+    onde: Menu › Construir com IA › MCP
+    guias: []
+  - slug: conta
+    rotulo: Configurações
+    titulo: Conta e equipe
+    descricao: Os seus dados de acesso, a equipe da empresa e as preferências do painel.
+    onde: Menu da conta › canto superior direito
+    guias:
+      - conta/entrar-com-codigo
+      - conta/recuperar-senha
+      - conta/dados-da-conta
+      - conta/equipe
+      - conta/trocar-organizacao
+      - conta/plano
+      - conta/notificacoes
+  - slug: integracoes
+    rotulo: Conexões
+    titulo: Integrações
+    descricao: Ligue a The Members a outras plataformas de venda, vídeo e domínio.
+    onde: Menu › Plataformas › Ferramentas
+    guias:
+      - integracoes/pandavideo
+      - integracoes/vimeo
+      - integracoes/cloudflare

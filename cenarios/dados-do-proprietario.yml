@@ -1,0 +1,4 @@
+# Conta com atualização de dados do proprietário pendente (faixa "Clique para informar os dados").
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: document_change_required, message: Atualize os dados do proprietário., registration_review_status: null }

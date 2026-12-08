@@ -1,0 +1,275 @@
+slug: integracoes/pandavideo
+area: integracoes
+idioma: pt
+titulo: Como integrar a Panda Video à área de membros
+resumo: Use os vídeos que você guarda na Panda Video nas aulas da sua Área de membros. Você cola a chave da sua conta e ativa.
+resumo_busca: "Em Configurações › Integrações › Panda Video: cole a Chave de autenticação, ligue o DRM Social se usar (ID do grupo e Chave secreta) e clique em Ativar integração. Para desligar, Desativar integração."
+palavras_chave:
+  - panda video
+  - panda
+  - pandavideo
+  - drm
+  - drm social
+  - chave de autenticação
+  - chave secreta
+  - id do grupo
+  - vídeo
+  - vídeos
+  - plataforma de vídeo
+  - integração
+  - integrar
+  - desativar integração
+fatos:
+  - <b>1</b> campo obrigatório
+  - <b>DRM Social</b> é opcional
+  - Dá para <b>desativar</b> depois
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a página <strong>Panda Video</strong>, colar a chave de autenticação da sua conta e ativar a integração.</p><p>Use quando os vídeos das suas aulas ficam na Panda Video.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma conta na Panda Video, com acesso às configurações dela.
+          - A chave de autenticação, copiada do painel da Panda Video.
+          - "Se usar o DRM Social: o ID do grupo e a chave secreta do grupo."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: pandavideo/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Integrações aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 20.44
+                    largura: 7.29
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Integrações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Integrações</strong>. A lista de ferramentas aparece à direita.</p>
+              - tipo: figura
+                imagem: pandavideo/1
+                formato: jpg
+                alt: Menu da esquerda com o item Integrações e a lista de ferramentas ao lado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.93
+                    topo: 30.78
+                    largura: 16.25
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Item <strong>Integrações</strong>.
+                claro: true
+          - titulo: Clique no cartão <strong>Panda Video</strong>
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o grupo <strong>Plataformas de vídeo</strong> e clique no cartão <strong>Panda Video</strong>. A página da integração abre.</p>
+              - tipo: figura
+                imagem: pandavideo/2
+                formato: jpg
+                alt: Grupo Plataformas de vídeo com o cartão Panda Video
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.17
+                    topo: 72.22
+                    largura: 15.8
+                    altura: 21.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Panda Video</strong>.
+                claro: true
+          - titulo: Cole a <strong>Chave de autenticação</strong>
+            onde: Integrações › Panda Video
+            blocos:
+              - tipo: texto
+                html: <p>Copie a chave no painel da Panda Video e cole no campo <strong>Chave de autenticação</strong>. A chave tem o trecho <strong>panda-</strong> e até 70 caracteres.</p>
+              - tipo: figura
+                imagem: pandavideo/3
+                formato: jpg
+                alt: Página Panda Video com o campo Chave de autenticação, a chave do DRM e o botão Ativar integração
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 36.11
+                    largura: 81.81
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Chave de autenticação</strong>.
+                claro: true
+          - titulo: Ligue <strong>Habilitar DRM Social da Panda Video</strong> (opcional)
+            onde: Integrações › Panda Video
+            blocos:
+              - tipo: texto
+                html: <p>Ligue só se você usa o DRM Social da Panda Video. Aparecem os campos <strong>ID do grupo</strong> e <strong>Chave secreta</strong>. Cada um tem 36 caracteres.</p>
+              - tipo: figura
+                imagem: pandavideo/4
+                formato: jpg
+                alt: Página Panda Video com o DRM Social ligado e os campos ID do grupo e Chave secreta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 43
+                    largura: 81.81
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 11.04
+                    topo: 50.67
+                    largura: 81.81
+                    altura: 5.78
+                  - letra: C
+                    esquerda: 11.04
+                    topo: 60.56
+                    largura: 81.81
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Habilitar DRM Social da Panda Video</strong>.
+                  - letra: B
+                    html: Campo <strong>ID do grupo</strong>.
+                  - letra: C
+                    html: Campo <strong>Chave secreta</strong>.
+                claro: true
+          - titulo: Clique em <strong>Ativar integração</strong>
+            onde: Integrações › Panda Video
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>Integração ativa com sucesso</strong>. O botão passa a se chamar <strong>Atualizar integração</strong>.</p>
+              - tipo: figura
+                imagem: pandavideo/3
+                formato: jpg
+                alt: Página Panda Video com o botão Ativar integração
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.9
+                    topo: 50
+                    largura: 11.94
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Ativar integração</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A Panda Video está ligada à sua Área de membros.</p>
+  - id: desativar
+    rotulo: Outra tarefa
+    titulo: Desative a integração
+    nota: Use quando quiser parar de usar a Panda Video ou trocar de conta.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Desativar integração</strong>
+            onde: Integrações › Panda Video
+            blocos:
+              - tipo: texto
+                html: <p>O botão aparece ao lado de <strong>Atualizar integração</strong> quando a integração está ativa.</p>
+              - tipo: figura
+                imagem: pandavideo/5
+                formato: jpg
+                alt: Página Panda Video com a integração ativa e os botões Atualizar integração e Desativar integração
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.62
+                    topo: 69.78
+                    largura: 12.28
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Desativar integração</strong>.
+                claro: true
+          - titulo: Confirme em <strong>Sim, desativar</strong>
+            onde: Panda Video › Desativar integração
+            blocos:
+              - tipo: texto
+                html: "<p>A janela pergunta: <strong>Deseja realmente desativar a integração com o Panda Video?</strong> Para desistir, clique em <strong>Não</strong>.</p>"
+              - tipo: figura
+                imagem: pandavideo/6
+                formato: jpg
+                alt: Janela de confirmação com os botões Sim, desativar e Não
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 49.87
+                    topo: 17.44
+                    largura: 9.38
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 59.25
+                    topo: 17.44
+                    largura: 4.98
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: "<strong>Sim, desativar</strong>: desliga a integração."
+                  - letra: B
+                    html: "<strong>Não</strong>: mantém a integração."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece o aviso <strong>Integração desativada com sucesso</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A página diz que a chave deve ter “panda-”. O que é isso?
+            html: <p>A chave de autenticação da Panda Video tem esse trecho. Copie a chave inteira do painel da Panda Video.</p>
+          - pergunta: Preciso ligar o DRM Social?
+            html: <p>Não. Só a chave de autenticação é obrigatória. Ligue o DRM Social só se você usa esse recurso na Panda Video.</p>
+          - pergunta: Posso trocar a chave depois?
+            html: <p>Sim. Abra a página, troque a chave e clique em <strong>Atualizar integração</strong>.</p>
+          - pergunta: Desliguei o DRM Social. O que acontece com os campos?
+            html: <p>Os campos <strong>ID do grupo</strong> e <strong>Chave secreta</strong> são limpos. Clique em <strong>Atualizar integração</strong> para salvar.</p>
+relacionados:
+  - plataformas/integracoes
+  - plataformas/criar-aula
+  - plataformas/videos
+  - integracoes/vimeo

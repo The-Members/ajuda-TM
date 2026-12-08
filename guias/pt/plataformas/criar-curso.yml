@@ -1,0 +1,321 @@
+slug: plataformas/criar-curso
+area: plataformas
+idioma: pt
+titulo: Como criar um curso
+resumo: Crie um curso novo na sua Área de membros. Você só precisa de um nome e de um banner.
+resumo_busca: "Crie um curso em Conteúdo › Novo curso: nome, banners, descrição, formato e botão de compra."
+palavras_chave:
+  - criar curso
+  - novo curso
+  - curso
+  - conteúdo
+  - banner
+  - banner padrão
+  - formato de exibição
+  - ordem cronológica
+  - ordem horizontal
+  - jornada obrigatória
+  - link de venda
+  - botão de compra
+  - descrição do curso
+fatos:
+  - <b>2</b> campos obrigatórios
+  - Banner horizontal de <b>1440x730px</b>
+  - Sem imagem? Use um <b>banner padrão</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um curso na aba <strong>Conteúdo</strong>. Depois, você coloca os módulos e as aulas dentro dele.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Uma imagem para o banner horizontal, de 1440x730px. Se não tiver, use um banner padrão (passo 6).
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Novo curso</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong>, clique no cartão <strong>Novo curso</strong>.</p>
+              - tipo: figura
+                imagem: criar-curso/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com o cartão Novo curso e cursos publicados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 56
+                    largura: 29.88
+                    altura: 39.2
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Novo curso</strong>.
+          - titulo: Digite o nome do curso
+            onde: Criação de curso › Nome do curso
+            blocos:
+              - tipo: texto
+                html: <p>Escreva o nome em <strong>Nome do curso</strong>. O aluno vai ver esse nome.</p>
+              - tipo: figura
+                imagem: criar-curso/2
+                formato: jpg
+                alt: Tela Criação de curso com o campo Nome do curso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 41.4
+                    largura: 87.88
+                    altura: 11
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do curso</strong>.
+          - titulo: Envie o banner horizontal
+            onde: Criação de curso › Banner Horizontal
+            blocos:
+              - tipo: texto
+                html: <p>Arraste a imagem para <strong>Banner Horizontal</strong> ou clique em <strong>clique aqui</strong>. Use 1440x730px.</p>
+              - tipo: figura
+                imagem: criar-curso/2
+                formato: jpg
+                alt: Tela Criação de curso com a área de envio do Banner Horizontal
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 52.8
+                    largura: 41
+                    altura: 41.2
+                legenda:
+                  - letra: A
+                    html: Área do <strong>Banner Horizontal</strong>, de 1440x730px.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Sem imagem?</strong> Pule este passo e escolha uma cor no passo 6.</p>
+          - titulo: Clique em <strong>Exibir opções avançadas</strong>
+            onde: Criação de curso › Exibir opções avançadas
+            blocos:
+              - tipo: texto
+                html: <p>Abra as opções avançadas para ver o resto do formulário. Os passos 5 a 11 são opcionais.</p>
+              - tipo: figura
+                imagem: criar-curso/2
+                formato: jpg
+                alt: Tela Criação de curso com a linha Exibir opções avançadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 95.2
+                    largura: 87.88
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: <strong>Exibir opções avançadas</strong>.
+          - titulo: Escreva a descrição
+            onde: Opções avançadas › Descrição do curso
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição do curso</strong>, conte em poucas palavras o que o aluno vai aprender.</p>
+              - tipo: figura
+                imagem: criar-curso/3
+                formato: jpg
+                alt: Opções avançadas com o campo Descrição do curso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 21.2
+                    largura: 87.88
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Descrição do curso</strong>.
+          - titulo: Ou escolha um banner padrão
+            onde: Opções avançadas › Selecionar um banner padrão
+            blocos:
+              - tipo: texto
+                html: <p>Não tem imagem? Clique em uma cor. Ela preenche todos os banners do curso.</p>
+              - tipo: figura
+                imagem: criar-curso/3
+                formato: jpg
+                alt: Opções avançadas com as cores de Selecionar um banner padrão
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 32.2
+                    largura: 38.12
+                    altura: 9
+                legenda:
+                  - letra: A
+                    html: Cores de <strong>Selecionar um banner padrão</strong>.
+          - titulo: Escolha o formato de exibição
+            onde: Opções avançadas › Formato de exibição
+            blocos:
+              - tipo: texto
+                html: <p>Escolha como os módulos aparecem para o aluno. O quadro abaixo mostra um exemplo.</p>
+              - tipo: figura
+                imagem: criar-curso/3
+                formato: jpg
+                alt: Opções avançadas com os botões Ordem horizontal e Ordem cronológica e o exemplo abaixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 45.8
+                    largura: 20.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 28.38
+                    topo: 45.8
+                    largura: 20.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Ordem horizontal</strong>: os módulos ficam lado a lado."
+                  - letra: B
+                    html: "<strong>Ordem cronológica</strong>: os módulos ficam um abaixo do outro, como uma linha do tempo."
+          - titulo: Envie os outros banners
+            onde: Opções avançadas › Banner Quadrado, Banner Circular e Banner Vertical
+            blocos:
+              - tipo: texto
+                html: <p>Envie uma imagem para cada banner. O tamanho certo aparece dentro de cada área.</p>
+              - tipo: figura
+                imagem: criar-curso/4
+                formato: jpg
+                alt: Opções avançadas com as áreas Banner Quadrado, Banner Circular e Banner Vertical
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 10.8
+                    largura: 38.5
+                    altura: 29
+                legenda:
+                  - letra: A
+                    html: <strong>Banner Quadrado</strong> e <strong>Banner Circular</strong> (400x400px) e <strong>Banner Vertical</strong> (300x580px).
+          - titulo: Ligue a <strong>Jornada obrigatória</strong>, se quiser
+            onde: Opções avançadas › Jornada obrigatória
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave para ligar. Assim, cada aula só abre depois que o aluno concluir a anterior. Veja <a href="guia:plataformas/jornada-obrigatoria">como funciona a jornada obrigatória</a>.</p>
+              - tipo: figura
+                imagem: criar-curso/4
+                formato: jpg
+                alt: Opções avançadas com a chave Jornada obrigatória desligada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 44
+                    largura: 87.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Jornada obrigatória</strong>.
+          - titulo: Cole o link de venda
+            onde: Opções avançadas › Link de venda do plano que este curso está incluído
+            blocos:
+              - tipo: texto
+                html: <p>Cole o link da página onde o aluno compra este curso. Use o link completo, começando com <code>https://</code>.</p>
+              - tipo: figura
+                imagem: criar-curso/4
+                formato: jpg
+                alt: Opções avançadas com o campo Link de venda do plano que este curso está incluído
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 52.4
+                    largura: 87.88
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Link de venda do plano que este curso está incluído</strong>.
+          - titulo: Digite o texto do botão de compra
+            onde: Opções avançadas › Texto chamada para o botão de compra
+            blocos:
+              - tipo: texto
+                html: "<p>Escreva o que o botão vai dizer. Exemplo: <strong>Compre agora!</strong></p>"
+              - tipo: figura
+                imagem: criar-curso/4
+                formato: jpg
+                alt: Opções avançadas com o campo Texto chamada para o botão de compra
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 64.8
+                    largura: 87.88
+                    altura: 10.8
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Texto chamada para o botão de compra</strong>.
+          - titulo: Clique em <strong>Criar curso</strong>
+            onde: Criação de curso › Criar curso
+            blocos:
+              - tipo: texto
+                html: <p>Confira os dados e clique em <strong>Criar curso</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: criar-curso/4
+                formato: jpg
+                alt: Final do formulário com os botões Criar curso e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 78
+                    largura: 19.88
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar curso</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu curso está criado. Agora <a href="guia:plataformas/criar-modulo">crie os módulos</a> e as aulas dele.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso preencher tudo?
+            html: "<p>Não. Só os campos com <strong>*</strong> são obrigatórios: <strong>Nome do curso</strong> e <strong>Banner Horizontal</strong>. Um banner padrão também vale.</p>"
+          - pergunta: Qual formato de exibição devo escolher?
+            html: <p><strong>Ordem horizontal</strong> mostra os módulos lado a lado. <strong>Ordem cronológica</strong> mostra um abaixo do outro, como uma linha do tempo. Escolha o que combina com o seu curso.</p>
+          - pergunta: O que faço depois de criar o curso?
+            html: <p>Crie os módulos e, dentro deles, as aulas. Veja <a href="guia:plataformas/criar-modulo">como criar um módulo</a>. O guia <strong>Criar uma aula</strong> está em produção.</p>
+relacionados:
+  - plataformas/criar-modulo
+  - plataformas/publicar-duplicar-curso
+  - plataformas/adicionar-alunos
+  - primeiros-passos/organizacao

@@ -1,0 +1,226 @@
+slug: plataformas/apontar-dominio
+area: plataformas
+idioma: pt
+titulo: Como apontar o domínio no Registro.br, GoDaddy ou Hostgator
+resumo: Crie a entrada CNAME no site onde você comprou o domínio, para ele abrir a sua Área de membros.
+resumo_busca: Passo a passo da entrada CNAME (www → dns.themembers.com.br) no Registro.br, na GoDaddy e na Hostgator.
+palavras_chave:
+  - apontar domínio
+  - apontamento
+  - domínio próprio
+  - cname
+  - dns
+  - zona dns
+  - registro.br
+  - modo avançado
+  - nova entrada
+  - godaddy
+  - hostgator
+  - portal do cliente
+  - dns.themembers.com.br
+  - propagação
+  - www
+fatos:
+  - Tipo <b>CNAME</b>
+  - Nome <b>www</b> (ou outro, como <b>alunos</b>)
+  - Destino <b>dns.themembers.com.br</b>
+  - Pode levar até <b>72 horas</b> para propagar
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma entrada <strong>CNAME</strong> no site onde comprou o domínio. Depois, o domínio é adicionado no painel.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um domínio comprado no Registro.br, na GoDaddy ou na Hostgator.
+          - O login do painel desse site.
+          - A tela <strong>Domínios</strong> da sua Área de membros. <a href="guia:plataformas/dominio">Veja como abrir a tela Domínios</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Confira os dados da entrada CNAME
+            onde: Área de membros › Configurações › Domínios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a tela <strong>Domínios</strong>. Veja os dados que você vai usar no site do domínio.</p>
+              - tipo: figura
+                imagem: dominio/2
+                formato: jpg
+                alt: Instruções da tela Domínios com os dados da entrada CNAME
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 10
+                    largura: 66
+                    altura: 12.8
+                legenda:
+                  - letra: A
+                    html: "No campo <strong>Entrada</strong>: <code>www</code> (ou outro nome, como <code>alunos</code>). No campo <strong>Destino</strong>: <code>dns.themembers.com.br</code>."
+          - titulo: Escolha o site do seu domínio
+            onde: Fora do painel
+            blocos:
+              - tipo: texto
+                html: <p>Siga a parte do site onde você comprou o domínio:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - <a href="#registro-br">No Registro.br</a>
+                  - <a href="#godaddy">Na GoDaddy</a>
+                  - <a href="#hostgator">Na Hostgator</a>
+              - tipo: aviso
+                estilo: info
+                html: <p>Comprou em outro site? Os dados são os mesmos. Procure a área de <strong>DNS</strong> e crie uma entrada <strong>CNAME</strong>.</p>
+      - tipo: aviso
+        estilo: warn
+        html: <p>Não há imagens dos sites do domínio, porque eles mostram os seus dados pessoais. Os nomes dos botões podem mudar um pouco.</p>
+  - id: registro-br
+    rotulo: Registro.br
+    titulo: No Registro.br
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Entre na sua conta
+            onde: registro.br
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>registro.br</strong> e clique em <strong>Acessar conta</strong>. Entre com o seu usuário e senha.</p>
+          - titulo: Abra o seu domínio
+            onde: Registro.br › Domínios
+            blocos:
+              - tipo: texto
+                html: <p>Clique no domínio que você quer usar. Desça até a parte de <strong>DNS</strong>.</p>
+          - titulo: Ligue o <strong>Modo avançado</strong>
+            onde: Registro.br › Domínio › DNS
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Modo avançado</strong>. O Registro.br pede um tempo para ativar, de até cerca de 2 horas e 40 minutos.</p>
+              - tipo: aviso
+                estilo: timer
+                html: <p>Espere o modo avançado ficar pronto antes de seguir.</p>
+          - titulo: Clique em <strong>Nova entrada</strong>
+            onde: Registro.br › Domínio › DNS › Modo avançado
+            blocos:
+              - tipo: texto
+                html: <p>Com o modo avançado ativo, clique em <strong>Nova entrada</strong>.</p>
+          - titulo: Preencha a entrada CNAME
+            onde: Registro.br › Nova entrada
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o tipo <strong>CNAME</strong>. No nome, digite <code>www</code>. No destino, digite <code>dns.themembers.com.br</code>.</p>
+          - titulo: Salve
+            onde: Registro.br › Nova entrada
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar</strong>. Depois, clique em <strong>Salvar alterações</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O seu domínio aponta para a TheMembers. Agora <a href="guia:plataformas/dominio">adicione o domínio no painel</a>.</p>
+  - id: godaddy
+    rotulo: GoDaddy
+    titulo: Na GoDaddy
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o seu domínio
+            onde: GoDaddy › Portfólio de domínios
+            blocos:
+              - tipo: texto
+                html: <p>Entre na sua conta da GoDaddy. Em <strong>Portfólio de domínios</strong>, clique no domínio que você quer usar.</p>
+          - titulo: Clique em <strong>DNS</strong>
+            onde: GoDaddy › Domínio
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>DNS</strong> para ver os registros do domínio.</p>
+          - titulo: Clique em <strong>Adicionar novo registro</strong>
+            onde: GoDaddy › Domínio › DNS
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar novo registro</strong>. Em <strong>Tipo</strong>, escolha <strong>CNAME</strong>.</p>
+          - titulo: Preencha o registro
+            onde: GoDaddy › Domínio › DNS › Adicionar novo registro
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, digite <code>www</code>. Em <strong>Valor</strong>, digite <code>dns.themembers.com.br</code>. Deixe o <strong>TTL</strong> como está.</p>
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: GoDaddy › Domínio › DNS
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>. Se a GoDaddy pedir um código de verificação, digite o código que ela enviar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O seu domínio aponta para a TheMembers. Agora <a href="guia:plataformas/dominio">adicione o domínio no painel</a>.</p>
+  - id: hostgator
+    rotulo: Hostgator
+    titulo: Na Hostgator
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Domínios</strong>
+            onde: Hostgator › Portal do Cliente
+            blocos:
+              - tipo: texto
+                html: <p>Entre no <strong>Portal do Cliente</strong> da Hostgator. No menu da esquerda, clique em <strong>Domínios</strong>.</p>
+          - titulo: Clique em <strong>Configurar domínio</strong>
+            onde: Portal do Cliente › Domínios
+            blocos:
+              - tipo: texto
+                html: <p>No domínio que você quer usar, clique em <strong>Configurar domínio</strong>.</p>
+          - titulo: Abra a Zona de DNS
+            onde: Portal do Cliente › Domínios › Configurar domínio
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Editar Zona Avançada de DNS</strong>. Leia o aviso e clique em <strong>Ok, continuar para a Zona de DNS</strong>.</p>
+          - titulo: Clique em <strong>Adicionar registro</strong>
+            onde: Portal do Cliente › Zona de DNS
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar registro</strong>. Em <strong>Tipo</strong>, escolha <strong>CNAME</strong>.</p>
+          - titulo: Preencha o registro
+            onde: Portal do Cliente › Zona de DNS › Adicionar registro
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, digite <code>www</code>. Em <strong>Valor</strong>, digite <code>dns.themembers.com.br</code>. Deixe <strong>Classe</strong> e <strong>TTL</strong> como estão.</p>
+          - titulo: Clique em <strong>Adicionar</strong>
+            onde: Portal do Cliente › Zona de DNS
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar</strong> para salvar o registro.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O seu domínio aponta para a TheMembers. Agora <a href="guia:plataformas/dominio">adicione o domínio no painel</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como sei que a mudança já funcionou?
+            html: <p>Abra <strong>dnschecker.org</strong>, digite o seu endereço (por exemplo <code>www.seusite.com.br</code>) e escolha <strong>CNAME</strong>. Quando aparecer <code>dns.themembers.com.br</code>, adicione o domínio no painel. Pode levar até 72 horas.</p>
+          - pergunta: Já existe um registro www no meu domínio. O que faço?
+            html: <p>Edite esse registro e troque o destino por <code>dns.themembers.com.br</code>. Ou use outro nome, como <code>alunos</code>, e mantenha o <code>www</code> para o seu site.</p>
+          - pergunta: Na Hostgator, não acho a Zona de DNS. Por quê?
+            html: <p>Se o domínio tem um plano de hospedagem, a Zona de DNS fica no <strong>cPanel</strong>, no <strong>Zone Editor</strong>. Os dados da entrada são os mesmos. Se não achar, peça ajuda ao suporte da Hostgator.</p>
+relacionados:
+  - plataformas/dominio
+  - plataformas/subdominio
+  - plataformas/area-de-membros

@@ -1,0 +1,297 @@
+slug: primeiros-passos/antes-de-lancar
+area: primeiros-passos
+idioma: pt
+titulo: Como preparar a sua plataforma para o lançamento
+resumo: Antes de abrir as vendas, confira 8 itens. Veja onde fica cada um no painel.
+resumo_busca: "O checklist antes de lançar: conteúdo, domínio, e-mail, produto, cadastro e teste como aluno."
+palavras_chave:
+  - lançamento
+  - lançar
+  - pré-lançamento
+  - checklist
+  - configurar
+  - primeiros passos
+  - bem-vindo
+  - domínio
+  - e-mail de boas-vindas
+  - produto
+  - aluno teste
+  - testar
+  - acessar plataforma
+  - vitrine
+  - página de login
+fatos:
+  - <b>8</b> itens para conferir
+  - Faça na <b>ordem que quiser</b>
+  - Termine com um <b>teste como aluno</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conferir os 8 itens que deixam a sua plataforma pronta para receber alunos. No fim, você entra nela como aluno para testar.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Coloque o seu conteúdo
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Novo curso</strong> e monte os módulos e as aulas. Veja <a href="guia:plataformas/criar-curso">como criar um curso</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com o cartão Novo curso e cursos publicados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 56
+                    largura: 30
+                    altura: 39.2
+                  - letra: B
+                    esquerda: 37.12
+                    topo: 56
+                    largura: 30
+                    altura: 39.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo curso</strong>: cria um curso."
+                  - letra: B
+                    html: Um curso pronto. Mostra módulos, aulas e alunos.
+          - titulo: Ligue o seu domínio
+            onde: Área de membros › Configurações › Domínios
+            blocos:
+              - tipo: texto
+                html: <p>Siga as instruções da tela. Depois clique em <strong>Novo domínio</strong> e digite o seu endereço. <a href="guia:plataformas/dominio">Veja o passo a passo do domínio</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/2
+                formato: jpg
+                alt: Tela Domínios com as instruções, o botão Novo domínio e o campo de subdomínio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.75
+                    topo: 64.6
+                    largura: 10.62
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 28.62
+                    topo: 74.6
+                    largura: 67.75
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Novo domínio</strong>: liga um endereço seu, como acesso.seusite.com."
+                  - letra: B
+                    html: "<strong>Use um Subdomínio</strong>: endereço grátis que termina em .themembers.com.br."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> o domínio novo pode levar algumas horas para funcionar.</p>
+          - titulo: Revise o e-mail de boas-vindas
+            onde: Área de membros › Configurações › Email de boas-vindas
+            blocos:
+              - tipo: texto
+                html: <p>Este e-mail leva o acesso ao aluno. Confira o <strong>Assunto</strong>. Role a tela para revisar o <strong>Conteúdo do e-mail</strong>. <a href="guia:plataformas/email-boas-vindas">Veja como personalizar o e-mail de boas-vindas</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/3
+                formato: jpg
+                alt: Tela E-mail de boas-vindas com os campos Assunto e E-mail do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 57
+                    largura: 18.5
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 28.62
+                    topo: 55.8
+                    largura: 67.75
+                    altura: 9.2
+                  - letra: C
+                    esquerda: 28.62
+                    topo: 66.4
+                    largura: 24.38
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Email de boas-vindas</strong> no menu da esquerda.
+                  - letra: B
+                    html: "<strong>Assunto</strong>: o título que o aluno vê na caixa de entrada."
+                  - letra: C
+                    html: "<strong>E-mail do remetente</strong>: quem envia o e-mail."
+          - titulo: Crie o produto
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>O produto é o que você vende. Ele libera o seu conteúdo para quem comprou. Clique em <strong>Criar produto</strong>. <a href="guia:produtos/criar-produto">Veja o passo a passo</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/4
+                formato: jpg
+                alt: Tela Produtos com o botão Criar produto e a lista de produtos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 35.6
+                    largura: 10.25
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar produto</strong>: começa um produto novo."
+          - titulo: Conclua o cadastro para receber
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Concluir cadastro</strong>. Tenha à mão os seus dados, a conta bancária e um documento. Veja também <a href="guia:primeiros-passos/inicio">como usar a tela Início</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/5
+                formato: jpg
+                alt: Tela Início com o passo Conclua o seu cadastro para receber e o botão Concluir cadastro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 47.12
+                    topo: 23.8
+                    largura: 50.25
+                    altura: 18.2
+                  - letra: B
+                    esquerda: 82
+                    topo: 29.4
+                    largura: 13.38
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: O passo <strong>Conclua o seu cadastro para receber</strong>.
+                  - letra: B
+                    html: "<strong>Concluir cadastro</strong>: abre o formulário."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> sem esse cadastro, o checkout não aceita pagamentos.</p>
+          - titulo: Vende por outra plataforma? Conecte-a
+            onde: Área de membros › Configurações › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Pule este passo se você vende pela TheMembers. Se vende por outra, como Hotmart ou Kiwify, escolha ela em <strong>Pagamento</strong>. <a href="guia:plataformas/integracoes">Veja como conectar uma integração</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/6
+                formato: jpg
+                alt: Tela Integrações com a lista de plataformas de pagamento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.75
+                    topo: 35
+                    largura: 18.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 28.62
+                    topo: 77.2
+                    largura: 67.75
+                    altura: 22.8
+                legenda:
+                  - letra: A
+                    html: <strong>Integrações</strong> no menu da esquerda.
+                  - letra: B
+                    html: "<strong>Pagamento</strong>: as plataformas de venda que você pode conectar."
+          - titulo: Adicione um aluno de teste
+            onde: Área de membros › Alunos › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Novo</strong>. Use um e-mail seu, para receber o e-mail de boas-vindas. Escolha o produto e clique em <strong>Adicionar</strong>. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/7
+                formato: jpg
+                alt: Janela Adicionar Aluno com os campos do aluno, a lista de produtos e o botão Adicionar (dados de exemplo ao fundo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.25
+                    topo: 32.4
+                    largura: 49.75
+                    altura: 29.6
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 71.2
+                    largura: 49.62
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 27.38
+                    topo: 79.6
+                    largura: 8.5
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: "Os dados do aluno de teste: nome, CPF, e-mail e telefone."
+                  - letra: B
+                    html: "<strong>Selecione o produto do aluno</strong>: o produto que ele vai receber."
+                  - letra: C
+                    html: "<strong>Adicionar</strong>: cria o aluno."
+          - titulo: Abra a plataforma como aluno
+            onde: Barra superior › nome da conta › Acessar plataforma
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta e depois em <strong>Acessar plataforma</strong>. Entre com o aluno de teste. Confira a página de login, a vitrine e as aulas. <a href="guia:plataformas/ver-como-aluno">Veja como ver a plataforma como aluno</a>.</p>
+              - tipo: figura
+                imagem: antes-de-lancar/8
+                formato: jpg
+                alt: Menu da conta aberto com a opção Acessar plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.25
+                    topo: 0.4
+                    largura: 11
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 80.25
+                    topo: 27.2
+                    largura: 18
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "O nome da sua conta: abre o menu."
+                  - letra: B
+                    html: "<strong>Acessar plataforma</strong>: abre a sua plataforma em outra aba."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> faça também uma compra de teste. Veja se o acesso chega por e-mail.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua plataforma está pronta para o lançamento.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso seguir esta ordem?
+            html: <p>Não. Só deixe o teste como aluno por último.</p>
+          - pergunta: Não tenho um domínio próprio. E agora?
+            html: <p>Use o subdomínio grátis, que termina em <strong>.themembers.com.br</strong>. Ele fica na mesma tela, em <strong>Use um Subdomínio</strong>.</p>
+          - pergunta: O aluno de teste não recebeu o e-mail. O que faço?
+            html: <p>Olhe a caixa de spam. Depois veja em <strong>Alunos › Logs de e-mail</strong> se o e-mail foi enviado.</p>
+          - pergunta: Como coloco os cursos na vitrine?
+            html: <p>Crie um carrossel com os seus cursos em <strong>Edição › Vitrine</strong>, na plataforma do aluno. <a href="guia:plataformas/vitrine-cursos">Veja como colocar cursos na vitrine</a>.</p>
+relacionados:
+  - plataformas/criar-curso
+  - plataformas/dominio
+  - plataformas/ver-como-aluno
+  - plataformas/area-de-membros

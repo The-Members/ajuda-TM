@@ -1,0 +1,477 @@
+slug: plataformas/gerenciar-aluno
+area: plataformas
+idioma: pt
+titulo: Como buscar e gerenciar um aluno
+resumo: Encontre um aluno pela busca, mude o acesso dele a um produto, bloqueie o acesso e guarde anotações no perfil.
+resumo_busca: "Em Alunos: busque um aluno, edite a inscrição em um produto, bloqueie o acesso e anote no perfil."
+palavras_chave:
+  - buscar aluno
+  - pesquisar aluno
+  - encontrar aluno
+  - gerenciar aluno
+  - perfil do aluno
+  - editar inscrição
+  - editar assinatura
+  - status
+  - acesso
+  - expiração
+  - data de expiração
+  - bloquear aluno
+  - bloquear acesso
+  - bloquear comentários
+  - remover acesso
+  - registros do aluno
+  - notas
+  - anotações
+  - alunos
+fatos:
+  - Busca por <b>nome, e-mail ou CPF</b>
+  - <b>Ativo</b> e <b>Inativo</b> mudam o acesso na hora
+  - "<b>2</b> bloqueios: acesso e comentários"
+  - Anotações <b>visíveis ou não</b> para o aluno
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai achar um aluno pela busca e abrir o perfil dele. No perfil, você muda o acesso a um produto, bloqueia o aluno ou anota informações sobre ele.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Alunos cadastrados. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Encontre o aluno
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a lista de alunos
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Alunos</strong>. No menu à esquerda, fica aberto o item <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 34.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Item <strong>Alunos</strong> do menu.
+          - titulo: Digite o que você sabe do aluno
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>No campo de busca, digite o nome, o e-mail ou o CPF do aluno.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 52.2
+                    largura: 63.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo de busca.
+          - titulo: Clique na lupa
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na lupa, ao lado do campo. A lista mostra os alunos encontrados.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.88
+                    topo: 52.2
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lupa de busca.
+          - titulo: Abra o perfil
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do aluno, clique na engrenagem (<strong>Gerenciar</strong>). O perfil dele abre.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.12
+                    topo: 66.8
+                    largura: 3.88
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Engrenagem <strong>Gerenciar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você está no perfil do aluno. Agora escolha o que fazer nas seções abaixo.</p>
+  - id: inscricao
+    rotulo: Outra tarefa
+    titulo: Editar a inscrição em um produto
+    nota: Mude o status, o acesso ou as datas de um produto do aluno.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Produtos do aluno</strong>
+            onde: Alunos › Gerenciar › Produtos do aluno
+            blocos:
+              - tipo: texto
+                html: <p>No perfil, clique na aba <strong>Produtos do aluno</strong>. A tabela <strong>Assinaturas</strong> lista cada produto do aluno.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/3
+                formato: jpg
+                alt: Perfil do aluno na aba Produtos do aluno, com a tabela Assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24.62
+                    topo: 21.6
+                    largura: 16.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 78.62
+                    topo: 56.4
+                    largura: 9.75
+                    altura: 38.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Produtos do aluno</strong>.
+                  - letra: B
+                    html: "<strong>Acesso</strong>: se o aluno pode entrar naquele produto."
+          - titulo: Clique na engrenagem do produto
+            onde: Alunos › Gerenciar › Produtos do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do produto, clique na engrenagem. A janela <strong>Editar</strong> abre.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/3
+                formato: jpg
+                alt: Perfil do aluno na aba Produtos do aluno, com a tabela Assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.62
+                    topo: 63
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Engrenagem do produto.
+          - titulo: Escolha o <strong>Status</strong>
+            onde: Alunos › Gerenciar › Produtos do aluno › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Status</strong>, escolha <strong>Ativo</strong> ou <strong>Inativo</strong>. Esses dois mudam o acesso na hora.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/4
+                formato: jpg
+                alt: Janela Editar de uma assinatura, com Status, Acesso e as datas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.38
+                    topo: 39.8
+                    largura: 15.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Status</strong>: Reembolsado, Estornado, Cancelado, Ativo ou Inativo."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Reembolsado</strong>, <strong>Estornado</strong> e <strong>Cancelado</strong> não mudam o acesso. Eles só registram o que aconteceu na venda.</p>
+          - titulo: Ligue ou desligue o <strong>Acesso</strong>
+            onde: Alunos › Gerenciar › Produtos do aluno › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Use a chave <strong>Acesso</strong> para liberar ou bloquear este produto. Ela vale mais que o status e as automações.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/4
+                formato: jpg
+                alt: Janela Editar de uma assinatura, com Status, Acesso e as datas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.75
+                    topo: 40.4
+                    largura: 4.12
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Acesso</strong>.
+          - titulo: Confira a <strong>Expiração</strong>
+            onde: Alunos › Gerenciar › Produtos do aluno › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Expiração</strong>, escolha até quando o aluno tem acesso. Nesse dia, o acesso acaba.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/4
+                formato: jpg
+                alt: Janela Editar de uma assinatura, com Status, Acesso e as datas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.25
+                    topo: 50.2
+                    largura: 43.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 30.25
+                    topo: 60.4
+                    largura: 21.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 52.38
+                    topo: 60.4
+                    largura: 21.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Último pagamento</strong>: só um registro, não muda o acesso."
+                  - letra: B
+                    html: "<strong>Aquisição</strong>: a data da primeira compra."
+                  - letra: C
+                    html: <strong>Expiração</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Vai liberar o acesso? Coloque uma data de <strong>Expiração</strong> no futuro.</p>
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Alunos › Gerenciar › Produtos do aluno › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>. Para sair sem mudar nada, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/4
+                formato: jpg
+                alt: Janela Editar de uma assinatura, com Status, Acesso e as datas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.5
+                    topo: 68.8
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tabela <strong>Assinaturas</strong> mostra o produto com os dados novos.</p>
+  - id: bloquear
+    rotulo: Outra tarefa
+    titulo: Bloquear o aluno
+    nota: Impeça o aluno de entrar ou de comentar nas aulas.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Dados pessoais</strong>
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>No perfil, clique na aba <strong>Dados pessoais</strong> e desça até <strong>Moderação</strong>.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/2
+                formato: jpg
+                alt: Perfil do aluno na aba Dados pessoais, com as chaves de Moderação (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 18
+                    largura: 16.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Dados pessoais</strong>.
+          - titulo: Ligue o bloqueio
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave do bloqueio que você quer. Para desfazer, clique de novo na mesma chave.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/2
+                formato: jpg
+                alt: Perfil do aluno na aba Dados pessoais, com as chaves de Moderação (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 73
+                    largura: 19.88
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 77
+                    largura: 13.12
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Bloquear comentários de aula</strong>: o aluno não comenta nas aulas."
+                  - letra: B
+                    html: "<strong>Bloquear acesso</strong>: o aluno não entra na plataforma."
+              - tipo: aviso
+                estilo: warn
+                html: "<p><strong>Remover acesso</strong>, no fim da página, é outra coisa: ele tira o aluno da plataforma. Para só impedir a entrada, use <strong>Bloquear acesso</strong>.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O bloqueio vale para este aluno até você desligar a chave.</p>
+  - id: anotar
+    rotulo: Outra tarefa
+    titulo: Anotar no perfil
+    nota: "Guarde informações sobre o aluno: acordos, resultados, lembretes."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Registros do aluno</strong>
+            onde: Alunos › Gerenciar › Registros do aluno
+            blocos:
+              - tipo: texto
+                html: <p>No perfil, clique na aba <strong>Registros do aluno</strong>.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/3
+                formato: jpg
+                alt: Perfil do aluno na aba Produtos do aluno, com a tabela Assinaturas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40.88
+                    topo: 21.6
+                    largura: 16.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Registros do aluno</strong>.
+          - titulo: Escolha se o aluno vê a anotação
+            onde: Alunos › Gerenciar › Registros do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Ligue a chave <strong>Permitir que o aluno visualize essas informações</strong> só se o aluno puder ler o que você vai escrever.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/5
+                formato: jpg
+                alt: Aba Registros do aluno, com a chave de visibilidade, o editor e o botão Salvar anotação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 13.6
+                    largura: 28.12
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Permitir que o aluno visualize essas informações</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Assunto interno da equipe? Deixe a chave desligada.</p>
+          - titulo: Escreva a anotação
+            onde: Alunos › Gerenciar › Registros do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Clique no editor e escreva. A barra de cima tem negrito, listas, links e mais.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/5
+                formato: jpg
+                alt: Aba Registros do aluno, com a chave de visibilidade, o editor e o botão Salvar anotação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.5
+                    topo: 32.4
+                    largura: 87.5
+                    altura: 51.2
+                legenda:
+                  - letra: A
+                    html: Editor da anotação.
+          - titulo: Clique em <strong>Salvar anotação</strong>
+            onde: Alunos › Gerenciar › Registros do aluno
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar anotação</strong>.</p>
+              - tipo: figura
+                imagem: gerenciar-aluno/5
+                formato: jpg
+                alt: Aba Registros do aluno, com a chave de visibilidade, o editor e o botão Salvar anotação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 88
+                    largura: 11.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar anotação</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A anotação fica guardada no perfil do aluno.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A busca não achou o aluno. E agora?
+            html: <p>Confira se o e-mail está escrito certo. Tente também pelo nome ou pelo CPF.</p>
+          - pergunta: Como dar um produto novo para o aluno?
+            html: <p>Use a lista <strong>Produtos que o usuário possui</strong>, na aba <strong>Produtos do aluno</strong>. <a href="guia:plataformas/adicionar-alunos#aluno-cadastrado">Veja como dar um produto a um aluno cadastrado</a>.</p>
+          - pergunta: Qual a diferença entre Status e Acesso?
+            html: <p><strong>Ativo</strong> e <strong>Inativo</strong> mudam o acesso na hora. A chave <strong>Acesso</strong> força a liberação ou o bloqueio, seja qual for o status.</p>
+          - pergunta: O aluno não recebeu o acesso. Onde reenvio?
+            html: <p>Na aba <strong>Dados pessoais</strong> ficam <strong>Enviar um link de acesso</strong> e <strong>Reenviar redefinição de senha</strong>. Veja o guia <a href="guia:plataformas/acesso-aluno">Como ajudar um aluno que não consegue acessar</a>.</p>
+relacionados:
+  - plataformas/acesso-aluno
+  - plataformas/adicionar-alunos
+  - plataformas/menu-alunos
+  - primeiros-passos/organizacao

@@ -1,0 +1,314 @@
+slug: plataformas/abas-mentorias
+area: plataformas
+idioma: pt
+titulo: Como usar as abas de Mentorias
+resumo: "Mentorias tem cinco abas além de Insights: programas, agenda, reuniões, integrações e tags. Veja o que fica em cada uma."
+resumo_busca: As abas Mentorias, Agenda, Reuniões, Integrações e Tags da área de Mentorias.
+palavras_chave:
+  - mentorias
+  - mentoria
+  - programa de mentoria
+  - nova mentoria
+  - agenda
+  - agenda geral
+  - calendário
+  - reuniões
+  - gravação
+  - mentorbot
+  - bot
+  - integrações
+  - google calendar
+  - google agenda
+  - zoom
+  - whatsapp
+  - tags
+  - etiquetas
+fatos:
+  - <b>5</b> abas além de Insights
+  - Recurso em <b>BETA</b>
+  - Agenda de <b>todos os mentores</b> num só lugar
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conhecer as abas de Mentorias. Nada é salvo só por olhar.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Saber abrir Mentorias. <a href="guia:plataformas/mentorias#passo-a-passo">Veja como acompanhar suas mentorias</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Mentorias
+            onde: Mentorias › Mentorias
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Mentorias</strong>. A lista mostra os seus programas de mentoria.</p>
+              - tipo: figura
+                imagem: abas-mentorias/1
+                formato: jpg
+                alt: Aba Mentorias com a lista de mentorias e o botão Nova mentoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.62
+                    topo: 22
+                    largura: 6.62
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 87.25
+                    topo: 32.8
+                    largura: 10.75
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 7.75
+                    topo: 49.8
+                    largura: 10.88
+                    altura: 3.8
+                  - letra: D
+                    esquerda: 87.38
+                    topo: 49.6
+                    largura: 4
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mentorias</strong>.
+                  - letra: B
+                    html: "<strong>Nova mentoria</strong>: cria um programa."
+                  - letra: C
+                    html: O nome abre o programa.
+                  - letra: D
+                    html: '<strong>Editar</strong>: abre a configuração do programa (<a href="guia:plataformas/configuracao-mentoria">veja como editar</a>).'
+              - tipo: aviso
+                estilo: info
+                html: <p>Dentro do programa ficam as abas <strong>Entregáveis</strong>, <strong>Agenda</strong>, <strong>Reservas</strong>, <strong>Formulários</strong>, <strong>Alunos</strong> e <strong>Configuração</strong>. Veja <a href="guia:plataformas/criar-mentoria">como criar um programa de mentoria</a> e <a href="guia:plataformas/entregaveis-mentoria">como configurar os entregáveis</a>.</p>
+          - titulo: Veja a agenda de todos os mentores
+            onde: Mentorias › Agenda
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Agenda</strong>. O calendário mostra os horários de todos os mentores.</p>
+              - tipo: texto
+                html: <p>Mais abaixo, <strong>Agendas salvas</strong> lista os horários de cada mentor.</p>
+              - tipo: figura
+                imagem: abas-mentorias/2
+                formato: jpg
+                alt: Aba Agenda com os filtros e o calendário da organização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.12
+                    topo: 22
+                    largura: 5.5
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 36
+                    largura: 87.62
+                    altura: 15
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 64.4
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Agenda</strong>.
+                  - letra: B
+                    html: Escolha o <strong>Mentor</strong> e a <strong>Mentoria / entregável</strong>. Depois, clique em <strong>Aplicar filtros</strong>.
+                  - letra: C
+                    html: <strong>Hoje</strong>, as setas e <strong>Dia</strong>, <strong>Semana</strong> ou <strong>Mês</strong> mudam o que o calendário mostra.
+          - titulo: Veja as reuniões
+            onde: Mentorias › Reuniões
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Reuniões</strong>. A lista mostra as reuniões que já aconteceram.</p>
+              - tipo: texto
+                html: <p>Em cada linha, <strong>Ver reunião</strong> abre os detalhes. <a href="guia:plataformas/ver-reuniao">Veja como ver os detalhes de uma reunião</a>.</p>
+              - tipo: figura
+                imagem: abas-mentorias/3
+                formato: jpg
+                alt: Aba Reuniões com a lista, os filtros e o botão Enviar gravação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.5
+                    topo: 22
+                    largura: 6.12
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 6.75
+                    topo: 33.4
+                    largura: 27.62
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 86.62
+                    topo: 40
+                    largura: 11.38
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 8.38
+                    topo: 55.8
+                    largura: 87.62
+                    altura: 32.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Reuniões</strong>.
+                  - letra: B
+                    html: '<strong>Lista</strong>, <strong>MentorBot</strong> e <strong>Personalização do bot</strong>: o bot que entra nas reuniões. <a href="guia:plataformas/personalizar-bot">Veja como personalizar o bot</a>.'
+                  - letra: C
+                    html: "<strong>Enviar gravação</strong>: envia o vídeo de uma reunião."
+                  - letra: D
+                    html: "<strong>Filtros</strong>: mude as datas para ver reuniões futuras. Depois, clique em <strong>Filtrar</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p>Para achar reservas e criar reuniões, veja <a href="guia:plataformas/reunioes-mentoria">como criar uma reunião e enviar o bot de gravação</a>.</p>
+          - titulo: Conecte a agenda do mentor
+            onde: Mentorias › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Integrações</strong>. No topo fica o <strong>Google Calendar</strong>.</p>
+              - tipo: texto
+                html: <p>Somente o mentor conecta a agenda. O aluno só recebe o link da reunião.</p>
+              - tipo: figura
+                imagem: abas-mentorias/4
+                formato: jpg
+                alt: Aba Integrações com o Google Calendar e o botão Conectar Google Calendar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 22
+                    largura: 7.5
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 32.8
+                    largura: 14.75
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 64.4
+                    largura: 16.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Integrações</strong>.
+                  - letra: B
+                    html: "Google Calendar: a agenda do mentor."
+                  - letra: C
+                    html: "<strong>Conectar Google Calendar</strong>: liga a sua conta Google."
+              - tipo: aviso
+                estilo: info
+                html: <p>Veja <a href="guia:plataformas/conectar-google-calendar">como conectar o Google Calendar</a>.</p>
+          - titulo: Veja o Zoom e o WhatsApp
+            onde: Mentorias › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Role a página para baixo. Ali ficam o Zoom e o WhatsApp.</p>
+              - tipo: figura
+                imagem: abas-mentorias/5
+                formato: jpg
+                alt: Integrações do Zoom e do WhatsApp com o botão Gerenciar conexões (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 26.4
+                    largura: 91.62
+                    altura: 31
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 71.2
+                    largura: 91.62
+                    altura: 24.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Conta Zoom do mentor</strong>: cria o link da reunião sozinho."
+                  - letra: B
+                    html: "<strong>Números da organização</strong>: clique em <strong>Gerenciar conexões</strong> para cadastrar números do WhatsApp."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Desconectar Zoom</strong> desliga a conta na hora. Só clique se quiser desconectar.</p>
+          - titulo: Organize os alunos com tags
+            onde: Mentorias › Tags
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Tags</strong>. Tags são etiquetas coloridas para separar alunos nas mentorias.</p>
+              - tipo: figura
+                imagem: abas-mentorias/6
+                formato: jpg
+                alt: Aba Tags com a lista de tags e os botões Nova tag e Gerenciar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.88
+                    topo: 22
+                    largura: 3.88
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 90.12
+                    topo: 32.8
+                    largura: 7.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 46.4
+                    largura: 8.62
+                    altura: 4.6
+                  - letra: D
+                    esquerda: 87.5
+                    topo: 45.4
+                    largura: 8.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Tags</strong>.
+                  - letra: B
+                    html: "<strong>Nova tag</strong>: cria uma tag."
+                  - letra: C
+                    html: Cada tag aparece com a sua cor.
+                  - letra: D
+                    html: "<strong>Gerenciar</strong>: muda o nome ou a cor."
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:plataformas/tags-mentoria">Veja como criar e gerenciar tags</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que fica em cada aba de Mentorias.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como crio uma mentoria nova?
+            html: <p>Na aba <strong>Mentorias</strong>, clique em <strong>Nova mentoria</strong>.</p>
+          - pergunta: Onde vejo os pedidos de horário esperando aprovação?
+            html: <p>Na aba <strong>Reuniões</strong>, escolha <strong>Aguardando aprovação</strong> em <strong>Estado</strong>. Depois, clique em <strong>Filtrar</strong>.</p>
+          - pergunta: Por que não vejo reuniões futuras na lista?
+            html: <p>A lista começa pelas que já aconteceram. Mude a <strong>Data final</strong> em <strong>Filtros</strong> para uma data futura.</p>
+relacionados:
+  - plataformas/criar-mentoria
+  - plataformas/agenda-reservas
+  - plataformas/reunioes-mentoria
+  - plataformas/conectar-google-calendar

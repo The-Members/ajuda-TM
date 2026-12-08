@@ -1,0 +1,520 @@
+slug: produtos/templates-oferta
+area: produtos
+idioma: pt
+titulo: Como mudar a aparência do checkout de uma oferta
+resumo: Escolha o template da página de pagamento de uma oferta, ajuste o visual só nela e personalize a prévia do link compartilhado.
+resumo_busca: "Em Editar oferta › Templates: escolha o template de checkout da oferta, ajuste o tema, as cores e as imagens, salve como template, personalize a prévia do link e volte ao padrão."
+palavras_chave:
+  - template
+  - templates
+  - modelo
+  - aparência
+  - visual
+  - layout
+  - checkout
+  - página de pagamento
+  - tema
+  - tema escuro
+  - cor de fundo
+  - logo
+  - banner
+  - personalizar checkout
+  - resetar padrão
+  - prévia do link
+  - link compartilhado
+  - whatsapp
+  - imagem de compartilhamento
+  - og image
+  - campo customizado
+  - oferta
+fatos:
+  - Fica na aba <b>Templates</b> de cada oferta
+  - "Prévia do link: título até <b>90</b> e descrição até <b>200</b> caracteres"
+  - "Imagem da prévia: <b>1200 × 630 px</b>, até <b>300 KB</b>"
+  - Nada muda antes de <b>Salvar alterações</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai escolher o <strong>template</strong> de uma oferta: o visual da página de pagamento, com cores, imagens e timer.</p> <p>Depois, veja como ajustar o visual só nessa oferta, mudar a prévia do link compartilhado e voltar ao padrão.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma oferta num produto com o checkout da TheMembers. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.
+          - 'Para escolher um template pronto: um template criado no Checkout Builder. <a href="guia:vendas/checkout-builder">Veja como criar um template de checkout</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a oferta
+            onde: Menu › Produtos › Editar › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>No menu <strong>Produtos</strong>, clique em <strong>Editar</strong> no produto. Na aba <strong>Ofertas</strong>, clique no nome da oferta.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/1
+                formato: jpg
+                alt: "Aba Ofertas de um produto, com a oferta Teste 55 e a linha Checkout: Praia embaixo do nome (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 19.25
+                    topo: 75.4
+                    largura: 5.12
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 19.25
+                    topo: 78.2
+                    largura: 12.75
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: O nome da oferta. Clique nele para abrir <strong>Editar oferta</strong>.
+                  - letra: B
+                    html: <strong>Checkout:</strong> o template que a oferta usa hoje.
+          - titulo: Clique em <strong>Templates</strong>
+            onde: Editar oferta › Templates
+            blocos:
+              - tipo: texto
+                html: <p>A aba fica entre <strong>Pagamentos</strong> e <strong>Estratégias</strong>.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Tela Editar oferta com a aba Templates aberta e a prévia do checkout à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.75
+                    topo: 49.4
+                    largura: 8
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Templates</strong>.
+          - titulo: Clique em <strong>Selecionar template</strong>
+            onde: Editar oferta › Templates › Selecionar template
+            blocos:
+              - tipo: texto
+                html: <p>A caixa mostra o template atual. Clique nela para ver a lista.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Caixa Selecionar template com o template Praia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 61.2
+                    largura: 37.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar template</strong>.
+          - titulo: Escolha o template
+            onde: Editar oferta › Templates › Selecionar template
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome do template. Para achar pelo nome, digite em <strong>Buscar template...</strong>.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/3
+                formato: jpg
+                alt: Lista de templates aberta, com a busca no alto (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 12.8
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 6.25
+                    topo: 18.8
+                    largura: 37.25
+                    altura: 37.6
+                legenda:
+                  - letra: A
+                    html: <strong>Buscar template...</strong>.
+                  - letra: B
+                    html: Os seus templates. O atual tem um ✓. <strong>Carregar mais 20</strong> mostra mais.
+          - titulo: Confira a prévia
+            onde: Editar oferta › prévia
+            blocos:
+              - tipo: texto
+                html: <p>À direita, a prévia mostra o checkout com o template escolhido. Os preços da prévia são só de exemplo.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Prévia do checkout à direita e os ícones de celular e computador no alto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.62
+                    topo: 9
+                    largura: 6.62
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 49.88
+                    topo: 29.4
+                    largura: 45.5
+                    altura: 59.4
+                legenda:
+                  - letra: A
+                    html: "Os ícones de celular e de computador: trocam a prévia de tela."
+                  - letra: B
+                    html: A prévia do checkout.
+          - titulo: Se quiser, escolha os campos extras
+            onde: Editar oferta › Templates › Selecionar template de campo customizado
+            blocos:
+              - tipo: texto
+                html: <p>Para pedir mais dados ao comprador, escolha um template em <strong>Selecionar template de campo customizado</strong>. <a href="guia:vendas/campos-customizados#usar-na-oferta">Veja como usar campos customizados</a>.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Caixa Selecionar template de campo customizado, com Selecione um template
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.12
+                    topo: 72.2
+                    largura: 37.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Selecionar template de campo customizado</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Nada muda no checkout antes de salvar. <strong>Cancelar</strong> fecha sem salvar.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O checkout dessa oferta passa a usar o template escolhido.</p>
+  - id: ajustar
+    rotulo: Outra tarefa
+    titulo: Ajustar o visual só nesta oferta
+    nota: Mude o tema, as cores e as imagens aqui mesmo. Ao salvar, o visual vira um template.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Mude o que quiser no visual
+            onde: Editar oferta › Templates
+            blocos:
+              - tipo: texto
+                html: '<p>Role a coluna da esquerda. Abaixo dos templates ficam as opções do visual: <strong>Tema</strong>, <strong>Cor de fundo</strong>, imagens, links e <strong>Timer</strong>. Cada uma está no guia <a href="guia:vendas/checkout-builder">Checkout Builder</a>.</p>'
+              - tipo: figura
+                imagem: produtos-templates-oferta/4
+                formato: jpg
+                alt: Opções Tema, com o tema escuro escolhido, e Cor de fundo na aba Templates
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 21.8
+                    largura: 7.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 33.2
+                    largura: 10.38
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Tema</strong>: claro ou escuro."
+                  - letra: B
+                    html: <strong>Cor de fundo</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Como o visual mudou, abre a janela <strong>Salvar template personalizado</strong>.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/4
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé, com o visual alterado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+          - titulo: Dê um nome e escolha as ofertas
+            onde: Editar oferta › Salvar template personalizado
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do template</strong>, digite um nome. Na lista, marque as ofertas que vão usar esse visual. Para usar em todas, ligue a chave.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/5
+                formato: jpg
+                alt: Janela Salvar template personalizado com o nome, a chave e a lista de ofertas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 22.4
+                    largura: 40.88
+                    altura: 11
+                  - letra: B
+                    esquerda: 31.75
+                    topo: 33.8
+                    largura: 40.88
+                    altura: 4.6
+                  - letra: C
+                    esquerda: 31.75
+                    topo: 38.8
+                    largura: 40.88
+                    altura: 44.4
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do template</strong>.
+                  - letra: B
+                    html: <strong>Aplicar personalização a essa e a todas as outras ofertas</strong>.
+                  - letra: C
+                    html: A busca e a lista de produtos e ofertas.
+          - titulo: Clique em <strong>Salvar e editar oferta</strong>
+            onde: Editar oferta › Salvar template personalizado
+            blocos:
+              - tipo: texto
+                html: '<p>Abre a confirmação <strong>Salvar alterações</strong>: "Você tem certeza que deseja salvar as alterações? o modelo atual será modificado." Clique em <strong>Salvar</strong>. <strong>Voltar</strong> volta à tela anterior sem salvar.</p>'
+              - tipo: figura
+                imagem: produtos-templates-oferta/5
+                formato: jpg
+                alt: Botões Voltar e Salvar e editar oferta no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.75
+                    topo: 85.6
+                    largura: 13.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar e editar oferta</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O novo visual está salvo e vale para as ofertas que você marcou.</p>
+  - id: previa-link
+    rotulo: Outra tarefa
+    titulo: Personalizar a prévia do link
+    nota: Escolha a imagem, o título e a descrição que aparecem quando alguém compartilha o link do checkout no WhatsApp, Instagram, Facebook, Telegram ou X.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Role até <strong>Prévia do link compartilhado</strong>
+            onde: Editar oferta › Templates › Prévia do link compartilhado
+            blocos:
+              - tipo: texto
+                html: <p>Fica no fim da aba, depois do <strong>Timer</strong>. Vale para todas as ofertas que usam este template.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/6
+                formato: jpg
+                alt: Seção Prévia do link compartilhado com Imagem, Título e Descrição preenchidos com um exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18.2
+                    largura: 37.88
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: <strong>Prévia do link compartilhado</strong>.
+          - titulo: Envie a imagem
+            onde: Editar oferta › Templates › Prévia do link compartilhado › Imagem
+            blocos:
+              - tipo: texto
+                html: <p>Clique na seta para enviar. Use 1200 × 630 px, em JPG ou PNG, com até 300 KB. Sem imagem, o link vai sem foto.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/6
+                formato: jpg
+                alt: Campo Imagem da prévia do link, com o botão de envio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 31.2
+                    largura: 37.88
+                    altura: 13.2
+                legenda:
+                  - letra: A
+                    html: <strong>Imagem</strong>.
+          - titulo: Escreva o título e a descrição
+            onde: Editar oferta › Templates › Prévia do link compartilhado
+            blocos:
+              - tipo: texto
+                html: <p>O <strong>Título</strong> tem até 90 caracteres e a <strong>Descrição</strong>, até 200. Campos vazios usam o nome e a descrição da oferta.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/6
+                formato: jpg
+                alt: Campos Título e Descrição preenchidos com um exemplo e os contadores de caracteres
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 47.2
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 60.2
+                    largura: 37.88
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: <strong>Título</strong>.
+                  - letra: B
+                    html: <strong>Descrição</strong>.
+          - titulo: Confira em <strong>Como vai aparecer</strong>
+            onde: Editar oferta › Templates › Prévia do link compartilhado
+            blocos:
+              - tipo: texto
+                html: <p>O quadro mostra o link como ele vai aparecer nas conversas.</p>
+              - tipo: figura
+                imagem: produtos-templates-oferta/7
+                formato: jpg
+                alt: Quadro Como vai aparecer com o título, a descrição e o endereço do checkout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 59.4
+                    largura: 25.88
+                    altura: 18.8
+                legenda:
+                  - letra: A
+                    html: <strong>Como vai aparecer</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: '<p>Abre a janela <strong>Salvar template personalizado</strong>. Siga os <a href="#ajustar">passos de ajustar o visual</a>: dê um nome, escolha as ofertas e salve.</p>'
+              - tipo: figura
+                imagem: produtos-templates-oferta/7
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quem compartilhar o link do checkout vê a sua imagem, o seu título e a sua descrição.</p>
+  - id: resetar
+    rotulo: Outra tarefa
+    titulo: Voltar ao visual padrão
+    nota: Desfaz todas as mudanças de visual da oferta.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Resetar padrão</strong>
+            onde: Editar oferta › Templates
+            blocos:
+              - tipo: texto
+                html: '<p>Fica ao lado de <strong>Selecionar template</strong>. O visual volta ao padrão do checkout. Atenção: as configurações do <a href="guia:produtos/pagina-obrigado-exit-popup#exit-popup">Exit pop-up</a>, na aba <strong>Estratégias</strong>, também voltam ao padrão.</p>'
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Link Resetar padrão ao lado de Selecionar template
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 57.4
+                    largura: 10.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Resetar padrão</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: "<p>Antes de salvar, ainda dá para desistir: clique em <strong>Cancelar</strong>.</p>"
+              - tipo: figura
+                imagem: produtos-templates-oferta/2
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O checkout da oferta voltou ao visual padrão.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre esta aba e o Checkout Builder?
+            html: <p>No <a href="guia:vendas/checkout-builder">Checkout Builder</a>, em <strong>Vendas › Ferramentas</strong>, você cria e guarda templates para várias ofertas. Na aba <strong>Templates</strong>, você escolhe o template de uma oferta e pode ajustá-lo ali.</p>
+          - pergunta: Como sei qual template uma oferta usa?
+            html: <p>Na aba <strong>Ofertas</strong> do produto, embaixo do nome de cada oferta, aparece <strong>Checkout:</strong> e o nome do template.</p>
+          - pergunta: Por que os preços da prévia estão diferentes?
+            html: <p>Durante a edição, os valores do formulário de compra são só ilustrativos. O comprador vê os preços reais da oferta.</p>
+relacionados:
+  - produtos/order-bump
+  - produtos/ofertas
+  - vendas/checkout-builder
+  - vendas/campos-customizados

@@ -1,0 +1,171 @@
+slug: plataformas/ver-como-aluno
+area: plataformas
+idioma: pt
+titulo: Como ver a plataforma como aluno
+resumo: Abra a sua plataforma como o aluno vê e descubra o link para mandar aos alunos.
+resumo_busca: Clique no endereço abaixo do nome da plataforma, na Área de membros, e entre com um aluno.
+palavras_chave:
+  - visão do aluno
+  - ver como aluno
+  - testar plataforma
+  - link da plataforma
+  - url da plataforma
+  - endereço da plataforma
+  - acessar plataforma
+  - área do aluno
+  - login do aluno
+  - entrar
+  - subdomínio
+  - vitrine
+fatos:
+  - O link fica <b>abaixo do nome</b> da plataforma
+  - Abre em <b>outra aba</b>
+  - Entre com um <b>aluno de teste</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a sua plataforma em outra aba e entrar nela como aluno. Assim você confere o que os alunos veem.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um aluno para testar, com e-mail e senha. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a <strong>Área de membros</strong>
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Plataformas</strong>. No quadro <strong>Área de membros</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: ver-como-aluno/1
+                formato: jpg
+                alt: Tela Plataformas com o botão Abrir do quadro Área de membros
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.12
+                    topo: 46.4
+                    largura: 6.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Abrir</strong> da <strong>Área de membros</strong>.
+          - titulo: Clique no endereço da plataforma
+            onde: Plataformas › Área de membros
+            blocos:
+              - tipo: texto
+                html: <p>Abaixo do nome da plataforma, clique no endereço. A plataforma abre em outra aba.</p>
+              - tipo: figura
+                imagem: ver-como-aluno/2
+                formato: jpg
+                alt: Área de membros com o endereço da plataforma abaixo do nome
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 16.4
+                    largura: 19.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Endereço da plataforma. Este é o link para mandar aos alunos.
+          - titulo: Clique em <strong>Entrar</strong>
+            onde: Plataforma do aluno › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>Se a plataforma abrir na vitrine, clique em <strong>Entrar</strong>, no alto à direita. Se abrir na página de login, siga para o próximo passo.</p>
+              - tipo: figura
+                imagem: ver-como-aluno/3
+                formato: jpg
+                alt: Vitrine da plataforma aberta para visitantes, com o link Entrar no alto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.75
+                    topo: 2.8
+                    largura: 4.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Link <strong>Entrar</strong>.
+          - titulo: Digite o e-mail e a senha do aluno
+            onde: Plataforma do aluno › Login
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Seu email</strong> e <strong>Sua senha</strong>, digite os dados do aluno de teste.</p>
+              - tipo: figura
+                imagem: ver-como-aluno/4
+                formato: jpg
+                alt: Página de login da plataforma com os campos de e-mail e senha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.25
+                    topo: 48.6
+                    largura: 28.38
+                    altura: 14
+                legenda:
+                  - letra: A
+                    html: Campos <strong>Seu email</strong> e <strong>Sua senha</strong>.
+          - titulo: Clique em <strong>Entrar</strong>
+            onde: Plataforma do aluno › Login
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Entrar</strong>. A plataforma abre como o aluno vê.</p>
+              - tipo: figura
+                imagem: ver-como-aluno/4
+                formato: jpg
+                alt: Página de login da plataforma com o botão Entrar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.25
+                    topo: 72
+                    largura: 28.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Entrar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você está vendo a plataforma como o aluno vê.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual é o link da minha plataforma?
+            html: <p>É o endereço abaixo do nome da plataforma, na <strong>Área de membros</strong> (passo 2). Copie o endereço da nova aba e mande aos alunos.</p><p>Quer usar um endereço seu? Veja <a href="guia:plataformas/dominio">como configurar o domínio da plataforma</a>.</p>
+          - pergunta: Tem outro caminho?
+            html: <p>Sim. No alto do painel, clique no nome da sua conta e depois em <strong>Acessar plataforma</strong>. Veja <a href="guia:primeiros-passos/barra-superior">a barra superior</a>.</p>
+          - pergunta: Por que a plataforma abriu numa vitrine, e não no login?
+            html: <p>A sua plataforma mostra a vitrine para quem ainda não entrou. Isso se ajusta na <strong>Vitrine aberta</strong>. <a href="guia:plataformas/pagina-login#vitrine-aberta">Veja como abrir ou fechar a vitrine</a>.</p>
+          - pergunta: O aluno entra com CPF. Como faço?
+            html: <p>Na página de login, clique em <strong>Login por CPF</strong> e digite o CPF do aluno.</p>
+relacionados:
+  - primeiros-passos/antes-de-lancar
+  - plataformas/adicionar-alunos
+  - plataformas/dominio
+  - primeiros-passos/barra-superior

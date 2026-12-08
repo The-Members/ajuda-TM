@@ -1,0 +1,339 @@
+slug: vendas/chaves-api
+area: vendas
+idioma: pt
+titulo: Como criar uma chave de API do checkout
+resumo: Crie a chave que deixa outro sistema usar o seu checkout, como um CRM ou uma automação.
+resumo_busca: Em Vendas › Ferramentas › Chaves de Api, clique em Nova chave de api, dê um nome, escolha a validade e as permissões, e copie a chave. Veja também como editar ou excluir uma chave.
+palavras_chave:
+  - chave de api
+  - chaves de api
+  - api
+  - api key
+  - nova chave de api
+  - criar chave de api
+  - token
+  - integração
+  - permissões
+  - nunca expira
+  - documentação da api
+  - excluir chave de api
+  - editar chave de api
+  - x-organization-id
+  - thebank
+fatos:
+  - "Caminho: <b>Vendas › Ferramentas › Chaves de Api</b>"
+  - A chave aparece <b>uma vez só</b>
+  - Você escolhe as <b>permissões</b>
+  - "Validade: uma data ou <b>Nunca expira</b>"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar uma <strong>chave de API</strong>: um código secreto que deixa outro sistema usar o seu checkout. Por exemplo, um CRM que lista os seus produtos ou uma automação que cria ofertas. Depois, você vai copiar a chave e entregar a quem cuida desse sistema.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso à aba <strong>Ferramentas</strong>, em <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja como usar as Ferramentas do checkout</a>.
+          - Saber o que o outro sistema vai fazer, por exemplo "listar produtos". Assim você marca só as permissões necessárias. Quem cuida do sistema sabe dizer.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra as <strong>Chaves de Api</strong>
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Vendas</strong> e abra a aba <strong>Ferramentas</strong>. Role até o fim. No cartão <strong>Chaves de Api</strong>, clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/1
+                formato: jpg
+                alt: Fim da aba Ferramentas com o cartão Chaves de Api e o botão Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.88
+                    topo: 67.4
+                    largura: 28
+                    altura: 30.4
+                  - letra: B
+                    esquerda: 27.12
+                    topo: 87.6
+                    largura: 8.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Chaves de Api</strong>.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Nova chave de api</strong>
+            onde: Vendas › Ferramentas › Chaves de Api
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar nova Chave de Api</strong>, à direita.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/2
+                formato: jpg
+                alt: Página Chaves de Api com o link Acesse a documentação, o botão Nova chave de api e a lista vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.75
+                    topo: 48.2
+                    largura: 15.38
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 77.5
+                    topo: 59.2
+                    largura: 14.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Acesse a documentação</strong>: as instruções técnicas da API, para quem vai fazer a integração."
+                  - letra: B
+                    html: <strong>Nova chave de api</strong>.
+          - titulo: Digite um <strong>Nome</strong>
+            onde: Chaves de Api › Nova chave de api
+            blocos:
+              - tipo: texto
+                html: <p>Use um nome que diga para que serve a chave, por exemplo "Integração CRM".</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/3
+                formato: jpg
+                alt: Janela Criar nova Chave de Api com o nome Integração CRM, Nunca expira e o grupo product marcados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.75
+                    topo: 18.4
+                    largura: 26.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Escolha a <strong>Data de expiração</strong>
+            onde: Chaves de Api › Nova chave de api
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Data de expiração</strong> e escolha o último dia em que a chave vai funcionar. Para uma chave sem prazo, marque <strong>Nunca expira</strong>.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/3
+                formato: jpg
+                alt: Campo Data de expiração e a caixa Nunca expira marcada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.75
+                    topo: 29.8
+                    largura: 26.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 71.5
+                    topo: 35.4
+                    largura: 27
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Data de expiração</strong>: a data não pode estar no passado."
+                  - letra: B
+                    html: "<strong>Nunca expira</strong>: a chave vale até você excluí-la."
+          - titulo: Marque as <strong>Permissões</strong>
+            onde: Chaves de Api › Nova chave de api
+            blocos:
+              - tipo: texto
+                html: <p>Marque só o que o outro sistema precisa fazer. Ao lado de cada permissão está o que ela deixa fazer, como <strong>Listar produtos</strong>. Marque o nome de um grupo, como <strong>product</strong>, para marcar o grupo inteiro.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/3
+                formato: jpg
+                alt: Lista de permissões com o grupo product marcado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.62
+                    topo: 40
+                    largura: 26.88
+                    altura: 47.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Permissões</strong>: os grupos são <strong>product</strong> (produtos), <strong>offer</strong> (ofertas), <strong>coproducer_contract</strong> (coprodução) e <strong>webhook</strong>. Role a lista para ver todos."
+          - titulo: Clique em <strong>Criar nova Chave de Api</strong>
+            onde: Chaves de Api › Nova chave de api
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no fim da janela.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/3
+                formato: jpg
+                alt: Botão Criar nova Chave de Api no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.75
+                    topo: 90.2
+                    largura: 15.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Criar nova Chave de Api</strong>.
+          - titulo: Copie a chave
+            onde: Chave de API gerada com sucesso
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Chave de API gerada com sucesso</strong>. Clique no botão de copiar, ao lado da chave. Guarde a chave em um lugar seguro e entregue a quem cuida do outro sistema. Depois, clique em <strong>Fechar</strong>.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p>A chave aparece <strong>apenas uma vez</strong>. Depois que você fecha a janela, não dá para ver a chave de novo.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/4
+                formato: jpg
+                alt: Janela Chave de API gerada com sucesso com o aviso, a chave e o botão de copiar (chave de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.62
+                    topo: 41
+                    largura: 37.12
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 66.38
+                    topo: 54.8
+                    largura: 3.5
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 63.62
+                    topo: 63.4
+                    largura: 7.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "O aviso: a chave só aparece agora."
+                  - letra: B
+                    html: Copiar a chave.
+                  - letra: C
+                    html: <strong>Fechar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A chave aparece na lista de <strong>Chaves de Api</strong>, com o nome, as permissões e a data de expiração. O outro sistema já pode usá-la.</p>
+  - id: editar-excluir
+    rotulo: Outra tarefa
+    titulo: Editar ou excluir uma chave
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na lista de <strong>Chaves de Api</strong>, cada chave mostra as <strong>Permissões</strong>, a <strong>Data de expiração</strong> e o <strong>Último uso</strong>. No fim da linha ficam um lápis e uma lixeira.</p>
+      - tipo: passos
+        itens:
+          - titulo: Para editar, clique no lápis
+            onde: Vendas › Ferramentas › Chaves de Api
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Editar Chave de Api</strong>. Mude o nome, a validade ou as permissões e clique em <strong>Salvar alterações</strong>. Essa janela não mostra a chave de novo.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/5
+                formato: jpg
+                alt: Lista de Chaves de Api com uma chave, o número +2 nas permissões, o lápis e a lixeira (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.62
+                    topo: 74.6
+                    largura: 17.12
+                    altura: 5
+                  - letra: B
+                    esquerda: 83.88
+                    topo: 73.6
+                    largura: 4.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Permissões</strong>: a primeira e quantas mais (<strong>+2</strong>). Passe o mouse no número para ver todas."
+                  - letra: B
+                    html: "O lápis: editar."
+          - titulo: Para excluir, clique na lixeira
+            onde: Vendas › Ferramentas › Chaves de Api
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Excluir Chave de Api</strong>.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/5
+                formato: jpg
+                alt: A lixeira no fim da linha da chave
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87
+                    topo: 73.6
+                    largura: 4.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "A lixeira: excluir."
+          - titulo: Clique em <strong>Excluir Chave de API</strong>
+            onde: Chaves de Api › Excluir Chave de Api
+            blocos:
+              - tipo: texto
+                html: <p>A chave é removida para sempre, e o outro sistema perde o acesso. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-chaves-api/6
+                formato: jpg
+                alt: Janela Excluir Chave de Api com os botões Cancelar e Excluir Chave de API
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.62
+                    topo: 61.4
+                    largura: 8
+                    altura: 7
+                  - letra: B
+                    esquerda: 54.25
+                    topo: 61.4
+                    largura: 13.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: fecha sem excluir."
+                  - letra: B
+                    html: <strong>Excluir Chave de API</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A chave editada aparece com as mudanças. A chave excluída sai da lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Perdi a chave. Como vejo de novo?
+            html: "<p>Não dá: ela aparece uma vez só. Crie uma chave nova, entregue ao outro sistema e exclua a antiga.</p>"
+          - pergunta: Qual a diferença para o token da Área de membros?
+            html: <p>A chave de API do checkout dá acesso a produtos, ofertas, coprodução e webhooks do checkout. O token da Área de membros dá acesso a alunos, assinaturas e cursos da plataforma. <a href="guia:plataformas/tokens">Veja como criar um token</a>.</p>
+          - pergunta: Preciso saber programar?
+            html: <p>Você não. Quem faz a integração usa a chave com as instruções de <strong>Acesse a documentação</strong>. Lá estão os detalhes técnicos, como enviar a chave e o ID da organização.</p>
+          - pergunta: Quando a chave para de funcionar?
+            html: <p>No fim da <strong>Data de expiração</strong> que você escolheu, ou quando você a exclui. Com <strong>Nunca expira</strong>, ela vale até ser excluída.</p>
+relacionados:
+  - vendas/webhooks-checkout
+  - vendas/ferramentas
+  - plataformas/tokens

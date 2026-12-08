@@ -1,0 +1,586 @@
+slug: plataformas/vitrine-menu-cabecalho-rodape
+area: plataformas
+idioma: pt
+titulo: Como configurar o menu lateral, o cabeçalho e o rodapé da vitrine
+resumo: Ligue o menu lateral e o indicador de páginas, coloque links e comunidades no cabeçalho e as suas redes sociais no rodapé.
+resumo_busca: Em Edição › Aparência ligue a Barra lateral e o Indicador de páginas; em Header crie até 3 links ou um link de comunidade; em Footer ative o rodapé e cole as redes sociais.
+palavras_chave:
+  - menu lateral
+  - barra lateral
+  - sidebar
+  - menu
+  - indicador de páginas
+  - indicador de página
+  - breadcrumb
+  - cabeçalho
+  - header
+  - link no cabeçalho
+  - novo link
+  - link personalizado
+  - link de comunidade
+  - comunidade no cabeçalho
+  - rodapé
+  - footer
+  - ativar footer
+  - redes sociais
+  - youtube
+  - instagram
+  - facebook
+  - vitrine
+  - edição
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição</b>
+  - Até <b>3</b> links no cabeçalho
+  - <b>Barra lateral</b>, indicador e <b>Ativar footer?</b> valem na hora
+  - Rodapé com <b>Youtube</b>, <b>Instagram</b> e <b>Facebook</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar o menu lateral da vitrine. Depois você vê como ligar o indicador de páginas, colocar links no cabeçalho e as redes sociais no rodapé.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - Cursos com módulos e aulas, para o menu lateral ter o que mostrar. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: "Primeiro, o menu lateral: um menu do lado esquerdo com os cursos, os módulos e as aulas."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição e os links do cabeçalho
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Aparência</strong>
+            onde: Plataforma do aluno › Edição › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com as opções Aparência, Header e Footer
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 18
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Aparência</strong>.
+          - titulo: Ligue a <strong>Barra lateral</strong>
+            onde: Edição › Aparência › Vitrine aberta
+            blocos:
+              - tipo: texto
+                html: <p>Role até <strong>Barra lateral</strong> e clique na chave. Ela fica azul quando está ligada.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/3
+                formato: jpg
+                alt: Aparência com as chaves Barra lateral e Indicador de páginas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 18
+                    largura: 13.12
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Barra lateral</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>A chave vale na hora. Você não precisa clicar em <strong>Salvar</strong>.</p>
+          - titulo: Abra o menu na vitrine
+            onde: Plataforma do aluno › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>Feche a edição e atualize a página. Clique no ícone <strong>☰</strong>, no canto de cima, à esquerda.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição e os links do cabeçalho
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 2.62
+                    topo: 2.4
+                    largura: 5.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Ícone do menu lateral.
+          - titulo: Veja o menu lateral
+            onde: Plataforma do aluno › Vitrine › ☰
+            blocos:
+              - tipo: texto
+                html: <p>É isto que o aluno vê. Ele escolhe o curso e clica num módulo para ver as aulas.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/4
+                formato: jpg
+                alt: Vitrine com o menu lateral aberto, a lista de cursos e os módulos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.12
+                    topo: 5.2
+                    largura: 3
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 0.75
+                    topo: 19
+                    largura: 30.88
+                    altura: 7
+                  - letra: C
+                    esquerda: 0
+                    topo: 27.4
+                    largura: 32.75
+                    altura: 52
+                legenda:
+                  - letra: A
+                    html: "Alfinete: deixa o menu fixo na tela."
+                  - letra: B
+                    html: "<strong>Selecione o curso</strong>: troca o curso do menu."
+                  - letra: C
+                    html: Módulos do curso. A seta abre as aulas.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O menu lateral aparece na vitrine para todos os alunos.</p>
+  - id: indicador
+    rotulo: Outra tarefa
+    titulo: Ligar o indicador de páginas
+    nota: "O indicador mostra ao aluno em que página ele está: <strong>Curso</strong> ou <strong>Módulo</strong>, acima do título."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Ligue as chaves do indicador
+            onde: Edição › Aparência › Indicador de páginas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Aparência</strong>, logo abaixo da <strong>Barra lateral</strong>, clique na chave de cada página. Elas também valem na hora.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/3
+                formato: jpg
+                alt: Aparência com as chaves Barra lateral e Indicador de páginas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 54.4
+                    largura: 23.5
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 61.4
+                    largura: 23.75
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: <strong>Página de curso</strong>.
+                  - letra: B
+                    html: <strong>Página de módulo</strong>.
+          - titulo: Veja o indicador
+            onde: Plataforma do aluno › Curso
+            blocos:
+              - tipo: texto
+                html: <p>Abra um curso na vitrine. O indicador fica acima do nome.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/5
+                formato: jpg
+                alt: Página do curso com o indicador Curso acima do título (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.88
+                    topo: 32.6
+                    largura: 4.12
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Indicador <strong>Curso</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno vê em que tipo de página está.</p>
+  - id: cabecalho
+    rotulo: Outra tarefa
+    titulo: Colocar links no cabeçalho
+    nota: Coloque no topo da vitrine um link para uma página importante, como o suporte.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Header</strong>
+            onde: Plataforma do aluno › Edição › Header
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Edição</strong>, clique em <strong>Header</strong> (cabeçalho).</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com as opções Aparência, Header e Footer
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 71.2
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Header</strong>.
+          - titulo: Clique em <strong>Novo link</strong>
+            onde: Edição › Header
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra os links que já estão no cabeçalho.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/6
+                formato: jpg
+                alt: Header com a lista de links e o botão Novo link
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 35.2
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo link</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>O cabeçalho aceita até 3 links. Para colocar outro, apague um da lista.</p>
+          - titulo: Digite o nome do link
+            onde: Header › Novo link
+            blocos:
+              - tipo: texto
+                html: <p>Deixe marcado <strong>Link personalizado</strong>. Em <strong>Título do link</strong>, digite o texto do botão.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/7
+                formato: jpg
+                alt: Janela Criar link personalizado com título e URL de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.88
+                    topo: 37.2
+                    largura: 12.62
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 33.88
+                    topo: 45.4
+                    largura: 32.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Link personalizado</strong>.
+                  - letra: B
+                    html: <strong>Título do link</strong>.
+          - titulo: Cole o endereço
+            onde: Header › Novo link
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>URL do link</strong>, cole o endereço da página.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/7
+                formato: jpg
+                alt: Janela Criar link personalizado com título e URL de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.88
+                    topo: 54.8
+                    largura: 32.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>URL do link</strong>.
+          - titulo: Clique em <strong>Criar</strong>
+            onde: Header › Novo link
+            blocos:
+              - tipo: texto
+                html: <p>O link entra na lista do <strong>Header</strong>.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/7
+                formato: jpg
+                alt: Janela Criar link personalizado com título e URL de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.5
+                    topo: 64.8
+                    largura: 5.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar</strong>.
+          - titulo: Veja o link na vitrine
+            onde: Plataforma do aluno › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>Os links aparecem no topo da vitrine, depois do menu.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/1
+                formato: jpg
+                alt: Vitrine da plataforma com o botão Edição e os links do cabeçalho
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46
+                    topo: 0.8
+                    largura: 18.38
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: Links do cabeçalho.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O link está no cabeçalho da vitrine.</p>
+  - id: comunidade
+    rotulo: Outra tarefa
+    titulo: Colocar uma comunidade no cabeçalho
+    nota: Leve o aluno direto para um canal da comunidade. Você precisa de uma comunidade criada (<a href="guia:plataformas/comunidade">veja como criar e personalizar a comunidade</a>).
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha o canal
+            onde: Header › Novo link
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Header</strong>, clique em <strong>Novo link</strong>. Marque <strong>Link de comunidade</strong> e escolha o canal na lista. O título e a URL se preenchem sozinhos.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/8
+                formato: jpg
+                alt: Janela Criar link personalizado com Link de comunidade e a lista de canais (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46.12
+                    topo: 30.2
+                    largura: 13.62
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 33.88
+                    topo: 42.8
+                    largura: 32.25
+                    altura: 45.2
+                legenda:
+                  - letra: A
+                    html: <strong>Link de comunidade</strong>.
+                  - letra: B
+                    html: Lista de canais, separados por comunidade.
+          - titulo: Clique em <strong>Criar</strong>
+            onde: Header › Novo link
+            blocos:
+              - tipo: texto
+                html: <p>O canal entra no cabeçalho, junto com os outros links.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/7
+                formato: jpg
+                alt: Janela Criar link personalizado com título e URL de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.5
+                    topo: 64.8
+                    largura: 5.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno abre a comunidade pelo cabeçalho.</p>
+  - id: rodape
+    rotulo: Outra tarefa
+    titulo: Colocar as redes sociais no rodapé
+    nota: O rodapé fica no fim da vitrine, com os termos e as suas redes sociais.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Footer</strong>
+            onde: Plataforma do aluno › Edição › Footer
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Edição</strong>, clique em <strong>Footer</strong> (rodapé).</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/2
+                formato: jpg
+                alt: Menu Você está no modo edição com as opções Aparência, Header e Footer
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 80
+                    largura: 35
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Footer</strong>.
+          - titulo: Ligue o rodapé
+            onde: Edição › Footer
+            blocos:
+              - tipo: texto
+                html: <p>Confira se a chave <strong>Ativar footer?</strong> está azul. Se não estiver, clique nela. Ela vale na hora.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/9
+                formato: jpg
+                alt: Footer com a chave Ativar footer?, os campos de redes sociais e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 12.2
+                    largura: 11.88
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 17.8
+                    largura: 33.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar footer?</strong>
+                  - letra: B
+                    html: '<strong>Termos de uso</strong> e <strong>Políticas de privacidade</strong>: os textos do rodapé (<a href="guia:plataformas/nome-descricao-termos#termos">veja como colocar os termos e a política</a>).'
+          - titulo: Cole os links das redes
+            onde: Edição › Footer › Redes sociais
+            blocos:
+              - tipo: texto
+                html: <p>Cole o endereço do seu perfil em <strong>Youtube</strong>, <strong>Instagram</strong> ou <strong>Facebook</strong>. Deixe vazio o que você não usa.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/9
+                formato: jpg
+                alt: Footer com a chave Ativar footer?, os campos de redes sociais e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 33.2
+                    largura: 35
+                    altura: 31
+                legenda:
+                  - letra: A
+                    html: Campos das <strong>Redes sociais</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Footer
+            blocos:
+              - tipo: texto
+                html: <p>Os links das redes só ficam guardados quando você salva.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/9
+                formato: jpg
+                alt: Footer com a chave Ativar footer?, os campos de redes sociais e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.88
+                    topo: 66.6
+                    largura: 18.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+          - titulo: Veja o rodapé
+            onde: Plataforma do aluno › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>Role a vitrine até o fim. Só aparecem as redes que você preencheu.</p>
+              - tipo: figura
+                imagem: vitrine-menu-cabecalho-rodape/10
+                formato: jpg
+                alt: Rodapé da vitrine com Navegue, Termos e ajuda e Redes sociais
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.75
+                    topo: 52.8
+                    largura: 9.75
+                    altura: 25
+                  - letra: B
+                    esquerda: 62
+                    topo: 52.8
+                    largura: 13.5
+                    altura: 18.4
+                  - letra: C
+                    esquerda: 82.38
+                    topo: 52.8
+                    largura: 12.12
+                    altura: 16
+                legenda:
+                  - letra: A
+                    html: "<strong>Navegue</strong>: atalhos da plataforma."
+                  - letra: B
+                    html: <strong>Termos e ajuda</strong>.
+                  - letra: C
+                    html: <strong>Redes sociais</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As suas redes sociais estão no rodapé da vitrine.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde fica o botão Salvar da Barra lateral?
+            html: <p>Não tem. <strong>Barra lateral</strong>, as chaves do <strong>Indicador de páginas</strong> e <strong>Ativar footer?</strong> mudam na hora em que você clica.</p>
+          - pergunta: Como mudo ou apago um link do cabeçalho?
+            html: <p>Em <strong>Edição › Header</strong>, clique no lápis ao lado do link para mudar. Clique na lixeira para apagar.</p>
+          - pergunta: Posso ter mais de 3 links no cabeçalho?
+            html: <p>Não. O limite é 3. Apague um link da lista antes de criar outro.</p>
+          - pergunta: O que aparece em Navegue, no rodapé?
+            html: "<p>Atalhos fixos da plataforma: <strong>Início</strong>, <strong>Dashboard</strong>, <strong>Favoritos</strong> e <strong>Comunidades</strong>. Os links do cabeçalho não se repetem ali.</p>"
+relacionados:
+  - plataformas/banners-principais
+  - plataformas/carrosseis
+  - plataformas/vitrine-cursos
+  - plataformas/html-personalizado

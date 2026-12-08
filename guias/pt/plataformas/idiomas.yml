@@ -1,0 +1,235 @@
+slug: plataformas/idiomas
+area: plataformas
+idioma: pt
+titulo: Como configurar os idiomas da plataforma
+resumo: Escolha em que idioma a plataforma abre para os alunos, quais idiomas eles podem escolher e o idioma dos e-mails automáticos.
+resumo_busca: "Em Configurações › Multi-idiomas: idioma padrão da plataforma, idiomas que o aluno pode escolher e idioma dos e-mails automáticos."
+palavras_chave:
+  - idioma
+  - idiomas
+  - multi-idiomas
+  - multiidiomas
+  - tradução
+  - traduzir
+  - inglês
+  - espanhol
+  - português
+  - idioma padrão
+  - bandeira
+  - comunicações
+  - e-mails automáticos
+  - configurações
+fatos:
+  - "<b>3</b> idiomas: português, inglês e espanhol"
+  - "Sem botão Salvar: muda <b>na hora</b>"
+  - O aluno troca o idioma pela <b>bandeira</b>
+  - Os e-mails automáticos têm um idioma <b>próprio</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai escolher o idioma em que a plataforma abre para os seus alunos e quais idiomas eles podem escolher. Depois, vai escolher o idioma dos e-mails automáticos. Tudo fica em <strong>Configurações › Multi-idiomas</strong>.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Escolha os idiomas da plataforma
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: idiomas/1
+                formato: jpg
+                alt: Configurações aberta em Multi-idiomas, com o idioma padrão português, as três chaves Ativar ligadas e o idioma das comunicações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 11.6
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Multi-idiomas</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Multi-idiomas</strong>.</p>
+              - tipo: figura
+                imagem: idiomas/1
+                formato: jpg
+                alt: Configurações aberta em Multi-idiomas, com o idioma padrão português, as três chaves Ativar ligadas e o idioma das comunicações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 28.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Multi-idiomas</strong> do menu.
+          - titulo: Escolha o idioma padrão
+            onde: Área de membros › Configurações › Multi-idiomas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Idioma padrão da plataforma e comunidade</strong>, clique na lista e escolha <strong>português</strong>, <strong>inglês</strong> ou <strong>espanhol</strong>. É o idioma em que a plataforma abre para o aluno.</p>
+              - tipo: figura
+                imagem: idiomas/1
+                formato: jpg
+                alt: Configurações aberta em Multi-idiomas, com o idioma padrão português, as três chaves Ativar ligadas e o idioma das comunicações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 50.8
+                    largura: 66.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Idioma padrão da plataforma e comunidade</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Esta tela não tem botão <strong>Salvar</strong>. Cada mudança vale na hora, e uma mensagem confirma.</p>
+          - titulo: Ligue os idiomas que o aluno pode escolher
+            onde: Área de membros › Configurações › Multi-idiomas
+            blocos:
+              - tipo: texto
+                html: "<p>Ligue a chave de cada idioma que o aluno pode escolher: <strong>Ativar português</strong>, <strong>Ativar inglês</strong> e <strong>Ativar espanhol</strong>. Desligue os que você não quer oferecer.</p>"
+              - tipo: figura
+                imagem: idiomas/1
+                formato: jpg
+                alt: Configurações aberta em Multi-idiomas, com o idioma padrão português, as três chaves Ativar ligadas e o idioma das comunicações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 57.8
+                    largura: 66.62
+                    altura: 21.4
+                legenda:
+                  - letra: A
+                    html: Chaves <strong>Ativar</strong> de cada idioma.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A plataforma abre no idioma padrão, e o aluno pode trocar para os outros idiomas ligados.</p>
+  - id: comunicacoes
+    rotulo: Outra tarefa
+    titulo: Escolha o idioma dos e-mails automáticos
+    nota: Os e-mails que a plataforma manda sozinha têm o seu próprio idioma.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Leia o que segue esse idioma
+            onde: Área de membros › Configurações › Multi-idiomas
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Comunicações</strong>, passe o mouse no ícone ⓘ ao lado de <strong>Idioma padrão das comunicações automáticas</strong>. A explicação mostra os e-mails que seguem esse idioma: cadastro, primeiro acesso, troca de senha e outros.</p>"
+              - tipo: figura
+                imagem: idiomas/2
+                formato: jpg
+                alt: "Multi-idiomas com a explicação do ícone de informação aberta: os e-mails automáticos seguem este idioma"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.88
+                    topo: 83.6
+                    largura: 2
+                    altura: 3.2
+                legenda:
+                  - letra: A
+                    html: Ícone de informação.
+          - titulo: Escolha o idioma
+            onde: Área de membros › Configurações › Multi-idiomas
+            blocos:
+              - tipo: texto
+                html: <p>Clique na lista <strong>Idioma padrão das comunicações automáticas</strong> e escolha <strong>português</strong>, <strong>inglês</strong> ou <strong>espanhol</strong>.</p>
+              - tipo: figura
+                imagem: idiomas/1
+                formato: jpg
+                alt: Configurações aberta em Multi-idiomas, com o idioma padrão português, as três chaves Ativar ligadas e o idioma das comunicações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 86.6
+                    largura: 66.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Idioma padrão das comunicações automáticas</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os e-mails automáticos saem no idioma que você escolheu.</p>
+  - id: visao-aluno
+    rotulo: Outra tarefa
+    titulo: Confira a escolha de idioma do aluno
+    nota: Veja como o aluno troca o idioma na plataforma.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na bandeira
+            onde: Plataforma do aluno › Login
+            blocos:
+              - tipo: texto
+                html: <p>Abra a página de login da sua plataforma (<a href="guia:plataformas/ver-como-aluno">veja como</a>). No alto, à esquerda, clique na bandeira. A lista mostra os outros idiomas ligados.</p>
+              - tipo: figura
+                imagem: idiomas/3
+                formato: jpg
+                alt: "Página de login da plataforma com a lista de idiomas aberta: bandeiras PT, EN e ES"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 1
+                    topo: 1.8
+                    largura: 10.5
+                    altura: 21.8
+                legenda:
+                  - letra: A
+                    html: Bandeira do idioma atual e a lista dos outros idiomas.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> É por essa lista que os seus alunos escolhem o idioma.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença para o PT no alto do painel?
+            html: <p>O <strong>PT</strong> no alto muda só o idioma do seu painel. <strong>Multi-idiomas</strong> muda o idioma da plataforma dos seus alunos. <a href="guia:primeiros-passos/barra-superior">Veja a barra superior</a>.</p>
+          - pergunta: O que eu escrevi também é traduzido?
+            html: <p>Não. Botões e menus da plataforma mudam de idioma. Os seus textos, como nomes de cursos e um e-mail de boas-vindas que você editou, ficam como você escreveu. Escreva-os no idioma dos seus alunos.</p>
+          - pergunta: E se eu deixar só um idioma ligado?
+            html: <p>A plataforma fica só nesse idioma, e o aluno não tem outro para escolher.</p>
+relacionados:
+  - plataformas/dominio
+  - plataformas/email-boas-vindas
+  - plataformas/ver-como-aluno
+  - primeiros-passos/barra-superior

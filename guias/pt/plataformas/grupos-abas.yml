@@ -1,0 +1,304 @@
+slug: plataformas/grupos-abas
+area: plataformas
+idioma: pt
+titulo: Como usar as abas de Grupos
+resumo: "Além da Visão geral, Grupos tem três abas: mensagens automáticas, decisões esperando você e os números de WhatsApp. Veja o que fica em cada uma."
+resumo_busca: As abas Mensagens, Revisões e Números da área de Grupos.
+palavras_chave:
+  - grupos
+  - whatsapp
+  - mensagens automáticas
+  - boas-vindas
+  - aviso de aula
+  - resumo semanal
+  - revisões
+  - decisão
+  - números
+  - reconectar
+  - qr code
+  - número reserva
+  - banido
+fatos:
+  - <b>3</b> modelos de mensagem prontos
+  - Recurso em <b>BETA</b>
+  - Número <b>reserva</b> assume se o principal cair
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conhecer as abas <strong>Mensagens</strong>, <strong>Revisões</strong> e <strong>Números</strong>. Nada é salvo só por olhar.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um grupo criado em Grupos. <a href="guia:plataformas/grupos">Veja como preparar seu grupo</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Mensagens
+            onde: Grupos › Mensagens
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Mensagens</strong>. Aqui ficam as mensagens que o grupo envia sozinho.</p>
+              - tipo: figura
+                imagem: grupos-abas/1
+                formato: jpg
+                alt: Aba Mensagens com três modelos prontos e o botão Criar do zero
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.38
+                    topo: 25.4
+                    largura: 7.25
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 49.6
+                    largura: 69.62
+                    altura: 37.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Mensagens</strong>.
+                  - letra: B
+                    html: "Os três modelos prontos: boas-vindas, aviso de aula ao vivo e resumo semanal com IA."
+          - titulo: Escolha um modelo
+            onde: Grupos › Mensagens
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Usar modelo</strong> no modelo que você quer. Ou clique em <strong>Criar do zero</strong> para escrever a sua.</p>
+              - tipo: figura
+                imagem: grupos-abas/1
+                formato: jpg
+                alt: Botões Usar modelo e Criar do zero
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.5
+                    topo: 54.4
+                    largura: 10
+                    altura: 6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 88.6
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Usar modelo</strong>: começa com um texto pronto."
+                  - letra: B
+                    html: "<strong>Criar do zero</strong>: começa com a mensagem vazia."
+          - titulo: Ajuste a mensagem e salve
+            onde: Grupos › Mensagens › Nova mensagem
+            blocos:
+              - tipo: texto
+                html: <p>Revise o texto em <strong>O que enviar</strong>. Escolha <strong>Quando</strong> enviar e os grupos. Depois, clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: grupos-abas/2
+                formato: jpg
+                alt: Janela Nova mensagem com o texto de boas-vindas, as opções de quando enviar e a prévia no celular
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12
+                    topo: 30
+                    largura: 55.38
+                    altura: 19.8
+                  - letra: B
+                    esquerda: 12
+                    topo: 61.2
+                    largura: 44.5
+                    altura: 12.6
+                  - letra: C
+                    esquerda: 73.25
+                    topo: 78.4
+                    largura: 15.38
+                    altura: 5.6
+                  - letra: D
+                    esquerda: 89.5
+                    topo: 89
+                    largura: 6.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>O que enviar</strong>: o texto da mensagem."
+                  - letra: B
+                    html: "<strong>Quando</strong>: agora, numa data, toda semana, quando alguém entra ou quando um grupo abre."
+                  - letra: C
+                    html: "<strong>Assim aparece no grupo</strong>: a prévia da mensagem."
+                  - letra: D
+                    html: "<strong>Salvar</strong>: guarda a mensagem."
+              - tipo: aviso
+                estilo: info
+                html: <p>Desça a janela para ver <strong>Para quais grupos</strong>. Para sair sem salvar, clique em <strong>Voltar</strong>.</p>
+          - titulo: Abra a aba Revisões
+            onde: Grupos › Revisões
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Revisões</strong>. O número vermelho mostra quantas decisões esperam você.</p>
+              - tipo: figura
+                imagem: grupos-abas/3
+                formato: jpg
+                alt: Aba Revisões com uma decisão urgente sobre um número que caiu
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.5
+                    topo: 21.4
+                    largura: 8.12
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 43.2
+                    largura: 60.38
+                    altura: 25
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Revisões</strong>, com o número de decisões.
+                  - letra: B
+                    html: Uma decisão esperando você.
+          - titulo: Responda a decisão
+            onde: Grupos › Revisões
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Ver números</strong> para resolver o problema. Se você já sabe dele, clique em <strong>Entendi</strong>.</p>
+              - tipo: figura
+                imagem: grupos-abas/3
+                formato: jpg
+                alt: Botões Ver números e Entendi no cartão da decisão
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 58.8
+                    largura: 9.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 17.88
+                    topo: 58.8
+                    largura: 7.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Ver números</strong>: abre a aba <strong>Números</strong>."
+                  - letra: B
+                    html: "<strong>Entendi</strong>: marca o aviso como visto."
+          - titulo: Reconecte o número que caiu
+            onde: Grupos › Números
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Números</strong>. Se o aviso aparecer, clique em <strong>Reconectar com QR</strong> e siga a tela.</p>
+              - tipo: figura
+                imagem: grupos-abas/4
+                formato: jpg
+                alt: Aba Números com o aviso de que o número principal desconectou
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.5
+                    topo: 21.4
+                    largura: 6.12
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 32.2
+                    largura: 60.38
+                    altura: 38.8
+                  - letra: C
+                    esquerda: 8.62
+                    topo: 60.8
+                    largura: 13.5
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 22.38
+                    topo: 61.8
+                    largura: 21.88
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Números</strong>.
+                  - letra: B
+                    html: "O aviso: enquanto o número estiver fora, ninguém entra nem sai dos grupos."
+                  - letra: C
+                    html: "<strong>Reconectar com QR</strong>: conecta o mesmo número de novo."
+                  - letra: D
+                    html: "<strong>Foi banido? Trocar por outro número</strong>: troca por um número novo."
+          - titulo: Confira seus números
+            onde: Grupos › Números › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Desça a página. Veja a situação de cada número e conecte um <strong>Número reserva</strong>.</p>
+              - tipo: figura
+                imagem: grupos-abas/5
+                formato: jpg
+                alt: Lista de números do WhatsApp com a situação Caiu, o botão Reconectar e o Número reserva
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12
+                    topo: 46.8
+                    largura: 23.75
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 51.38
+                    topo: 48.6
+                    largura: 4.12
+                    altura: 4.2
+                  - letra: C
+                    esquerda: 55.75
+                    topo: 47.4
+                    largura: 9.38
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 57
+                    topo: 79.2
+                    largura: 8.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O número e a função dele, como <strong>Principal</strong>.
+                  - letra: B
+                    html: "<strong>Caiu</strong>: o número está desconectado."
+                  - letra: C
+                    html: "<strong>Reconectar</strong>: conecta esse número de novo."
+                  - letra: D
+                    html: "<strong>Conectar</strong>: adiciona o <strong>Número reserva</strong>. Ele assume sozinho se o principal cair."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe o que fica em cada aba de Grupos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que acontece com o grupo quando o número cai?
+            html: "<p>Ninguém entra nem sai dos grupos. Nada se perde: a fila espera o número voltar.</p>"
+          - pergunta: Posso melhorar o texto da mensagem com IA?
+            html: <p>Sim. Na janela da mensagem, clique em <strong>Melhorar o texto com IA</strong>.</p>
+          - pergunta: O que é o número reserva?
+            html: <p>Um segundo número. Ele assume sozinho se o principal cair.</p>
+relacionados:
+  - plataformas/grupos-mensagem
+  - plataformas/grupos-numero
+  - plataformas/grupos
+  - plataformas/abas-mentorias

@@ -1,0 +1,371 @@
+slug: plataformas/menu-alunos
+area: plataformas
+idioma: pt
+titulo: Como usar o menu da aba Alunos
+resumo: "A aba Alunos tem um menu com 8 listas: convites, comentários, publicações, dúvidas, suporte, denúncias e e-mails. Veja o que fazer em cada uma."
+resumo_busca: "O menu da aba Alunos: Convites, Comentários, Publicações, Dúvidas, Suporte, Denúncias e Logs de e-mail."
+palavras_chave:
+  - alunos
+  - convites
+  - convite
+  - voucher
+  - comentários
+  - moderação
+  - moderar comentários
+  - aprovar comentários
+  - publicações
+  - posts
+  - dúvidas
+  - responder dúvidas
+  - suporte
+  - tickets
+  - denúncias
+  - logs de e-mail
+  - e-mails enviados
+fatos:
+  - <b>8</b> itens no menu
+  - Dúvidas e tickets em <b>Dúvidas</b> e <b>Suporte</b>
+  - Moderação em <b>Comentários</b>, <b>Publicações</b> e <b>Denúncias</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conhecer o menu da aba <strong>Alunos</strong>. Cada item abre uma lista. Nada aqui é salvo só por olhar.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma área de membros. <a href="guia:plataformas/area-de-membros">Veja como usar a Área de membros</a>.
+          - Alunos na plataforma, para as listas terem conteúdo. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Alunos</strong>
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, clique na aba <strong>Alunos</strong>. À esquerda aparece o menu.</p>
+              - tipo: figura
+                imagem: menu-alunos/1
+                formato: jpg
+                alt: Aba Alunos aberta, com o menu à esquerda e a lista de alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13
+                    topo: 24
+                    largura: 4.88
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 6.5
+                    topo: 33.6
+                    largura: 19.5
+                    altura: 46.8
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: O menu. Cada item abre uma lista.
+              - tipo: aviso
+                estilo: info
+                html: <p>Para buscar um aluno e abrir o perfil dele, veja o guia <a href="guia:plataformas/gerenciar-aluno">Como buscar e gerenciar um aluno</a>.</p>
+          - titulo: Veja os <strong>Convites</strong>
+            onde: Plataformas › Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>Convites são links que você cria e envia para as pessoas. Cada um tem vencimento e número de usos.</p>
+              - tipo: figura
+                imagem: menu-alunos/2
+                formato: jpg
+                alt: Lista de convites com título, voucher, vencimento, disponíveis e status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 40.4
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 89.75
+                    topo: 36.6
+                    largura: 6.25
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 71.75
+                    topo: 59
+                    largura: 5.25
+                    altura: 4.6
+                  - letra: D
+                    esquerda: 81.75
+                    topo: 58
+                    largura: 5.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Convites</strong>.
+                  - letra: B
+                    html: "<strong>Novo</strong>: cria um convite."
+                  - letra: C
+                    html: "<strong>Status</strong>: <strong>ATIVO</strong> ou <strong>EXPIRADO</strong>."
+                  - letra: D
+                    html: "<strong>Editar</strong>: muda um convite."
+              - tipo: aviso
+                estilo: info
+                html: <p>O passo a passo completo fica no guia <a href="guia:plataformas/convites">Como criar e editar um convite</a>.</p>
+          - titulo: Modere os <strong>Comentários</strong>
+            onde: Plataformas › Área de membros › Alunos › Comentários
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você lê e aprova os comentários dos alunos.</p>
+              - tipo: figura
+                imagem: menu-alunos/3
+                formato: jpg
+                alt: Tela Comentários com as chaves Habilitar comentários e Mediante à aprovação e as abas de status
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 46
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 29
+                    topo: 50.8
+                    largura: 30
+                    altura: 7.6
+                  - letra: C
+                    esquerda: 29
+                    topo: 59.6
+                    largura: 67
+                    altura: 9.2
+                  - letra: D
+                    esquerda: 29
+                    topo: 70.6
+                    largura: 67
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Comentários</strong>.
+                  - letra: B
+                    html: Escolha <strong>Plataforma</strong> (aulas) ou <strong>Comunidade</strong>.
+                  - letra: C
+                    html: <strong>Habilitar comentários</strong> liga os comentários. <strong>Mediante à aprovação</strong> pede a sua aprovação antes de aparecerem.
+                  - letra: D
+                    html: Filtre por <strong>Pendentes</strong>, <strong>Não lidos</strong>, <strong>Lidos</strong> ou <strong>Excluídos</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O passo a passo completo fica no guia <a href="guia:plataformas/comentarios">Como moderar os comentários</a>.</p>
+          - titulo: Aprove as <strong>Publicações</strong>
+            onde: Plataformas › Área de membros › Alunos › Publicações
+            blocos:
+              - tipo: texto
+                html: <p>Aqui chegam os posts que os alunos criam na comunidade, para você aprovar.</p>
+              - tipo: figura
+                imagem: menu-alunos/4
+                formato: jpg
+                alt: Tela Publicações com as abas Pendentes, Rejeitadas e Aprovadas, sem publicações pendentes
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 51.4
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 29
+                    topo: 52.4
+                    largura: 26.5
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Publicações</strong>.
+                  - letra: B
+                    html: Veja as <strong>Pendentes</strong>, <strong>Rejeitadas</strong> e <strong>Aprovadas</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O passo a passo completo fica no guia <a href="guia:plataformas/moderar-comunidade">Como moderar a comunidade</a>.</p>
+          - titulo: Responda as <strong>Dúvidas</strong>
+            onde: Plataformas › Área de membros › Alunos › Dúvidas
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam as dúvidas que os alunos deixam nas aulas.</p>
+              - tipo: figura
+                imagem: menu-alunos/5
+                formato: jpg
+                alt: Tela Dúvidas com as abas Todos, Pendentes e Respondidas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 57
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 29
+                    topo: 52.4
+                    largura: 23.5
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Dúvidas</strong>.
+                  - letra: B
+                    html: <strong>Pendentes</strong> mostra as dúvidas sem resposta.
+              - tipo: aviso
+                estilo: info
+                html: <p>O passo a passo completo fica no guia <a href="guia:plataformas/duvidas">Como responder dúvidas dos alunos</a>.</p>
+          - titulo: Acompanhe o <strong>Suporte</strong>
+            onde: Plataformas › Área de membros › Alunos › Suporte
+            blocos:
+              - tipo: texto
+                html: "<p>Aqui ficam os tickets: pedidos de ajuda que os alunos enviam.</p>"
+              - tipo: figura
+                imagem: menu-alunos/6
+                formato: jpg
+                alt: Lista de tickets de suporte com aluno, título, status e o botão Gerenciar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 62.4
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 29
+                    topo: 52
+                    largura: 45.62
+                    altura: 10.4
+                  - letra: C
+                    esquerda: 74.88
+                    topo: 52
+                    largura: 21.12
+                    altura: 10.4
+                  - letra: D
+                    esquerda: 85.38
+                    topo: 72.8
+                    largura: 10
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Suporte</strong>.
+                  - letra: B
+                    html: Busque pelo nome do aluno ou pelo título do ticket.
+                  - letra: C
+                    html: <strong>Filtrar status</strong> (Abertos ou Fechados) e <strong>Filtrar comunidades</strong>.
+                  - letra: D
+                    html: "<strong>Gerenciar</strong>: abre o ticket."
+              - tipo: aviso
+                estilo: info
+                html: <p>O passo a passo completo fica no guia <a href="guia:plataformas/suporte">Como acompanhar os tickets de suporte</a>.</p>
+          - titulo: Confira as <strong>Denúncias</strong>
+            onde: Plataformas › Área de membros › Alunos › Denúncias
+            blocos:
+              - tipo: texto
+                html: <p>Aqui aparecem os posts da comunidade que os alunos denunciaram.</p>
+              - tipo: figura
+                imagem: menu-alunos/7
+                formato: jpg
+                alt: Tela Denúncias com as opções Comunidade (legado) e Nova comunidade e os filtros Denuncias e Motivo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 68
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 29
+                    topo: 50.4
+                    largura: 30
+                    altura: 7.6
+                  - letra: C
+                    esquerda: 29
+                    topo: 59.6
+                    largura: 67
+                    altura: 10
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Denúncias</strong>.
+                  - letra: B
+                    html: Escolha <strong>Comunidade (legado)</strong> ou <strong>Nova comunidade</strong>.
+                  - letra: C
+                    html: Filtre por situação em <strong>Denuncias</strong> e por <strong>Motivo</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Para decidir o que fazer com uma denúncia, veja <a href="guia:plataformas/moderar-comunidade#denuncias">Cuidar das denúncias</a>.</p>
+          - titulo: Veja os <strong>Logs de e-mail</strong>
+            onde: Plataformas › Área de membros › Alunos › Logs de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você confere os e-mails que a plataforma enviou e o status de cada um.</p>
+              - tipo: figura
+                imagem: menu-alunos/8
+                formato: jpg
+                alt: Tela Logs de e-mail com o total de envios e a busca por e-mail e data
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.25
+                    topo: 73.4
+                    largura: 18
+                    altura: 6
+                  - letra: B
+                    esquerda: 28.88
+                    topo: 52.4
+                    largura: 9.12
+                    altura: 8
+                  - letra: C
+                    esquerda: 33
+                    topo: 61.6
+                    largura: 56.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Logs de e-mail</strong>.
+                  - letra: B
+                    html: O total de e-mails da lista.
+                  - letra: C
+                    html: Busque por <strong>E-MAIL</strong> ou <strong>DATA</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O aluno não recebeu o acesso? Veja <a href="guia:plataformas/acesso-aluno#logs">como conferir se o e-mail saiu</a> e as outras soluções. <a href="guia:plataformas/email-boas-vindas#status">Veja o que quer dizer cada STATUS</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe onde fica cada lista da aba Alunos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que uma lista está vazia?
+            html: <p>Ela só mostra algo quando os alunos usam aquele recurso. Por exemplo, <strong>Dúvidas</strong> fica vazia até um aluno perguntar numa aula.</p>
+          - pergunta: Qual a diferença entre Comentários e Publicações?
+            html: <p><strong>Comentários</strong> são respostas nas aulas ou na comunidade. <strong>Publicações</strong> são os próprios posts da comunidade.</p>
+          - pergunta: Onde vejo a lista de alunos?
+            html: <p>No primeiro item do menu, <strong>Alunos</strong>. Lá você busca, adiciona e importa alunos.</p>
+relacionados:
+  - plataformas/convites
+  - plataformas/comentarios
+  - plataformas/adicionar-alunos
+  - plataformas/importar-alunos-csv

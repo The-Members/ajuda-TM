@@ -1,0 +1,833 @@
+slug: produtos/evento-presencial
+area: produtos
+idioma: pt
+titulo: Como vender ingressos de um evento presencial
+resumo: Crie os lotes de ingressos, configure a data e o local, dê cortesias e faça o check-in dos participantes na entrada do evento.
+resumo_busca: Na aba Lotes, crie lotes com preço e quantidade. Em Configurações, defina data, local e prazo para informar participantes. Em Participantes, dê cortesias, faça o check-in, imprima etiquetas e gerencie ingressos.
+palavras_chave:
+  - evento presencial
+  - ingresso
+  - ingressos
+  - ticket
+  - e-ticket
+  - lote
+  - lotes
+  - virada de lote
+  - criar lote
+  - participantes
+  - lista de participantes
+  - cortesia
+  - ingresso cortesia
+  - check-in
+  - credenciamento
+  - etiquetas
+  - qr code
+  - código de barras
+  - atribuir participante
+  - alterar titularidade
+  - reenviar ingresso
+  - local do evento
+  - capacidade do evento
+fatos:
+  - Cada <b>lote</b> tem preço e quantidade próprios
+  - <b>Redirecionar para o próximo lote</b> abre o seguinte quando um esgota
+  - Cortesia é um ingresso grátis, sem cobrança
+  - O check-in é feito com o código do ingresso
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um lote de ingressos para o seu evento presencial. Depois, vai ajustar a data e o local, dar cortesias, fazer o check-in e cuidar da lista de participantes.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto criado com <strong>Entrega do conteúdo</strong> em <strong>Evento presencial</strong>. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: entenda
+    rotulo: Entenda
+    titulo: Lote, participante e check-in
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Lote
+            html: "<p>Um grupo de ingressos com preço e quantidade próprios. Exemplo: 100 ingressos a R$ 190,00 no lote 1.</p>"
+          - titulo: Participante
+            html: <p>A pessoa que vai ao evento. Pode ser quem comprou ou outra pessoa que o comprador informou.</p>
+          - titulo: Check-in
+            html: <p>A entrada no evento. Cada ingresso tem um código, que você lê na porta.</p>
+      - tipo: texto
+        html: <p>O evento já nasce com o <strong>Lote base</strong>, que tem o preço que você informou ao criar o produto. Cada lote funciona como uma oferta do produto.</p>
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Crie um lote de ingressos
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o evento na aba <strong>Lotes</strong>
+            onde: Produtos › Editar › Lotes
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Produtos</strong>, clique em <strong>Editar</strong> no seu evento. A aba <strong>Lotes</strong> abre com a lista de lotes.</p>
+              - tipo: figura
+                imagem: evento-presencial/1
+                formato: jpg
+                alt: Aba Lotes de um evento com o Lote base, o Lote 1 e o Lote 2 na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.75
+                    topo: 23.4
+                    largura: 6.25
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Lotes</strong>.
+          - titulo: Clique em <strong>Criar novo lote</strong>
+            onde: Produto › Lotes › Criar novo lote
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica à direita, acima da lista. O editor do lote abre.</p>
+              - tipo: figura
+                imagem: evento-presencial/1
+                formato: jpg
+                alt: Aba Lotes com o botão Criar novo lote destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.25
+                    topo: 48.2
+                    largura: 10.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Criar novo lote</strong>.
+          - titulo: Dê um nome ao lote
+            onde: Criar novo lote › Nome da oferta
+            blocos:
+              - tipo: texto
+                html: "<p>Digite o nome em <strong>Nome da oferta</strong>. Exemplo: Lote 1.</p>"
+              - tipo: figura
+                imagem: evento-presencial/2
+                formato: jpg
+                alt: Editor Criar novo lote preenchido com Lote 1, R$ 190,00 e 100 ingressos, com a prévia do checkout à direita (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 18.8
+                    largura: 37.88
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da oferta</strong>.
+          - titulo: Informe o preço e a quantidade
+            onde: Criar novo lote › Preço por ingresso · Quantidade
+            blocos:
+              - tipo: texto
+                html: <p>Digite o valor de cada ingresso em <strong>Preço por ingresso</strong>. Em <strong>Quantidade</strong>, digite quantos ingressos o lote tem. Deixe em branco para não ter limite.</p>
+              - tipo: figura
+                imagem: evento-presencial/2
+                formato: jpg
+                alt: Campos Preço por ingresso e Quantidade destacados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 35.8
+                    largura: 18.75
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 24.88
+                    topo: 35.8
+                    largura: 18.88
+                    altura: 13.6
+                legenda:
+                  - letra: A
+                    html: <strong>Preço por ingresso</strong>.
+                  - letra: B
+                    html: "<strong>Quantidade</strong>: o total de ingressos do lote."
+          - titulo: Ligue a virada de lote, se quiser
+            onde: Criar novo lote › Redirecionar para o próximo lote quando esgotar
+            blocos:
+              - tipo: texto
+                html: <p>Com a chave ligada, quando este lote esgotar, o comprador vai direto para o próximo lote disponível.</p>
+              - tipo: figura
+                imagem: evento-presencial/2
+                formato: jpg
+                alt: Chave Redirecionar para o próximo lote quando esgotar ligada (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 50.2
+                    largura: 37.88
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Redirecionar para o próximo lote quando esgotar</strong>.
+          - titulo: Escolha quantos ingressos cabem numa compra
+            onde: Criar novo lote › Quantidade de ingressos por compra
+            blocos:
+              - tipo: texto
+                html: <p>Use <strong>+</strong> e <strong>−</strong> para definir o máximo de ingressos que uma pessoa compra de uma vez.</p>
+              - tipo: figura
+                imagem: evento-presencial/3
+                formato: jpg
+                alt: Editor do lote com Quantidade de ingressos por compra em 4, as datas de venda e o botão Criar lote (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 25
+                    largura: 37.88
+                    altura: 15
+                legenda:
+                  - letra: A
+                    html: <strong>Quantidade de ingressos por compra</strong>.
+          - titulo: Defina quando o lote fica à venda, se quiser
+            onde: Criar novo lote › Definir data de início e término
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Definir data de início e término</strong>. Escolha o dia e a hora em <strong>Quando inicia?</strong> e em <strong>Quando termina?</strong>.</p>
+              - tipo: figura
+                imagem: evento-presencial/3
+                formato: jpg
+                alt: Chave Definir data de início e término ligada, com os campos Quando inicia? e Quando termina? (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 41
+                    largura: 37.75
+                    altura: 27
+                legenda:
+                  - letra: A
+                    html: <strong>Definir data de início e término</strong>, com as datas de venda.
+          - titulo: Clique em <strong>Criar lote</strong>
+            onde: Criar novo lote › Criar lote
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no canto de baixo, à direita.</p>
+              - tipo: figura
+                imagem: evento-presencial/3
+                formato: jpg
+                alt: Botão Criar lote destacado no editor do lote (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.5
+                    topo: 90.6
+                    largura: 8
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar lote</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p><strong>Dica:</strong> as abas <strong>Pagamentos</strong>, <strong>Templates</strong>, <strong>Estratégias</strong> e <strong>Avançado</strong> do lote são as mesmas de uma oferta. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O lote aparece na lista da aba <strong>Lotes</strong>, com o seu link de venda.</p>
+  - id: configurar
+    rotulo: Outra tarefa
+    titulo: Configurar data, local e participantes
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na aba <strong>Configurações</strong> ficam os dados do evento que o comprador vê no checkout.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurações</strong>
+            onde: Produto › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>A aba fica ao lado de <strong>Lotes</strong>.</p>
+              - tipo: figura
+                imagem: evento-presencial/4
+                formato: jpg
+                alt: Aba Configurações do evento com Nome do evento, Capacidade do evento e as datas de início e fim (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16
+                    topo: 23.4
+                    largura: 10.75
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Confira o nome, a capacidade e as datas
+            onde: Configurações › Informações básicas do evento
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Capacidade do evento</strong>, informe o número máximo de participantes. Em <strong>Quando inicia?</strong> e <strong>Quando termina?</strong>, escolha o dia e a hora do evento.</p>
+              - tipo: figura
+                imagem: evento-presencial/4
+                formato: jpg
+                alt: Campos Nome do evento, Capacidade do evento, Quando inicia? e Quando termina? destacados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 61.2
+                    largura: 79.75
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 75.2
+                    largura: 18.88
+                    altura: 10.6
+                  - letra: C
+                    esquerda: 31.5
+                    topo: 75.2
+                    largura: 60.62
+                    altura: 10.4
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do evento</strong>.
+                  - letra: B
+                    html: <strong>Capacidade do evento</strong>.
+                  - letra: C
+                    html: <strong>Quando inicia?</strong> e <strong>Quando termina?</strong>
+          - titulo: Preencha o local
+            onde: Configurações › Local
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>Nome do local</strong> e o endereço. Se o endereço não tem número, marque <strong>Sem número</strong>.</p>
+              - tipo: figura
+                imagem: evento-presencial/5
+                formato: jpg
+                alt: Seção Local com Nome do local, CEP, Rua, Número, Complemento, Bairro, Cidade e Estado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 9.2
+                    largura: 79.75
+                    altura: 57.6
+                legenda:
+                  - letra: A
+                    html: Os campos de <strong>Local</strong>.
+          - titulo: Escolha se o comprador informa os participantes depois
+            onde: Configurações › Personalize a experiência de compra
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Permitir atribuição dos ingressos após a compra</strong> para o comprador pagar sem dizer quem vai. Em <strong>Prazo final para informar os participantes</strong>, escolha o prazo.</p>
+              - tipo: figura
+                imagem: evento-presencial/6
+                formato: jpg
+                alt: Chave Permitir atribuição dos ingressos após a compra ligada e o Prazo final para informar os participantes em 5 dias
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.25
+                    topo: 25.4
+                    largura: 75.88
+                    altura: 8
+                  - letra: B
+                    esquerda: 14.25
+                    topo: 34.8
+                    largura: 75.88
+                    altura: 10.2
+                legenda:
+                  - letra: A
+                    html: <strong>Permitir atribuição dos ingressos após a compra</strong>.
+                  - letra: B
+                    html: <strong>Prazo final para informar os participantes</strong>.
+          - titulo: Clique em <strong>Salvar produto</strong>
+            onde: Configurações › Salvar produto
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no fim da aba. Role a página até ele.</p>
+              - tipo: figura
+                imagem: evento-presencial/7
+                formato: jpg
+                alt: Fim da aba Configurações com o Pixel de vendas e o botão Salvar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.38
+                    topo: 88.2
+                    largura: 16.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar produto</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p><strong>Dica:</strong> nesta aba também ficam o <strong>Suporte ao cliente</strong> e o <strong>Pixel de vendas</strong>. <a href="guia:produtos/pixel-de-vendas">Veja como adicionar o pixel de vendas</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A data, o local e as regras de participantes do evento estão salvos.</p>
+  - id: cortesia
+    rotulo: Outra tarefa
+    titulo: Dar um ingresso de cortesia
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Cortesia é um ingresso grátis. A pessoa entra na lista de participantes sem pagar.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Participantes</strong>
+            onde: Produto › Participantes
+            blocos:
+              - tipo: texto
+                html: <p>No alto, você vê as vendas, as cortesias, os ingressos disponíveis e os participantes atribuídos.</p>
+              - tipo: figura
+                imagem: evento-presencial/8
+                formato: jpg
+                alt: Aba Participantes com os quadros Vendas, Cortesias, Ingressos disponíveis e Participantes atribuídos e os botões Check-in, Exportar e Ações rápidas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.75
+                    topo: 23.4
+                    largura: 10
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 59.4
+                    largura: 79.75
+                    altura: 18
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Participantes</strong>.
+                  - letra: B
+                    html: Os números do evento.
+          - titulo: Clique em <strong>Adicionar</strong>, no quadro <strong>Cortesias</strong>
+            onde: Participantes › Cortesias › Adicionar
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Cortesia</strong> abre.</p>
+              - tipo: figura
+                imagem: evento-presencial/8
+                formato: jpg
+                alt: Link Adicionar no quadro Cortesias destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 44.38
+                    topo: 62.6
+                    largura: 5.75
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar</strong>.
+          - titulo: Escolha o lote e preencha os dados da pessoa
+            onde: Cortesia › Lote · Nome · Telefone · E-mail
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Lote</strong>, escolha de qual lote sai o ingresso. Depois, digite o <strong>Nome</strong>, o <strong>Telefone</strong> e o <strong>E-mail</strong> de quem vai receber.</p>
+              - tipo: figura
+                imagem: evento-presencial/9
+                formato: jpg
+                alt: Janela Cortesia com o lote escolhido e os campos Nome, Telefone e E-mail preenchidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.88
+                    topo: 25.4
+                    largura: 46.62
+                    altura: 12.6
+                  - letra: B
+                    esquerda: 28.88
+                    topo: 40
+                    largura: 46.62
+                    altura: 12.6
+                  - letra: C
+                    esquerda: 28.88
+                    topo: 54.4
+                    largura: 46.62
+                    altura: 12.6
+                  - letra: D
+                    esquerda: 28.88
+                    topo: 69
+                    largura: 46.62
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: <strong>Lote</strong>, com os ingressos disponíveis.
+                  - letra: B
+                    html: <strong>Nome</strong>.
+                  - letra: C
+                    html: <strong>Telefone</strong>.
+                  - letra: D
+                    html: <strong>E-mail</strong>.
+          - titulo: Clique em <strong>Criar cortesia</strong>
+            onde: Cortesia › Criar cortesia
+            blocos:
+              - tipo: figura
+                imagem: evento-presencial/9
+                formato: jpg
+                alt: Botão Criar cortesia destacado na janela Cortesia (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 84
+                    largura: 11.88
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: <strong>Criar cortesia</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece “Cortesia criada com sucesso”. O ingresso foi criado e atribuído à pessoa, que aparece na lista com a etiqueta <strong>Cortesia</strong>.</p>
+  - id: check-in
+    rotulo: Outra tarefa
+    titulo: Fazer o check-in
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na entrada do evento, leia o código do ingresso para registrar a presença. Use um leitor de código, a câmera do aparelho ou digite o código.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Check-in</strong>
+            onde: Participantes › Check-in
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Escanear ingressos</strong> abre.</p>
+              - tipo: figura
+                imagem: evento-presencial/8
+                formato: jpg
+                alt: Botão Check-in destacado na aba Participantes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.12
+                    topo: 78.8
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Check-in</strong>.
+          - titulo: Leia ou digite o código do ingresso
+            onde: Escanear ingressos › Código para check-in
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo <strong>Código para check-in</strong> e passe o leitor no ingresso. Sem leitor, clique em <strong>Escanear com câmera</strong> ou digite o código. Assim que o código fica completo, o check-in é feito.</p>
+              - tipo: figura
+                imagem: evento-presencial/10
+                formato: jpg
+                alt: Janela Escanear ingressos com o botão Escanear com câmera, o campo Código para check-in e a chave Imprimir automaticamente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.75
+                    topo: 54
+                    largura: 42.88
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 30.75
+                    topo: 63
+                    largura: 42.88
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: <strong>Escanear com câmera</strong>.
+                  - letra: B
+                    html: <strong>Código para check-in</strong>.
+          - titulo: Ligue a impressão automática, se quiser
+            onde: Escanear ingressos › Imprimir automaticamente
+            blocos:
+              - tipo: texto
+                html: <p>Com a chave ligada, cada check-in imprime uma etiqueta com o código, o nome e o e-mail do participante.</p>
+              - tipo: figura
+                imagem: evento-presencial/10
+                formato: jpg
+                alt: Chave Imprimir automaticamente destacada na janela Escanear ingressos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.75
+                    topo: 76
+                    largura: 42.88
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Imprimir automaticamente</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece “Tudo certo! (nome) realizou o check-in no evento.”. Na lista, a coluna <strong>Check-in</strong> mostra <strong>Realizado em</strong>, com a data e a hora.</p>
+  - id: etiquetas
+    rotulo: Outra tarefa
+    titulo: Imprimir etiquetas e exportar a lista
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Antes do evento, imprima etiquetas com o código de cada participante ou receba a lista em uma planilha.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Exportar</strong> e depois em <strong>Imprimir etiquetas</strong>
+            onde: Participantes › Exportar › Imprimir etiquetas
+            blocos:
+              - tipo: figura
+                imagem: evento-presencial/8
+                formato: jpg
+                alt: Botão Exportar destacado na aba Participantes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.38
+                    topo: 78.8
+                    largura: 9.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Exportar</strong>.
+          - titulo: Escolha o código, o lote e o papel
+            onde: Imprimir etiquetas › Personalize suas etiquetas
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>QR Code</strong> ou <strong>Código de barras</strong>. Em <strong>Lotes</strong>, escolha <strong>Todos</strong> ou um lote. Em <strong>Tamanho da impressão</strong>, escolha folha A4 com 10 etiquetas ou impressora térmica.</p>
+              - tipo: figura
+                imagem: evento-presencial/11
+                formato: jpg
+                alt: Janela Imprimir etiquetas com o tipo de código, os lotes, o tamanho da impressão e a pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.38
+                    topo: 36.4
+                    largura: 38.62
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 17.38
+                    topo: 49.4
+                    largura: 38.62
+                    altura: 11.2
+                  - letra: C
+                    esquerda: 17.38
+                    topo: 65.4
+                    largura: 38.62
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: <strong>Selecione o tipo de código</strong>.
+                  - letra: B
+                    html: <strong>Lotes</strong>.
+                  - letra: C
+                    html: <strong>Tamanho da impressão</strong>.
+          - titulo: Clique em <strong>Imprimir etiquetas</strong>
+            onde: Imprimir etiquetas › Imprimir etiquetas
+            blocos:
+              - tipo: texto
+                html: <p>A janela de impressão do navegador abre. Escolha a impressora e imprima.</p>
+              - tipo: figura
+                imagem: evento-presencial/11
+                formato: jpg
+                alt: Botão Imprimir etiquetas destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.75
+                    topo: 82
+                    largura: 13.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Imprimir etiquetas</strong>.
+          - titulo: Para a planilha, escolha o lote e o e-mail
+            onde: Participantes › Exportar › Exportar planilha
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Exportar</strong> e em <strong>Exportar planilha</strong>. Em <strong>Lote</strong>, escolha <strong>Todos</strong> ou um lote. Digite o e-mail que vai receber o arquivo.</p>
+              - tipo: figura
+                imagem: evento-presencial/12
+                formato: jpg
+                alt: Janela Exportar planilha de participantes com o Lote e o e-mail preenchidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.5
+                    topo: 38
+                    largura: 35.38
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 34.5
+                    topo: 54
+                    largura: 35.38
+                    altura: 11.2
+                legenda:
+                  - letra: A
+                    html: <strong>Lote</strong>.
+                  - letra: B
+                    html: <strong>E-mail de quem vai receber a planilha</strong>.
+          - titulo: Clique em <strong>Exportar planilha</strong>
+            onde: Exportar planilha de participantes › Exportar planilha
+            blocos:
+              - tipo: figura
+                imagem: evento-presencial/12
+                formato: jpg
+                alt: Botão Exportar planilha destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 57.38
+                    topo: 66.6
+                    largura: 12.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Exportar planilha</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As etiquetas saem na impressora. A planilha (arquivo CSV) chega no e-mail que você informou em alguns instantes.</p>
+  - id: gerenciar
+    rotulo: Outra tarefa
+    titulo: Gerenciar um participante
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na lista, cada ingresso tem um menu para reenviar, trocar de dono ou remover.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>⋯</strong> na linha do participante
+            onde: Participantes › ⋯
+            blocos:
+              - tipo: texto
+                html: <p>O menu mostra <strong>Reenviar e-Ticket</strong>, <strong>Alterar titularidade</strong> e <strong>Remover participante</strong>. <strong>Alterar titularidade</strong> só aparece antes do check-in. Num ingresso <strong>Não informado</strong>, o menu mostra <strong>Atribuir participante</strong>.</p>
+              - tipo: figura
+                imagem: evento-presencial/13
+                formato: jpg
+                alt: "Lista de participantes com o menu ⋯ aberto: Reenviar e-Ticket, Alterar titularidade e Remover participante (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.88
+                    topo: 49
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 73.5
+                    topo: 54
+                    largura: 17.25
+                    altura: 16
+                legenda:
+                  - letra: A
+                    html: O botão <strong>⋯</strong>.
+                  - letra: B
+                    html: O menu do ingresso.
+          - titulo: Para trocar quem vai, clique em <strong>Alterar titularidade</strong> e preencha os dados
+            onde: ⋯ › Alterar titularidade
+            blocos:
+              - tipo: texto
+                html: <p>Confira o participante atual no alto. Digite o nome, o e-mail e o telefone da nova pessoa.</p>
+              - tipo: figura
+                imagem: evento-presencial/14
+                formato: jpg
+                alt: Janela Alterar titularidade do ingresso com os dados do participante atual e os campos do novo participante preenchidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 32.38
+                    topo: 17
+                    largura: 39.62
+                    altura: 17.4
+                  - letra: B
+                    esquerda: 32.38
+                    topo: 35.8
+                    largura: 39.62
+                    altura: 10.6
+                  - letra: C
+                    esquerda: 32.38
+                    topo: 47.4
+                    largura: 39.62
+                    altura: 10.6
+                  - letra: D
+                    esquerda: 32.38
+                    topo: 58.8
+                    largura: 39.62
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Dados do participante atual</strong>.
+                  - letra: B
+                    html: <strong>Nome do novo participante</strong>.
+                  - letra: C
+                    html: <strong>E-mail do novo participante que receberá o ingresso</strong>.
+                  - letra: D
+                    html: <strong>Telefone do novo participante</strong>.
+          - titulo: Clique em <strong>Alterar titularidade</strong>
+            onde: Alterar titularidade do ingresso › Alterar titularidade
+            blocos:
+              - tipo: figura
+                imagem: evento-presencial/14
+                formato: jpg
+                alt: Botão Alterar titularidade destacado na janela (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.12
+                    topo: 90.8
+                    largura: 12.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Alterar titularidade</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Atenção:</strong> o ingresso antigo deixa de valer. Um novo ingresso vai para o e-mail da nova pessoa, sem nova cobrança.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece “Titularidade alterada com sucesso” e a nova pessoa aparece na lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que o participante recebe?
+            html: <p>Um e-mail com o <strong>e-Ticket</strong>, que traz o código para o check-in. Se a pessoa perder o e-mail, use <strong>⋯</strong> › <strong>Reenviar e-Ticket</strong>.</p>
+          - pergunta: O que quer dizer <strong>Não informado</strong>?
+            html: <p>O comprador pagou, mas ainda não disse quem vai usar o ingresso. Isso acontece quando <strong>Permitir atribuição dos ingressos após a compra</strong> está ligado. Para informar você mesmo, use <strong>⋯</strong> › <strong>Atribuir participante</strong>. Marque <strong>Apenas participantes não informados</strong> para ver só esses ingressos.</p>
+          - pergunta: Como removo um participante?
+            html: <p>Use <strong>⋯</strong> › <strong>Remover participante</strong> e confirme. O ingresso é cancelado para sempre, e isso não tem volta. O reembolso de um ingresso pago é feito em Vendas. <a href="guia:vendas/reembolsos#reembolsar">Veja como reembolsar uma venda</a>. Cortesias são só removidas, porque não houve pagamento.</p>
+          - pergunta: Dá para agir em vários participantes de uma vez?
+            html: "<p>Sim. Marque as caixas à esquerda dos nomes e abra <strong>Ações rápidas</strong>: <strong>Imprimir etiquetas</strong>, <strong>Reenviar e-Ticket</strong> ou <strong>Remover participantes</strong>.</p>"
+          - pergunta: Posso entregar cursos ou mentorias junto com o ingresso?
+            html: <p>Sim. Use as abas <strong>Entregáveis</strong> e <strong>Mentorias</strong> do evento. <a href="guia:produtos/entregaveis">Veja como adicionar um entregável</a>. <a href="guia:produtos/mentorias-produto">Veja como ligar uma mentoria ao produto</a>.</p>
+relacionados:
+  - produtos/ofertas
+  - produtos/pixel-de-vendas
+  - produtos/entregaveis
+  - vendas/reembolsos

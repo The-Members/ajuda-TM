@@ -1,0 +1,7 @@
+# Panda Video já ativa na Área de membros, com DRM Social. Chaves fictícias.
+respostas:
+  - rota: /api/auth/integracoes/panda-index/
+    corpo:
+      token_client: panda-0a1b2c3d4e5f60718293a4b5c6d7e8f9exemplo
+      group_id: 11111111-2222-4333-8444-555555555555
+      secret_key: aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee

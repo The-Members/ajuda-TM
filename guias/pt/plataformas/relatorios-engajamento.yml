@@ -1,0 +1,566 @@
+slug: plataformas/relatorios-engajamento
+area: plataformas
+idioma: pt
+titulo: Como acompanhar a comunidade e o engajamento dos alunos
+resumo: Veja os posts da comunidade, as aulas mais e menos curtidas, os alunos que mais concluem aulas e o ranking da gamificação, tudo na Central de Relatórios.
+resumo_busca: "Em Relatórios: posts da comunidade por canal ou autor, aulas mais e menos curtidas, alunos mais engajados e ranking da gamificação."
+palavras_chave:
+  - relatório de posts
+  - posts da comunidade
+  - publicações da comunidade
+  - relatório da comunidade
+  - alunos mais engajados
+  - engajamento
+  - aulas mais curtidas
+  - aulas menos curtidas
+  - curtidas
+  - descurtidas
+  - likes
+  - deslikes
+  - aprovação
+  - gamificação
+  - ranking
+  - pontos
+  - relatórios
+fatos:
+  - "<b>4</b> relatórios: Posts, Gamificação, Curtidas e Engajamento"
+  - Posts agrupados por <b>canal</b> ou <b>autor</b>
+  - Aulas em ordem de <b>mais</b> ou <b>menos curtidas</b>
+  - Resultado na tela, arquivo em <b>Baixar</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir os relatórios da comunidade e do uso das aulas. Cada um mostra o resultado na tela, e você pode baixar o arquivo.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - 'Para os posts: uma comunidade com publicações. <a href="guia:plataformas/comunidade">Veja como criar a comunidade</a>.'
+          - 'Para o ranking: a gamificação ligada. <a href="guia:plataformas/gamificacao">Veja como configurar a gamificação</a>.'
+          - 'Para baixar o arquivo: <a href="guia:plataformas/relatorios">veja como encontrar e baixar um relatório</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Veja os posts da comunidade. O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Relatórios</strong>
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua plataforma e clique em <strong>Relatórios</strong>. A <strong>Central de Relatórios</strong> abre no <strong>Catálogo</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/1
+                formato: jpg
+                alt: Central de Relatórios com a aba Relatórios
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 6.8
+                    largura: 6
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Relatórios</strong>.
+          - titulo: Clique em <strong>Comunidade</strong>
+            onde: Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: "<p>A categoria <strong>Comunidade</strong> mostra dois relatórios: <strong>Posts da comunidade</strong> e <strong>Gamificação</strong>.</p>"
+              - tipo: figura
+                imagem: relatorios-engajamento/1
+                formato: jpg
+                alt: Catálogo filtrado pela categoria Comunidade
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88
+                    topo: 42.8
+                    largura: 9.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Comunidade</strong>.
+          - titulo: Em <strong>Posts da comunidade</strong>, clique em <strong>Abrir</strong>
+            onde: Relatórios › Catálogo › Comunidade
+            blocos:
+              - tipo: texto
+                html: <p>O relatório mostra os posts publicados na comunidade no período.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/1
+                formato: jpg
+                alt: Cartão do relatório Posts da comunidade com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 26.4
+                legenda:
+                  - letra: A
+                    html: "O cartão <strong>Posts da comunidade</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período
+            onde: Relatórios › Posts da comunidade › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Data do post</strong>, clique em um atalho, como <strong>12 meses</strong>, ou escolha as datas. A tabela atualiza na hora.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/2
+                formato: jpg
+                alt: Filtro Data do post com o atalho 12 meses marcado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 22.8
+                    largura: 23.25
+                    altura: 20.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Data do post</strong>: os atalhos e as datas."
+          - titulo: Filtre e clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Posts da comunidade › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Se quiser, escolha um ou mais <strong>Canais</strong>. Em <strong>Tipo de post</strong>, escolha <strong>Texto</strong>, <strong>Imagem</strong>, <strong>Vídeo</strong> ou <strong>Arquivo</strong>. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/2
+                formato: jpg
+                alt: Filtros Canais e Tipo de post e o botão Aplicar filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 63.2
+                    largura: 23.25
+                    altura: 12
+                  - letra: B
+                    esquerda: 7.5
+                    topo: 74
+                    largura: 23.25
+                    altura: 12
+                  - letra: C
+                    esquerda: 8
+                    topo: 90
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Canais</strong>: só os posts desses canais."
+                  - letra: B
+                    html: "<strong>Tipo de post</strong>: texto, imagem, vídeo ou arquivo."
+                  - letra: C
+                    html: <strong>Aplicar filtros</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Os atalhos de período atualizam na hora. Os outros filtros só valem depois de <strong>Aplicar filtros</strong>.</p>
+          - titulo: Veja os posts
+            onde: Relatórios › Posts da comunidade
+            blocos:
+              - tipo: texto
+                html: "<p>Os cartões no alto mostram o total de posts, de autores, de canais com posts e o canal mais ativo. A tabela mostra cada post: título, tipo, grupo, canal, autor, reações, comentários, se está fixado e quando foi publicado.</p>"
+              - tipo: figura
+                imagem: relatorios-engajamento/2
+                formato: jpg
+                alt: Resumo e tabela do relatório Posts da comunidade (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.12
+                    topo: 19.8
+                    largura: 64.88
+                    altura: 30.6
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 50.4
+                    largura: 66.62
+                    altura: 38.6
+                legenda:
+                  - letra: A
+                    html: O resumo do período.
+                  - letra: B
+                    html: Os posts, um por linha.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê os posts da comunidade no período. Para ter a lista completa, clique em <strong>Baixar</strong>.</p>
+  - id: agrupar
+    rotulo: Outra tarefa
+    titulo: Ver os posts por canal ou por autor
+    nota: Descubra os canais mais ativos e quem mais publica.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Agrupar por</strong>, escolha <strong>Canal</strong> ou <strong>Autor</strong>
+            onde: Relatórios › Posts da comunidade › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>No relatório <strong>Posts da comunidade</strong>, role os filtros até <strong>Agrupar por</strong>. Escolha uma opção e clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/3
+                formato: jpg
+                alt: Opção Agrupar por com Canal marcado e o botão Aplicar filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 69
+                    largura: 22.75
+                    altura: 15.6
+                  - letra: B
+                    esquerda: 8
+                    topo: 87
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Agrupar por</strong>: <strong>Cada post</strong>, <strong>Canal</strong> ou <strong>Autor</strong>."
+                  - letra: B
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja o total de cada canal
+            onde: Relatórios › Posts da comunidade
+            blocos:
+              - tipo: texto
+                html: <p>Por <strong>Canal</strong>, cada linha mostra o grupo, o canal, quantos posts e autores teve e o último post. Por <strong>Autor</strong>, cada linha mostra quantos posts a pessoa fez, em quantos canais, e o primeiro e o último post.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/3
+                formato: jpg
+                alt: Tabela de posts agrupada por canal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 50.4
+                    largura: 66.62
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: Um canal por linha, com o total de posts.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quais canais têm mais posts. Para voltar à lista de posts, escolha <strong>Cada post</strong>.</p>
+  - id: curtidas
+    rotulo: Outra tarefa
+    titulo: Ver as aulas mais e menos curtidas
+    nota: Veja do que os alunos mais e menos gostaram.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Consumo</strong>, abra <strong>Aulas mais e menos curtidas</strong>
+            onde: Relatórios › Catálogo › Consumo
+            blocos:
+              - tipo: texto
+                html: <p>No <strong>Catálogo</strong>, clique em <strong>Consumo</strong>. No cartão <strong>Aulas mais e menos curtidas</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/4
+                formato: jpg
+                alt: Catálogo na categoria Consumo com o cartão Aulas mais e menos curtidas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.75
+                    topo: 15.4
+                    largura: 8
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 68
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Consumo</strong>.
+                  - letra: B
+                    html: "O cartão <strong>Aulas mais e menos curtidas</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período e as aulas
+            onde: Relatórios › Aulas mais e menos curtidas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Atividade no período</strong>, clique em um atalho. Para ver só uma parte, escolha o <strong>Curso</strong>. Depois o <strong>Módulo</strong> e a <strong>Aula</strong>, se quiser.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/5
+                formato: jpg
+                alt: Filtros Curso, Módulo e Aula do relatório (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 46.2
+                    largura: 23.25
+                    altura: 33.4
+                legenda:
+                  - letra: A
+                    html: <strong>Curso</strong>, <strong>Módulo</strong> e <strong>Aula</strong>. O módulo abre depois que você escolhe o curso.
+          - titulo: Em <strong>Ordem</strong>, escolha e clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Aulas mais e menos curtidas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>Mais curtidas primeiro</strong> ou <strong>Menos curtidas primeiro</strong>. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/5
+                formato: jpg
+                alt: Opção Ordem com Menos curtidas primeiro marcado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 78.4
+                    largura: 23.25
+                    altura: 11.8
+                  - letra: B
+                    esquerda: 8
+                    topo: 90
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Ordem</strong>: <strong>Mais curtidas primeiro</strong> ou <strong>Menos curtidas primeiro</strong>."
+                  - letra: B
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja as curtidas de cada aula
+            onde: Relatórios › Aulas mais e menos curtidas
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra a aula, a <strong>Aprovação</strong> (a parte das avaliações que foi curtida), as <strong>Curtidas</strong>, as <strong>Descurtidas</strong>, quantos alunos abriram e quantos concluíram.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/5
+                formato: jpg
+                alt: Totais de curtidas e descurtidas e a tabela de aulas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.75
+                    topo: 19.8
+                    largura: 43.25
+                    altura: 14.6
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 49.2
+                    largura: 66.62
+                    altura: 50.8
+                legenda:
+                  - letra: A
+                    html: O total de <strong>Curtidas</strong> e <strong>Descurtidas</strong> no período.
+                  - letra: B
+                    html: As aulas, na ordem escolhida.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quais aulas os alunos mais e menos curtiram.</p>
+  - id: engajados
+    rotulo: Outra tarefa
+    titulo: Ver os alunos mais engajados
+    nota: Veja quem mais concluiu aulas no período.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Consumo</strong>, abra <strong>Alunos mais engajados</strong>
+            onde: Relatórios › Catálogo › Consumo
+            blocos:
+              - tipo: texto
+                html: <p>No <strong>Catálogo</strong>, clique em <strong>Consumo</strong>. No cartão <strong>Alunos mais engajados</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/4
+                formato: jpg
+                alt: Catálogo na categoria Consumo com o cartão Alunos mais engajados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.75
+                    topo: 15.4
+                    largura: 8
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 37
+                    topo: 68
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Consumo</strong>.
+                  - letra: B
+                    html: "O cartão <strong>Alunos mais engajados</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período e clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Alunos mais engajados › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Data de conclusão</strong>, clique em um atalho, como <strong>12 meses</strong>. Para ver um curso só, escolha o <strong>Curso</strong> e clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/6
+                formato: jpg
+                alt: Filtro Data de conclusão e o botão Aplicar filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 19.8
+                    largura: 23.25
+                    altura: 20.4
+                  - letra: B
+                    esquerda: 8
+                    topo: 87
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Data de conclusão</strong>: o período."
+                  - letra: B
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja quem mais concluiu aulas
+            onde: Relatórios › Alunos mais engajados
+            blocos:
+              - tipo: texto
+                html: <p>Os alunos aparecem de quem concluiu mais aulas para quem concluiu menos. Cada linha mostra as aulas concluídas, em quantos cursos e a última conclusão.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/6
+                formato: jpg
+                alt: Tabela de alunos mais engajados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 51.2
+                    largura: 66.62
+                    altura: 30.2
+                legenda:
+                  - letra: A
+                    html: Os alunos, de quem concluiu mais aulas para quem concluiu menos.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quais alunos mais concluíram aulas no período.</p>
+  - id: gamificacao
+    rotulo: Outra tarefa
+    titulo: Ver o ranking da gamificação
+    nota: Veja os pontos e a posição de cada aluno.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Comunidade</strong>, abra <strong>Gamificação</strong>
+            onde: Relatórios › Catálogo › Comunidade
+            blocos:
+              - tipo: texto
+                html: <p>No <strong>Catálogo</strong>, clique em <strong>Comunidade</strong>. No cartão <strong>Gamificação</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/1
+                formato: jpg
+                alt: Catálogo na categoria Comunidade com o cartão Gamificação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88
+                    topo: 42.8
+                    largura: 9.62
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 37
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 26.4
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Comunidade</strong>.
+                  - letra: B
+                    html: "O cartão <strong>Gamificação</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Em <strong>Só quem pontuou no período</strong>, escolha <strong>Sim</strong>
+            onde: Relatórios › Gamificação › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o período, marque <strong>Sim</strong> e clique em <strong>Aplicar filtros</strong>. Os pontos são sempre o total acumulado.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/7
+                formato: jpg
+                alt: Filtro Só quem pontuou no período com Sim marcado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.5
+                    topo: 63.2
+                    largura: 23.25
+                    altura: 20.2
+                  - letra: B
+                    esquerda: 8
+                    topo: 85.8
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Só quem pontuou no período</strong>.
+                  - letra: B
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Veja o ranking
+            onde: Relatórios › Gamificação
+            blocos:
+              - tipo: texto
+                html: <p>O cartão <strong>Maior pontuação</strong> mostra quem lidera. Cada linha mostra a posição, os pontos, os posts, os comentários, as respostas e a última pontuação.</p>
+              - tipo: figura
+                imagem: relatorios-engajamento/7
+                formato: jpg
+                alt: Cartão Maior pontuação e a tabela do ranking (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.12
+                    topo: 34.4
+                    largura: 21.38
+                    altura: 15.6
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 50.4
+                    largura: 66.62
+                    altura: 49.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Maior pontuação</strong>: quem está em primeiro."
+                  - letra: B
+                    html: O ranking, da maior para a menor pontuação.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê a posição de cada aluno no ranking.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O relatório de posts está vazio. Por quê?
+            html: <p>Não houve posts no período. Clique em um período maior, como <strong>12 meses</strong>, ou tire algum filtro.</p>
+          - pergunta: O que conta como aluno engajado?
+            html: <p>Quem mais concluiu aulas no período. Para curtidas, comentários e posts, use os relatórios de aulas, de posts e de gamificação.</p>
+          - pergunta: A Aprovação aparece com um traço. Por quê?
+            html: <p>A aula não teve curtidas nem descurtidas no período.</p>
+          - pergunta: Como baixo o arquivo?
+            html: <p>Clique em <strong>Baixar</strong> no relatório. <a href="guia:plataformas/relatorios">Veja como encontrar e baixar um relatório</a>.</p>
+relacionados:
+  - plataformas/relatorios
+  - plataformas/gamificacao
+  - plataformas/moderar-comunidade
+  - primeiros-passos/metricas

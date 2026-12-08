@@ -1,0 +1,167 @@
+slug: conta/trocar-organizacao
+area: conta
+idioma: pt
+titulo: Como trocar de organização
+resumo: Você tem acesso a mais de uma empresa? Veja como sair de uma e entrar em outra sem se desconectar.
+resumo_busca: No menu da conta, clique em Trocar acesso, escolha a organização e clique em Entrar.
+palavras_chave:
+  - trocar de organização
+  - trocar acesso
+  - trocar de conta
+  - trocar de empresa
+  - outra organização
+  - outras empresas
+  - mudar de conta
+  - várias contas
+  - escolher organização
+  - entrar como
+fatos:
+  - Sem digitar o <b>código</b> de novo
+  - A <b>última</b> organização aparece primeiro
+  - Cada organização tem o <b>seu cargo</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai sair da organização em que está e entrar em outra que também tem o seu acesso.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso a mais de uma organização com o mesmo e-mail.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu da conta
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto superior direito.</p>
+              - tipo: figura
+                imagem: trocar-organizacao/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Trocar acesso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 11.72
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Trocar acesso</strong>, no menu da conta.
+                claro: true
+          - titulo: Clique em <strong>Trocar acesso</strong>
+            onde: Barra superior › nome da conta › Trocar acesso
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Trocar acesso</strong>. Abre a tela <strong>Qual organização você deseja acessar?</strong></p>
+              - tipo: figura
+                imagem: trocar-organizacao/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Trocar acesso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 11.72
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Trocar acesso</strong>.
+                claro: true
+          - titulo: Encontre a organização
+            onde: Qual organização você deseja acessar?
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Continuar em</strong> fica a última organização que você usou. As outras ficam em <strong>Outras empresas</strong>. Para achar uma, use <strong>Pesquise por uma organização</strong>.</p>
+              - tipo: figura
+                imagem: trocar-organizacao/2
+                formato: jpg
+                alt: Tela Qual organização você deseja acessar? com o bloco Continuar em, a lista Outras empresas, a busca e os botões Entrar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 27.19
+                    largura: 39.05
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 3.47
+                    topo: 43.03
+                    largura: 39.05
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 3.47
+                    topo: 45.91
+                    largura: 39.05
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: "<strong>Continuar em</strong>: a última organização que você usou."
+                  - letra: B
+                    html: "<strong>Outras empresas</strong>: as demais organizações."
+                  - letra: C
+                    html: Campo <strong>Pesquise por uma organização</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Cada organização mostra o seu cargo nela.</p>
+          - titulo: Clique em <strong>Entrar</strong>
+            onde: Qual organização você deseja acessar?
+            blocos:
+              - tipo: texto
+                html: <p>Na organização que você quer, clique em <strong>Entrar</strong>.</p>
+              - tipo: figura
+                imagem: trocar-organizacao/2
+                formato: jpg
+                alt: Tela Qual organização você deseja acessar? com o bloco Continuar em, a lista Outras empresas, a busca e os botões Entrar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 29.86
+                    largura: 39.05
+                    altura: 11.83
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Entrar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O painel abre na organização escolhida. O nome dela aparece no menu da conta.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A organização que eu quero não aparece. Por quê?
+            html: <p>O seu e-mail ainda não tem acesso a ela. Peça ao administrador dessa organização para adicionar você à equipe. <a href="guia:conta/equipe">Veja como adicionar um membro</a>.</p>
+          - pergunta: Preciso me desconectar para trocar?
+            html: <p>Não. <strong>Trocar acesso</strong> muda de organização sem pedir o código de novo.</p>
+          - pergunta: O meu cargo muda de uma organização para outra?
+            html: <p>Pode mudar. Cada organização define o seu cargo. O que você vê e faz no painel segue o cargo da organização em que entrou.</p>
+relacionados:
+  - conta/entrar-com-codigo
+  - conta/equipe
+  - primeiros-passos/barra-superior

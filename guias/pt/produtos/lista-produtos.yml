@@ -1,0 +1,364 @@
+slug: produtos/lista-produtos
+area: produtos
+idioma: pt
+titulo: Como encontrar e organizar seus produtos
+resumo: Use a busca, os filtros e a ordem da lista para achar um produto rápido. Veja também como duplicar um produto.
+resumo_busca: Na tela Produtos, busque pelo nome, filtre por tipo ou status, mude a ordem, troque de página e use o menu ⋯ para duplicar um produto.
+palavras_chave:
+  - produtos
+  - lista de produtos
+  - meus produtos
+  - buscar produto
+  - pesquisar
+  - filtro
+  - venda única
+  - recorrente
+  - assinatura
+  - ativos
+  - inativos
+  - ordenar
+  - mais vendidos
+  - mais recentes
+  - paginação
+  - itens por página
+  - duplicar produto
+  - copiar produto
+  - link do checkout
+  - ver vendas
+fatos:
+  - "<b>5</b> filtros: Todos, Venda única, Recorrente, Ativos, Inativos"
+  - "<b>3</b> ordens: Mais vendidos, Mais recentes, Nome (A-Z)"
+  - <b>10, 25 ou 50</b> produtos por página
+  - A cópia leva <b>configurações e entregáveis</b>, sem alunos nem vendas
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a lista de produtos e achar o produto que procura. Depois, vai ver o que cada coluna mostra e as ações do menu <strong>⋯</strong>.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Produtos</strong> no menu
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>O menu fica à esquerda. A tela mostra todos os seus produtos, 10 por página.</p>
+              - tipo: figura
+                imagem: lista-produtos/1
+                formato: jpg
+                alt: Tela Produtos com a busca, os filtros e a lista de produtos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 31.2
+                    largura: 3.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Produtos</strong> no menu.
+          - titulo: Busque pelo nome do produto
+            onde: Produtos › Buscar produtos...
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Buscar produtos...</strong> e digite parte do nome. A lista mostra só os produtos com esse nome. Os números dos filtros também mudam.</p>
+              - tipo: figura
+                imagem: lista-produtos/2
+                formato: jpg
+                alt: Busca com a palavra Teste e a lista com os produtos encontrados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 35.6
+                    largura: 26
+                    altura: 7
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 43
+                    largura: 44.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar produtos...</strong>.
+                  - letra: B
+                    html: Filtros com a quantidade de produtos encontrados.
+          - titulo: Clique em um filtro
+            onde: Produtos › Filtros
+            blocos:
+              - tipo: texto
+                html: <p><strong>Venda única</strong> mostra produtos pagos uma vez. <strong>Recorrente</strong> mostra assinaturas. <strong>Ativos</strong> e <strong>Inativos</strong> separam os produtos pelo status. O número ao lado é a quantidade. Clique em <strong>Todos</strong> para ver tudo de novo.</p>
+              - tipo: figura
+                imagem: lista-produtos/3
+                formato: jpg
+                alt: Filtro Recorrente selecionado, com a lista só de produtos recorrentes (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 43
+                    largura: 44.88
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 31.12
+                    topo: 43
+                    largura: 10.12
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: "Os filtros: <strong>Todos</strong>, <strong>Venda única</strong>, <strong>Recorrente</strong>, <strong>Ativos</strong> e <strong>Inativos</strong>."
+                  - letra: B
+                    html: <strong>Recorrente</strong> selecionado.
+          - titulo: Escolha a ordem em <strong>Ordenar</strong>
+            onde: Produtos › Ordenar
+            blocos:
+              - tipo: texto
+                html: "<p>Clique em <strong>Ordenar: Mais vendidos</strong>. Escolha <strong>Mais vendidos</strong>, <strong>Mais recentes</strong> ou <strong>Nome (A-Z)</strong>.</p>"
+              - tipo: figura
+                imagem: lista-produtos/4
+                formato: jpg
+                alt: Lista Ordenar aberta com as opções Mais vendidos, Mais recentes e Nome (A-Z) (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38
+                    topo: 35.6
+                    largura: 16.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 38
+                    topo: 41.6
+                    largura: 17
+                    altura: 14.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Ordenar</strong>.
+                  - letra: B
+                    html: As três ordens. O ✓ marca a ordem atual.
+          - titulo: Confira os dados de cada produto
+            onde: Produtos › Lista
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um produto. Clique no nome ou em <strong>Editar</strong> para abrir o produto.</p>
+              - tipo: figura
+                imagem: lista-produtos/1
+                formato: jpg
+                alt: Lista de produtos com as colunas Produto, Ofertas, Acesso, Vendas e Status e o botão Editar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.12
+                    topo: 49.8
+                    largura: 22.12
+                    altura: 17.4
+                  - letra: B
+                    esquerda: 35.75
+                    topo: 49.8
+                    largura: 15.88
+                    altura: 17.4
+                  - letra: C
+                    esquerda: 52.12
+                    topo: 49.8
+                    largura: 10.5
+                    altura: 17.4
+                  - letra: D
+                    esquerda: 63.12
+                    topo: 49.8
+                    largura: 11.62
+                    altura: 17.4
+                  - letra: E
+                    esquerda: 75.25
+                    topo: 49.8
+                    largura: 5.75
+                    altura: 17.4
+                  - letra: F
+                    esquerda: 81.62
+                    topo: 59
+                    largura: 6
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: "<strong>Produto</strong>: o nome e o tipo (<strong>Venda única</strong> ou <strong>Recorrente</strong>)."
+                  - letra: B
+                    html: "<strong>Ofertas</strong>: quantas ofertas o produto tem e o preço. Clique para abrir as ofertas."
+                  - letra: C
+                    html: "<strong>Acesso</strong>: por quanto tempo o aluno tem acesso, como <strong>Vitalício</strong> ou <strong>Enquanto assinar</strong>."
+                  - letra: D
+                    html: "<strong>Vendas</strong>: a receita líquida desde o início, sem estornos e chargebacks, e o número de vendas. Clique para ver as vendas."
+                  - letra: E
+                    html: "<strong>Status</strong>: <strong>Ativo</strong> ou <strong>Inativo</strong>."
+                  - letra: F
+                    html: "<strong>Editar</strong>: abre o produto."
+          - titulo: Troque de página
+            onde: Produtos › fim da lista
+            blocos:
+              - tipo: texto
+                html: <p>Role até o fim da lista. Clique em <strong>Próximo</strong> ou no número da página. Em <strong>Itens por página</strong>, escolha 10, 25 ou 50.</p>
+              - tipo: figura
+                imagem: lista-produtos/5
+                formato: jpg
+                alt: Fim da lista com Mostrando 10 de 358 produtos, as páginas e Itens por página (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.62
+                    topo: 84
+                    largura: 16.88
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 35.12
+                    topo: 86.6
+                    largura: 26.25
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 25.12
+                    topo: 88.6
+                    largura: 6.62
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Quantos produtos aparecem e o total.
+                  - letra: B
+                    html: <strong>Anterior</strong>, os números das páginas e <strong>Próximo</strong>.
+                  - letra: C
+                    html: <strong>Itens por página</strong>.
+          - titulo: Abra o menu <strong>⋯</strong> do produto
+            onde: Produtos › ⋯
+            blocos:
+              - tipo: texto
+                html: <p>O botão <strong>⋯</strong> fica ao lado de <strong>Editar</strong>. Ele abre outras ações para aquele produto.</p>
+              - tipo: figura
+                imagem: lista-produtos/6
+                formato: jpg
+                alt: Menu de ações aberto com Copiar link do checkout, Ver vendas do produto, Duplicar produto, Desativar e Cancelar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.25
+                    topo: 59
+                    largura: 3.75
+                    altura: 6
+                  - letra: B
+                    esquerda: 72.12
+                    topo: 64.6
+                    largura: 18.88
+                    altura: 11.6
+                  - letra: C
+                    esquerda: 72.12
+                    topo: 74.6
+                    largura: 18.88
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 72.12
+                    topo: 80.8
+                    largura: 18.88
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋯</strong> (<strong>Ações do produto</strong>).
+                  - letra: B
+                    html: <strong>Copiar link do checkout</strong> copia o link de compra. <strong>Ver vendas do produto</strong> abre as vendas dele.
+                  - letra: C
+                    html: '<strong>Duplicar produto</strong>: veja <a href="#duplicar">Duplicar um produto</a>, abaixo.'
+                  - letra: D
+                    html: '<strong>Desativar</strong> e <strong>Cancelar</strong>: veja <a href="guia:produtos/editar-desativar-excluir-produto#desativar">Desativar um produto</a> e <a href="guia:produtos/editar-desativar-excluir-produto#cancelar">Cancelar um produto</a>.'
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você acha qualquer produto na lista e sabe o que cada coluna mostra.</p>
+  - id: duplicar
+    rotulo: Outra tarefa
+    titulo: Duplicar um produto
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Duplicar produto</strong>
+            onde: Produtos › ⋯ › Duplicar produto
+            blocos:
+              - tipo: texto
+                html: <p>Abra o menu <strong>⋯</strong> do produto que você quer copiar. Depois, clique em <strong>Duplicar produto</strong>.</p>
+              - tipo: figura
+                imagem: lista-produtos/6
+                formato: jpg
+                alt: Menu de ações com Duplicar produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.25
+                    topo: 59
+                    largura: 3.75
+                    altura: 6
+                  - letra: B
+                    esquerda: 72.12
+                    topo: 74.6
+                    largura: 18.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋯</strong>.
+                  - letra: B
+                    html: <strong>Duplicar produto</strong>.
+          - titulo: Escolha se as ofertas também serão copiadas
+            onde: Duplicar produto › Duplicar também as ofertas?
+            blocos:
+              - tipo: texto
+                html: <p>A cópia ganha o nome do produto com “(cópia)” no fim. Ela leva as configurações e os entregáveis. Alunos, vendas e assinaturas não são copiados. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: lista-produtos/7
+                formato: jpg
+                alt: Janela Duplicar também as ofertas? com os botões Cancelar, Não, só o produto e Sim, duplicar ofertas (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.12
+                    topo: 52.8
+                    largura: 12.5
+                    altura: 7
+                  - letra: B
+                    esquerda: 53.88
+                    topo: 52.8
+                    largura: 13.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Não, só o produto</strong>: copia o produto sem as ofertas."
+                  - letra: B
+                    html: "<strong>Sim, duplicar ofertas</strong>: copia o produto e as ofertas."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A cópia é criada e abre na tela de edição. Mude o nome e o que precisar.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que a busca não acha meu produto?
+            html: <p>Confira se um filtro está selecionado, como <strong>Inativos</strong>. Clique em <strong>Todos</strong> e busque de novo.</p>
+          - pergunta: O que a coluna Vendas mostra?
+            html: <p>A receita líquida do produto desde o início, sem estornos e chargebacks, e quantas vendas ele teve. Clique no valor para abrir essas vendas.</p>
+          - pergunta: A cópia de um produto já fica à venda?
+            html: <p>A cópia leva as mesmas configurações do original. Abra a cópia, confira o nome e as ofertas antes de divulgar.</p>
+relacionados:
+  - produtos/criar-produto
+  - produtos/editar-desativar-excluir-produto
+  - produtos/configuracoes-produto
+  - primeiros-passos/organizacao

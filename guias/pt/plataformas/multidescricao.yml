@@ -1,0 +1,294 @@
+slug: plataformas/multidescricao
+area: plataformas
+idioma: pt
+titulo: Como adicionar mais descrições a uma aula
+resumo: Coloque até 5 textos extras em uma aula, como um resumo ou um material de apoio. O aluno vê cada um como uma aba abaixo do vídeo.
+resumo_busca: "Multidescrição: crie descrições extras na aula (Nova descrição +), ligue a chave e edite ou exclua pelo menu ⋯."
+palavras_chave:
+  - multidescrição
+  - multi descrição
+  - mais de uma descrição
+  - descrição da aula
+  - abas da aula
+  - resumo da aula
+  - nova descrição
+  - descrição adicional
+fatos:
+  - Até <b>5</b> descrições extras por aula
+  - Título com até <b>20</b> caracteres
+  - Cada uma começa <b>desligada</b>
+  - Em aulas de <b>Vídeo</b> e <b>Texto</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar descrições extras em uma aula. Cada uma tem um título e um texto, e aparece para o aluno como uma aba.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A tela de criar aula aberta. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.
+          - A aula no formato <strong>Vídeo</strong> ou <strong>Texto</strong>. Avaliação e Link externo não têm multidescrição.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Nova aula</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo › Curso
+            blocos:
+              - tipo: texto
+                html: <p>Abra o curso na aba <strong>Conteúdo</strong>. Clique em <strong>Nova aula</strong> no módulo da aula.</p>
+              - tipo: figura
+                imagem: criar-aula/1
+                formato: jpg
+                alt: Página do curso na aba Módulos com o botão Nova aula em cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 51
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova aula</strong> do módulo.
+          - titulo: Escreva a <strong>Descrição da aula</strong>
+            onde: Crie sua nova aula › Descrição da aula
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Descrição da aula</strong> e escreva o texto principal. Sem ele, as descrições extras não aparecem para o aluno.</p>
+              - tipo: figura
+                imagem: multidescricao/1
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome preenchido, a aba Vídeo e a linha Multidescrição com o botão Nova descrição +
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 73.8
+                    largura: 87.88
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Descrição da aula</strong>: clique para abrir o editor."
+          - titulo: Clique em <strong>Nova descrição +</strong>
+            onde: Crie sua nova aula › Multidescrição
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica na linha <strong>Multidescrição</strong>, logo abaixo da <strong>Descrição da aula</strong>.</p>
+              - tipo: figura
+                imagem: multidescricao/1
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome preenchido, a aba Vídeo e a linha Multidescrição com o botão Nova descrição +
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.88
+                    topo: 78.8
+                    largura: 9.88
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova descrição +</strong>.
+          - titulo: Digite o título
+            onde: Nova descrição › Título da descrição
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Título da descrição</strong>, digite o nome da aba. Use de 3 a 20 caracteres. Por exemplo: “Resumo da aula”.</p>"
+              - tipo: figura
+                imagem: multidescricao/2
+                formato: jpg
+                alt: Janela Nova descrição com o título Resumo da aula e um texto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 18.4
+                    largura: 49.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Título da descrição</strong>.
+          - titulo: Escreva o conteúdo
+            onde: Nova descrição › Conteúdo da descrição
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Conteúdo da descrição</strong>, escreva o texto. Você pode usar negrito, listas, links e imagens.</p>
+              - tipo: figura
+                imagem: multidescricao/2
+                formato: jpg
+                alt: Janela Nova descrição com o título Resumo da aula e um texto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.5
+                    topo: 46.8
+                    largura: 49.38
+                    altura: 51.6
+                legenda:
+                  - letra: A
+                    html: Editor do <strong>Conteúdo da descrição</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Quer mostrar um PDF ou um conteúdo de outro site? Use <strong>Ferramentas › Código-fonte</strong>, como em <a href="guia:plataformas/aula-pdf-link-embed#embed-no-texto">colocar um embed no texto da aula</a>.</p>
+          - titulo: Clique em <strong>Salvar Descrição</strong>
+            onde: Nova descrição › Salvar Descrição
+            blocos:
+              - tipo: texto
+                html: <p>Role a janela até o fim e clique em <strong>Salvar Descrição</strong>. A descrição aparece na lista, abaixo de <strong>Multidescrição</strong>.</p>
+              - tipo: figura
+                imagem: multidescricao/3
+                formato: jpg
+                alt: Fim da janela Nova descrição com os botões Salvar Descrição e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 87.6
+                    largura: 24.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar Descrição</strong>.
+          - titulo: Ligue a chave da descrição
+            onde: Crie sua nova aula › Multidescrição
+            blocos:
+              - tipo: texto
+                html: <p>Toda descrição nova começa desligada. Clique na chave ao lado do título. Ligada, ela fica azul e aparece para o aluno.</p>
+              - tipo: figura
+                imagem: multidescricao/4
+                formato: jpg
+                alt: Linha Multidescrição com a descrição Resumo da aula e a chave ligada, acima do botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.75
+                    topo: 80.6
+                    largura: 4.88
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Chave da descrição, ligada.
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Crie sua nova aula › Próximo
+            blocos:
+              - tipo: texto
+                html: '<p>Termine a aula como de costume: <strong>Próximo</strong>, banner e <strong>Enviar</strong>. Veja os passos 10 a 13 de <a href="guia:plataformas/criar-aula#passo-a-passo">Como criar uma aula</a>.</p>'
+              - tipo: figura
+                imagem: multidescricao/4
+                formato: jpg
+                alt: Linha Multidescrição com a descrição Resumo da aula e a chave ligada, acima do botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 92.4
+                    largura: 87.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A aula tem uma descrição extra. Para criar outra, clique de novo em <strong>Nova descrição +</strong>.</p>
+  - id: editar-excluir
+    rotulo: Outra tarefa
+    titulo: Editar ou excluir uma descrição
+    nota: Faça isso na mesma tela, na lista abaixo de <strong>Multidescrição</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>⋯</strong>
+            onde: Crie sua nova aula › Multidescrição › ⋯
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos três pontinhos ao lado da chave da descrição.</p>
+              - tipo: figura
+                imagem: multidescricao/4
+                formato: jpg
+                alt: Linha Multidescrição com a descrição Resumo da aula e a chave ligada, acima do botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.62
+                    topo: 80.2
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋯</strong> da descrição.
+          - titulo: Escolha <strong>Editar descrição</strong> ou <strong>Excluir descrição</strong>
+            onde: ⋯ › Editar descrição
+            blocos:
+              - tipo: texto
+                html: "<p><strong>Editar descrição</strong> abre a mesma janela: mude o texto e clique em <strong>Salvar alterações</strong>. <strong>Excluir descrição</strong> pede confirmação: clique em <strong>Sim, excluir</strong>.</p>"
+              - tipo: figura
+                imagem: multidescricao/5
+                formato: jpg
+                alt: Menu da descrição aberto com as opções Editar descrição e Excluir descrição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.75
+                    topo: 85.6
+                    largura: 10.38
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 83.75
+                    topo: 90.4
+                    largura: 10.38
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Editar descrição</strong>.
+                  - letra: B
+                    html: <strong>Excluir descrição</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Atenção:</strong> em uma aula já criada, salvar, ligar, desligar e excluir valem na hora.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A descrição foi alterada ou excluída.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde o aluno vê as descrições?
+            html: <p>Na página da aula, abaixo do vídeo. Cada descrição ligada vira uma aba, ao lado da descrição principal. O aluno clica no título para trocar de aba.</p>
+          - pergunta: Liguei a chave, mas a aba não aparece. Por quê?
+            html: <p>A aula precisa ter texto em <strong>Descrição da aula</strong>. Sem a descrição principal, as descrições extras ficam escondidas.</p>
+          - pergunta: Quantas descrições posso criar?
+            html: <p>Até 5, além da <strong>Descrição da aula</strong>. Depois disso, aparece o aviso <strong>Limite de descrições adicionais atingido</strong>.</p>
+          - pergunta: Posso usar em uma aula de texto?
+            html: <p>Sim. Mas no formato <strong>Editor</strong> aparece o aviso “Caso a aula seja no formato ‘Editor’ a multidescrição será desabilitada”. Aulas de <strong>Avaliação</strong> e <strong>Link externo</strong> não têm multidescrição.</p>
+          - pergunta: Posso colocar em uma aula já criada?
+            html: <p>Sim. Abra a aula no curso para editar (tela <strong>Edite sua aula</strong>). Os passos são os mesmos, mas cada mudança é salva na hora.</p>
+relacionados:
+  - plataformas/criar-aula
+  - plataformas/aula-pdf-link-embed
+  - plataformas/aula-ao-vivo
+  - plataformas/ver-como-aluno

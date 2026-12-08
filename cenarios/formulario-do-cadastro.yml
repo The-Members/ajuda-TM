@@ -1,0 +1,36 @@
+# Formulário de cadastro do checkout (iframe do tp-dashboard-admin). Dados fictícios.
+# Em local o painel aponta o iframe para a homologação com barra dupla; aqui ele é servido
+# pelo tp-dashboard-admin local, que precisa estar no ar em http://localhost:4101.
+respostas:
+  - rota: tp-dashboard-admin.pages.dev
+    encaminhar: http://localhost:4101
+  - rota: /thepayments/token
+    corpo: { tb_organization_id: "7531432014680481792", token: ficticio }
+  - rota: /session/temp-token
+    corpo: { token: ficticio }
+  - rota: api.exemple.com/organizations/
+    corpo:
+      document_type: cpf
+      document_number: "12345678909"
+      name: Marina Souza Exemplo
+      email: marina@schoolmusic.com.br
+      phone: { ddi: "55", number: "11912345678" }
+  - rota: api.exemple.com/banks
+    corpo:
+      - { id: 1, name: 001 - Banco do Brasil S.A. }
+      - { id: 2, name: 260 - Nu Pagamentos S.A. }
+      - { id: 3, name: 341 - Itaú Unibanco S.A. }
+  - rota: api.exemple.com/locations/
+    corpo:
+      - { id: 1, name: São Paulo, code: SP }
+      - { id: 2, name: Rio de Janeiro, code: RJ }
+      - { id: 3, name: Minas Gerais, code: MG }
+  - rota: viacep.com.br/ws/
+    corpo:
+      cep: 01001-000
+      logradouro: Rua das Flores
+      complemento: ""
+      bairro: Centro
+      localidade: São Paulo
+      uf: SP
+      estado: São Paulo

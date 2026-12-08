@@ -1,0 +1,479 @@
+slug: plataformas/aula-pdf-link-embed
+area: plataformas
+idioma: pt
+titulo: Como criar uma aula de PDF, link externo ou embed
+resumo: Mostre um PDF protegido dentro da aula, leve o aluno para outro site ou coloque um slide, podcast ou formulário com um código embed.
+resumo_busca: Aula de Arquivo PDF com proteção (e-book, apostila), aula de Link externo e aula com código embed (slide, podcast, formulário).
+palavras_chave:
+  - aula de PDF
+  - PDF protegido
+  - DRM
+  - proteção
+  - e-book
+  - ebook
+  - apostila
+  - bloquear download
+  - marca d'água
+  - dados do aluno
+  - link externo
+  - pesquisa
+  - formulário
+  - embed
+  - iframe
+  - código de incorporação
+  - slide
+  - apresentação
+  - Google Slides
+  - Canva
+  - podcast
+  - playlist
+  - Spotify
+  - áudio
+  - código-fonte
+fatos:
+  - PDF de até <b>100MB</b>
+  - <b>4</b> proteções para o PDF
+  - Link com <b>http://</b> ou <b>https://</b>
+  - "Embed: código que começa com <b>&lt;iframe</b>"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma aula que mostra um PDF, como um e-book ou uma apostila, com proteção contra cópia. Depois, veja como criar uma aula de link externo e como colocar um slide, um podcast ou um formulário com um código embed.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso com pelo menos um módulo. <a href="guia:plataformas/criar-modulo">Veja como criar um módulo</a>.
+          - O arquivo PDF, de até 100MB.
+          - "Para o embed: o código de incorporação do site do conteúdo (Spotify, Google Slides, Canva…)."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Nova aula</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo › Curso
+            blocos:
+              - tipo: texto
+                html: <p>Abra o curso na aba <strong>Conteúdo</strong>. Na aba <strong>Módulos</strong>, clique em <strong>Nova aula</strong> no módulo que vai receber a aula.</p>
+              - tipo: figura
+                imagem: criar-aula/1
+                formato: jpg
+                alt: Página do curso na aba Módulos com o botão Nova aula em cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 51
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova aula</strong> do módulo.
+          - titulo: Digite o nome da aula
+            onde: Crie sua nova aula › Nome da aula
+            blocos:
+              - tipo: texto
+                html: <p>Escreva o nome em <strong>Nome da aula</strong>. Use de 3 a 190 letras.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/2
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome Apostila do módulo 1
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 37.6
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome da aula</strong>.
+          - titulo: Clique em <strong>Texto</strong> e em <strong>Arquivo PDF</strong>
+            onde: Crie sua nova aula › Texto › Arquivo PDF
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Texto</strong>. Em <strong>Selecione o formato de conteúdo</strong>, clique em <strong>Arquivo PDF</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/2
+                formato: jpg
+                alt: Aba Texto com o formato Arquivo PDF marcado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.12
+                    topo: 51
+                    largura: 22.25
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 52
+                    topo: 59.6
+                    largura: 44
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Texto</strong>.
+                  - letra: B
+                    html: <strong>Arquivo PDF</strong>.
+          - titulo: Envie o arquivo PDF
+            onde: Texto › Arquivo PDF › Upload de arquivo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>clique aqui para adicionar</strong> e escolha o PDF. O envio começa na hora. Espere aparecer <strong>Concluído · 100%</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/2
+                formato: jpg
+                alt: Quadro Upload de arquivo para o PDF, até 100MB
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 70.4
+                    largura: 87.62
+                    altura: 20.2
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Upload de arquivo</strong>.
+          - titulo: Ligue a proteção (opcional)
+            onde: Arquivo PDF › Configurar PDF
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Configurar PDF</strong>, ligue <strong>Ativar proteção de arquivo</strong>. Ela protege o seu PDF contra cópia.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/3
+                formato: jpg
+                alt: Configurar PDF com Ativar proteção de arquivo ligado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 16
+                    largura: 87.62
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar proteção de arquivo</strong>.
+          - titulo: Escolha as proteções
+            onde: Arquivo PDF › Configurar PDF
+            blocos:
+              - tipo: texto
+                html: "<p>Ligue pelo menos uma: <strong>Bloquear download</strong> (o aluno não baixa o PDF), <strong>Bloquear conteúdo</strong> (não copia o texto), <strong>Adicionar marca d'água</strong> (sua marca sobre o PDF) ou <strong>Adicionar dados do aluno</strong>. Os dados do aluno aparecem no cabeçalho ou no rodapé: escolha onde.</p>"
+              - tipo: figura
+                imagem: aula-pdf-link-embed/3
+                formato: jpg
+                alt: Opções de proteção com Bloquear download, Adicionar marca d'água e Adicionar dados do aluno ligados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 27.2
+                    largura: 87.62
+                    altura: 33.2
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 63.6
+                    largura: 87.62
+                    altura: 8.8
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 72.2
+                    largura: 22.75
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: <strong>Bloquear download</strong>, <strong>Bloquear conteúdo</strong> e <strong>Adicionar marca d'água</strong>.
+                  - letra: B
+                    html: <strong>Adicionar dados do aluno</strong>.
+                  - letra: C
+                    html: <strong>Dados no cabeçalho</strong> ou <strong>Dados no rodapé</strong>.
+          - titulo: Ajuste a marca d'água (opcional)
+            onde: Configurar PDF › Ajustar marca d'água
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Ajustar marca d'água</strong>. A página <strong>Marca d'água dos PDFs</strong> abre em outra aba. <a href="guia:plataformas/marca-dagua">Veja como configurar a marca d'água</a>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/3
+                formato: jpg
+                alt: Link Ajustar marca d'água abaixo da opção Adicionar marca d'água
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 59.2
+                    largura: 12.12
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: <strong>Ajustar marca d'água</strong>.
+          - titulo: Confira a prévia
+            onde: Crie sua nova aula › Pré-visualização
+            blocos:
+              - tipo: texto
+                html: <p>Role até <strong>Pré-visualização</strong>. Ela mostra um arquivo de demonstração com as proteções que você escolheu.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/4
+                formato: jpg
+                alt: Pré-visualização de um arquivo de demonstração com os dados de exemplo do aluno no cabeçalho
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 29.4
+                    largura: 77.88
+                    altura: 70.4
+                legenda:
+                  - letra: A
+                    html: Prévia do PDF com as proteções.
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Crie sua nova aula › Próximo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Próximo</strong>. Depois envie o banner e clique em <strong>Enviar</strong>, como nos passos 11 a 13 de <a href="guia:plataformas/criar-aula#passo-a-passo">Como criar uma aula</a>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/4
+                formato: jpg
+                alt: Botão Próximo acima da Pré-visualização
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 4
+                    largura: 87.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua aula de PDF está criada. O aluno lê o PDF dentro da aula, com as proteções que você escolheu.</p>
+  - id: link-externo
+    rotulo: Outra tarefa
+    titulo: Criar uma aula de link externo
+    nota: "Uma aula que leva o aluno para outro site: uma pesquisa, um formulário ou uma página."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Link externo</strong>
+            onde: Crie sua nova aula › Link externo
+            blocos:
+              - tipo: texto
+                html: <p>Faça os passos 1 e 2. Depois clique na aba <strong>Link externo</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/5
+                formato: jpg
+                alt: Aba Link externo com o campo URL do link externo preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.88
+                    topo: 51
+                    largura: 22.12
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Link externo</strong>.
+          - titulo: Cole o link
+            onde: Link externo › URL do link externo
+            blocos:
+              - tipo: texto
+                html: <p>Cole o endereço em <strong>URL do link externo</strong>. Ele precisa começar com <strong>http://</strong> ou <strong>https://</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/5
+                formato: jpg
+                alt: Campo URL do link externo com um endereço de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 60
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>URL do link externo</strong>.
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Link externo › Próximo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Próximo</strong>. Depois envie o banner e clique em <strong>Enviar</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/5
+                formato: jpg
+                alt: Botão Próximo abaixo do link
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 69.6
+                    largura: 87.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A aula leva o aluno para o link. Ela não tem vídeo, texto nem materiais.</p>
+  - id: embed
+    rotulo: Outra tarefa
+    titulo: Criar uma aula de embed
+    nota: Mostre na aula um slide, um podcast, uma playlist ou um formulário de outro site.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha <strong>Vídeo</strong> e <strong>Embed</strong>
+            onde: Crie sua nova aula › Vídeo › Embed
+            blocos:
+              - tipo: texto
+                html: <p>Faça os passos 1 e 2. Na aba <strong>Vídeo</strong>, clique em <strong>Embed</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/6
+                formato: jpg
+                alt: Aba Vídeo com o formato Embed marcado e um código de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 51
+                    largura: 22.12
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 66.5
+                    topo: 59.6
+                    largura: 29.5
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Vídeo</strong>.
+                  - letra: B
+                    html: <strong>Embed</strong>.
+          - titulo: Cole o código
+            onde: Vídeo › Embed › Insira o código do embed
+            blocos:
+              - tipo: texto
+                html: <p>No site do conteúdo, procure <strong>Compartilhar</strong> › <strong>Incorporar</strong> e copie o código. Cole em <strong>Insira o código do embed</strong>. O código começa com <strong>&lt;iframe</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/6
+                formato: jpg
+                alt: Campo Insira o código do embed com um código do Spotify de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 76.4
+                    largura: 87.62
+                    altura: 19.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Insira o código do embed</strong>.
+      - tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Agora siga do passo 8 ao 13 de <a href="guia:plataformas/criar-aula#passo-a-passo">Como criar uma aula</a>: descrição, materiais, <strong>Próximo</strong>, banner e <strong>Enviar</strong>.</p>'
+  - id: embed-no-texto
+    rotulo: Outra tarefa
+    titulo: Colocar um embed no texto da aula
+    nota: Coloque o código no meio do texto. Funciona em aulas de vídeo, de texto ou de PDF.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ferramentas</strong> e em <strong>Código-fonte</strong>
+            onde: Crie sua nova aula › Descrição da aula › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Descrição da aula</strong>. No editor, clique em <strong>Ferramentas</strong> e depois em <strong>Código-fonte</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/7
+                formato: jpg
+                alt: Editor da Descrição da aula com o menu Ferramentas aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.88
+                    topo: 13.8
+                    largura: 8.5
+                    altura: 4.8
+                  - letra: B
+                    esquerda: 33.88
+                    topo: 17.6
+                    largura: 18.88
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Menu <strong>Ferramentas</strong>.
+                  - letra: B
+                    html: <strong>Código-fonte</strong>.
+          - titulo: Cole o código e clique em <strong>Aplicar</strong>
+            onde: Descrição da aula › Código-fonte
+            blocos:
+              - tipo: texto
+                html: <p>Cole o código no lugar do texto onde ele deve aparecer. Clique em <strong>Aplicar</strong>.</p>
+              - tipo: figura
+                imagem: aula-pdf-link-embed/8
+                formato: jpg
+                alt: Janela Código-fonte com o código de um slide do Google de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.38
+                    topo: 25.8
+                    largura: 85.62
+                    altura: 56
+                  - letra: B
+                    esquerda: 88.62
+                    topo: 81.2
+                    largura: 6.38
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Área do <strong>Código-fonte</strong>.
+                  - letra: B
+                    html: Botão <strong>Aplicar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O conteúdo aparece no texto da aula. Termine a aula com <strong>Próximo</strong>, banner e <strong>Enviar</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a melhor forma de colocar um e-book?
+            html: <p>Use o <strong>Arquivo PDF</strong> deste guia para o aluno ler na aula, com proteção. Se ele deve baixar o arquivo, use o <strong>Material complementar</strong>. <a href="guia:plataformas/criar-aula#duvidas">Veja a diferença</a>.</p>
+          - pergunta: Posso mudar a proteção depois?
+            html: <p>Para mudar a proteção de um PDF, você precisa enviar o arquivo de novo.</p>
+          - pergunta: Apareceu "Nenhuma proteção selecionada". O que faço?
+            html: <p>Você ligou <strong>Ativar proteção de arquivo</strong> sem escolher uma opção. Ligue pelo menos uma, ou desligue a proteção.</p>
+          - pergunta: Onde pego o código de um slide ou podcast?
+            html: <p>No site do conteúdo, procure a opção <strong>Incorporar</strong> (em inglês, <strong>Embed</strong>). No Spotify, ela fica em <strong>Compartilhar</strong>. No Google Slides, publique a apresentação na web e escolha <strong>Incorporar</strong>. Copie o código que começa com <strong>&lt;iframe</strong>.</p>
+relacionados:
+  - plataformas/aula-ao-vivo
+  - plataformas/criar-aula
+  - plataformas/marca-dagua
+  - plataformas/criar-modulo

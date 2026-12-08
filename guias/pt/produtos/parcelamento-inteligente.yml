@@ -1,0 +1,397 @@
+slug: produtos/parcelamento-inteligente
+area: produtos
+idioma: pt
+titulo: Como criar um link com parcelamento inteligente
+resumo: "Venda um valor alto em cobranças mensais com valores diferentes: uma entrada maior e parcelas menores depois. Tudo num link só."
+resumo_busca: Numa oferta recorrente, use Personalizar cobranças para limitar o número de cobranças, dar um valor a cada ciclo e pular a cobrança de um ciclo.
+palavras_chave:
+  - parcelamento inteligente
+  - parcelamento personalizado
+  - entrada
+  - entrada maior
+  - parcelas diferentes
+  - valor por ciclo
+  - personalizar cobranças
+  - personalizar valor dos ciclos
+  - limitar número de ciclos
+  - número de cobranças
+  - acesso vitalício
+  - pular cobrança
+  - mês sem custo
+  - ciclo
+  - boleto parcelado
+  - link de pagamento
+fatos:
+  - De <b>1 a 104</b> cobranças
+  - Cada ciclo custa no mínimo <b>R$ 5,00</b>
+  - Ciclo sem valor próprio cobra o <b>Preço</b> da oferta
+  - O <b>1º ciclo</b> não pode ficar sem cobrança
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma oferta que cobra todo mês, com um número certo de cobranças e um valor diferente em cada uma. O comprador paga pelo mesmo link do começo ao fim.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Como funciona o parcelamento inteligente
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Ciclo
+            html: <p>Cada cobrança da assinatura. Numa oferta mensal, o ciclo 1 é o primeiro mês.</p>
+          - titulo: Preço da oferta
+            html: <p>O valor cobrado em todo ciclo que você não personalizar.</p>
+          - titulo: Limite de cobranças
+            html: <p>Depois da última cobrança, a assinatura acaba. Sem limite, ela continua até o comprador cancelar.</p>
+      - tipo: texto
+        html: "<p>Exemplo: uma mentoria de R$ 10.000,00 em 6 meses. A entrada é de R$ 4.000,00, o 2º mês é R$ 2.000,00 e os outros quatro são R$ 1.000,00. O <strong>Preço</strong> da oferta é R$ 1.000,00, e só os ciclos 1 e 2 ganham um valor próprio.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto criado. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Saber criar uma oferta. <a href="guia:produtos/ofertas">Veja como criar e editar ofertas</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Crie o link com parcelamento inteligente
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Criar oferta</strong>
+            onde: Menu › Produtos › produto › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Abra o produto e clique na aba <strong>Ofertas</strong>. Clique em <strong>Criar oferta</strong>. A tela <strong>Criar nova oferta</strong> abre.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/1
+                formato: jpg
+                alt: Botão Criar oferta na aba Ofertas do produto (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.88
+                    topo: 48.2
+                    largura: 9.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong>.
+          - titulo: Digite o nome e o preço
+            onde: Criar nova oferta
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome da oferta</strong>, digite o nome. Em <strong>Preço</strong>, digite o valor das cobranças comuns. No exemplo, R$ 1.000,00.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/1
+                formato: jpg
+                alt: Tela Criar nova oferta com o nome Mentoria Completa, o preço R$ 1.000,00 e Recorrente escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 22.2
+                    largura: 37.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 39.2
+                    largura: 37.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da oferta</strong>.
+                  - letra: B
+                    html: "<strong>Preço</strong>: o valor de cada ciclo que não for personalizado."
+          - titulo: Clique em <strong>Recorrente</strong>
+            onde: Criar nova oferta › Detalhes › Tipo de cobrança
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tipo de cobrança</strong>, clique em <strong>Recorrente</strong>. Em <strong>Cobrar a cada</strong>, deixe <strong>1</strong> e <strong>mês(es)</strong> para cobrar todo mês.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/1
+                formato: jpg
+                alt: Tipo de cobrança Recorrente e o campo Cobrar a cada com 1 mês(es)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 24.25
+                    topo: 61.2
+                    largura: 19.12
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 73.2
+                    largura: 37.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Recorrente</strong>.
+                  - letra: B
+                    html: "<strong>Cobrar a cada</strong>: o tempo entre uma cobrança e outra."
+          - titulo: Clique em <strong>Personalizar cobranças</strong>
+            onde: Criar nova oferta › Detalhes
+            blocos:
+              - tipo: texto
+                html: <p>Desça um pouco. Clique em <strong>Personalizar cobranças</strong>, abaixo de <strong>Habilitar período de teste</strong>. As opções abrem logo abaixo.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/2
+                formato: jpg
+                alt: Seção Personalizar cobranças aberta, com Limitar número de ciclos marcado e 6 ciclos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 36
+                    largura: 35.25
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Personalizar cobranças</strong>.
+          - titulo: Marque <strong>Limitar número de ciclos</strong> e digite o total
+            onde: Criar nova oferta › Personalizar cobranças
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Limitar número de ciclos</strong>. No campo que aparece, digite quantas cobranças o comprador vai pagar. No exemplo, 6.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/2
+                formato: jpg
+                alt: Caixa Limitar número de ciclos marcada e o campo com 6
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 45
+                    largura: 35.25
+                    altura: 6
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 52.4
+                    largura: 35.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Limitar número de ciclos</strong>.
+                  - letra: B
+                    html: "O total de cobranças: de 1 a 104."
+              - tipo: aviso
+                estilo: info
+                html: <p>Para uma assinatura sem fim, deixe essa caixa desmarcada. Ela cobra até o comprador cancelar.</p>
+          - titulo: Escolha se o acesso continua no fim
+            onde: Criar nova oferta › Personalizar cobranças
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Acesso vitalício após o último ciclo</strong> para o comprador manter o conteúdo depois da última cobrança. Desligado, o acesso acaba junto com a assinatura.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/2
+                formato: jpg
+                alt: Chave Acesso vitalício após o último ciclo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 60
+                    largura: 21.62
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Acesso vitalício após o último ciclo</strong>.
+          - titulo: Marque <strong>Personalizar valor dos ciclos</strong>
+            onde: Criar nova oferta › Personalizar cobranças
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Personalizar valor dos ciclos</strong>. Aparece uma linha com <strong>Ciclo</strong> e <strong>Valor a ser cobrado</strong>.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/3
+                formato: jpg
+                alt: Personalizar valor dos ciclos marcado, com o ciclo 1 de R$ 4.000,00 e o ciclo 2 de R$ 2.000,00
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 36.6
+                    largura: 35.25
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Personalizar valor dos ciclos</strong>.
+          - titulo: Digite o valor de cada ciclo
+            onde: Criar nova oferta › Personalizar cobranças
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Ciclo</strong>, digite o número da cobrança. Em <strong>Valor a ser cobrado</strong>, digite o valor dela. Para outro ciclo, clique em <strong>Adicionar ciclo a personalizar</strong>.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/3
+                formato: jpg
+                alt: Duas linhas de ciclo e o botão Adicionar ciclo a personalizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 47.6
+                    largura: 35.25
+                    altura: 14.8
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 63.8
+                    largura: 20
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Um ciclo por linha. A lixeira apaga a linha.
+                  - letra: B
+                    html: <strong>Adicionar ciclo a personalizar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Personalize só os ciclos com valor diferente. Os outros cobram o <strong>Preço</strong> da oferta.</p>
+          - titulo: Confira a prévia
+            onde: Criar nova oferta › prévia
+            blocos:
+              - tipo: texto
+                html: <p>À direita, a prévia mostra o preço, a <strong>Primeira cobrança</strong> e quantas cobranças a assinatura tem.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/3
+                formato: jpg
+                alt: Prévia com R$ 1.000,00 por mês, primeira cobrança de R$ 4.000,00 e Encerra após 6 cobranças
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.75
+                    topo: 41.8
+                    largura: 39.88
+                    altura: 14.4
+                legenda:
+                  - letra: A
+                    html: O resumo das cobranças, como o comprador vai ver.
+          - titulo: Clique em <strong>Criar oferta</strong>
+            onde: Criar nova oferta
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar oferta</strong>, no canto de baixo. A oferta aparece na lista da aba <strong>Ofertas</strong>.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/3
+                formato: jpg
+                alt: Botão Criar oferta no rodapé da tela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 90.6
+                    largura: 9.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu link com parcelamento inteligente está criado. Copie o link na lista de ofertas e envie ao comprador. <a href="guia:produtos/ofertas#gerenciar">Veja onde copiar o link</a>.</p>
+  - id: pular
+    rotulo: Outra tarefa
+    titulo: Deixe um mês sem cobrança
+    nota: Use para dar meses sem custo depois da entrada. O ciclo fica com valor zero.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Adicionar ciclo a personalizar</strong>
+            onde: Criar nova oferta › Personalizar cobranças
+            blocos:
+              - tipo: texto
+                html: <p>Com <strong>Personalizar valor dos ciclos</strong> marcado, clique em <strong>Adicionar ciclo a personalizar</strong>. Em <strong>Ciclo</strong>, digite o número do mês sem cobrança.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/3
+                formato: jpg
+                alt: Botão Adicionar ciclo a personalizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 63.8
+                    largura: 20
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar ciclo a personalizar</strong>.
+          - titulo: Clique no botão de pular, ao lado da lixeira
+            onde: Criar nova oferta › Personalizar cobranças
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do ciclo, clique no botão com a seta, ao lado da lixeira. Ele fica azul, e o valor do ciclo vira <strong>0,00</strong>.</p>
+              - tipo: figura
+                imagem: parcelamento-inteligente/4
+                formato: jpg
+                alt: Ciclo 3 com valor zerado e a dica Pular cobrança do ciclo (valor zerado)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 50.4
+                    largura: 22.25
+                    altura: 12
+                  - letra: B
+                    esquerda: 15.25
+                    topo: 55.4
+                    largura: 18.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Pular cobrança do ciclo (valor zerado)</strong>.
+                  - letra: B
+                    html: O valor do ciclo fica em <strong>0,00</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> o ciclo 1 não pode ficar sem cobrança. Para o comprador começar sem pagar, use o período de teste. <a href="guia:produtos/produto-recorrente#teste">Veja como dar um período de teste grátis</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Nesse mês, o comprador não paga nada. Clique em <strong>Criar oferta</strong> para salvar.</p>
+  - id: depois
+    rotulo: Depois da venda
+    titulo: Mude as cobranças de quem já comprou
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Mudar a oferta não muda quem já comprou. Para mudar o valor de uma cobrança ou o número de ciclos de um comprador, abra a assinatura dele em <strong>Vendas › Assinaturas</strong>, na aba <strong>Ciclos</strong>. <a href="guia:vendas/assinaturas#ciclos">Veja como personalizar os ciclos de uma assinatura</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O comprador pode parcelar a entrada no cartão?
+            html: <p>Sim. O número de parcelas no cartão vem da aba <strong>Pagamentos</strong> da oferta. <a href="guia:produtos/parcelamento-juros">Veja como configurar o parcelamento e os juros</a>.</p>
+          - pergunta: Posso usar valores por ciclo e parcelamento sem juros juntos?
+            html: "<p>Não. Cada oferta aceita só um jeito de personalizar a cobrança: valores por ciclo ou o sem juros da aba <strong>Pagamentos</strong>. Para usar um, desligue o outro.</p>"
+          - pergunta: Qual o valor mínimo de um ciclo?
+            html: <p>R$ 5,00. A única exceção é um ciclo pulado, que fica com valor zero.</p>
+          - pergunta: Posso personalizar um ciclo depois do limite?
+            html: <p>Não. O número do ciclo precisa estar dentro de <strong>Limitar número de ciclos</strong>. Cada ciclo só pode aparecer em uma linha.</p>
+          - pergunta: O comprador vê os valores antes de pagar?
+            html: <p>Sim. Na página de pagamento, ele vê a primeira cobrança e o valor das próximas, no <strong>Resumo da compra</strong>.</p>
+          - pergunta: Posso mudar o parcelamento de uma oferta que já existe?
+            html: <p>Sim. Na aba <strong>Ofertas</strong>, abra o menu da oferta e clique em <strong>Editar</strong>. Ajuste <strong>Personalizar cobranças</strong> e clique em <strong>Salvar alterações</strong>. Quem já comprou continua com as regras da compra.</p>
+relacionados:
+  - produtos/parcelamento-juros
+  - vendas/assinaturas
+  - produtos/produto-recorrente
+  - produtos/ofertas

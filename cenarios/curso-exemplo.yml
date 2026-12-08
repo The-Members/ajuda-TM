@@ -1,0 +1,132 @@
+# Curso de exemplo com três módulos, para os prints de conteúdo (editar módulo). Dados fictícios.
+# Os ids são os do curso e do primeiro módulo do seed local; só os nomes e textos são trocados.
+respostas:
+  - rota: /api/auth/cursos/get-course-details/1/01820a80-2a72-4d94-879b-7c1a7d065555
+    corpo:
+      curso:
+        id: 01820a80-2a72-4d94-879b-7c1a7d065555
+        tenant_id: 1
+        title: Curso exemplo 1
+        status: 1
+        desc: Aprenda violão do zero, no seu ritmo.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: active
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: curso-exemplo-1
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+      subscriptionDiffToday: null
+  - rota: /api/auth/cursos/get/modules/1/01820a80-2a72-4d94-879b-7c1a7d065555
+    corpo:
+      modules:
+        - id: 12083104-2139-424c-9199-94bd10d4efb3
+          course_id: 01820a80-2a72-4d94-879b-7c1a7d065555
+          tenant_id: 1
+          title: Módulo 1 - Boas-vindas
+          description: Comece por aqui. Conheça o curso e prepare o seu instrumento.
+          text_upsell: null
+          url_upsell: null
+          url_video: null
+          url_cover_vertical: null
+          url_cover_retangulo: null
+          slug: modulo-1-boas-vindas
+          view_mode: normal
+          url_image_free: null
+          url_image_square: null
+          url_image_triangle: null
+          url_image_circle: null
+          blocked: "0"
+          published: active
+          wait_days: null
+          release_date: null
+          order: 0
+          created_at: 2026-11-24T22:35:26.000000Z
+          updated_at: 2026-11-24T22:35:26.000000Z
+        - id: 22222222-2222-4222-8222-222222222222
+          course_id: 01820a80-2a72-4d94-879b-7c1a7d065555
+          tenant_id: 1
+          title: Módulo 2 - Primeiros acordes
+          description: Comece por aqui. Conheça o curso e prepare o seu instrumento.
+          text_upsell: null
+          url_upsell: null
+          url_video: null
+          url_cover_vertical: null
+          url_cover_retangulo: null
+          slug: modulo-2-primeiros-acordes
+          view_mode: normal
+          url_image_free: null
+          url_image_square: null
+          url_image_triangle: null
+          url_image_circle: null
+          blocked: "0"
+          published: active
+          wait_days: null
+          release_date: null
+          order: 1
+          created_at: 2026-11-24T22:35:26.000000Z
+          updated_at: 2026-11-24T22:35:26.000000Z
+        - id: 33333333-3333-4333-8333-333333333333
+          course_id: 01820a80-2a72-4d94-879b-7c1a7d065555
+          tenant_id: 1
+          title: Módulo 3 - Sua primeira música
+          description: Comece por aqui. Conheça o curso e prepare o seu instrumento.
+          text_upsell: null
+          url_upsell: null
+          url_video: null
+          url_cover_vertical: null
+          url_cover_retangulo: null
+          slug: modulo-3-sua-primeira-musica
+          view_mode: normal
+          url_image_free: null
+          url_image_square: null
+          url_image_triangle: null
+          url_image_circle: null
+          blocked: "0"
+          published: active
+          wait_days: null
+          release_date: null
+          order: 2
+          created_at: 2026-11-24T22:35:26.000000Z
+          updated_at: 2026-11-24T22:35:26.000000Z
+      subscriptionDiffToday: null
+  - rota: /api/auth/modulos/get/1/12083104-2139-424c-9199-94bd10d4efb3
+    corpo:
+      modulo:
+        id: 12083104-2139-424c-9199-94bd10d4efb3
+        course_id: 01820a80-2a72-4d94-879b-7c1a7d065555
+        tenant_id: 1
+        title: Módulo 1 - Boas-vindas
+        description: Comece por aqui. Conheça o curso e prepare o seu instrumento.
+        text_upsell: null
+        url_upsell: null
+        url_video: null
+        url_cover_vertical: null
+        url_cover_retangulo: null
+        slug: modulo-1-boas-vindas
+        view_mode: normal
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        blocked: "0"
+        published: active
+        wait_days: null
+        release_date: null
+        order: 0
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+      firstClass: null

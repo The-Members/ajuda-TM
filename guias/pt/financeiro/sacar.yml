@@ -1,0 +1,264 @@
+slug: financeiro/sacar
+area: financeiro
+idioma: pt
+titulo: Como solicitar um saque
+resumo: Peça o saque do seu saldo para a sua conta bancária e conheça as regras do saque.
+resumo_busca: Em Vendas › Carteira, clique em Solicitar saque, digite o valor e confirme. Valor mínimo de R$ 50,00 e resposta em até 48h.
+palavras_chave:
+  - saque
+  - sacar
+  - solicitar saque
+  - pedir saque
+  - retirar dinheiro
+  - transferir saldo
+  - regras de saque
+  - valor mínimo
+  - prazo do saque
+  - taxa de saque
+  - saque negado
+  - saque em aprovação
+  - colar saldo
+  - confirmar saque
+fatos:
+  - "Valor mínimo: <b>R$ 50,00</b>"
+  - Resposta em até <b>48h</b>
+  - Um saque <b>por vez</b>
+  - Só o <b>Admin</b> pede saque
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai pedir o saque do seu saldo. O dinheiro vai para a sua conta recebedora.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cargo <strong>Admin</strong> na organização.
+          - Pelo menos R$ 50,00 em <strong>Disponível para saque</strong>.
+          - A identidade verificada. <a href="guia:financeiro/verificar-identidade">Veja como verificar a sua identidade</a>.
+          - A conta recebedora certa. <a href="guia:financeiro/conta-recebedora">Veja como alterar a conta recebedora</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Carteira</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. No topo da página, clique na aba <strong>Carteira</strong>.</p>
+              - tipo: figura
+                imagem: sacar/1
+                formato: jpg
+                alt: Aba Carteira com o cartão Disponível para saque e o botão Solicitar saque (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.58
+                    topo: 20.89
+                    largura: 6.65
+                    altura: 6.67
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Carteira</strong>.
+                claro: true
+          - titulo: Clique em <strong>Solicitar saque</strong>
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Disponível para saque</strong>, clique em <strong>Solicitar saque</strong>.</p>
+              - tipo: figura
+                imagem: sacar/1
+                formato: jpg
+                alt: Aba Carteira com o cartão Disponível para saque e o botão Solicitar saque (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.88
+                    topo: 62.44
+                    largura: 9.6
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Solicitar saque</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O botão fica cinza para quem não tem o cargo <strong>Admin</strong> e quando o saque está bloqueado na conta.</p>
+          - titulo: Confira o <strong>Saldo disponível para saque</strong>
+            onde: Menu › Vendas › Carteira › Solicitar saque
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Solicitar saque</strong> mostra, em verde, o máximo que você pode sacar agora.</p>
+              - tipo: figura
+                imagem: sacar/2
+                formato: jpg
+                alt: Janela Solicitar saque com o Saldo disponível para saque, o campo Valor do saque, o botão Colar saldo e os botões Cancelar e Confirmar saque (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.86
+                    topo: 32.22
+                    largura: 13.51
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: <strong>Saldo disponível para saque</strong>.
+                claro: true
+          - titulo: Digite o <strong>Valor do saque</strong>
+            onde: Menu › Vendas › Carteira › Solicitar saque
+            blocos:
+              - tipo: texto
+                html: <p>Digite o valor em <strong>Valor do saque</strong>. Para sacar tudo, clique em <strong>Colar saldo</strong>.</p>
+              - tipo: figura
+                imagem: sacar/2
+                formato: jpg
+                alt: Janela Solicitar saque com o Saldo disponível para saque, o campo Valor do saque, o botão Colar saldo e os botões Cancelar e Confirmar saque (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.96
+                    topo: 43.78
+                    largura: 22.47
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 56.15
+                    topo: 43.78
+                    largura: 9.89
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Valor do saque</strong>.
+                  - letra: B
+                    html: "<strong>Colar saldo</strong>: preenche com todo o saldo disponível."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: "<p><strong>Valor mínimo: R$ 50,00</strong>. O máximo é o saldo disponível para saque.</p>"
+          - titulo: Clique em <strong>Confirmar saque</strong>
+            onde: Menu › Vendas › Carteira › Solicitar saque
+            blocos:
+              - tipo: texto
+                html: <p>Confira o valor e clique em <strong>Confirmar saque</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: sacar/2
+                formato: jpg
+                alt: Janela Solicitar saque com o Saldo disponível para saque, o campo Valor do saque, o botão Colar saldo e os botões Cancelar e Confirmar saque (valores de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 48.79
+                    topo: 67.33
+                    largura: 7.05
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 55.56
+                    topo: 67.33
+                    largura: 10.48
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: fecha a janela."
+                  - letra: B
+                    html: <strong>Confirmar saque</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Saque solicitado!</strong>. O pedido entra em aprovação e a resposta chega em até 48h.</p>
+  - id: regras
+    rotulo: Regras
+    titulo: Regras do saque
+    nota: null
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Regra
+          - Como funciona
+        linhas:
+          - - Valor mínimo
+            - R$ 50,00 por saque.
+          - - Valor máximo
+            - O <strong>Saldo disponível para saque</strong> que aparece na janela.
+          - - Aprovação
+            - O pedido passa por aprovação. A resposta chega em até 48h.
+          - - Transferência
+            - Depois da aprovação, o valor vai para a conta recebedora em até 48h.
+          - - Um por vez
+            - Enquanto um saque está sendo processado, você não consegue pedir outro.
+          - - Quem pode pedir
+            - Só quem tem o cargo <strong>Admin</strong>.
+          - - Identidade
+            - A identidade do titular precisa estar verificada.
+          - - Taxa
+            - A <strong>Taxa de Saque</strong> da sua conta aparece em <strong>Minha conta</strong> › <strong>Conta TheBank</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p>No extrato do seu banco, o saque pode aparecer em mais de uma entrada.</p>
+  - id: acompanhar
+    rotulo: Acompanhar
+    titulo: Acompanhe o saque
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Veja o <strong>Status</strong> no histórico
+            onde: Menu › Vendas › Carteira
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até <strong>Histórico de saques</strong>. O saque começa em <strong>Em aprovação</strong>, passa por <strong>Processando</strong> e termina em <strong>Concluído</strong>. Se não for aprovado, fica <strong>Negado</strong>.</p>
+              - tipo: figura
+                imagem: sacar/3
+                formato: jpg
+                alt: Histórico de saques com um saque no status Em aprovação (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.43
+                    topo: 72.11
+                    largura: 7.52
+                    altura: 3.78
+                legenda:
+                  - letra: A
+                    html: O saque novo, com o status <strong>Em aprovação</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Você também recebe e-mails quando o saque é pedido, aprovado, concluído ou negado.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quanto tempo o saque leva para cair na conta?
+            html: <p>A resposta da aprovação chega em até 48h. Depois de aprovado, o valor é transferido para a conta recebedora em até 48h.</p>
+          - pergunta: Posso pedir dois saques ao mesmo tempo?
+            html: <p>Não. O painel avisa <strong>Já existe uma solicitação de saque sendo processada</strong>. Espere esse saque terminar para pedir outro.</p>
+          - pergunta: O meu saque foi negado. O que faço?
+            html: <p>Confira os seus dados e a conta recebedora e peça um novo saque. Se for negado de novo, fale com o atendimento pelo chat do painel.</p>
+          - pergunta: Cliquei em Solicitar saque e abriu a verificação de identidade. Por quê?
+            html: <p>Porque a sua identidade ainda não está verificada. <a href="guia:financeiro/verificar-identidade">Veja como verificar a sua identidade</a>.</p>
+          - pergunta: Quanto custa o saque?
+            html: <p>Veja a <strong>Taxa de Saque</strong> em <strong>Minha conta</strong> › <strong>Conta TheBank</strong>. <a href="guia:financeiro/conta-thebank">Veja como ver as taxas da sua conta</a>.</p>
+relacionados:
+  - financeiro/saldo-e-extrato
+  - financeiro/conta-recebedora
+  - financeiro/verificar-identidade
+  - financeiro/conta-thebank

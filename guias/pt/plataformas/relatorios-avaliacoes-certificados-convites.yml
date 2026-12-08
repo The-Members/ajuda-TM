@@ -1,0 +1,463 @@
+slug: plataformas/relatorios-avaliacoes-certificados-convites
+area: plataformas
+idioma: pt
+titulo: Como baixar os relatórios de avaliações, certificados e convites
+resumo: Veja quem foi aprovado ou reprovado nas avaliações, quem emitiu certificado e quem entrou por convite. Filtre na tela e baixe o arquivo.
+resumo_busca: "Em Relatórios: notas das avaliações (aprovados e reprovados), respostas, certificados emitidos e convites e vouchers."
+palavras_chave:
+  - relatório de avaliações
+  - relatório de quiz
+  - aprovados
+  - reprovados
+  - notas das avaliações
+  - respostas das avaliações
+  - aguardando correção
+  - relatório de certificados
+  - certificados emitidos
+  - relatório de convites
+  - vouchers
+  - convites usados
+  - exportar relatório
+fatos:
+  - <b>4</b> relatórios neste guia
+  - Filtre por <b>Aprovado</b>, <b>Reprovado</b> ou <b>Aguardando correção</b>
+  - Resultado na tela <b>antes de baixar</b>
+  - Arquivo disponível por <b>7 dias</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai abrir um relatório pronto, escolher o período e os filtros e baixar o arquivo. Este guia mostra quatro relatórios: notas, respostas, convites e certificados.</p>"
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Aprovados e reprovados nas avaliações
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Relatórios</strong>
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua plataforma e clique em <strong>Relatórios</strong>. A <strong>Central de Relatórios</strong> abre no <strong>Catálogo</strong>.</p>
+              - tipo: figura
+                imagem: relatorios/1
+                formato: jpg
+                alt: Central de Relatórios aberta na aba Relatórios
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 23
+                    largura: 6
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Relatórios</strong>.
+          - titulo: Clique em <strong>Avaliações</strong>
+            onde: Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: <p>Clique na categoria <strong>Avaliações</strong>. Aparecem os três relatórios de avaliações.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/1
+                formato: jpg
+                alt: Catálogo filtrado pela categoria Avaliações, com três relatórios
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.12
+                    topo: 17.2
+                    largura: 8.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Avaliações</strong>.
+          - titulo: Em <strong>Notas das avaliações</strong>, clique em <strong>Abrir</strong>
+            onde: Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: "<p>Esse relatório mostra cada tentativa: a nota e a situação do aluno.</p>"
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/1
+                formato: jpg
+                alt: Cartão do relatório Notas das avaliações com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37
+                    topo: 40.2
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "O cartão <strong>Notas das avaliações</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período
+            onde: Relatórios › Notas das avaliações › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Data da tentativa</strong>, clique em um atalho, como <strong>12 meses</strong>, ou escolha as datas.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/2
+                formato: jpg
+                alt: Filtros do relatório Notas das avaliações com a Data da tentativa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 27.6
+                    largura: 22.75
+                    altura: 19.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Data da tentativa</strong>: os atalhos e as datas."
+          - titulo: Em <strong>Situação</strong>, escolha <strong>Aprovado</strong> ou <strong>Reprovado</strong>
+            onde: Relatórios › Notas das avaliações › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Role os filtros até <strong>Situação</strong> e clique nele. Marque <strong>Aprovado</strong>, <strong>Reprovado</strong> ou <strong>Aguardando correção</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/3
+                formato: jpg
+                alt: Lista Situação aberta com Todos, Aprovado, Reprovado e Aguardando correção
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.12
+                    topo: 49.2
+                    largura: 27
+                    altura: 23.2
+                  - letra: B
+                    esquerda: 8
+                    topo: 72.8
+                    largura: 22.75
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "As opções: <strong>Aprovado</strong>, <strong>Reprovado</strong> e <strong>Aguardando correção</strong>."
+                  - letra: B
+                    html: O filtro <strong>Situação</strong>.
+          - titulo: Clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Notas das avaliações › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra só as tentativas com a situação escolhida. Para filtrar uma avaliação, use também <strong>Curso</strong> ou <strong>Avaliações</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/2
+                formato: jpg
+                alt: Botão Aplicar filtros no fim dos filtros
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 94.2
+                    largura: 22.75
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: <strong>Aplicar filtros</strong>.
+          - titulo: Clique em <strong>Baixar</strong>
+            onde: Relatórios › Notas das avaliações
+            blocos:
+              - tipo: texto
+                html: <p>O arquivo traz todas as linhas. Ele aparece em <strong>Arquivos gerados</strong>, no fim da página.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/2
+                formato: jpg
+                alt: Botão Baixar acima do resultado do relatório
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 18
+                    largura: 8.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Baixar</strong>: pede o arquivo."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quando a situação mudar para <strong>Pronto</strong>, clique em <strong>Baixar</strong> na lista de arquivos. <a href="guia:plataformas/relatorios#passo-a-passo">Veja como baixar o arquivo</a>.</p>
+  - id: respostas
+    rotulo: Outra tarefa
+    titulo: Ver cada resposta dos alunos
+    nota: Veja a resposta de cada questão, a nota e o que ainda espera correção.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Respostas das avaliações</strong>, clique em <strong>Abrir</strong>
+            onde: Relatórios › Catálogo › Avaliações
+            blocos:
+              - tipo: texto
+                html: <p>Fica na mesma categoria <strong>Avaliações</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/1
+                formato: jpg
+                alt: Cartão do relatório Respostas das avaliações com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 40.2
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "O cartão <strong>Respostas das avaliações</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o período e confira as respostas
+            onde: Relatórios › Respostas das avaliações
+            blocos:
+              - tipo: texto
+                html: "<p>Cada linha é uma resposta: aluno, avaliação, questão, resposta, nota e situação. Depois clique em <strong>Baixar</strong>, se quiser o arquivo.</p>"
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/4
+                formato: jpg
+                alt: Relatório Respostas das avaliações com o total aguardando correção e a tabela de respostas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.62
+                    topo: 25.8
+                    largura: 21.38
+                    altura: 14.4
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 40.8
+                    largura: 64.62
+                    altura: 59.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Aguardando correção</strong>: respostas que você ainda precisa corrigir."
+                  - letra: B
+                    html: Uma linha por resposta.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê cada resposta. Para corrigir, use a aba <strong>Avaliações</strong>. <a href="guia:plataformas/avaliacoes">Veja como corrigir as respostas</a>.</p>
+  - id: convites
+    rotulo: Outra tarefa
+    titulo: Ver os convites e vouchers usados
+    nota: Veja quantas vezes cada convite foi usado, quantas vagas restam e quem entrou.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Alunos</strong>
+            onde: Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: <p>Na <strong>Central de Relatórios</strong>, clique na categoria <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/5
+                formato: jpg
+                alt: Catálogo filtrado pela categoria Alunos, com cinco relatórios
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 17.2
+                    largura: 6.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A categoria <strong>Alunos</strong>.
+          - titulo: Em <strong>Convites e vouchers</strong>, clique em <strong>Abrir</strong>
+            onde: Relatórios › Catálogo › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>O período conta pela data em que o convite foi criado.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/5
+                formato: jpg
+                alt: Cartão do relatório Convites e vouchers com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 69.8
+                    largura: 30.38
+                    altura: 29.4
+                legenda:
+                  - letra: A
+                    html: "O cartão <strong>Convites e vouchers</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha os filtros e clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Convites e vouchers › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Mostrar</strong>, escolha <strong>Convite</strong> (uma linha por convite) ou <strong>Aluno que entrou</strong> (uma linha por aluno).</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/6
+                formato: jpg
+                alt: Filtros Mostrar, Situação do convite e Só vouchers (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 53.6
+                    largura: 22.75
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 8
+                    topo: 65.2
+                    largura: 22.75
+                    altura: 10
+                  - letra: C
+                    esquerda: 8
+                    topo: 76.2
+                    largura: 22.75
+                    altura: 14.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Mostrar</strong>: <strong>Convite</strong> ou <strong>Aluno que entrou</strong>."
+                  - letra: B
+                    html: "<strong>Situação do convite</strong>: Ativo, Indisponível, Expirado ou Cancelado."
+                  - letra: C
+                    html: "<strong>Só vouchers</strong>: <strong>Sim</strong> mostra só convites com voucher."
+          - titulo: Confira o resultado e clique em <strong>Baixar</strong>
+            onde: Relatórios › Convites e vouchers
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra o limite, os usos, as vagas restantes e a validade de cada convite.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/6
+                formato: jpg
+                alt: Totais e tabela do relatório Convites e vouchers (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 18
+                    largura: 8.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 57.4
+                    largura: 64.62
+                    altura: 42.6
+                legenda:
+                  - letra: A
+                    html: <strong>Baixar</strong>.
+                  - letra: B
+                    html: Uma linha por convite, com a situação e os usos.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O arquivo aparece em <strong>Arquivos gerados</strong>. <a href="guia:plataformas/convites">Veja como criar um convite</a>.</p>
+  - id: certificados
+    rotulo: Outra tarefa
+    titulo: Ver os certificados emitidos
+    nota: Veja quem emitiu o certificado de cada curso e quando.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Certificados emitidos</strong>, clique em <strong>Abrir</strong>
+            onde: Relatórios › Catálogo › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Fica na categoria <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/5
+                formato: jpg
+                alt: Cartão do relatório Certificados emitidos com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37
+                    topo: 69.8
+                    largura: 30.38
+                    altura: 29.4
+                legenda:
+                  - letra: A
+                    html: "O cartão <strong>Certificados emitidos</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Escolha o curso e como agrupar
+            onde: Relatórios › Certificados emitidos › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o período em <strong>Data de emissão</strong>. Em <strong>Agrupar por</strong>, <strong>Curso</strong> mostra o total de cada curso. Depois clique em <strong>Aplicar filtros</strong>.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/7
+                formato: jpg
+                alt: Filtros Curso e Agrupar por do relatório Certificados emitidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 67.2
+                    largura: 22.75
+                    altura: 9.8
+                  - letra: B
+                    esquerda: 8
+                    topo: 78
+                    largura: 22.75
+                    altura: 10.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Curso</strong>: um curso ou <strong>Todos</strong>."
+                  - letra: B
+                    html: "<strong>Agrupar por</strong>: <strong>Cada certificado</strong> ou <strong>Curso</strong>."
+          - titulo: Clique em <strong>Baixar</strong>
+            onde: Relatórios › Certificados emitidos
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra o aluno, o e-mail, o curso e a data de emissão.</p>
+              - tipo: figura
+                imagem: relatorios-avaliacoes-certificados-convites/7
+                formato: jpg
+                alt: Tabela de certificados emitidos e o botão Baixar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 18
+                    largura: 8.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 56.8
+                    largura: 64.62
+                    altura: 35.4
+                legenda:
+                  - letra: A
+                    html: <strong>Baixar</strong>.
+                  - letra: B
+                    html: Uma linha por certificado.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O arquivo aparece em <strong>Arquivos gerados</strong>, no fim da página.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O relatório de notas aparece vazio. Por quê?
+            html: <p>Ele só mostra tentativas no período. Escolha um período maior, como <strong>12 meses</strong>, ou tire algum filtro.</p>
+          - pergunta: O arquivo chega por e-mail?
+            html: <p>Não. Ele aparece em <strong>Arquivos gerados</strong>, no fim do relatório. Para receber por e-mail, salve um modelo e agende o envio. <a href="guia:plataformas/relatorios#envio-automatico">Veja como</a>.</p>
+          - pergunta: E as avaliações comportamentais?
+            html: <p>Use o relatório <strong>Perfis comportamentais</strong>, na mesma categoria <strong>Avaliações</strong>. Ele mostra o perfil principal de cada aluno.</p>
+          - pergunta: O que é "Aguardando correção"?
+            html: <p>É uma resposta aberta ou um arquivo que você ainda não corrigiu. <a href="guia:plataformas/avaliacoes">Veja como corrigir</a>.</p>
+relacionados:
+  - plataformas/relatorios
+  - plataformas/avaliacoes
+  - plataformas/certificado-curso
+  - plataformas/convites

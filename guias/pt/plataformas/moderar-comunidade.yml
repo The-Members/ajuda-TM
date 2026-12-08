@@ -1,0 +1,485 @@
+slug: plataformas/moderar-comunidade
+area: plataformas
+idioma: pt
+titulo: Como moderar a comunidade
+resumo: Aprove as publicações dos alunos antes de elas aparecerem, limite o que eles podem fazer em cada canal, fixe avisos e cuide das denúncias.
+resumo_busca: Ligue a moderação de posts em um canal, aprove em Alunos › Publicações, limite interações e mídias, fixe publicações e cuide das denúncias.
+palavras_chave:
+  - comunidade
+  - moderação
+  - moderar
+  - moderar publicações
+  - moderação de posts
+  - aprovar publicação
+  - rejeitar publicação
+  - publicações pendentes
+  - canal
+  - editar canal
+  - limitar alunos
+  - interações de usuário
+  - mídias disponíveis
+  - fixar post
+  - fixar publicação
+  - desafixar
+  - denúncias
+  - denunciar
+  - bloquear aluno
+  - bloquear publicação
+  - comunidade 2.0
+fatos:
+  - "<b>1</b> chave por canal: <b>Ativar moderação de posts</b>"
+  - "<b>3</b> abas em Publicações: Pendentes, Rejeitadas, Aprovadas"
+  - Fixe uma publicação pelo menu <b>⋯</b>
+  - "Denúncias: ignore ou bloqueie"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar a moderação em um canal da comunidade. Assim, cada publicação de aluno espera a sua aprovação no painel antes de aparecer para os outros.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma comunidade com pelo menos um canal. <a href="guia:plataformas/comunidade#canal">Veja como criar um canal</a>.
+          - Estar na sua plataforma com a conta de administrador. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a sua plataforma</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra as opções do canal
+            onde: Sua plataforma › Comunidade › Canal
+            blocos:
+              - tipo: texto
+                html: <p>Na comunidade, passe o mouse sobre o canal, no menu à esquerda. Clique em <strong>⋯</strong> e depois em <strong>Editar canal</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/1
+                formato: jpg
+                alt: Comunidade com o menu do canal aberto, com as opções Editar canal e Excluir canal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.25
+                    topo: 31
+                    largura: 2.25
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 15.75
+                    topo: 34.2
+                    largura: 14.12
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>⋯</strong> ao lado do canal.
+                  - letra: B
+                    html: Clique em <strong>Editar canal</strong>.
+          - titulo: Ligue a moderação de posts
+            onde: Sua plataforma › Comunidade › Canal › Editar canal
+            blocos:
+              - tipo: texto
+                html: <p>Ligue a chave <strong>Ativar moderação de posts</strong>. A partir daí, as publicações dos alunos nesse canal esperam a sua aprovação.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/2
+                formato: jpg
+                alt: Janela Editar canal com as chaves de moderação, Interações de usuário e Mídias disponíveis (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 18
+                    largura: 22.25
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 24
+                    largura: 26.75
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Ligue <strong>Ativar moderação de posts</strong>.
+                  - letra: B
+                    html: "<strong>Ativar moderação de comentários</strong>: faz o mesmo com os comentários (opcional)."
+              - tipo: aviso
+                estilo: info
+                html: <p>Os comentários em moderação ficam em <strong>Alunos › Comentários › Comunidade</strong>. <a href="guia:plataformas/comentarios">Veja como moderar os comentários</a>.</p>
+          - titulo: Salve
+            onde: Sua plataforma › Comunidade › Canal › Editar canal
+            blocos:
+              - tipo: texto
+                html: <p>Role a janela até o fim e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/3
+                formato: jpg
+                alt: Fim da janela Editar canal com o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 93.2
+                    largura: 34.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Salvar</strong>.
+          - titulo: Abra as <strong>Publicações</strong> no painel
+            onde: Plataformas › Área de membros › Alunos › Publicações
+            blocos:
+              - tipo: texto
+                html: <p>No painel, abra a Área de membros e clique na aba <strong>Alunos</strong>. No menu à esquerda, clique em <strong>Publicações</strong>. As publicações novas ficam em <strong>Pendentes</strong>.</p>
+              - tipo: figura
+                imagem: menu-alunos/4
+                formato: jpg
+                alt: Tela Publicações com as abas Pendentes, Rejeitadas e Aprovadas, sem publicações pendentes
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 51
+                    largura: 18.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 29
+                    topo: 52.2
+                    largura: 8.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Publicações</strong>.
+                  - letra: B
+                    html: "<strong>Pendentes</strong>: publicações esperando a sua aprovação."
+          - titulo: Abra a publicação
+            onde: Plataformas › Área de membros › Alunos › Publicações
+            blocos:
+              - tipo: texto
+                html: <p>Na publicação, clique em <strong>Visualizar</strong>. O cartão mostra o autor, o e-mail e o canal em <strong>Compartilhada em</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/4
+                formato: jpg
+                alt: Aba Aprovadas com publicações e o botão Visualizar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.38
+                    topo: 60.6
+                    largura: 9.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Visualizar</strong>.
+          - titulo: Aprove ou rejeite
+            onde: Plataformas › Área de membros › Alunos › Publicações
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Moderar publicação pendente</strong> mostra a publicação inteira. Clique em <strong>Aprovar publicação</strong> ou <strong>Rejeitar publicação</strong>. Depois, confirme.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/5
+                formato: jpg
+                alt: Janela de uma publicação já aprovada, com o autor, o canal e o conteúdo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.12
+                    topo: 16.8
+                    largura: 51.88
+                    altura: 11.2
+                  - letra: B
+                    esquerda: 26.12
+                    topo: 31.2
+                    largura: 50.88
+                    altura: 56.4
+                legenda:
+                  - letra: A
+                    html: Quem publicou e em qual canal.
+                  - letra: B
+                    html: O conteúdo da publicação.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> aprovar ou rejeitar não pode ser desfeito. A imagem mostra uma publicação já aprovada; nela, o botão é <strong>Excluir</strong>.</p>
+          - titulo: Veja as que você já moderou
+            onde: Plataformas › Área de membros › Alunos › Publicações
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Rejeitadas</strong> ou <strong>Aprovadas</strong> para ver as publicações que já passaram por você.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/4
+                formato: jpg
+                alt: Aba Aprovadas com publicações e o botão Visualizar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38
+                    topo: 52.2
+                    largura: 8.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 46.88
+                    topo: 52.2
+                    largura: 8.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Rejeitadas</strong>: não aparecem na comunidade."
+                  - letra: B
+                    html: "<strong>Aprovadas</strong>: já estão no canal."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O canal está moderado. Cada publicação nova espera em <strong>Pendentes</strong> até você aprovar.</p>
+  - id: limitar
+    rotulo: Outra tarefa
+    titulo: Limitar o que os alunos fazem
+    nota: Escolha se os alunos podem publicar, comentar, curtir e enviar mídias em um canal.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Editar canal</strong>
+            onde: Sua plataforma › Comunidade › Canal
+            blocos:
+              - tipo: texto
+                html: <p>Passe o mouse sobre o canal. Clique em <strong>⋯</strong> e depois em <strong>Editar canal</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/1
+                formato: jpg
+                alt: Comunidade com o menu do canal aberto, com as opções Editar canal e Excluir canal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.75
+                    topo: 34.2
+                    largura: 14.12
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Editar canal</strong>.
+          - titulo: Escolha o que fica liberado
+            onde: Sua plataforma › Comunidade › Canal › Editar canal
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Interações de usuário</strong>, desligue o que os alunos não podem fazer. Em <strong>Mídias disponíveis</strong>, desligue o que eles não podem enviar.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/2
+                formato: jpg
+                alt: Janela Editar canal com as chaves de moderação, Interações de usuário e Mídias disponíveis (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 31
+                    largura: 34.88
+                    altura: 26.4
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 59
+                    largura: 34.88
+                    altura: 26.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Interações de usuário</strong>: <strong>Publicações</strong>, <strong>Comentários</strong> e <strong>Curtidas</strong>."
+                  - letra: B
+                    html: "<strong>Mídias disponíveis</strong>: <strong>Imagens</strong>, <strong>Vídeos</strong> e <strong>Arquivos</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> para um canal só de avisos, desligue <strong>Publicações</strong>.</p>
+          - titulo: Salve
+            onde: Sua plataforma › Comunidade › Canal › Editar canal
+            blocos:
+              - tipo: texto
+                html: <p>Role até o fim e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/3
+                formato: jpg
+                alt: Fim da janela Editar canal com o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 93.2
+                    largura: 34.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os alunos só fazem nesse canal o que você deixou ligado.</p>
+  - id: fixar
+    rotulo: Outra tarefa
+    titulo: Fixar uma publicação
+    nota: Deixe um aviso importante em destaque no canal.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu da publicação
+            onde: Sua plataforma › Comunidade › Canal
+            blocos:
+              - tipo: texto
+                html: <p>Abra o canal no menu à esquerda. Na publicação, clique em <strong>⋯</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/6
+                formato: jpg
+                alt: "Canal da comunidade com o menu da publicação aberto: Fixar, Editar e Excluir (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.88
+                    topo: 63.8
+                    largura: 2.88
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>⋯</strong>.
+          - titulo: Clique em <strong>Fixar</strong>
+            onde: Sua plataforma › Comunidade › Canal
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Fixar</strong>. Para tirar o destaque depois, abra o mesmo menu e clique em <strong>Desafixar</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/6
+                formato: jpg
+                alt: "Canal da comunidade com o menu da publicação aberto: Fixar, Editar e Excluir (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.75
+                    topo: 69.6
+                    largura: 17.38
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Fixar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Fixar</strong> aparece no menu da publicação dentro do canal. No <strong>Feed</strong>, o menu não tem essa opção.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A publicação está fixada no canal.</p>
+  - id: denuncias
+    rotulo: Outra tarefa
+    titulo: Cuidar das denúncias
+    nota: Os alunos podem denunciar uma publicação. Você decide o que fazer com ela.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra as <strong>Denúncias</strong>
+            onde: Plataformas › Área de membros › Alunos › Denúncias
+            blocos:
+              - tipo: texto
+                html: <p>No menu da aba <strong>Alunos</strong>, clique em <strong>Denúncias</strong>. Depois, clique em <strong>Nova comunidade</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/7
+                formato: jpg
+                alt: Tela Denúncias em Nova comunidade, com as abas Pendentes, Rejeitadas, Bloqueadas e Todas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 67.6
+                    largura: 18.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 43.75
+                    topo: 50.8
+                    largura: 15
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Denúncias</strong>.
+                  - letra: B
+                    html: Clique em <strong>Nova comunidade</strong>.
+          - titulo: Encontre a denúncia
+            onde: Plataformas › Área de membros › Alunos › Denúncias
+            blocos:
+              - tipo: texto
+                html: <p>As denúncias novas ficam em <strong>Pendentes</strong>. Para ver só um canal, use <strong>Filtre por canal</strong>.</p>
+              - tipo: figura
+                imagem: moderar-comunidade/7
+                formato: jpg
+                alt: Tela Denúncias em Nova comunidade, com as abas Pendentes, Rejeitadas, Bloqueadas e Todas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 59.6
+                    largura: 30.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 77.12
+                    topo: 59.8
+                    largura: 18.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Pendentes</strong>, <strong>Rejeitadas</strong>, <strong>Bloqueadas</strong> e <strong>Todas</strong>.
+                  - letra: B
+                    html: <strong>Filtre por canal</strong>.
+          - titulo: Decida o que fazer
+            onde: Plataformas › Área de membros › Alunos › Denúncias
+            blocos:
+              - tipo: texto
+                html: <p>Na denúncia, clique em <strong>Visualizar</strong>. A janela <strong>Detalhes da Denúncia</strong> mostra os motivos e a publicação. Escolha:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "<strong>Ignorar denúncia</strong>: a publicação continua no canal."
+                  - "<strong>Bloquear publicação</strong>: depois, escolha <strong>Bloquear apenas a publicação</strong> ou <strong>Bloquear aluno e publicação</strong>. O aluno bloqueado não publica mais nos canais."
+              - tipo: figura
+                imagem: moderar-comunidade/7
+                formato: jpg
+                alt: Tela Denúncias em Nova comunidade, com as abas Pendentes, Rejeitadas, Bloqueadas e Todas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 59.6
+                    largura: 8.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Em <strong>Pendentes</strong>, cada denúncia tem o botão <strong>Visualizar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A denúncia foi resolvida. Ela sai de <strong>Pendentes</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que o aluno vê quando a moderação está ligada?
+            html: <p>Ao publicar, ele vê o aviso <strong>Publicação enviada para moderação!</strong>. A publicação só aparece para os outros depois que você aprova.</p>
+          - pergunta: Como um aluno denuncia uma publicação?
+            html: <p>Na publicação, ele clica em <strong>⋯</strong> e em <strong>Denunciar</strong>. Ele escolhe um motivo, como <strong>Spam</strong>, <strong>Assédio</strong>, <strong>Informação falsa</strong> ou <strong>Outro motivo</strong>.</p>
+          - pergunta: O que é a opção Comunidade (legado)?
+            html: <p>São as denúncias da comunidade antiga. Ali você filtra por <strong>Denuncias</strong> (Todas, Resolvidas, Não resolvidas) e por <strong>Motivo</strong>.</p>
+          - pergunta: A moderação vale para a comunidade inteira?
+            html: <p>Não. A chave fica em cada canal. Ligue em todos os canais que você quer moderar.</p>
+relacionados:
+  - plataformas/gamificacao
+  - plataformas/comunidade
+  - plataformas/comentarios
+  - plataformas/menu-alunos

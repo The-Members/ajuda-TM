@@ -1,0 +1,327 @@
+slug: plataformas/funil-anuncios
+area: plataformas
+idioma: pt
+titulo: Como criar um funil de anúncios
+resumo: Leve quem vê o seu anúncio a se cadastrar de graça, assistir a um curso gratuito e comprar os outros cursos sem sair da plataforma.
+resumo_busca: Crie um produto Sem checkout com um curso gratuito, um convite para o cadastro, um botão na página de login e botões de compra nos cursos bloqueados.
+palavras_chave:
+  - funil
+  - funil de anúncios
+  - funil de vendas
+  - anúncios
+  - tráfego
+  - lead
+  - captura
+  - isca
+  - gratuito
+  - curso grátis
+  - sem checkout
+  - convite
+  - cadastro gratuito
+  - página de login
+  - botão personalizado
+  - botão de compra
+  - upsell
+  - conteúdo bloqueado
+  - gerenciador de anúncios
+fatos:
+  - <b>9</b> passos
+  - Entrada grátis com produto <b>Sem checkout</b>
+  - Cadastro pelo <b>convite</b>
+  - Venda pelo <b>botão de compra</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai montar um caminho simples de venda. A pessoa vê o seu anúncio, chega na página de login e se cadastra de graça.</p><p>Lá dentro, ela assiste a um curso gratuito e vê os outros cursos com um botão de compra.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso para dar de graça. Pode ser curto. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+          - Os outros cursos, com a página de venda de cada um. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Criar produto</strong>
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Este produto é a porta de entrada gratuita do funil.</p>
+              - tipo: figura
+                imagem: funil-anuncios/1
+                formato: jpg
+                alt: Tela Produtos com o botão Criar produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 35.6
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar produto</strong>.
+          - titulo: Escolha <strong>Sem checkout</strong>
+            onde: Criar um novo produto › Checkout
+            blocos:
+              - tipo: texto
+                html: <p>Clique na lista <strong>Checkout</strong> e escolha <strong>Sem checkout</strong>. Assim o produto não tem preço.</p>
+              - tipo: figura
+                imagem: funil-anuncios/2
+                formato: jpg
+                alt: Janela Criar um novo produto com a lista Checkout aberta e a opção Sem checkout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.38
+                    topo: 60.4
+                    largura: 40.25
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: Opção <strong>Sem checkout</strong>.
+          - titulo: Dê um nome e clique em <strong>Criar produto</strong>
+            onde: Criar um novo produto
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome do produto. Deixe <strong>Esse produto tem expiração</strong> desligado para o acesso não acabar.</p>
+              - tipo: figura
+                imagem: funil-anuncios/3
+                formato: jpg
+                alt: Janela Criar um novo produto com Sem checkout, o nome Curso gratuito e o botão Criar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 41.2
+                    largura: 44
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28
+                    topo: 52.2
+                    largura: 44
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 28
+                    topo: 59.8
+                    largura: 44
+                    altura: 4.6
+                  - letra: D
+                    esquerda: 61.75
+                    topo: 66.2
+                    largura: 10.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Checkout</strong>: <strong>Sem checkout</strong>."
+                  - letra: B
+                    html: <strong>Nome do produto</strong>.
+                  - letra: C
+                    html: Chave <strong>Esse produto tem expiração</strong>.
+                  - letra: D
+                    html: Clique em <strong>Criar produto</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Ligou a expiração? Digite em <strong>Em quantos dias ele expira após a compra?</strong> quantos dias o acesso dura.</p>
+          - titulo: Libere o curso gratuito no produto
+            onde: Produtos › Editar › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Entregáveis</strong> do novo produto, coloque o curso gratuito com o status <strong>Liberado</strong>. <a href="guia:plataformas/conteudo-gratuito-botao-compra">Veja o passo a passo</a>.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/2
+                formato: jpg
+                alt: Lista de Cursos dos Entregáveis com o curso no status Liberado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50
+                    topo: 61.4
+                    largura: 32.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Status <strong>Liberado</strong>.
+          - titulo: Crie um convite com o produto gratuito
+            onde: Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Preencha o convite. Em <strong>Adicionar produtos</strong>, escolha o produto gratuito e clique em <strong>Salvar</strong>. <a href="guia:plataformas/convites">Veja como criar um convite</a>.</p>
+              - tipo: figura
+                imagem: convites/3
+                formato: jpg
+                alt: Parte de baixo da janela Novo convite com Adicionar produtos e Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 72.4
+                    largura: 36.12
+                    altura: 14.2
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 89.6
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Adicionar produtos</strong>: escolha o produto gratuito."
+                  - letra: B
+                    html: Clique em <strong>Salvar</strong>.
+          - titulo: Copie o link do convite
+            onde: Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do convite, clique no botão de copiar. O link fica pronto para colar.</p>
+              - tipo: figura
+                imagem: convites/1
+                formato: jpg
+                alt: Lista de convites com o botão de copiar o link destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.38
+                    topo: 58
+                    largura: 3.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão de copiar o link.
+          - titulo: Coloque o link na página de login
+            onde: Plataforma do aluno › Edição › Página de login
+            blocos:
+              - tipo: texto
+                html: <p>Ligue <strong>Ativar botão personalizado?</strong>. Digite um texto, como "Cadastre-se grátis", e cole o link em <strong>URL do botão personalizado</strong>. Clique em <strong>Salvar</strong> no fim do painel. <a href="guia:plataformas/pagina-login">Veja a página de login</a>.</p>
+              - tipo: figura
+                imagem: pagina-login/2
+                formato: jpg
+                alt: Página de login com a chave Ativar botão personalizado e os campos do botão (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 39.8
+                    largura: 4.5
+                    altura: 5
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 54.2
+                    largura: 35
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 63.62
+                    topo: 63.8
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Ativar botão personalizado?</strong>.
+                  - letra: B
+                    html: <strong>Título do botão personalizado</strong>.
+                  - letra: C
+                    html: "<strong>URL do botão personalizado</strong>: cole o link do convite."
+          - titulo: Mostre um botão de compra nos outros cursos
+            onde: Produtos › Editar › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>No produto gratuito, deixe os outros cursos como <strong>Bloqueado</strong>. Clique em <strong>+ Upsell</strong> e cole o link da página de venda. <a href="guia:plataformas/conteudo-gratuito-botao-compra#botao-compra">Veja o botão de compra</a>.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/3
+                formato: jpg
+                alt: Lista de Cursos dos Entregáveis com um curso Bloqueado e o botão + Upsell
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50
+                    topo: 61.4
+                    largura: 22.38
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 72.62
+                    topo: 61.4
+                    largura: 9.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Status <strong>Bloqueado</strong>.
+                  - letra: B
+                    html: Botão <strong>+ Upsell</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o status muda na hora, sem botão de salvar.</p>
+          - titulo: Mostre os cursos bloqueados na vitrine
+            onde: Plataforma do aluno › Edição › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Exibir conteúdo bloqueado</strong> ligado. Assim o aluno vê os cursos que ainda não tem, com cadeado e botão de compra.</p>
+              - tipo: figura
+                imagem: conteudo-gratuito-botao-compra/7
+                formato: jpg
+                alt: Seção Conteúdo bloqueado da Vitrine com o botão Exibir conteúdo bloqueado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 47.8
+                    largura: 17.12
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Exibir conteúdo bloqueado</strong>.
+      - tipo: aviso
+        estilo: done
+        html: "<p><strong>Pronto!</strong> Seu funil está montado. Use o endereço da sua plataforma nos anúncios: quem chegar se cadastra pelo botão da página de login.</p>"
+  - id: vender-mais
+    rotulo: Para vender mais
+    titulo: Mais lugares para o seu link de venda
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Depois do funil pronto, coloque o seu link de venda em mais lugares da plataforma:</p>
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um link no cabeçalho da vitrine. <a href="guia:plataformas/vitrine-menu-cabecalho-rodape#cabecalho">Veja como colocar links no cabeçalho</a>.
+          - Um botão no banner principal, com um vídeo de apresentação. <a href="guia:plataformas/banners-principais#link">Veja como colocar um link no banner</a>.
+          - Um link no letreiro da página de aula. <a href="guia:plataformas/letreiro">Veja como criar o letreiro</a>.
+          - Um anúncio que aparece na tela do aluno, em <strong>Ferramentas › Anúncios de upselling</strong>. Se o aluno recusar, ele pode abrir outro anúncio em seguida. Veja <a href="guia:plataformas/anuncios-upselling">Como criar um anúncio de upselling</a>.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O aluno paga para entrar?
+            html: <p>Não. O produto <strong>Sem checkout</strong> não tem preço. A pessoa entra pelo convite.</p>
+          - pergunta: Posso limitar quantas pessoas se cadastram?
+            html: <p>Sim. No convite, use <strong>Limite de participantes</strong> e <strong>Vencimento do convite</strong>. <a href="guia:plataformas/convites">Veja os convites</a>.</p>
+          - pergunta: Qual endereço eu coloco no anúncio?
+            html: <p>O endereço da sua plataforma, que abre a página de login. <a href="guia:plataformas/ver-como-aluno">Veja onde encontrar o endereço</a>.</p>
+relacionados:
+  - plataformas/conteudo-gratuito-botao-compra
+  - plataformas/convites
+  - plataformas/pagina-login
+  - plataformas/anuncios-upselling

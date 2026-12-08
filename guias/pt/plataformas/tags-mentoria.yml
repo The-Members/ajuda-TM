@@ -1,0 +1,322 @@
+slug: plataformas/tags-mentoria
+area: plataformas
+idioma: pt
+titulo: Como criar e gerenciar tags
+resumo: Crie etiquetas coloridas para separar os alunos das mentorias. Depois, edite ou remova as tags quando quiser.
+resumo_busca: Crie, edite e remova as tags da organização em Mentorias › Tags.
+palavras_chave:
+  - tags
+  - tag
+  - etiquetas
+  - nova tag
+  - gerenciar tag
+  - remover tag
+  - cor da tag
+  - classificar alunos
+  - mentorias
+  - organização
+fatos:
+  - <b>Nome</b> e <b>Cor</b> são obrigatórios
+  - Valem para <b>todas as mentorias</b>
+  - <b>Descrição</b> é opcional
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma tag para separar alunos nas mentorias. Depois, vai editar e remover uma tag.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Saber abrir Mentorias. <a href="guia:plataformas/mentorias#passo-a-passo">Veja como acompanhar suas mentorias</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba Tags
+            onde: Mentorias › Tags
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Tags</strong>. A lista mostra as tags da organização.</p>
+              - tipo: figura
+                imagem: tags-mentoria/1
+                formato: jpg
+                alt: Aba Tags com a lista de tags da organização (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.62
+                    topo: 21.6
+                    largura: 4.38
+                    altura: 8.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Tags</strong>.
+          - titulo: Clique em Nova tag
+            onde: Mentorias › Tags
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Nova tag</strong>. Um painel abre à direita.</p>
+              - tipo: figura
+                imagem: tags-mentoria/1
+                formato: jpg
+                alt: Botão Nova tag acima da lista de tags (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.12
+                    topo: 32.8
+                    largura: 7.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova tag</strong>.
+          - titulo: Digite o nome
+            onde: Mentorias › Tags › Nova tag
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome</strong>, digite o nome da tag. Por exemplo: Alunos VIP.</p>"
+              - tipo: figura
+                imagem: tags-mentoria/2
+                formato: jpg
+                alt: Painel Nova tag com o campo Nome preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 19.6
+                    largura: 42.12
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome</strong>: o nome que aparece na tag."
+          - titulo: Escolha a cor
+            onde: Mentorias › Tags › Nova tag
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Cor</strong>, clique no quadrado colorido e escolha uma cor. Ou digite o código da cor ao lado.</p>
+              - tipo: figura
+                imagem: tags-mentoria/2
+                formato: jpg
+                alt: Campo Cor com o quadrado colorido e o código da cor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 29.6
+                    largura: 42.12
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Cor</strong>: o quadrado abre as cores; o código fica ao lado."
+          - titulo: Escreva uma descrição, se quiser
+            onde: Mentorias › Tags › Nova tag
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição</strong>, conte para que serve a tag. Este campo é opcional.</p>
+              - tipo: figura
+                imagem: tags-mentoria/2
+                formato: jpg
+                alt: Campo Descrição preenchido no painel Nova tag (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 39.6
+                    largura: 42.12
+                    altura: 18.8
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição</strong> (opcional).
+          - titulo: Clique em Criar tag
+            onde: Mentorias › Tags › Nova tag
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar tag</strong>.</p>
+              - tipo: figura
+                imagem: tags-mentoria/2
+                formato: jpg
+                alt: Botão Criar tag no fim do painel Nova tag (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 90.88
+                    topo: 61
+                    largura: 7.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Criar tag</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tag aparece na lista, com a cor que você escolheu.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Editar uma tag
+    nota: Mude o nome, a cor ou a descrição de uma tag.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Gerenciar
+            onde: Mentorias › Tags
+            blocos:
+              - tipo: texto
+                html: <p>Encontre a tag na lista. Na mesma linha, clique em <strong>Gerenciar</strong>.</p>
+              - tipo: figura
+                imagem: tags-mentoria/1
+                formato: jpg
+                alt: Lista de tags com uma tag e o botão Gerenciar na mesma linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 45.6
+                    largura: 14
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 87.5
+                    topo: 45.4
+                    largura: 8.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A tag e o código da cor.
+                  - letra: B
+                    html: <strong>Gerenciar</strong>.
+          - titulo: Mude o que precisar
+            onde: Mentorias › Tags › Gerenciar tag
+            blocos:
+              - tipo: texto
+                html: <p>No painel <strong>Gerenciar tag</strong>, mude o <strong>Nome</strong>, a <strong>Cor</strong> ou a <strong>Descrição</strong>.</p>
+              - tipo: figura
+                imagem: tags-mentoria/3
+                formato: jpg
+                alt: Painel Gerenciar tag com os campos Nome, Cor e Descrição (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 19.6
+                    largura: 42.12
+                    altura: 38.8
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>, <strong>Cor</strong> e <strong>Descrição</strong>.
+          - titulo: Clique em Salvar
+            onde: Mentorias › Tags › Gerenciar tag
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: tags-mentoria/3
+                formato: jpg
+                alt: Botão Salvar no fim do painel Gerenciar tag (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 92
+                    topo: 61
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tag foi atualizada.</p>
+  - id: remover
+    rotulo: Outra tarefa
+    titulo: Remover uma tag
+    nota: Apague uma tag que você não usa mais.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em Gerenciar
+            onde: Mentorias › Tags
+            blocos:
+              - tipo: texto
+                html: <p>Na linha da tag, clique em <strong>Gerenciar</strong>.</p>
+              - tipo: figura
+                imagem: tags-mentoria/1
+                formato: jpg
+                alt: Botão Gerenciar na linha de uma tag (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.5
+                    topo: 45.4
+                    largura: 8.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Gerenciar</strong>.
+          - titulo: Clique em Remover tag
+            onde: Mentorias › Tags › Gerenciar tag
+            blocos:
+              - tipo: texto
+                html: <p>No fim do painel, clique em <strong>Remover tag</strong>.</p>
+              - tipo: figura
+                imagem: tags-mentoria/3
+                formato: jpg
+                alt: Link Remover tag no fim do painel Gerenciar tag (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.12
+                    topo: 61.6
+                    largura: 8
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Remover tag</strong>.
+          - titulo: Confirme
+            onde: Mentorias › Tags › Gerenciar tag
+            blocos:
+              - tipo: texto
+                html: <p>O navegador pergunta <strong>Remover esta tag?</strong>. Clique em <strong>OK</strong>.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> confirme só se não for mais usar a tag. Para desistir, clique em <strong>Cancelar</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A tag saiu da lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como coloco uma tag num aluno?
+            html: <p>Abra o aluno na aba <strong>Alunos</strong> do programa e use <strong>Editar tags</strong>. <a href="guia:plataformas/alunos-mentoria#tags">Veja como marcar o aluno com tags</a>.</p>
+          - pergunta: Uma resposta de formulário pode dar uma tag?
+            html: <p>Sim. Nas perguntas de escolha, cada opção pode dar uma tag. <a href="guia:plataformas/formularios-mentoria">Veja os formulários da mentoria</a>.</p>
+          - pergunta: A tag vale para todos os programas?
+            html: <p>Sim. As tags são da organização, então aparecem em todas as mentorias.</p>
+relacionados:
+  - plataformas/alunos-mentoria
+  - plataformas/formularios-mentoria
+  - plataformas/abas-mentorias
+  - plataformas/criar-mentoria

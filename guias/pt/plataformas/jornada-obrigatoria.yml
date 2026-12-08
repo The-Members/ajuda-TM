@@ -1,0 +1,161 @@
+slug: plataformas/jornada-obrigatoria
+area: plataformas
+idioma: pt
+titulo: Como ligar a jornada obrigatória em um curso
+resumo: Faça o aluno seguir as aulas em ordem. Com a jornada obrigatória, cada aula só abre depois que ele conclui a anterior.
+resumo_busca: "Jornada obrigatória: ligue a chave na aba Informações do curso e clique em Salvar alterações. As aulas abrem em sequência."
+palavras_chave:
+  - jornada obrigatória
+  - jornada
+  - aulas em sequência
+  - aulas em ordem
+  - liberar aulas
+  - bloquear aulas
+  - aula bloqueada
+  - conteúdo restrito
+  - progressão
+  - trava
+  - bloqueio
+  - concluir aula anterior
+fatos:
+  - Vale para o <b>curso inteiro</b>
+  - Cada aula abre após <b>concluir a anterior</b>
+  - Fica na aba <b>Informações</b> do curso
+  - Só vale depois de <b>Salvar alterações</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar a <strong>Jornada obrigatória</strong> em um curso. Assim, o aluno só abre uma aula depois de concluir a aula anterior.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso criado. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+          - As aulas na ordem em que o aluno deve fazer. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.
+      - tipo: aviso
+        estilo: info
+        html: <p>Está criando um curso agora? A mesma chave fica em <strong>Exibir opções avançadas</strong>, na tela de criar o curso. Veja o passo <a href="guia:plataformas/criar-curso#passo-a-passo">Ligue a Jornada obrigatória</a>.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o curso
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong>, clique no curso.</p>
+              - tipo: figura
+                imagem: criar-modulo/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com a lista de cursos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.25
+                    topo: 56
+                    largura: 29.88
+                    altura: 39.4
+                legenda:
+                  - letra: A
+                    html: O curso.
+          - titulo: Clique em <strong>Informações</strong>
+            onde: Conteúdo › Curso › Informações
+            blocos:
+              - tipo: texto
+                html: <p>A página do curso abre na aba <strong>Módulos</strong>. Clique na aba <strong>Informações</strong>.</p>
+              - tipo: figura
+                imagem: criar-modulo/2
+                formato: jpg
+                alt: Página do curso na aba Módulos, com as abas Módulos, Informações e Certificado (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.5
+                    topo: 24.6
+                    largura: 7.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Informações</strong>.
+          - titulo: Ligue a chave <strong>Jornada obrigatória</strong>
+            onde: Informações › Jornada obrigatória
+            blocos:
+              - tipo: texto
+                html: <p>Role a página até <strong>Jornada obrigatória</strong>, abaixo dos banners. Clique na chave. Ligada, ela fica azul.</p>
+              - tipo: figura
+                imagem: jornada-obrigatoria/1
+                formato: jpg
+                alt: Aba Informações do curso com a chave Jornada obrigatória ligada e o botão Salvar alterações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.62
+                    topo: 51
+                    largura: 4.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "Chave <strong>Jornada obrigatória</strong>, ligada. O texto ao lado diz: “As aulas serão liberadas em sequência após a conclusão do conteúdo”."
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Informações › Salvar alterações
+            blocos:
+              - tipo: texto
+                html: "<p>A chave só vale depois que você salva. Não clique em <strong>Despublicar curso</strong>: esse botão tira o curso do ar.</p>"
+              - tipo: figura
+                imagem: jornada-obrigatoria/1
+                formato: jpg
+                alt: Aba Informações do curso com a chave Jornada obrigatória ligada e o botão Salvar alterações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 82.4
+                    largura: 19.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O curso tem jornada obrigatória. Agora o aluno precisa concluir cada aula para abrir a próxima.</p>
+  - id: aluno
+    rotulo: Na área de membros
+    titulo: O que o aluno vê
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>As aulas abrem na ordem do curso. A primeira fica livre. As outras abrem uma a uma, quando o aluno conclui a aula anterior.</p> <p>Se o aluno tenta concluir uma aula que ainda está bloqueada, aparece o aviso <strong>Esta aula está bloqueada</strong>: “Conclua as aulas anteriores para liberar esta aula.”</p> <p>Enquanto a aula está bloqueada, o aluno também não consegue comentar nem baixar os materiais dela.</p>"
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Entrei na plataforma e todas as aulas estão abertas. Está funcionando?
+            html: <p>Sim. Quem administra a plataforma vê todas as aulas liberadas. O bloqueio vale só para os alunos.</p>
+          - pergunta: Como desligo a jornada obrigatória?
+            html: "<p>Faça os mesmos passos: clique na chave para desligar e depois em <strong>Salvar alterações</strong>. As aulas voltam a ficar livres para o aluno.</p>"
+          - pergunta: Posso ligar só em alguns módulos?
+            html: <p>Não. A chave fica nas informações do curso e vale para todas as aulas dele.</p>
+relacionados:
+  - plataformas/publicar-duplicar-curso
+  - plataformas/criar-curso
+  - plataformas/criar-aula
+  - plataformas/ver-como-aluno

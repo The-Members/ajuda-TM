@@ -1,0 +1,490 @@
+slug: plataformas/criar-aula
+area: plataformas
+idioma: pt
+titulo: Como criar uma aula
+resumo: Crie uma aula de vídeo ou de texto dentro de um módulo e coloque materiais para o aluno baixar.
+resumo_busca: "Crie uma aula no botão Nova aula do módulo: nome, vídeo do ThePlayer ou link, texto, material complementar e banner."
+palavras_chave:
+  - criar aula
+  - nova aula
+  - aula
+  - vídeo
+  - upload de vídeo
+  - ThePlayer
+  - YouTube
+  - URL
+  - aula de texto
+  - editor
+  - descrição da aula
+  - material complementar
+  - anexo
+  - apostila
+  - PDF
+  - banner da aula
+  - subtítulo
+fatos:
+  - Nome com <b>3</b> a <b>190</b> letras
+  - Vídeo no ThePlayer de até <b>5GB</b>
+  - Até <b>20</b> materiais de <b>90MB</b>
+  - Banner horizontal de <b>1200x768px</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar uma aula dentro de um módulo. O exemplo usa um vídeo do <strong>ThePlayer</strong>. No fim, veja como fazer uma aula de texto ou com um link do YouTube.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso com pelo menos um módulo. <a href="guia:plataformas/criar-modulo">Veja como criar um módulo</a>.
+          - O vídeo da aula no ThePlayer, ou um arquivo de vídeo de até 5GB no seu computador. <a href="guia:plataformas/theplayer-videos">Veja como gerenciar seus vídeos no ThePlayer</a>.
+          - Uma imagem para o banner, de 1200x768px. Se não tiver, use uma cor pronta (passo 12).
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Nova aula</strong>
+            onde: Menu › Plataformas › Área de membros › Conteúdo › Curso
+            blocos:
+              - tipo: texto
+                html: <p>Abra o curso na aba <strong>Conteúdo</strong>. Na aba <strong>Módulos</strong>, clique em <strong>Nova aula</strong> no módulo que vai receber a aula.</p>
+              - tipo: figura
+                imagem: criar-aula/1
+                formato: jpg
+                alt: Página do curso na aba Módulos com o botão Nova aula em cada módulo (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.88
+                    topo: 51
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova aula</strong> do módulo.
+          - titulo: Digite o nome da aula
+            onde: Crie sua nova aula › Nome da aula
+            blocos:
+              - tipo: texto
+                html: <p>Escreva o nome em <strong>Nome da aula</strong>. Use de 3 a 190 letras. O aluno vai ver esse nome.</p>
+              - tipo: figura
+                imagem: criar-aula/2
+                formato: jpg
+                alt: Tela Crie sua nova aula com o nome e o subtítulo preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 37.6
+                    largura: 87.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome da aula</strong>.
+          - titulo: Escreva um subtítulo (opcional)
+            onde: Crie sua nova aula › Adicionar subtítulo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar subtítulo</strong> e escreva uma frase curta. Ela aparece abaixo do nome, na lista de aulas.</p>
+              - tipo: figura
+                imagem: criar-aula/2
+                formato: jpg
+                alt: Tela Crie sua nova aula com o campo Subtítulo aberto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 44.6
+                    largura: 87.62
+                    altura: 12
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar subtítulo</strong> e o campo <strong>Subtítulo</strong>.
+          - titulo: Escolha <strong>Vídeo</strong> e <strong>Upload de video</strong>
+            onde: Crie sua nova aula › Vídeo › Upload de video
+            blocos:
+              - tipo: texto
+                html: <p>Deixe marcado <strong>Vídeo</strong>. Em <strong>Selecione o formato de conteúdo</strong>, clique em <strong>Upload de video</strong>. É o vídeo guardado no ThePlayer.</p>
+              - tipo: figura
+                imagem: criar-aula/3
+                formato: jpg
+                alt: Formatos de conteúdo com Vídeo e Upload de video marcados e o quadro Upload de vídeo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 22
+                    largura: 22.12
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 30.6
+                    largura: 29.5
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 47.8
+                    largura: 87.62
+                    altura: 20.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Vídeo</strong>.
+                  - letra: B
+                    html: <strong>Upload de video</strong>.
+                  - letra: C
+                    html: Quadro <strong>Upload de vídeo</strong>.
+          - titulo: Clique em <strong>Escolha um vídeo já carregado</strong>
+            onde: Upload de vídeo › Escolha um vídeo já carregado
+            blocos:
+              - tipo: texto
+                html: <p>No quadro <strong>Upload de vídeo</strong>, clique em <strong>Escolha um vídeo já carregado</strong>. Vídeo novo? Clique em <strong>Adicione um novo</strong> e escolha o arquivo no computador.</p>
+              - tipo: figura
+                imagem: criar-aula/3
+                formato: jpg
+                alt: Quadro Upload de vídeo com as opções Escolha um vídeo já carregado e Adicione um novo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 47.8
+                    largura: 87.62
+                    altura: 20.2
+                legenda:
+                  - letra: A
+                    html: <strong>Escolha um vídeo já carregado</strong> ou <strong>Adicione um novo</strong>.
+              - tipo: aviso
+                estilo: info
+                html: "<p>Vídeo novo: o limite é 5GB ou o espaço livre do seu ThePlayer. A imagem do vídeo pode levar até 30 minutos para ficar pronta, mas você já pode continuar.</p>"
+          - titulo: Clique no vídeo da aula
+            onde: Upload de vídeo › Vídeos carregados
+            blocos:
+              - tipo: texto
+                html: <p>A lista <strong>Vídeos carregados</strong> mostra os vídeos do ThePlayer. Clique no vídeo que vai na aula. Use as setas embaixo para ver mais.</p>
+              - tipo: figura
+                imagem: criar-aula/4
+                formato: jpg
+                alt: Lista Vídeos carregados com os vídeos do ThePlayer (nomes de exemplo, imagens borradas)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.75
+                    topo: 51.8
+                    largura: 28.12
+                    altura: 19.6
+                legenda:
+                  - letra: A
+                    html: Um vídeo da lista.
+          - titulo: Confira o vídeo escolhido
+            onde: Upload de vídeo
+            blocos:
+              - tipo: texto
+                html: <p>O vídeo aparece com um sinal verde. Ele também aparece em <strong>Pré-visualização</strong>, mais abaixo na página.</p>
+              - tipo: figura
+                imagem: criar-aula/5
+                formato: jpg
+                alt: Quadro Upload de vídeo com o vídeo escolhido e o sinal verde (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.62
+                    topo: 49.8
+                    largura: 85.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: O vídeo escolhido, com o sinal verde.
+          - titulo: Escreva a descrição (opcional)
+            onde: Crie sua nova aula › Descrição da aula
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Descrição da aula</strong> para abrir o editor. Escreva o que o aluno vai aprender. Você pode usar negrito, listas, links e imagens.</p>
+              - tipo: figura
+                imagem: criar-aula/6
+                formato: jpg
+                alt: Editor da Descrição da aula aberto com um texto de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 43
+                    largura: 87.62
+                    altura: 56.8
+                legenda:
+                  - letra: A
+                    html: Editor da <strong>Descrição da aula</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Quer mais de um texto na aula, como um resumo em outra aba? <a href="guia:plataformas/multidescricao">Veja como adicionar mais descrições a uma aula</a>.</p>
+          - titulo: Coloque materiais complementares (opcional)
+            onde: Crie sua nova aula › Material complementar
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Material complementar</strong> e depois no quadro para escolher os arquivos. Cada arquivo aparece na lista abaixo.</p>
+              - tipo: figura
+                imagem: criar-aula/7
+                formato: jpg
+                alt: Material complementar aberto com um arquivo de exemplo na lista e o botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 23.2
+                    largura: 87.62
+                    altura: 21.4
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 46.8
+                    largura: 87.62
+                    altura: 11
+                legenda:
+                  - letra: A
+                    html: Quadro para adicionar os arquivos.
+                  - letra: B
+                    html: Arquivo escolhido.
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Crie sua nova aula › Próximo
+            blocos:
+              - tipo: texto
+                html: "<p>Confira os dados e clique em <strong>Próximo</strong>. A aula ainda não foi criada: falta o banner.</p>"
+              - tipo: figura
+                imagem: criar-aula/7
+                formato: jpg
+                alt: Fim do formulário com o botão Próximo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 59.4
+                    largura: 87.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+          - titulo: Envie o banner horizontal
+            onde: Edite o banner da sua aula › Upload de imagem
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Upload de imagem</strong>, clique no <strong>Banner Horizontal</strong> e escolha a imagem. Ele é obrigatório. Os outros banners são opcionais.</p>
+              - tipo: figura
+                imagem: criar-aula/8
+                formato: jpg
+                alt: Etapa Edite o banner da sua aula com os quatro banners (imagem do vídeo borrada)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52
+                    topo: 35
+                    largura: 44
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 18.12
+                    topo: 43.8
+                    largura: 24.75
+                    altura: 26
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Upload de imagem</strong>.
+                  - letra: B
+                    html: <strong>Banner Horizontal</strong> (obrigatório), 1200x768px.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Escolheu um vídeo do ThePlayer?</strong> O <strong>Banner Horizontal</strong> já vem com uma imagem do vídeo. Troque se quiser.</p>
+          - titulo: Sem imagem? Escolha uma cor
+            onde: Edite o banner da sua aula › Padrão
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Padrão</strong> e depois em uma cor de <strong>Opções</strong>. Ela vira o banner da aula.</p>
+              - tipo: figura
+                imagem: criar-aula/9
+                formato: jpg
+                alt: Aba Padrão com as cores de Opções e o botão Enviar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 35
+                    largura: 44
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 45
+                    largura: 37.75
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Padrão</strong>.
+                  - letra: B
+                    html: Cores de <strong>Opções</strong>.
+          - titulo: Clique em <strong>Enviar</strong>
+            onde: Edite o banner da sua aula › Enviar
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Enviar</strong> para criar a aula.</p>
+              - tipo: figura
+                imagem: criar-aula/9
+                formato: jpg
+                alt: Etapa do banner com o botão Enviar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.25
+                    topo: 50.8
+                    largura: 43.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Enviar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua aula está criada. O painel mostra <strong>Aula criada com sucesso</strong>. Se um produto já entrega esse módulo, a aula entra nele sozinha.</p>
+  - id: aula-texto
+    rotulo: Outra tarefa
+    titulo: Criar uma aula de texto
+    nota: "Uma aula sem vídeo: um texto, um aviso ou uma lista de materiais."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha <strong>Texto</strong> e <strong>Editor</strong>
+            onde: Crie sua nova aula › Texto › Editor
+            blocos:
+              - tipo: texto
+                html: <p>Faça os passos 1 e 2. Depois clique na aba <strong>Texto</strong> e em <strong>Editor</strong>.</p>
+              - tipo: figura
+                imagem: criar-aula/10
+                formato: jpg
+                alt: Aba Texto com o formato Editor marcado e a Descrição da aula aberta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.12
+                    topo: 22.4
+                    largura: 22.25
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 8.38
+                    topo: 30.8
+                    largura: 44
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Texto</strong>.
+                  - letra: B
+                    html: <strong>Editor</strong>.
+          - titulo: Escreva o conteúdo da aula
+            onde: Texto › Descrição da aula
+            blocos:
+              - tipo: texto
+                html: "<p>Abra <strong>Descrição da aula</strong> e escreva a aula. Aqui o texto é obrigatório: ele é o conteúdo da aula.</p>"
+              - tipo: figura
+                imagem: criar-aula/10
+                formato: jpg
+                alt: Editor da Descrição da aula com o texto de uma aula de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 45.8
+                    largura: 87.62
+                    altura: 54
+                legenda:
+                  - letra: A
+                    html: Editor da <strong>Descrição da aula</strong>.
+      - tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Agora siga do passo 9 ao 13: materiais, <strong>Próximo</strong>, banner e <strong>Enviar</strong>. O formato <strong>Arquivo PDF</strong> tem o seu próprio guia: <a href="guia:plataformas/aula-pdf-link-embed">Como criar uma aula de PDF, link externo ou embed</a>.</p>'
+  - id: video-link
+    rotulo: Outra tarefa
+    titulo: Usar um vídeo do YouTube ou de outro site
+    nota: Cole o link de um vídeo que já está na internet.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha <strong>URL</strong>
+            onde: Crie sua nova aula › Vídeo › URL
+            blocos:
+              - tipo: texto
+                html: <p>Faça os passos 1 e 2. Na aba <strong>Vídeo</strong>, clique em <strong>URL</strong>.</p>
+              - tipo: figura
+                imagem: criar-aula/11
+                formato: jpg
+                alt: Formatos de conteúdo com URL marcado e o campo do link preenchido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.5
+                    topo: 30.8
+                    largura: 29.38
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>URL</strong>.
+          - titulo: Cole o link do vídeo
+            onde: Vídeo › URL
+            blocos:
+              - tipo: texto
+                html: <p>Cole o endereço do vídeo no campo. Ele precisa começar com <strong>http://</strong> ou <strong>https://</strong>.</p>
+              - tipo: figura
+                imagem: criar-aula/11
+                formato: jpg
+                alt: Campo do link com um endereço do YouTube de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 42.4
+                    largura: 87.62
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: Campo do link do vídeo.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora siga do passo 8 ao 13. Usa <strong>Vimeo</strong>, <strong>PandaVideo</strong> ou <strong>CloudFlare</strong>? Primeiro conecte a conta em <a href="guia:plataformas/integracoes">Integrações</a>. Depois escolha o vídeo no botão com o nome dela. Vai transmitir uma live do YouTube? Veja <a href="guia:plataformas/aula-ao-vivo">Como fazer uma aula ao vivo pelo YouTube</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre material complementar e Arquivo PDF?
+            html: "<p>O <strong>Material complementar</strong> é um anexo que o aluno baixa livremente, sem proteção. Aceita até 20 arquivos de até 90MB: imagens, PDF, planilhas, documentos, apresentações, .zip e .rar. O <strong>Arquivo PDF</strong> (aba <strong>Texto</strong>) mostra o PDF dentro da aula, com proteção, e não tem vídeo.</p>"
+          - pergunta: Posso ter vídeo e texto na mesma aula?
+            html: '<p>Sim. Escolha o vídeo e escreva o texto em <strong>Descrição da aula</strong>. Mas cada aula tem um só formato: <strong>Vídeo</strong>, <strong>Texto</strong>, <strong>Avaliação</strong> ou <strong>Link externo</strong>. A avaliação pode ficar junto com um vídeo: <a href="guia:plataformas/aula-avaliacao">veja como criar uma aula de avaliação</a>.</p>'
+          - pergunta: O botão Próximo já cria a aula?
+            html: <p>Não. Ele só leva para a etapa do banner. A aula é criada quando você clica em <strong>Enviar</strong>. Use <strong>Voltar</strong> para mudar algo antes.</p>
+          - pergunta: Apareceu "Banners obrigatórios". O que faço?
+            html: <p>Falta o <strong>Banner Horizontal</strong>. Envie uma imagem ou escolha uma cor em <strong>Padrão</strong>.</p>
+relacionados:
+  - plataformas/aula-pdf-link-embed
+  - plataformas/criar-modulo
+  - plataformas/theplayer-videos
+  - plataformas/aula-avaliacao

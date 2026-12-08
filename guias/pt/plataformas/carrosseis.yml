@@ -1,0 +1,637 @@
+slug: plataformas/carrosseis
+area: plataformas
+idioma: pt
+titulo: Como criar e editar os carrosséis da vitrine
+resumo: Monte fileiras de cursos, módulos ou aulas na vitrine. Depois edite, ligue os carrosséis automáticos ou use o template Express.
+resumo_busca: Crie um carrossel em Edição › Vitrine › Novo carrossel, escolha cursos, módulos ou aulas, ajuste fontes, tamanho e Autoplay, edite pelo ⋯ e ligue os carrosséis automáticos.
+palavras_chave:
+  - carrossel
+  - carrosséis
+  - vitrine
+  - fileira
+  - novo carrossel
+  - criar carrossel
+  - editar carrossel
+  - carrossel de aulas
+  - carrossel de módulos
+  - carrossel de cursos
+  - destaque
+  - formato do banner
+  - vertical
+  - horizontal
+  - quadrado
+  - circular
+  - autoplay
+  - quantidade de itens
+  - fonte
+  - continuar assistindo
+  - em alta
+  - minha lista
+  - carrossel automático
+  - favoritos
+  - template
+  - express
+  - personalizado
+  - layout da vitrine
+fatos:
+  - Feito na plataforma do aluno, em <b>Edição › Vitrine</b>
+  - Só <b>cursos</b>, só <b>módulos</b> ou só <b>aulas</b>
+  - "<b>3</b> carrosséis automáticos: Continuar assistindo, Em alta e Minha lista"
+  - Template <b>Express</b> monta a vitrine sozinho
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um carrossel: uma fileira de cursos, módulos ou aulas na vitrine dos alunos. Depois você vê como editar, ligar os carrosséis automáticos e usar o template Express.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Cursos com módulos e aulas. <a href="guia:plataformas/criar-aula">Veja como criar uma aula</a>.
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Só um curso na vitrine? O guia <a href="guia:plataformas/vitrine-cursos">Como colocar cursos na vitrine e mudar a ordem</a> mostra o caminho curto. Aqui você vê todas as opções.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: aula-avaliacao/1
+                formato: jpg
+                alt: Plataforma do aluno com o botão Edição no canto superior direito
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Vitrine</strong>
+            onde: Plataforma do aluno › Edição › Vitrine
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito. Role até <strong>Vitrine</strong>.</p>
+              - tipo: figura
+                imagem: carrosseis/2
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Vitrine
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 51.8
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Vitrine</strong>.
+          - titulo: Clique em <strong>Novo carrossel</strong>
+            onde: Edição › Vitrine › Carrosséis
+            blocos:
+              - tipo: texto
+                html: <p>Role até <strong>Carrosséis</strong>. A lista mostra os carrosséis que já estão na vitrine.</p>
+              - tipo: figura
+                imagem: carrosseis/3
+                formato: jpg
+                alt: Seção Carrosséis da Vitrine com o botão Novo carrossel e a lista de carrosséis
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 26
+                    largura: 35
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo carrossel</strong>.
+          - titulo: Digite o nome e a descrição
+            onde: Vitrine › Novo carrossel › Dados do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>O nome aparece em cima da fileira, na vitrine. Use pelo menos 3 letras. A descrição é opcional.</p>
+              - tipo: figura
+                imagem: carrosseis/4
+                formato: jpg
+                alt: Janela Criar Carrossel na aba Dados do carrossel, com nome, descrição, tipo e formato
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 30
+                    largura: 54.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 22.62
+                    topo: 40.6
+                    largura: 54.75
+                    altura: 11.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do carrossel</strong>.
+                  - letra: B
+                    html: "<strong>Descrição</strong>: uma frase curta embaixo do nome."
+          - titulo: Escolha o tipo e o formato
+            onde: Vitrine › Novo carrossel › Dados do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tipo de carrossel</strong>, marque <strong>Comum</strong> ou <strong>Destaque</strong>. Depois clique no formato das capas.</p>
+              - tipo: figura
+                imagem: carrosseis/4
+                formato: jpg
+                alt: Janela Criar Carrossel na aba Dados do carrossel, com nome, descrição, tipo e formato
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 57
+                    largura: 16.5
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 22.62
+                    topo: 62.6
+                    largura: 54.75
+                    altura: 17.6
+                legenda:
+                  - letra: A
+                    html: <strong>Comum</strong> ou <strong>Destaque</strong>. Destaque mostra capas maiores.
+                  - letra: B
+                    html: "Formato das capas. Em <strong>Comum</strong>: horizontal, vertical, quadrado ou círculo. Em <strong>Destaque</strong>: dois formatos grandes."
+          - titulo: Clique em <strong>Próximo</strong>
+            onde: Vitrine › Novo carrossel › Dados do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>A janela passa para a aba <strong>Conteúdo do carrossel</strong>. Nada é salvo ainda.</p>
+              - tipo: figura
+                imagem: carrosseis/4
+                formato: jpg
+                alt: Janela Criar Carrossel na aba Dados do carrossel, com nome, descrição, tipo e formato
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.88
+                    topo: 86.6
+                    largura: 8.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Próximo</strong>.
+          - titulo: Escolha o que entra no carrossel
+            onde: Vitrine › Novo carrossel › Conteúdo do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Apenas cursos</strong>, <strong>Apenas módulos</strong> ou <strong>Apenas aulas</strong>. Um carrossel mostra só um tipo de conteúdo.</p>
+              - tipo: texto
+                html: "<p>Para módulos e aulas, escolha também como selecionar: <strong>Selecionar por curso</strong> (ou <strong>Selecionar por módulo</strong>) traz tudo de uma vez. <strong>Personalizado</strong> deixa você marcar um por um.</p>"
+              - tipo: figura
+                imagem: carrosseis/5
+                formato: jpg
+                alt: Aba Conteúdo do carrossel com Apenas aulas, Personalizado e a lista de aulas aberta (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.88
+                    topo: 24.6
+                    largura: 18.5
+                    altura: 12.2
+                  - letra: B
+                    esquerda: 49.5
+                    topo: 37.2
+                    largura: 27.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Apenas aulas</strong>: aqui, um carrossel de aulas."
+                  - letra: B
+                    html: "<strong>Personalizado</strong>: você escolhe cada aula."
+          - titulo: Marque os conteúdos
+            onde: Vitrine › Novo carrossel › Conteúdo do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Abra a lista e marque cada item. Os marcados aparecem no campo, em cima da lista. Use <strong>Buscar</strong> para achar um item pelo nome.</p>
+              - tipo: figura
+                imagem: carrosseis/5
+                formato: jpg
+                alt: Aba Conteúdo do carrossel com Apenas aulas, Personalizado e a lista de aulas aberta (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 43.8
+                    largura: 54.75
+                    altura: 51.4
+                legenda:
+                  - letra: A
+                    html: "Lista de aulas: marque as que entram no carrossel."
+          - titulo: Ajuste as fontes, se quiser
+            onde: Vitrine › Novo carrossel › Edição avançada
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Edição avançada</strong>. Escolha <strong>Família</strong>, <strong>Peso da fonte</strong> e <strong>Tamanho</strong> do nome e da descrição. A prévia em cima de cada linha mostra o resultado.</p>
+              - tipo: figura
+                imagem: carrosseis/6
+                formato: jpg
+                alt: Aba Edição avançada com as fontes do nome e da descrição do carrossel
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 41.2
+                    largura: 40.88
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 22.62
+                    topo: 66.8
+                    largura: 40.88
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Fonte do <strong>Nome do carrossel</strong>.
+                  - letra: B
+                    html: Fonte da <strong>Descrição do carrossel</strong>.
+          - titulo: Ajuste o tamanho das capas e o <strong>Autoplay</strong>
+            onde: Vitrine › Novo carrossel › Edição avançada
+            blocos:
+              - tipo: texto
+                html: <p>Role a janela até o fim. Em <strong>Quantidade de itens na visão do carrossel</strong>, digite quantas capas aparecem de uma vez. Menos itens deixam as capas maiores. Deixe <strong>0</strong> para a plataforma decidir.</p>
+              - tipo: texto
+                html: <p>Ligue <strong>Autoplay</strong> para a fileira passar sozinha. Em <strong>Tempo do autoplay em segundos</strong>, digite o intervalo.</p>
+              - tipo: figura
+                imagem: carrosseis/7
+                formato: jpg
+                alt: Fim da aba Edição avançada com a quantidade de itens, o Autoplay e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.62
+                    topo: 54.6
+                    largura: 26.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 22.62
+                    topo: 69
+                    largura: 26.38
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 51.12
+                    topo: 69
+                    largura: 26.25
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 22.62
+                    topo: 76.2
+                    largura: 12.88
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: Itens de uma vez no celular (<strong>mobile</strong>).
+                  - letra: B
+                    html: Itens de uma vez no computador.
+                  - letra: C
+                    html: <strong>Tempo do autoplay em segundos</strong>.
+                  - letra: D
+                    html: Chave <strong>Autoplay</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Vitrine › Novo carrossel
+            blocos:
+              - tipo: texto
+                html: <p>O carrossel só é salvo aqui. A mensagem <strong>Carrossel criado com sucesso!</strong> confirma.</p>
+              - tipo: figura
+                imagem: carrosseis/7
+                formato: jpg
+                alt: Fim da aba Edição avançada com a quantidade de itens, o Autoplay e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.88
+                    topo: 83.2
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> sem nome ou sem nenhum conteúdo marcado, o carrossel não é salvo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O carrossel aparece na vitrine dos alunos e na lista <strong>Carrosséis</strong>.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Editar um carrossel
+    nota: Mude o nome, o formato ou coloque conteúdos novos num carrossel que já existe.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique nos <strong>⋯</strong> do carrossel
+            onde: Edição › Vitrine › Carrosséis
+            blocos:
+              - tipo: texto
+                html: <p>Na lista <strong>Carrosséis</strong>, ache o carrossel e clique nos três pontos da linha.</p>
+              - tipo: figura
+                imagem: carrosseis/8
+                formato: jpg
+                alt: "Lista Carrosséis com o menu de um carrossel aberto: Editar, Remover e Despublicar"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.62
+                    topo: 21.2
+                    largura: 18.25
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 94.25
+                    topo: 37.2
+                    largura: 3.12
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>, no menu que abre.
+                  - letra: B
+                    html: Três pontos do carrossel.
+          - titulo: Clique em <strong>Editar</strong>
+            onde: Vitrine › Carrosséis › ⋯ › Editar
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Editar carrossel</strong> abre com as mesmas três abas da criação, já preenchidas.</p>
+              - tipo: figura
+                imagem: carrosseis/8
+                formato: jpg
+                alt: "Lista Carrosséis com o menu de um carrossel aberto: Editar, Remover e Despublicar"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.62
+                    topo: 21.2
+                    largura: 18.25
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Mude o que precisar
+            onde: Vitrine › Editar carrossel › Conteúdo do carrossel
+            blocos:
+              - tipo: texto
+                html: <p>Para colocar aulas ou módulos novos, abra <strong>Conteúdo do carrossel</strong> e marque os itens na lista. Para tirar um item, clique no <strong>x</strong> dele.</p>
+              - tipo: figura
+                imagem: carrosseis/9
+                formato: jpg
+                alt: Janela Editar carrossel na aba Conteúdo do carrossel, com os módulos já escolhidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40.5
+                    topo: 17.2
+                    largura: 19
+                    altura: 7
+                  - letra: B
+                    esquerda: 23.38
+                    topo: 45.4
+                    largura: 50.75
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Conteúdo do carrossel</strong>.
+                  - letra: B
+                    html: Conteúdos do carrossel. O <strong>x</strong> tira um item.
+              - tipo: aviso
+                estilo: info
+                html: <p>Aula ou módulo novo no curso? Com <strong>Personalizado</strong>, ele só entra no carrossel quando você o marca aqui.</p>
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Vitrine › Editar carrossel
+            blocos:
+              - tipo: texto
+                html: <p>A mensagem <strong>Carrossel atualizado com sucesso!</strong> confirma.</p>
+              - tipo: figura
+                imagem: carrosseis/9
+                formato: jpg
+                alt: Janela Editar carrossel na aba Conteúdo do carrossel, com os módulos já escolhidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.88
+                    topo: 58.4
+                    largura: 7.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A vitrine mostra o carrossel com as mudanças.</p>
+  - id: automaticos
+    rotulo: Outra tarefa
+    titulo: Ligar os carrosséis automáticos
+    nota: Fileiras que a plataforma monta sozinha para cada aluno.
+    blocos:
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Importante:</strong> estas chaves salvam na hora em que você clica. Não há botão Salvar.</p>
+      - tipo: passos
+        itens:
+          - titulo: Ligue <strong>Continuar assistindo</strong>
+            onde: Edição › Vitrine › Tipos de carrossel › Continuar assistindo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tipos de carrossel</strong>, na aba <strong>Continuar assistindo</strong>, ligue uma ou mais chaves. Cada uma cria uma fileira com o que o aluno abriu por último:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - '<strong>Cursos</strong>: fileira "Últimos conteúdos acessados".'
+                  - '<strong>Módulos</strong>: fileira "Continuar playlist".'
+                  - '<strong>Aulas</strong>: fileira "Continuar assistindo".'
+              - tipo: figura
+                imagem: carrosseis/10
+                formato: jpg
+                alt: Tipos de carrossel na aba Continuar assistindo, com as chaves Cursos, Módulos e Aulas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 64.8
+                    largura: 15.5
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 71.8
+                    largura: 9.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Continuar assistindo</strong>.
+                  - letra: B
+                    html: Chaves <strong>Cursos</strong>, <strong>Módulos</strong> e <strong>Aulas</strong>.
+          - titulo: Ligue <strong>Em alta</strong>
+            onde: Edição › Vitrine › Tipos de carrossel › Em alta
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Em alta</strong> e ligue <strong>Aulas</strong>. A fileira mostra as aulas mais vistas da sua plataforma.</p>
+              - tipo: figura
+                imagem: carrosseis/11
+                formato: jpg
+                alt: Tipos de carrossel na aba Em alta, com a chave Aulas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.5
+                    topo: 64.8
+                    largura: 7.88
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 71.8
+                    largura: 7.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Em alta</strong>.
+                  - letra: B
+                    html: Chave <strong>Aulas</strong>.
+          - titulo: Ligue <strong>Minha lista</strong>
+            onde: Edição › Vitrine › Tipos de carrossel › Minha lista
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Minha lista</strong> e ligue <strong>Aulas</strong>. A fileira mostra as aulas que o aluno favoritou.</p>
+              - tipo: figura
+                imagem: carrosseis/12
+                formato: jpg
+                alt: Tipos de carrossel na aba Minha lista, com a chave Aulas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.38
+                    topo: 64.8
+                    largura: 9.75
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 64.25
+                    topo: 71.8
+                    largura: 7.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Minha lista</strong>.
+                  - letra: B
+                    html: Chave <strong>Aulas</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os carrosséis automáticos entram na lista <strong>Carrosséis</strong> com um ⓘ. Você não muda o conteúdo deles, só a posição na vitrine.</p>
+  - id: express
+    rotulo: Outra tarefa
+    titulo: Usar o template Express
+    nota: Deixe a plataforma montar a vitrine a partir dos seus cursos.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a lista <strong>Template</strong>
+            onde: Edição › Vitrine › Tipos de carrossel › Template
+            blocos:
+              - tipo: texto
+                html: <p>No topo da Vitrine, clique em <strong>Template</strong>. Há dois modelos:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - "<strong>Personalizado</strong>: o padrão. Você monta cada carrossel, como neste guia."
+                  - "<strong>Express</strong>: o aluno escolhe um curso e vê a tela dele. O banner do topo é o banner do curso. Cada módulo vira um carrossel, com as aulas embaixo."
+              - tipo: figura
+                imagem: carrosseis/13
+                formato: jpg
+                alt: Lista Template aberta com as opções Express e Personalizado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 21.6
+                    largura: 36.25
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 63
+                    topo: 27.4
+                    largura: 36.25
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Template</strong>.
+                  - letra: B
+                    html: <strong>Express</strong> e <strong>Personalizado</strong>.
+          - titulo: Clique em <strong>Express</strong>
+            onde: Edição › Vitrine › Tipos de carrossel › Template
+            blocos:
+              - tipo: texto
+                html: <p>A troca vale na hora para todos os alunos. A <strong>Pré-visualização</strong> mostra o novo visual. Para voltar, escolha <strong>Personalizado</strong>.</p>
+              - tipo: figura
+                imagem: carrosseis/13
+                formato: jpg
+                alt: Lista Template aberta com as opções Express e Personalizado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63
+                    topo: 27.8
+                    largura: 36.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Express</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Com <strong>Express</strong>, as abas de carrosséis automáticos somem da Vitrine. Elas voltam quando você escolhe <strong>Personalizado</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A vitrine passa a ser montada a partir dos seus cursos e módulos.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O carrossel não salva. O que falta?
+            html: <p>Ele precisa de um nome com pelo menos 3 letras e de pelo menos um conteúdo marcado em <strong>Conteúdo do carrossel</strong>.</p>
+          - pergunta: Posso misturar cursos e aulas no mesmo carrossel?
+            html: <p>Não. Cada carrossel mostra só cursos, só módulos ou só aulas. Crie um carrossel para cada tipo.</p>
+          - pergunta: Como tiro um carrossel da vitrine sem apagar?
+            html: <p>Nos <strong>⋯</strong> do carrossel, clique em <strong>Despublicar</strong>. Ele fica na lista com a marca <strong>Não publicado</strong>. <strong>Remover</strong> apaga o carrossel.</p>
+          - pergunta: Posso escolher o que aparece em Continuar assistindo, Em alta ou Minha lista?
+            html: <p>Não. Essas fileiras mudam sozinhas, conforme o que cada aluno assiste e favorita. Você só liga, desliga e muda a posição delas.</p>
+relacionados:
+  - plataformas/banners-principais
+  - plataformas/vitrine-cursos
+  - plataformas/vitrine-menu-cabecalho-rodape
+  - plataformas/ver-como-aluno

@@ -1,0 +1,433 @@
+slug: produtos/editar-desativar-excluir-produto
+area: produtos
+idioma: pt
+titulo: Como editar, desativar ou excluir um produto
+resumo: Abra um produto para mudar o que precisar. Veja também como tirar um produto do ar por um tempo, como excluir de vez e o que faz o Cancelar do menu.
+resumo_busca: Edite um produto pelo botão Editar e salve. No menu ⋯, desative ou ative de novo. Em Configurações, exclua digitando EXCLUIR. Cancelar não tem volta.
+palavras_chave:
+  - editar produto
+  - alterar produto
+  - mudar nome do produto
+  - desativar produto
+  - inativar produto
+  - produto inativo
+  - ativar produto
+  - reativar produto
+  - excluir produto
+  - apagar produto
+  - deletar produto
+  - cancelar produto
+  - produto cancelado
+  - salvar produto
+fatos:
+  - Mudanças só valem depois de <b>Salvar produto</b>
+  - "<b>Desativar</b> tem volta: use <b>Ativar</b>"
+  - Para excluir, digite <b>EXCLUIR</b>
+  - <b>Cancelar</b> não tem volta
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir um produto, mudar o que precisar e salvar. Depois, vai ver como desativar, ativar de novo, excluir ou cancelar um produto.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Produtos</strong>
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique no ícone de caixa. A lista dos seus produtos abre.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/1
+                formato: jpg
+                alt: Tela Produtos com a lista de produtos e o ícone Produtos destacado no menu (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.62
+                    topo: 31.4
+                    largura: 3.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Produtos</strong>, no menu da esquerda.
+          - titulo: Clique em <strong>Editar</strong> no produto
+            onde: Produtos › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Procure o produto na lista e clique em <strong>Editar</strong>, na linha dele.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/1
+                formato: jpg
+                alt: Lista de produtos com o botão Editar do primeiro produto destacado (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.62
+                    topo: 59
+                    largura: 6
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong> abre a página do produto.
+          - titulo: Clique na aba do que você quer mudar
+            onde: Produto › Ofertas · Configurações · Entregáveis · Mentorias · Afiliados
+            blocos:
+              - tipo: texto
+                html: <p>Cada aba muda uma parte do produto. Preço e formas de pagamento ficam em <a href="guia:produtos/ofertas">Ofertas</a>. Nome, descrição, e-mails, suporte e pixel ficam em <a href="guia:produtos/configuracoes-produto">Configurações</a>. O que o aluno recebe fica em <a href="guia:produtos/entregaveis">Entregáveis</a> e <a href="guia:produtos/mentorias-produto">Mentorias</a>.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/2
+                formato: jpg
+                alt: Página do produto com as abas Ofertas, Configurações, Entregáveis, Mentorias e Afiliados e a aba Configurações aberta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.75
+                    topo: 23.8
+                    largura: 39.5
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: As abas <strong>Ofertas</strong>, <strong>Configurações</strong>, <strong>Entregáveis</strong>, <strong>Mentorias</strong> e <strong>Afiliados</strong>.
+          - titulo: Faça a mudança
+            onde: Produto › Configurações › Informações básicas do produto
+            blocos:
+              - tipo: texto
+                html: <p>Por exemplo, na aba <strong>Configurações</strong>, mude o <strong>Nome do Produto</strong> ou a <strong>Descrição</strong>.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/2
+                formato: jpg
+                alt: Aba Configurações com os campos Nome do Produto e Descrição destacados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.38
+                    topo: 67.8
+                    largura: 79.75
+                    altura: 23.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do Produto</strong> e <strong>Descrição</strong>.
+          - titulo: Clique em <strong>Salvar produto</strong>
+            onde: Produto › Configurações › Salvar produto
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no fim da aba. Role a página até ele.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/3
+                formato: jpg
+                alt: Fim da aba Configurações com os botões Excluir produto e Salvar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.38
+                    topo: 88.2
+                    largura: 16.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar produto</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Atenção:</strong> se você sair da página sem salvar, as mudanças se perdem.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem “Produto atualizado com sucesso!” e o produto já está com as mudanças.</p>
+  - id: desativar
+    rotulo: Outra tarefa
+    titulo: Desativar um produto
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Desative um produto para deixá-lo <strong>Inativo</strong> por um tempo. Você continua tendo acesso a ele e pode ativá-lo de novo quando quiser.</p>
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu <strong>⋯</strong> e clique em <strong>Desativar</strong>
+            onde: Produtos › ⋯ › Desativar
+            blocos:
+              - tipo: texto
+                html: <p>O botão <strong>⋯</strong> fica ao lado de <strong>Editar</strong>, na linha do produto.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/4
+                formato: jpg
+                alt: Menu ⋯ aberto com Copiar link do checkout, Ver vendas do produto, Duplicar produto, Desativar e Cancelar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.25
+                    topo: 59
+                    largura: 3.75
+                    altura: 6
+                  - letra: B
+                    esquerda: 72.12
+                    topo: 80.8
+                    largura: 18.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋯</strong>.
+                  - letra: B
+                    html: <strong>Desativar</strong>.
+          - titulo: Clique em <strong>Desativar</strong> para confirmar
+            onde: Produtos › ⋯ › Desativar › Desativar produto
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Desativar produto</strong> pede uma confirmação. Para desistir, clique em <strong>Voltar</strong>.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/5
+                formato: jpg
+                alt: Janela Desativar produto com os botões Voltar e Desativar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.12
+                    topo: 40.2
+                    largura: 34.12
+                    altura: 25.8
+                  - letra: B
+                    esquerda: 59.12
+                    topo: 55.8
+                    largura: 8.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: A janela <strong>Desativar produto</strong>.
+                  - letra: B
+                    html: <strong>Desativar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O <strong>Status</strong> do produto muda para <strong>Inativo</strong>.</p>
+  - id: ativar
+    rotulo: Outra tarefa
+    titulo: Ativar um produto de novo
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no filtro <strong>Inativos</strong>
+            onde: Produtos › Inativos
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra só os produtos desativados.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/6
+                formato: jpg
+                alt: Lista filtrada por Inativos, com um produto Inativo e o menu ⋯ aberto mostrando Ativar (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 48.75
+                    topo: 43
+                    largura: 8.38
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 75.38
+                    topo: 60
+                    largura: 5.38
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: Filtro <strong>Inativos</strong>.
+                  - letra: B
+                    html: O status <strong>Inativo</strong>.
+          - titulo: Abra o menu <strong>⋯</strong> e clique em <strong>Ativar</strong>
+            onde: Produtos › ⋯ › Ativar
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Ativar produto</strong>. Clique em <strong>Ativar</strong> para confirmar.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/6
+                formato: jpg
+                alt: Menu ⋯ de um produto inativo com a opção Ativar destacada (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 72.12
+                    topo: 80.8
+                    largura: 18.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar</strong>, no lugar de <strong>Desativar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O produto volta a ficar <strong>Ativo</strong>.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Excluir um produto
+    nota: null
+    blocos:
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Atenção:</strong> excluir não tem volta. Os alunos perdem o acesso que vinha desse produto. Se quiser só parar por um tempo, <a href="#desativar">desative o produto</a>.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Excluir produto</strong>
+            onde: Produtos › Editar › Configurações › Excluir produto
+            blocos:
+              - tipo: texto
+                html: <p>Abra o produto, clique na aba <strong>Configurações</strong> e role até o fim.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/3
+                formato: jpg
+                alt: Fim da aba Configurações com o botão Excluir produto destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.5
+                    topo: 88.2
+                    largura: 16.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir produto</strong>.
+          - titulo: Digite <strong>EXCLUIR</strong> no campo
+            onde: Excluir produto › Você tem certeza que quer excluir este produto?
+            blocos:
+              - tipo: texto
+                html: <p>Escreva a palavra em letras maiúsculas. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/7
+                formato: jpg
+                alt: Janela Você tem certeza que quer excluir este produto? com EXCLUIR digitado no campo e os botões Cancelar e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.62
+                    topo: 52.8
+                    largura: 37.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo de confirmação, com <strong>EXCLUIR</strong>.
+          - titulo: Clique em <strong>Excluir</strong>
+            onde: Excluir produto › Excluir
+            blocos:
+              - tipo: texto
+                html: <p>O botão só funciona depois que a palavra está certa no campo.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/7
+                formato: jpg
+                alt: Janela de exclusão com o botão Excluir destacado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52
+                    topo: 61.8
+                    largura: 18.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem “Produto apagado com sucesso” e o produto sai da sua lista.</p>
+  - id: cancelar
+    rotulo: Outra tarefa
+    titulo: Cancelar um produto
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>No menu <strong>⋯</strong>, <strong>Cancelar</strong> não fecha o menu: ele cancela o produto para sempre. Para fechar o menu, aperte <strong>Esc</strong> ou clique fora dele.</p>"
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu <strong>⋯</strong> e clique em <strong>Cancelar</strong>
+            onde: Produtos › ⋯ › Cancelar
+            blocos:
+              - tipo: texto
+                html: <p>Faça isso só se tiver certeza.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/4
+                formato: jpg
+                alt: Menu ⋯ aberto com a opção Cancelar destacada (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.25
+                    topo: 59
+                    largura: 3.75
+                    altura: 6
+                  - letra: B
+                    esquerda: 72.12
+                    topo: 85.8
+                    largura: 18.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>⋯</strong>.
+                  - letra: B
+                    html: <strong>Cancelar</strong>.
+          - titulo: Clique em <strong>Confirmar</strong>
+            onde: Produtos › ⋯ › Cancelar › Cancelar produto
+            blocos:
+              - tipo: texto
+                html: <p>Leia o aviso da janela <strong>Cancelar produto</strong>. Para desistir, clique em <strong>Voltar</strong>.</p>
+              - tipo: figura
+                imagem: editar-desativar-excluir-produto/8
+                formato: jpg
+                alt: Janela Cancelar produto com o aviso de que a ação é irreversível e os botões Voltar e Confirmar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.12
+                    topo: 39
+                    largura: 34.12
+                    altura: 28.4
+                  - letra: B
+                    esquerda: 58.75
+                    topo: 57
+                    largura: 8.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "O aviso: o produto fica na lista, mas não dá mais para editar nem excluir."
+                  - letra: B
+                    html: <strong>Confirmar</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Atenção:</strong> cancelar não tem volta. O produto fica na lista com o status <strong>Cancelado</strong>, e o botão <strong>⋯</strong> dele deixa de funcionar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O produto aparece como <strong>Cancelado</strong> na lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre desativar, excluir e cancelar?
+            html: "<p><strong>Desativar</strong> deixa o produto <strong>Inativo</strong>, e você pode ativá-lo de novo. <strong>Excluir</strong> apaga o produto da sua lista. <strong>Cancelar</strong> deixa o produto na lista, mas trava para sempre: não dá mais para editar nem excluir.</p>"
+          - pergunta: Posso trocar o checkout de um produto?
+            html: <p>Não. O campo <strong>Checkout</strong> não muda depois que o produto é criado. Para usar outro checkout, <a href="guia:produtos/criar-produto">crie um novo produto</a>.</p>
+          - pergunta: Onde mudo o preço do produto?
+            html: <p>O preço fica nas ofertas do produto. Veja <a href="guia:produtos/ofertas">como criar e editar uma oferta</a>.</p>
+          - pergunta: Não acho um produto que desativei. Onde ele está?
+            html: <p>Na lista de produtos, clique no filtro <strong>Inativos</strong> ou em <strong>Todos</strong>.</p>
+relacionados:
+  - produtos/configuracoes-produto
+  - produtos/lista-produtos
+  - produtos/ofertas
+  - produtos/entregaveis

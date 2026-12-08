@@ -1,0 +1,314 @@
+slug: plataformas/area-de-membros
+area: plataformas
+idioma: pt
+titulo: Como usar a Área de membros
+resumo: A Área de membros é onde ficam seus cursos e seus alunos. Conheça cada aba e o que fazer nela.
+resumo_busca: "As 6 abas da Área de membros: conteúdo, alunos, configurações, relatórios, avaliações e ferramentas."
+palavras_chave:
+  - área de membros
+  - cursos
+  - alunos
+  - configurações
+  - relatórios
+  - avaliações
+  - ferramentas
+  - importar csv
+  - integrações
+  - webhooks
+fatos:
+  - <b>6</b> abas
+  - Cursos ficam em <b>Conteúdo</b>
+  - Alunos ficam em <b>Alunos</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a sua Área de membros e passar por cada aba.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a Área de membros
+            onde: Menu › Plataformas › Área de membros › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Área de membros</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Cartão Área de membros com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 46.4
+                    largura: 6.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Abrir</strong>.
+          - titulo: Veja seus cursos na aba <strong>Conteúdo</strong>
+            onde: Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Cada cartão é um curso. Clique em <strong>Novo curso</strong> para criar outro. Veja <a href="guia:plataformas/criar-curso">como criar um curso</a>.</p>
+              - tipo: figura
+                imagem: area-de-membros/1
+                formato: jpg
+                alt: Aba Conteúdo com o cartão Novo curso e cursos publicados (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6
+                    topo: 23.6
+                    largura: 43.5
+                    altura: 6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 47.4
+                    largura: 23.5
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 68
+                    topo: 47.6
+                    largura: 30
+                    altura: 6.8
+                  - letra: D
+                    esquerda: 6.38
+                    topo: 55.8
+                    largura: 30
+                    altura: 39.4
+                  - letra: E
+                    esquerda: 37.25
+                    topo: 55.8
+                    largura: 29.88
+                    altura: 39.4
+                legenda:
+                  - letra: A
+                    html: As 6 abas da Área de membros.
+                  - letra: B
+                    html: <strong>Buscar curso</strong> pelo nome.
+                  - letra: C
+                    html: Ordem da lista e jeito de ver (grade ou lista).
+                  - letra: D
+                    html: "<strong>Novo curso</strong>: cria um curso."
+                  - letra: E
+                    html: Um curso. Mostra módulos, aulas e alunos.
+          - titulo: Cuide dos alunos na aba <strong>Alunos</strong>
+            onde: Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Novo</strong> para adicionar um aluno. Para vários, use <strong>Importar de CSV</strong>.</p>
+              - tipo: figura
+                imagem: area-de-membros/2
+                formato: jpg
+                alt: Aba Alunos com a lista de alunos (dados de exemplo) e os botões Importar de CSV e Novo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 33.2
+                    largura: 19.75
+                    altura: 47.6
+                  - letra: B
+                    esquerda: 75.88
+                    topo: 36.6
+                    largura: 12
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 88.12
+                    topo: 36.6
+                    largura: 8
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 29
+                    topo: 52.2
+                    largura: 67.12
+                    altura: 6.6
+                  - letra: E
+                    esquerda: 91.25
+                    topo: 66.8
+                    largura: 3.62
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: "Outras listas: <strong>Convites</strong>, <strong>Comentários</strong>, <strong>Dúvidas</strong>, <strong>Suporte</strong> e mais."
+                  - letra: B
+                    html: "<strong>Importar de CSV</strong>: adiciona vários alunos de uma vez."
+                  - letra: C
+                    html: "<strong>Novo</strong>: adiciona um aluno."
+                  - letra: D
+                    html: Busca por nome, email ou CPF.
+                  - letra: E
+                    html: "Engrenagem: abre as opções daquele aluno."
+          - titulo: Ajuste a plataforma na aba <strong>Configurações</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: '<p>No menu da esquerda, escolha o que quer ajustar. Exemplo: <strong>Domínios</strong> ou <strong>Email de boas-vindas</strong>. Veja <a href="guia:plataformas/integracoes">como conectar uma integração</a>.</p>'
+              - tipo: figura
+                imagem: area-de-membros/3
+                formato: jpg
+                alt: Aba Configurações com o menu de opções e a lista de integrações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 33.2
+                    largura: 19.75
+                    altura: 47.6
+                  - letra: B
+                    esquerda: 28.62
+                    topo: 47.2
+                    largura: 67.75
+                    altura: 52.8
+                legenda:
+                  - letra: A
+                    html: "Opções: <strong>Integrações</strong>, <strong>Multi-idiomas</strong>, <strong>Domínios</strong>, <strong>Tokens</strong>, <strong>Email de boas-vindas</strong>, <strong>Senha padrão</strong>, <strong>Primeiro acesso</strong> e <strong>Marca d'água dos PDFs</strong>."
+                  - letra: B
+                    html: Ferramentas que você pode conectar, como meios de pagamento e plataformas de vídeo.
+          - titulo: Baixe dados na aba <strong>Relatórios</strong>
+            onde: Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Escolha um relatório e clique em <strong>Abrir</strong>. Você vê o resultado antes de baixar. <a href="guia:plataformas/relatorios">Veja como encontrar e baixar um relatório</a>. Veja também <a href="guia:primeiros-passos/metricas">onde ver as métricas do seu negócio</a>.</p>
+              - tipo: figura
+                imagem: area-de-membros/4
+                formato: jpg
+                alt: Central de Relatórios com busca, filtros por tipo e cartões de relatório
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 43.6
+                    largura: 27.88
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 58.6
+                    largura: 33.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 60.88
+                    topo: 58.6
+                    largura: 37.12
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 6.38
+                    topo: 82.2
+                    largura: 30.38
+                    altura: 17.8
+                legenda:
+                  - letra: A
+                    html: <strong>Catálogo</strong>, <strong>Modelos salvos</strong> e <strong>Envio automático</strong>.
+                  - letra: B
+                    html: Busca de relatório.
+                  - letra: C
+                    html: "Tipos: <strong>Consumo</strong>, <strong>Avaliações</strong>, <strong>Alunos</strong> e <strong>Comunidade</strong>."
+                  - letra: D
+                    html: "Um relatório. Exemplo: <strong>Progresso nas aulas</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p>Os números se atualizam a cada poucos minutos.</p>
+          - titulo: Veja as respostas na aba <strong>Avaliações</strong>
+            onde: Área de membros › Avaliações
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Ver respostas</strong> na avaliação que você quer ver. <a href="guia:plataformas/avaliacoes">Veja como ver e corrigir as respostas</a>.</p>
+              - tipo: figura
+                imagem: area-de-membros/5
+                formato: jpg
+                alt: Aba Avaliações com a lista de avaliações (nomes de exemplo), status e o botão Ver respostas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.75
+                    topo: 53.6
+                    largura: 30
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 71
+                    topo: 62.8
+                    largura: 9.25
+                    altura: 5.2
+                  - letra: C
+                    esquerda: 81.75
+                    topo: 62.2
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Busca pelo nome da avaliação.
+                  - letra: B
+                    html: "Status: <strong>ativa</strong> ou <strong>inativa</strong>."
+                  - letra: C
+                    html: <strong>Ver respostas</strong> dos alunos.
+          - titulo: Use os extras na aba <strong>Ferramentas</strong>
+            onde: Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Clique no cartão da ferramenta que você quer usar.</p>
+              - tipo: figura
+                imagem: area-de-membros/6
+                formato: jpg
+                alt: Aba Ferramentas com os cartões Anúncios de upselling, Notificação de app e Webhooks
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                  - letra: B
+                    esquerda: 37
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                  - letra: C
+                    esquerda: 67.62
+                    topo: 34.4
+                    largura: 30.38
+                    altura: 18.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Anúncios de upselling</strong>: mostre outros produtos seus aos alunos."
+                  - letra: B
+                    html: "<strong>Notificação de app</strong>: envie avisos no aplicativo."
+                  - letra: C
+                    html: "<strong>Webhooks</strong>: avise outros sistemas quando algo acontece."
+              - tipo: aviso
+                estilo: info
+                html: <p>O que cada ferramenta mostra fica no guia <a href="guia:plataformas/ferramentas">Como usar a aba Ferramentas</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você conhece todas as abas da sua Área de membros.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como vejo a plataforma como o aluno vê?
+            html: <p>Clique no endereço abaixo do nome da plataforma, no topo da página.</p>
+          - pergunta: Onde encontro ajuda sobre aulas e certificados?
+            html: <p>Na aba <strong>Conteúdo</strong>, use os links <strong>Como criar uma aula?</strong> e <strong>Como configurar o certificado?</strong>. Os passos completos estão nos guias <a href="guia:plataformas/criar-aula">Como criar uma aula</a> e <a href="guia:plataformas/certificado-curso">Como criar o certificado do curso</a>.</p>
+relacionados:
+  - plataformas/criar-curso
+  - plataformas/adicionar-alunos
+  - plataformas/menu-alunos
+  - plataformas/visao-geral

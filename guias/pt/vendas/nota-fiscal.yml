@@ -1,0 +1,329 @@
+slug: vendas/nota-fiscal
+area: vendas
+idioma: pt
+titulo: Como emitir nota fiscal automática nas suas vendas
+resumo: Ligue o checkout ao seu emissor de nota fiscal, como Notazz, Spedy ou eNotas. A cada venda paga, o emissor recebe os dados e emite a nota.
+resumo_busca: Copie a URL de webhook do seu emissor de nota fiscal e crie um webhook em Vendas › Ferramentas › Webhooks com o evento Aprovada. Depois, confira o envio no pedido.
+palavras_chave:
+  - nota fiscal
+  - emitir nota fiscal
+  - nota fiscal automática
+  - nfs-e
+  - nfe
+  - emissor de nota fiscal
+  - notazz
+  - spedy
+  - enotas
+  - webhook
+  - integração
+  - venda aprovada
+fatos:
+  - A nota é emitida pelo <b>seu emissor</b>
+  - Notazz tem integração pronta com a <b>The Members</b>
+  - "Use o evento <b>Aprovada</b>: a venda foi paga"
+  - Confira o envio na aba <b>Histórico</b> do pedido
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um webhook no checkout que avisa o seu emissor de nota fiscal a cada venda paga. Um webhook é um aviso automático que o checkout manda para outro sistema.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma conta no seu emissor de nota fiscal, com a sua empresa cadastrada.
+          - Produtos à venda no checkout da TheMembers.
+          - Se nunca criou um webhook, <a href="guia:vendas/webhooks-checkout">veja antes como criar um webhook no checkout</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: No seu emissor, copie a URL de webhook
+            onde: No seu emissor › Integrações
+            blocos:
+              - tipo: texto
+                html: <p>Entre no seu emissor e crie a integração com a TheMembers ou uma integração por <strong>webhook</strong>. O emissor mostra um endereço que começa com <strong>https://</strong>. Copie esse endereço.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Não sabe onde fica? <a href="#emissores">Veja onde achar a URL no seu emissor</a>.</p>
+          - titulo: Abra os <strong>Webhooks</strong>
+            onde: Menu › Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Na TheMembers, clique em <strong>Vendas</strong> no menu e abra a aba <strong>Ferramentas</strong>. No cartão <strong>Webhooks</strong>, clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-webhooks-checkout/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Webhooks e o botão Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 36.6
+                    largura: 28
+                    altura: 33
+                  - letra: B
+                    esquerda: 83.12
+                    topo: 59.4
+                    largura: 8.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: O cartão <strong>Webhooks</strong>.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Novo webhook</strong>
+            onde: Vendas › Ferramentas › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar novo webhook</strong>, à direita.</p>
+              - tipo: figura
+                imagem: vendas-ferramentas/6
+                formato: jpg
+                alt: Página Webhooks com o botão Novo webhook (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 55.2
+                    largura: 12.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Novo webhook</strong>.
+          - titulo: Dê o nome do seu emissor
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome do webhook</strong>, digite o nome do emissor, por exemplo "Notazz - notas fiscais". Assim você acha o webhook depois.</p>
+              - tipo: figura
+                imagem: vendas-nota-fiscal/1
+                formato: jpg
+                alt: Janela Criar novo webhook preenchida para um emissor de nota fiscal (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 18.2
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do webhook</strong>.
+          - titulo: Cole a URL do emissor
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>URL</strong>, cole o endereço que você copiou no emissor.</p>
+              - tipo: figura
+                imagem: vendas-nota-fiscal/1
+                formato: jpg
+                alt: Campo URL com o endereço de exemplo de um emissor
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 29.2
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>URL</strong>.
+          - titulo: Escolha os <strong>Produtos</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Produtos</strong> e marque os produtos que precisam de nota. Marque <strong>Todos</strong> para emitir a nota de todas as vendas.</p>
+              - tipo: figura
+                imagem: vendas-nota-fiscal/1
+                formato: jpg
+                alt: Campo Produtos com Todos escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 39.4
+                    largura: 27.12
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Produtos</strong>.
+          - titulo: Escolha o evento <strong>Aprovada</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Eventos</strong> e desmarque <strong>Todos</strong>. Marque só <strong>Aprovada</strong>. Assim a nota só sai depois que a venda é paga.</p>
+              - tipo: figura
+                imagem: vendas-nota-fiscal/2
+                formato: jpg
+                alt: Lista de eventos aberta com Todos desmarcado e só Aprovada marcada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 49.8
+                    largura: 27.12
+                    altura: 7
+                  - letra: B
+                    esquerda: 71.88
+                    topo: 62
+                    largura: 26.5
+                    altura: 5.2
+                  - letra: C
+                    esquerda: 71.88
+                    topo: 85.8
+                    largura: 26.5
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Eventos</strong>: mostra os eventos escolhidos."
+                  - letra: B
+                    html: "<strong>Todos</strong>: desmarque primeiro."
+                  - letra: C
+                    html: "<strong>Aprovada</strong>: a venda foi paga."
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>Confira os campos e clique em <strong>Criar webhook</strong>, no fim da janela.</p>
+              - tipo: figura
+                imagem: vendas-nota-fiscal/1
+                formato: jpg
+                alt: Janela preenchida com o botão Criar webhook
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.88
+                    topo: 90.8
+                    largura: 10.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar webhook</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O checkout está ligado ao seu emissor. A cada venda paga, ele recebe os dados para emitir a nota.</p>
+  - id: conferir
+    rotulo: Outra tarefa
+    titulo: Conferir se o emissor recebeu
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Depois da próxima venda paga, abra o pedido em <strong>Vendas</strong> › <strong>Histórico de pedidos</strong>. <a href="guia:vendas/detalhes-pedido">Veja como abrir um pedido</a>.</p>
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Histórico</strong>
+            onde: "Vendas › Venda # › Histórico"
+            blocos:
+              - tipo: texto
+                html: <p>A aba mostra cada aviso enviado pelos seus webhooks.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/4
+                formato: jpg
+                alt: Aba Histórico do pedido com os envios de webhook (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.62
+                    topo: 18.2
+                    largura: 7.25
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 85.75
+                    topo: 52.2
+                    largura: 6.38
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Histórico</strong>.
+                  - letra: B
+                    html: "<strong>Ver detalhes</strong>: aparece quando você passa o mouse sobre um envio."
+          - titulo: Confira o <strong>Retorno</strong>
+            onde: "Vendas › Venda # › Histórico › Ver detalhes"
+            blocos:
+              - tipo: texto
+                html: <p>Passe o mouse sobre o envio para o seu emissor e clique em <strong>Ver detalhes</strong>. Em <strong>Retorno</strong>, <strong>200 - OK</strong> quer dizer que o emissor recebeu.</p>
+              - tipo: figura
+                imagem: vendas-detalhes-pedido/5
+                formato: jpg
+                alt: Janela Detalhes do webhook com cURL, Enviado em e Retorno
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.62
+                    topo: 34.2
+                    largura: 13.75
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 33.62
+                    topo: 42.2
+                    largura: 37.12
+                    altura: 21.6
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Detalhes</strong> e <strong>Payload</strong> (os dados enviados).
+                  - letra: B
+                    html: <strong>cURL</strong> (o endereço do emissor) e <strong>Retorno</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe se a venda chegou ao emissor. A nota em si aparece no painel do emissor.</p>
+  - id: emissores
+    rotulo: Referência
+    titulo: Onde achar a URL no seu emissor
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Os menus abaixo são do emissor, não da TheMembers, e podem mudar. Na dúvida, procure "webhook" na ajuda do seu emissor.</p>
+      - tipo: tabela
+        cabecalho:
+          - Emissor
+          - Onde fica a URL
+        linhas:
+          - - <strong>Notazz</strong>
+            - <strong>Configurações</strong> › <strong>Integrações</strong> › <strong>Adicionar</strong>. Busque <strong>The Members</strong> e adicione a integração. Preencha os dados da nota (status, tipo de nota, empresa, quando emitir). Antes de salvar, copie a <strong>URL de Callback</strong>, no canto de baixo da tela. Depois, clique em <strong>Salvar</strong>.
+          - - <strong>Spedy</strong>
+            - A Spedy não tem a TheMembers na lista de <strong>Apps</strong>. Se o seu painel da Spedy mostra um link de webhook para receber vendas, use esse link. Se não mostra, peça esse link ao suporte da Spedy.
+          - - <strong>eNotas</strong>
+            - A TheMembers não está na lista de integrações da eNotas. Peça ao suporte ou ao onboarding da eNotas uma URL que receba vendas por webhook.
+          - - <strong>Outro emissor</strong>
+            - Veja na ajuda do emissor se ele recebe vendas por webhook. Se ele não tem uma URL para isso, use uma ferramenta de automação no meio. <a href="guia:vendas/automacoes">Veja como enviar suas vendas para o Zapier, Make, n8n ou Pluga</a>.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: "Quem emite a nota: a TheMembers ou o emissor?"
+            html: <p>O seu emissor, com os dados da sua empresa. O checkout só avisa o emissor que a venda aconteceu. As regras da nota (tipo, impostos, quando emitir) ficam no emissor.</p>
+          - pergunta: Por que escolher só o evento Aprovada?
+            html: <p><strong>Aprovada</strong> quer dizer que a venda foi paga. Com ele, a nota não sai para um Pix ou boleto que nunca foi pago. Se o seu emissor pede outros eventos, marque também os que ele indicar.</p>
+          - pergunta: Vendo em coprodução. Quem emite a nota?
+            html: '<p>Isso é escolhido no convite do coprodutor, em <strong>Emissão de nota fiscal</strong>: <strong>Pelo produtor</strong> ou <strong>Compartilhada</strong>. <a href="guia:vendas/coprodutores">Veja como convidar um coprodutor</a>.</p>'
+          - pergunta: O Retorno não mostra 200 - OK. O que faço?
+            html: <p>Confira se a URL do webhook é igual à do emissor e se a integração está ativa no emissor. Se estiver tudo certo, fale com o suporte do emissor e mostre o <strong>Retorno</strong>.</p>
+relacionados:
+  - vendas/webhooks-checkout
+  - vendas/detalhes-pedido
+  - vendas/coprodutores
+  - vendas/automacoes

@@ -1,0 +1,155 @@
+slug: plataformas/duvidas
+area: plataformas
+idioma: pt
+titulo: Como responder dúvidas dos alunos
+resumo: Encontre as dúvidas que os alunos deixam nas aulas e responda a cada uma pelo painel.
+resumo_busca: "Em Alunos › Dúvidas: veja as dúvidas das aulas, filtre as pendentes e responda."
+palavras_chave:
+  - dúvidas
+  - dúvida
+  - responder dúvidas
+  - dúvidas dos alunos
+  - perguntas dos alunos
+  - dúvidas nas aulas
+  - pendentes
+  - respondidas
+  - pergunta do aluno
+fatos:
+  - "<b>3</b> filtros: Todos, Pendentes, Respondidas"
+  - Dúvidas vêm das aulas
+  - Separadas dos comentários
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a lista de dúvidas dos alunos, achar as que ainda não têm resposta e responder a cada uma. As dúvidas são perguntas sobre o conteúdo de uma aula.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso com aulas na sua plataforma. Os alunos deixam as dúvidas nas aulas. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra as <strong>Dúvidas</strong>
+            onde: Plataformas › Área de membros › Alunos › Dúvidas
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, clique na aba <strong>Alunos</strong>. No menu à esquerda, clique em <strong>Dúvidas</strong>.</p>
+              - tipo: figura
+                imagem: duvidas/1
+                formato: jpg
+                alt: Tela Dúvidas com os filtros Todos, Pendentes e Respondidas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 56.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Clique em <strong>Dúvidas</strong>.
+          - titulo: Veja as dúvidas da plataforma
+            onde: Plataformas › Área de membros › Alunos › Dúvidas
+            blocos:
+              - tipo: texto
+                html: <p><strong>Todos</strong> já vem escolhido e mostra todas as dúvidas. Use os filtros para separar as que faltam responder.</p>
+              - tipo: figura
+                imagem: duvidas/1
+                formato: jpg
+                alt: Tela Dúvidas com os filtros Todos, Pendentes e Respondidas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 52.2
+                    largura: 6.5
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 35.12
+                    topo: 52.2
+                    largura: 8.75
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 43.5
+                    topo: 52.2
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Todos</strong>: todas as dúvidas."
+                  - letra: B
+                    html: "<strong>Pendentes</strong>: dúvidas sem resposta."
+                  - letra: C
+                    html: "<strong>Respondidas</strong>: dúvidas que já têm resposta."
+          - titulo: Abra as dúvidas <strong>Pendentes</strong>
+            onde: Plataformas › Área de membros › Alunos › Dúvidas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Pendentes</strong>. A lista mostra só as dúvidas que esperam a sua resposta.</p>
+              - tipo: figura
+                imagem: duvidas/2
+                formato: jpg
+                alt: Tela Dúvidas com o filtro Pendentes escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.12
+                    topo: 52.2
+                    largura: 8.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Pendentes</strong>.
+          - titulo: Responda ao aluno
+            onde: Plataformas › Área de membros › Alunos › Dúvidas
+            blocos:
+              - tipo: texto
+                html: <p>Na lista, responda a dúvida na própria dúvida. Escreva uma resposta curta e direta sobre o conteúdo da aula.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Depois de respondida, a dúvida aparece em <strong>Respondidas</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seus alunos têm as respostas. Volte em <strong>Pendentes</strong> sempre que quiser ver as dúvidas novas.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre dúvidas e comentários?
+            html: <p>As dúvidas são perguntas sobre o conteúdo de uma aula. Os comentários são para opiniões e conversas. Cada um tem a sua lista no menu da aba <strong>Alunos</strong>.</p>
+          - pergunta: A lista está vazia. Está certo?
+            html: <p>Sim, se nenhum aluno deixou uma dúvida ainda. As dúvidas aparecem aqui quando os alunos perguntam nas aulas.</p>
+          - pergunta: Onde vejo os comentários das aulas?
+            html: <p>Em <strong>Comentários</strong>, no mesmo menu. <a href="guia:plataformas/comentarios">Veja como moderar os comentários</a>.</p>
+relacionados:
+  - plataformas/comentarios
+  - plataformas/menu-alunos
+  - plataformas/criar-curso
+  - plataformas/notificacoes-lembrete

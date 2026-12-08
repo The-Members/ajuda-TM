@@ -1,0 +1,5 @@
+# Aceita qualquer código de 6 dígitos na troca de senha (o código real chega por e-mail e muda a cada pedido).
+respostas:
+  - rota: /api/v2/orgs/login-code/verify
+    metodo: POST
+    corpo: { data: { ticket: ficticio, platforms: [], staff: [] } }

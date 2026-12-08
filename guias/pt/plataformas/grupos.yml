@@ -1,0 +1,155 @@
+slug: plataformas/grupos
+area: plataformas
+idioma: pt
+titulo: Como preparar seu grupo de WhatsApp ou Telegram
+resumo: Em Grupos, quem compra entra sozinho no seu grupo. Siga o checklist para deixar tudo pronto.
+resumo_busca: Checklist do grupo, turmas e as abas da área de Grupos.
+palavras_chave:
+  - grupos
+  - whatsapp
+  - telegram
+  - turmas
+  - comunidade
+  - número reserva
+  - novo grupo
+fatos:
+  - Recurso em <b>BETA</b>
+  - Leva uns <b>5 minutos</b>
+  - WhatsApp e Telegram
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir Grupos, terminar o checklist e encontrar suas turmas.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra Grupos
+            onde: Menu › Plataformas › Grupos › Abrir
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Grupos</strong>, clique em <strong>Abrir</strong>.</p>
+              - tipo: figura
+                imagem: plataformas/1
+                formato: jpg
+                alt: Cartão Grupos com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 83.2
+                    largura: 6.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Abrir</strong> de Grupos.
+          - titulo: Clique em <strong>Testar</strong>
+            onde: Grupos › Visão geral › Para começar bem
+            blocos:
+              - tipo: texto
+                html: <p>Você vê como o comprador entra no grupo.</p>
+              - tipo: figura
+                imagem: grupos/1
+                formato: jpg
+                alt: Checklist Para começar bem com os botões Testar e Conectar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 45.2
+                    largura: 60.38
+                    altura: 28.6
+                  - letra: B
+                    esquerda: 58.5
+                    topo: 55.4
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Checklist <strong>Para começar bem</strong>.
+                  - letra: B
+                    html: Botão <strong>Testar</strong>.
+          - titulo: Clique em <strong>Conectar</strong>
+            onde: Grupos › Visão geral › Para começar bem
+            blocos:
+              - tipo: texto
+                html: <p>Conecte um número reserva. Assim o grupo continua funcionando se o primeiro número falhar.</p>
+              - tipo: figura
+                imagem: grupos/1
+                formato: jpg
+                alt: Item Conectar um número reserva com o botão Conectar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.75
+                    topo: 64.8
+                    largura: 8.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Conectar</strong>.
+          - titulo: Veja suas turmas
+            onde: Grupos › Visão geral › Turmas
+            blocos:
+              - tipo: texto
+                html: <p>Cada turma é um grupo. Clique nela para ver os detalhes.</p>
+              - tipo: figura
+                imagem: grupos/1
+                formato: jpg
+                alt: Lista Turmas com um grupo de WhatsApp esperando a primeira venda, abas e botão Novo grupo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.75
+                    topo: 26.8
+                    largura: 32.25
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 86.75
+                    topo: 25.4
+                    largura: 11.25
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 6.38
+                    topo: 82.2
+                    largura: 60.38
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: "Abas: <strong>Visão geral</strong>, <strong>Mensagens</strong>, <strong>Revisões</strong> e <strong>Números</strong>."
+                  - letra: B
+                    html: "<strong>Novo grupo</strong>: cria outro grupo."
+                  - letra: C
+                    html: Uma turma, com o aplicativo e a situação dela.
+              - tipo: aviso
+                estilo: info
+                html: <p>O número vermelho em <strong>Revisões</strong> mostra itens esperando você.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu grupo está preparado para receber quem compra.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quando o comprador entra no grupo?
+            html: <p>Depois da compra. Antes disso, a turma mostra <strong>esperando a primeira venda</strong>.</p>
+relacionados:
+  - plataformas/grupos-abas
+  - plataformas/grupos-numero
+  - plataformas/videos
+  - plataformas/visao-geral

@@ -1,0 +1,17 @@
+# Notificação de app: lista com avisos enviados e um agendado, e produtos de exemplo no filtro.
+respostas:
+  - rota: /api/auth/admin/push-notification/
+    corpo:
+      data:
+        current_page: 1
+        total: 4
+        data:
+          - { id: 4, organization_id: 1, title: "Live hoje às 19h", content: "Não perca a minha live hoje!", published_at: null, schedule_at: "2026-12-10 19:00:00", products: "Curso exemplo 1" }
+          - { id: 3, organization_id: 1, title: "Aula nova no ar", content: "A aula 5 do Módulo 2 já está liberada.", published_at: "2026-12-05 10:30:00", schedule_at: "2026-12-05 10:30:00", products: "Curso exemplo 1,Curso exemplo 2" }
+          - { id: 2, organization_id: 1, title: "Novo Lançamento!", content: "As matrículas do Curso exemplo 2 abriram.", published_at: "2026-12-01 09:00:00", schedule_at: "2026-12-01 09:00:00", products: null }
+          - { id: 1, organization_id: 1, title: "Boas-vindas", content: "Baixe o aplicativo e assista de onde estiver.", published_at: "2026-11-24 14:15:00", schedule_at: "2026-11-24 14:15:00", products: null }
+  - rota: /api/auth/admin/products/get
+    corpo:
+      - { id: p1, title: Curso exemplo 1 }
+      - { id: p2, title: Curso exemplo 2 }
+      - { id: p3, title: Mentoria exemplo }

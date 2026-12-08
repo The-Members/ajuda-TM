@@ -1,0 +1,423 @@
+slug: produtos/criar-produto
+area: produtos
+idioma: pt
+titulo: Como criar um produto
+resumo: O produto é o que você vende. Ele libera o seu conteúdo para quem compra. Crie um em poucos minutos, com ou sem checkout.
+resumo_busca: "Crie um produto em Produtos › Criar produto: no checkout da TheMembers (preço, página de vendas, descrição, venda única e expiração), sem checkout ou com um checkout de fora, como Hotmart ou Eduzz."
+palavras_chave:
+  - produto
+  - criar produto
+  - novo produto
+  - venda única
+  - checkout
+  - TheMembers
+  - TheBank
+  - sem checkout
+  - produto gratuito
+  - Hotmart
+  - Eduzz
+  - Kiwify
+  - Guru
+  - expiração
+  - acesso vitalício
+  - preço
+fatos:
+  - <b>9</b> passos
+  - Preço de <b>R$ 4,99</b> a <b>R$ 200.000,00</b>
+  - Descrição de <b>30 a 250</b> caracteres
+  - "Expiração opcional: <b>1 a 365</b> dias"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: '<p>Você vai criar um produto de <strong>venda única</strong>: a pessoa paga uma vez e recebe o acesso. O produto liga a venda ao seu conteúdo. <a href="guia:primeiros-passos/organizacao">Entenda como produto e plataforma se ligam</a>.</p> <p>No fim, veja como criar um produto <strong>sem checkout</strong> (gratuito) ou com um checkout de fora, como Hotmart.</p>'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Criar produto</strong>
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar um novo produto</strong>.</p>
+              - tipo: figura
+                imagem: criar-produto/1
+                formato: jpg
+                alt: Tela Produtos com a lista de produtos e o botão Criar produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 35.6
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar produto</strong>.
+          - titulo: Escolha o checkout <strong>TheMembers</strong>
+            onde: Criar um novo produto › Checkout
+            blocos:
+              - tipo: texto
+                html: <p>O checkout é a página onde a pessoa paga. <strong>TheMembers</strong> já vem escolhido. Clique na lista <strong>Checkout</strong> só se quiser outro.</p>
+              - tipo: figura
+                imagem: criar-produto/2
+                formato: jpg
+                alt: "Janela Criar um novo produto com a lista Checkout aberta: TheMembers, Sem checkout, Hotmart"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 20.4
+                    largura: 44
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28
+                    topo: 26.4
+                    largura: 44.12
+                    altura: 43.4
+                legenda:
+                  - letra: A
+                    html: A lista <strong>Checkout</strong>.
+                  - letra: B
+                    html: "As opções: <strong>TheMembers</strong>, <strong>Sem checkout</strong> e checkouts de fora (Hotmart, Guru, Eduzz…)."
+          - titulo: Digite o nome e o preço
+            onde: Criar um novo produto
+            blocos:
+              - tipo: texto
+                html: <p>O nome aparece para o comprador. Use de 3 a 140 caracteres. O preço vai de R$ 4,99 a R$ 200.000,00.</p>
+              - tipo: figura
+                imagem: criar-produto/3
+                formato: jpg
+                alt: Janela Criar um novo produto preenchida com nome, preço, página de vendas e descrição de exemplo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 31.4
+                    largura: 44
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28
+                    topo: 42.4
+                    largura: 44
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome do produto</strong>.
+                  - letra: B
+                    html: <strong>Preço</strong>.
+          - titulo: Cole o link da página de vendas e escreva a descrição
+            onde: Criar um novo produto
+            blocos:
+              - tipo: texto
+                html: <p>O link pode ser do seu site ou do seu Instagram. Ele começa com <code>https://</code>. A descrição aparece no checkout e tem de 30 a 250 caracteres.</p>
+              - tipo: figura
+                imagem: criar-produto/3
+                formato: jpg
+                alt: Janela Criar um novo produto com os campos Página de vendas e Descrição preenchidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 53.4
+                    largura: 44
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28
+                    topo: 66
+                    largura: 44
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>Página de vendas (ou Instagram)</strong>.
+                  - letra: B
+                    html: <strong>Descrição</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> sem ideia para a descrição? Clique em <strong>Gerar com IA</strong>, conte o que é o produto e use a sugestão.</p>
+          - titulo: Deixe <strong>Área de Membros</strong> em <strong>Entrega do conteúdo</strong>
+            onde: Criar um novo produto › Entrega do conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Role a janela para baixo. <strong>Área de Membros</strong> entrega os seus cursos na plataforma. É a opção certa para um curso online.</p>
+              - tipo: figura
+                imagem: criar-produto/4
+                formato: jpg
+                alt: "Parte de baixo da janela: Entrega do conteúdo, Tipo de cobrança, expiração em 365 dias e o botão Criar produto"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 49.8
+                    largura: 44
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Entrega do conteúdo</strong>: <strong>Área de Membros</strong>."
+          - titulo: Escolha <strong>Venda única</strong> em <strong>Tipo de cobrança</strong>
+            onde: Criar um novo produto › Tipo de cobrança
+            blocos:
+              - tipo: texto
+                html: <p><strong>Venda única</strong> cobra uma vez só. <strong>Recorrente</strong> cobra todo mês, semana ou ano, como uma assinatura. <a href="guia:produtos/produto-recorrente">Veja como criar um produto recorrente</a>.</p>
+              - tipo: figura
+                imagem: criar-produto/4
+                formato: jpg
+                alt: Tipo de cobrança com Venda única escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 60.8
+                    largura: 44
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: <strong>Venda única</strong> ou <strong>Recorrente</strong>.
+          - titulo: Decida se o acesso expira
+            onde: Criar um novo produto › Esse produto tem expiração
+            blocos:
+              - tipo: texto
+                html: "<p>Desligado, o acesso é para sempre (vitalício). Ligado, digite em quantos dias o acesso acaba depois da compra: de 1 a 365.</p>"
+              - tipo: figura
+                imagem: criar-produto/4
+                formato: jpg
+                alt: Chave Esse produto tem expiração ligada com 365 dias
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 69
+                    largura: 19.25
+                    altura: 5
+                  - letra: B
+                    esquerda: 28
+                    topo: 78
+                    largura: 44
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Esse produto tem expiração</strong>.
+                  - letra: B
+                    html: <strong>Em quantos dias ele expira após a compra?</strong>
+          - titulo: Clique em <strong>Criar produto</strong>
+            onde: Criar um novo produto
+            blocos:
+              - tipo: texto
+                html: <p>Se faltar algo, a janela mostra o aviso embaixo do campo.</p>
+              - tipo: figura
+                imagem: criar-produto/4
+                formato: jpg
+                alt: Botão Criar produto no fim da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.75
+                    topo: 87
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar produto</strong>.
+          - titulo: Veja o seu produto
+            onde: Produtos › Produto › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>Seu produto foi criado!</strong> e abre a página do produto. Na aba <strong>Ofertas</strong> já está a <strong>OFERTA BASE</strong>, com o preço que você digitou.</p>
+              - tipo: figura
+                imagem: criar-produto/7
+                formato: jpg
+                alt: Página do produto na aba Ofertas, com a oferta base (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.88
+                    topo: 34.4
+                    largura: 20.12
+                    altura: 8.8
+                  - letra: B
+                    esquerda: 10.5
+                    topo: 23.4
+                    largura: 40
+                    altura: 7.6
+                  - letra: C
+                    esquerda: 10.5
+                    topo: 78.2
+                    largura: 83.5
+                    altura: 14.6
+                legenda:
+                  - letra: A
+                    html: O nome do produto e o link do checkout.
+                  - letra: B
+                    html: "As abas do produto: <strong>Ofertas</strong>, <strong>Configurações</strong>, <strong>Entregáveis</strong>…"
+                  - letra: C
+                    html: A <strong>OFERTA BASE</strong>, com o preço.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu produto está criado. Agora coloque o curso nele, na aba <strong>Entregáveis</strong>, para quem comprar receber o acesso. <a href="guia:produtos/entregaveis">Veja como escolher o conteúdo que o produto entrega</a>.</p>
+  - id: sem-checkout
+    rotulo: Outra tarefa
+    titulo: Crie um produto sem checkout
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Use <strong>Sem checkout</strong> para um produto gratuito ou vendido por uma ferramenta que não aparece na lista. Ele não tem preço: você libera o acesso por convite ou adicionando o aluno.</p>"
+      - tipo: passos
+        itens:
+          - titulo: Escolha <strong>Sem checkout</strong>, digite o nome e clique em <strong>Criar produto</strong>
+            onde: Produtos › Criar produto › Checkout › Sem checkout
+            blocos:
+              - tipo: texto
+                html: "<p>A janela fica curta: só o nome e a expiração. Ligue <strong>Esse produto tem expiração</strong> se o acesso tiver prazo.</p>"
+              - tipo: figura
+                imagem: criar-produto/5
+                formato: jpg
+                alt: Janela Criar um novo produto com Sem checkout, o nome Curso gratuito e o botão Criar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 41.2
+                    largura: 44
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 28
+                    topo: 52.2
+                    largura: 44
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 28
+                    topo: 59.6
+                    largura: 19.25
+                    altura: 5
+                  - letra: D
+                    esquerda: 61.75
+                    topo: 66.2
+                    largura: 10.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Checkout</strong>: <strong>Sem checkout</strong>."
+                  - letra: B
+                    html: <strong>Nome do produto</strong>.
+                  - letra: C
+                    html: Chave <strong>Esse produto tem expiração</strong>.
+                  - letra: D
+                    html: <strong>Criar produto</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu produto gratuito está criado. Para liberar o acesso, <a href="guia:plataformas/convites">crie um convite</a> ou <a href="guia:plataformas/adicionar-alunos">adicione os alunos</a>.</p>
+  - id: checkout-externo
+    rotulo: Outra tarefa
+    titulo: Use um checkout de fora (Hotmart, Eduzz…)
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Se você já vende pela Hotmart, Guru, Eduzz, Kiwify, Greenn, Doppus, Ticto, Hubla ou Lia, o produto da TheMembers só libera o acesso. A venda continua nessa plataforma.</p>
+      - tipo: passos
+        itens:
+          - titulo: Escolha o checkout e digite o nome
+            onde: Produtos › Criar produto › Checkout
+            blocos:
+              - tipo: texto
+                html: <p>Na lista <strong>Checkout</strong>, clique na plataforma onde você vende. Depois digite o nome do produto.</p>
+              - tipo: figura
+                imagem: criar-produto/6
+                formato: jpg
+                alt: Janela Criar um novo produto com o checkout Hotmart, nome, Id do produto no checkout e tipo de cobrança
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 29.8
+                    largura: 44
+                    altura: 7
+                  - letra: B
+                    esquerda: 28
+                    topo: 40.8
+                    largura: 44
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Checkout</strong>: a plataforma onde você vende."
+                  - letra: B
+                    html: <strong>Nome do produto</strong>.
+          - titulo: Cole o código do produto e clique em <strong>Criar produto</strong>
+            onde: Criar um novo produto › Id do produto no checkout
+            blocos:
+              - tipo: texto
+                html: <p>Copie o código (ID) do produto na plataforma onde você vende. Escolha o mesmo <strong>Tipo de cobrança</strong> que ele tem lá. Na venda única, ligue <strong>Esse produto tem expiração</strong> se o acesso tiver prazo.</p>
+              - tipo: figura
+                imagem: criar-produto/6
+                formato: jpg
+                alt: Campo Id do produto no checkout, Tipo de cobrança e botão Criar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28
+                    topo: 51.8
+                    largura: 44
+                    altura: 7
+                  - letra: B
+                    esquerda: 28
+                    topo: 62.8
+                    largura: 44
+                    altura: 8
+                  - letra: C
+                    esquerda: 61.75
+                    topo: 77.8
+                    largura: 10.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Id do produto no checkout</strong>.
+                  - letra: B
+                    html: <strong>Tipo de cobrança</strong>.
+                  - letra: C
+                    html: <strong>Criar produto</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> cada código pode ser usado em um produto só. Um código repetido mostra o erro <strong>Código ID informado já cadastrado.</strong></p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quando a pessoa comprar na outra plataforma, ela recebe o acesso na TheMembers.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é venda única?
+            html: <p>A pessoa paga uma vez só e recebe o acesso. Não há mensalidade. O acesso dura para sempre ou pelo prazo que você colocou em <strong>Esse produto tem expiração</strong>.</p>
+          - pergunta: Onde está a opção TheBank?
+            html: <p>O checkout TheBank agora se chama <strong>TheMembers</strong>. Escolha <strong>TheMembers</strong> na lista <strong>Checkout</strong>.</p>
+          - pergunta: A plataforma onde eu vendo não está na lista. E agora?
+            html: <p>Crie o produto <strong>Sem checkout</strong> e libere o acesso por convite ou adicionando os alunos. Ou peça a inclusão da sua plataforma ao suporte, pelo chat do painel.</p>
+          - pergunta: E as outras opções de <strong>Entrega do conteúdo</strong>?
+            html: <p><strong>Entrega externa</strong> é para o que não fica na área de membros. <strong>Evento presencial</strong> pede as datas e o número de vagas, e o botão vira <strong>Criar evento</strong>. <a href="guia:produtos/evento-presencial">Veja como vender ingressos de um evento presencial</a>.</p>
+          - pergunta: Como mudo as formas de pagamento, a garantia ou o pixel?
+            html: '<p>Isso fica na página do produto, depois de criado: parcelas e garantia na oferta, pixel em <a href="guia:produtos/configuracoes-produto"><strong>Configurações</strong></a>. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>. <a href="guia:produtos/pixel-de-vendas">Veja como adicionar o pixel de vendas</a>.</p>'
+relacionados:
+  - produtos/lista-produtos
+  - produtos/ofertas
+  - produtos/configuracoes-produto
+  - primeiros-passos/organizacao

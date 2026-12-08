@@ -1,0 +1,404 @@
+slug: plataformas/convites
+area: plataformas
+idioma: pt
+titulo: Como criar e editar um convite
+resumo: Crie um link de convite para as pessoas se cadastrarem na sua plataforma sem pagar. Depois, edite quando quiser.
+resumo_busca: "Crie um convite em Alunos › Convites: título, voucher, limite, vencimento e produtos. Copie o link, acompanhe e edite."
+palavras_chave:
+  - convite
+  - convites
+  - link de convite
+  - voucher
+  - cupom
+  - cadastro gratuito
+  - acesso gratuito
+  - degustação
+  - limite de participantes
+  - vencimento do convite
+  - editar convite
+  - copiar link
+fatos:
+  - Até <b>40</b> letras no título e no voucher
+  - <b>Limite</b> de pessoas e <b>data</b> de vencimento
+  - Libera os <b>produtos</b> que você escolher
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um <strong>convite</strong>: um link que você envia para as pessoas. Quem abre o link se cadastra e recebe os produtos que você escolheu, sem pagar.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com conteúdo (um curso). O convite libera esse produto. <a href="guia:primeiros-passos/organizacao">Veja como a TheMembers se organiza</a>. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>. O guia <strong>Entregáveis do produto</strong> ainda vai sair.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra os <strong>Convites</strong>
+            onde: Plataformas › Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>Na Área de membros, clique na aba <strong>Alunos</strong>. No menu à esquerda, clique em <strong>Convites</strong>.</p>
+              - tipo: figura
+                imagem: convites/1
+                formato: jpg
+                alt: Lista de convites com título, voucher, vencimento, disponíveis e status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 40
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Clique em <strong>Convites</strong>.
+          - titulo: Clique em <strong>Novo</strong>
+            onde: Plataformas › Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no canto de cima, à direita da lista.</p>
+              - tipo: figura
+                imagem: convites/1
+                formato: jpg
+                alt: Lista de convites com título, voucher, vencimento, disponíveis e status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.88
+                    topo: 36.6
+                    largura: 6.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Novo</strong>.
+          - titulo: Escreva o título
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Título do convite</strong>, escreva um nome. Ele aparece no topo da página que a pessoa abre.</p>
+              - tipo: figura
+                imagem: convites/2
+                formato: jpg
+                alt: Janela Novo convite com os campos Título do convite, Habilitar voucher, Nome do voucher e Descrição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 22.8
+                    largura: 36.12
+                    altura: 12.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Título do convite</strong>: até 40 letras."
+          - titulo: Escolha se quer um voucher
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>O voucher é um código que a pessoa digita para se cadastrar. Para usar, deixe <strong>Habilitar voucher</strong> ligado e escreva o código em <strong>Nome do voucher</strong>. Sem voucher, desligue a chave.</p>
+              - tipo: figura
+                imagem: convites/2
+                formato: jpg
+                alt: Janela Novo convite com os campos Título do convite, Habilitar voucher, Nome do voucher e Descrição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 36.6
+                    largura: 13.12
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 34.12
+                    topo: 43
+                    largura: 36.12
+                    altura: 13
+                legenda:
+                  - letra: A
+                    html: "<strong>Habilitar voucher</strong>: ligado ou desligado."
+                  - letra: B
+                    html: "<strong>Nome do voucher</strong>: o código, por exemplo <code>BLACKFRIDAY</code>."
+          - titulo: Escreva uma descrição (opcional)
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Descrição</strong>, conte em poucas palavras o que é o convite.</p>
+              - tipo: figura
+                imagem: convites/2
+                formato: jpg
+                alt: Janela Novo convite com os campos Título do convite, Habilitar voucher, Nome do voucher e Descrição
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 57
+                    largura: 36.12
+                    altura: 19.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Descrição</strong>: até 140 letras."
+          - titulo: Defina o limite de pessoas
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Limite de participantes</strong>, digite quantas pessoas podem se cadastrar com este link.</p>
+              - tipo: figura
+                imagem: convites/3
+                formato: jpg
+                alt: Parte de baixo da janela Novo convite com Limite de participantes, Vencimento do convite, Adicionar produtos e Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 61.6
+                    largura: 18
+                    altura: 9.8
+                legenda:
+                  - letra: A
+                    html: <strong>Limite de participantes</strong>.
+          - titulo: Escolha a data de vencimento
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Vencimento do convite</strong>, escolha até que dia o link aceita cadastros.</p>
+              - tipo: figura
+                imagem: convites/3
+                formato: jpg
+                alt: Parte de baixo da janela Novo convite com Limite de participantes, Vencimento do convite, Adicionar produtos e Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.38
+                    topo: 61.6
+                    largura: 17.88
+                    altura: 10
+                legenda:
+                  - letra: A
+                    html: <strong>Vencimento do convite</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>A data vale só para o link. Depois do cadastro, o aluno segue o prazo de acesso do produto.</p>
+          - titulo: Escolha os produtos
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar produtos</strong> e marque um ou mais. Quem usar o convite recebe todos eles.</p>
+              - tipo: figura
+                imagem: convites/3
+                formato: jpg
+                alt: Parte de baixo da janela Novo convite com Limite de participantes, Vencimento do convite, Adicionar produtos e Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 72.4
+                    largura: 36.12
+                    altura: 14.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Adicionar produtos</strong>: abre a lista de produtos."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o produto precisa ter um conteúdo ligado a ele. Sem isso, o convite não é criado.</p>
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Plataformas › Área de membros › Alunos › Convites › Novo
+            blocos:
+              - tipo: texto
+                html: <p>O convite aparece na lista de <strong>Convites</strong>.</p>
+              - tipo: figura
+                imagem: convites/3
+                formato: jpg
+                alt: Parte de baixo da janela Novo convite com Limite de participantes, Vencimento do convite, Adicionar produtos e Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 89.6
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Salvar</strong>.
+          - titulo: Copie o link e envie
+            onde: Plataformas › Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: "<p>Na linha do convite, clique no botão de copiar, ao lado de <strong>Editar</strong>. Aparece a mensagem <strong>Link copiado com sucesso</strong>. Cole o link onde quiser: WhatsApp, e-mail, redes sociais.</p>"
+              - tipo: figura
+                imagem: convites/1
+                formato: jpg
+                alt: Lista de convites com o botão de copiar o link destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.38
+                    topo: 58
+                    largura: 3.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O botão de copiar o link.
+          - titulo: Acompanhe o convite
+            onde: Plataformas › Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>Na lista, veja quantas vagas ainda restam e se o convite ainda vale.</p>
+              - tipo: figura
+                imagem: convites/1
+                formato: jpg
+                alt: Lista de convites com as colunas Disponíveis e Status destacadas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.62
+                    topo: 56.2
+                    largura: 11
+                    altura: 10.2
+                  - letra: B
+                    esquerda: 71.88
+                    topo: 59
+                    largura: 4.88
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Disponíveis</strong>: vagas que restam / limite total."
+                  - letra: B
+                    html: "<strong>Status</strong>: <strong>ATIVO</strong> aceita cadastros. <strong>EXPIRADO</strong> não aceita mais."
+          - titulo: Veja o que a pessoa recebe
+            onde: Link do convite
+            blocos:
+              - tipo: texto
+                html: "<p>Quem abre o link vê esta página. Ela preenche os dados e clica em <strong>Cadastrar</strong>. Pronto: já entra como aluno.</p>"
+              - tipo: figura
+                imagem: convites/5
+                formato: jpg
+                alt: Página do convite aberta pelo link, com os campos Nome, Voucher, Celular, Email e Senha e o botão Cadastrar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.75
+                    topo: 32.4
+                    largura: 38.5
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 30.75
+                    topo: 79
+                    largura: 38.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Voucher</strong>: só aparece quando o voucher está ligado. Envie o código junto com o link."
+                  - letra: B
+                    html: "<strong>Cadastrar</strong>: cria o cadastro da pessoa."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Seu convite está criado. Envie o link e acompanhe os cadastros na lista.</p>
+  - id: editar
+    rotulo: Depois
+    titulo: Editar um convite
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você pode mudar um convite a qualquer momento: título, voucher, limite, data ou produtos.</p>"
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong>
+            onde: Plataformas › Área de membros › Alunos › Convites
+            blocos:
+              - tipo: texto
+                html: <p>Na lista de <strong>Convites</strong>, clique em <strong>Editar</strong> na linha do convite.</p>
+              - tipo: figura
+                imagem: convites/1
+                formato: jpg
+                alt: Lista de convites com o botão Editar destacado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 58
+                    largura: 6
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Clique em <strong>Editar</strong>.
+          - titulo: Mude e salve
+            onde: Plataformas › Área de membros › Alunos › Convites › Editar
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Editar convite</strong> abre com os dados atuais. Mude o que precisar e clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: convites/4
+                formato: jpg
+                alt: Janela Editar convite preenchida, com voucher, descrição, limite, vencimento e produtos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.12
+                    topo: 20.2
+                    largura: 36.12
+                    altura: 69.4
+                  - letra: B
+                    esquerda: 63.62
+                    topo: 89.6
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Os mesmos campos do convite novo.
+                  - letra: B
+                    html: Clique em <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O convite foi atualizado. O link continua o mesmo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como paro um convite antes da data?
+            html: <p>Na linha do convite, clique no botão vermelho com <strong>X</strong> (<strong>Cancelar link</strong>). O link para de aceitar cadastros. Isso não tem volta.</p>
+          - pergunta: Quando o convite fica EXPIRADO?
+            html: <p>Quando passa a data de vencimento ou quando acabam as vagas do limite.</p>
+          - pergunta: O voucher funciona como cupom de desconto?
+            html: <p>Não. Ele é só um código que a pessoa digita na página do convite para se cadastrar.</p>
+          - pergunta: Quem já é aluno pode usar o convite?
+            html: <p>Sim. Na página do convite, ele clica em <strong>Já é aluno? Clique aqui</strong>.</p>
+relacionados:
+  - plataformas/funil-anuncios
+  - plataformas/menu-alunos
+  - plataformas/adicionar-alunos
+  - plataformas/relatorios-avaliacoes-certificados-convites

@@ -1,0 +1,544 @@
+slug: produtos/ofertas
+area: produtos
+idioma: pt
+titulo: Como criar e editar uma oferta
+resumo: Uma oferta é uma versão do seu produto com preço, condições e link de pagamento próprios. Crie quantas quiser, sem mexer na oferta base.
+resumo_busca: "Em Produtos › Produto › Ofertas: crie uma oferta (nome, preço, tipo de cobrança, descrição, expiração, garantia e opções avançadas), edite, duplique, copie o link ou o ID, desative ou exclua."
+palavras_chave:
+  - oferta
+  - ofertas
+  - criar oferta
+  - editar oferta
+  - oferta base
+  - preço
+  - promoção
+  - Black Friday
+  - link de pagamento
+  - link do checkout
+  - garantia
+  - dias de garantia
+  - expiração
+  - duplicar oferta
+  - excluir oferta
+  - desativar oferta
+  - copiar ID
+  - cupom
+  - seletor de idioma
+  - endereço do comprador
+fatos:
+  - <b>9</b> passos
+  - Preço de <b>R$ 5,00</b> a <b>R$ 200.000,00</b>
+  - Garantia de no mínimo <b>7 dias</b>
+  - A <b>OFERTA BASE</b> não pode ser excluída
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar uma <strong>oferta</strong>: uma versão do produto com outro preço ou outras condições, e com o seu próprio link de pagamento. Por exemplo, uma oferta de lançamento ou de Black Friday.</p> <p>No fim, veja como editar, duplicar, desativar e excluir as suas ofertas.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com o checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o produto na aba <strong>Ofertas</strong>
+            onde: Menu › Produtos › Editar › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>No menu <strong>Produtos</strong>, clique em <strong>Editar</strong> no produto. A página abre na aba <strong>Ofertas</strong>, com a lista de ofertas.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/1
+                formato: jpg
+                alt: Página do produto na aba Ofertas, com o botão Criar oferta e a lista de ofertas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.75
+                    topo: 23.4
+                    largura: 7.25
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Ofertas</strong>.
+          - titulo: Clique em <strong>Criar oferta</strong>
+            onde: Produto › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Abre a tela <strong>Criar nova oferta</strong>. À esquerda ficam os campos. À direita, uma prévia da página de pagamento.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/1
+                formato: jpg
+                alt: Botão Criar oferta na aba Ofertas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.88
+                    topo: 48.2
+                    largura: 9.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong>.
+          - titulo: Digite o nome da oferta
+            onde: Criar nova oferta › Nome da oferta
+            blocos:
+              - tipo: texto
+                html: <p>Use um nome fácil de achar, como "Oferta de lançamento". Ele precisa ter de 3 a 255 caracteres e não pode repetir o de outra oferta.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/2
+                formato: jpg
+                alt: Tela Criar nova oferta com o nome Oferta de lançamento, o preço R$ 197,00 e a prévia do checkout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 19.2
+                    largura: 37.88
+                    altura: 10.2
+                  - letra: B
+                    esquerda: 5.62
+                    topo: 29.8
+                    largura: 24.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nome da oferta</strong>.
+                  - letra: B
+                    html: "<strong>Usar nome do produto no checkout</strong>: ligue para o comprador ver o nome do produto. O nome da oferta fica só para você."
+          - titulo: Digite o preço
+            onde: Criar nova oferta › Preço
+            blocos:
+              - tipo: texto
+                html: <p>O preço vai de R$ 5,00 a R$ 200.000,00. A prévia mostra o valor e as parcelas. Os valores da prévia são só de exemplo.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/2
+                formato: jpg
+                alt: Campo Preço e a prévia da página de pagamento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 36.2
+                    largura: 37.88
+                    altura: 10.2
+                  - letra: B
+                    esquerda: 46.12
+                    topo: 29.4
+                    largura: 53
+                    altura: 59.6
+                legenda:
+                  - letra: A
+                    html: <strong>Preço</strong>.
+                  - letra: B
+                    html: A prévia da página de pagamento.
+          - titulo: Escolha o <strong>Tipo de cobrança</strong>
+            onde: Criar nova oferta › Detalhes › Tipo de cobrança
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Detalhes</strong>, clique em <strong>Venda única</strong> (paga uma vez) ou <strong>Recorrente</strong> (assinatura). Depois de criar a oferta, o tipo não muda mais. <a href="guia:produtos/produto-recorrente">Veja como vender por assinatura</a>.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/3
+                formato: jpg
+                alt: Aba Detalhes com Tipo de cobrança, Descrição, Essa oferta tem expiração e Dias de garantia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 22.6
+                    largura: 37.88
+                    altura: 11.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Tipo de cobrança</strong>: <strong>Venda única</strong> ou <strong>Recorrente</strong>."
+          - titulo: Clique em <strong>Mais opções</strong> e complete os detalhes
+            onde: Criar nova oferta › Detalhes › Mais opções
+            blocos:
+              - tipo: texto
+                html: "<p>Aparecem mais três campos. Todos são opcionais: a garantia já vem com 7 dias.</p>"
+              - tipo: figura
+                imagem: produtos-ofertas/3
+                formato: jpg
+                alt: "Mais opções abertas: descrição preenchida, chave de expiração e Dias de garantia 7"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 40.2
+                    largura: 37.88
+                    altura: 17
+                  - letra: B
+                    esquerda: 5.62
+                    topo: 58.6
+                    largura: 19.25
+                    altura: 4.8
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 64.2
+                    largura: 37.88
+                    altura: 13.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Descrição (opcional)</strong>: até 250 caracteres. Aparece embaixo do nome, na página de pagamento."
+                  - letra: B
+                    html: "<strong>Essa oferta tem expiração</strong>: ligue se o acesso tiver prazo. Depois digite em quantos dias ele acaba, de 1 a 365."
+                  - letra: C
+                    html: "<strong>Dias de garantia</strong>: o prazo para o comprador pedir reembolso. No mínimo 7 dias."
+          - titulo: Veja as outras abas, se precisar
+            onde: Criar nova oferta › Pagamentos · Templates · Estratégias
+            blocos:
+              - tipo: texto
+                html: <p>Elas já vêm prontas para usar. Mude só o que quiser:</p>
+              - tipo: lista
+                ordenada: false
+                itens:
+                  - '<strong>Pagamentos</strong>: cartão, Pix, boleto e parcelas. Veja <a href="guia:produtos/checkout-pagamento">como escolher as formas de pagamento</a>. Para parcelas sem juros, veja <a href="guia:produtos/parcelamento-juros">como configurar o parcelamento</a>.'
+                  - '<strong>Templates</strong>: o visual da página de pagamento e as perguntas extras. Veja <a href="guia:produtos/templates-oferta">como mudar a aparência do checkout</a>, o <a href="guia:vendas/checkout-builder">Checkout Builder</a> e <a href="guia:vendas/campos-customizados#usar-na-oferta">campos customizados</a>.'
+                  - '<strong>Estratégias</strong>: order bump, página de obrigado e exit pop-up. <a href="guia:produtos/order-bump">Veja como oferecer um order bump</a>. O guia <strong>Página de obrigado e exit pop-up</strong> ainda vai sair.'
+              - tipo: figura
+                imagem: produtos-ofertas/2
+                formato: jpg
+                alt: Abas Detalhes, Pagamentos, Templates, Estratégias e Avançado da tela Criar nova oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 48.8
+                    largura: 37.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: As abas <strong>Detalhes</strong>, <strong>Pagamentos</strong>, <strong>Templates</strong>, <strong>Estratégias</strong> e <strong>Avançado</strong>.
+          - titulo: Ajuste a aba <strong>Avançado</strong>
+            onde: Criar nova oferta › Avançado
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Avançado</strong> e ligue só o que você quer nesta oferta.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/4
+                formato: jpg
+                alt: "Aba Avançado com cinco chaves: endereço, cupom, autor, seletor de idioma e botão de compra fixo"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.38
+                    topo: 49.4
+                    largura: 8
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 5.62
+                    topo: 56.4
+                    largura: 38.12
+                    altura: 32.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Avançado</strong>.
+                  - letra: B
+                    html: "As chaves: <strong>Coletar endereço do comprador</strong> (o endereço passa a ser obrigatório), <strong>Permitir cupom de desconto</strong> (mostra o campo de cupom), <strong>Exibir autor da plataforma no checkout</strong>, <strong>Seletor de idioma</strong> (deixa o comprador trocar idioma e país) e <strong>Botão de compra fixo no mobile</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> para usar cupons nesta oferta, ligue <strong>Permitir cupom de desconto</strong>. <a href="guia:vendas/cupons">Veja como criar um cupom</a>.</p>
+          - titulo: Clique em <strong>Criar oferta</strong>
+            onde: Criar nova oferta › Criar oferta
+            blocos:
+              - tipo: texto
+                html: <p>Se você mudou o visual na aba <strong>Templates</strong>, abre a janela <strong>Salvar template personalizado</strong>. Digite um nome para o visual, marque outras ofertas que vão usá-lo, se quiser, e clique em <strong>Salvar e criar oferta</strong>.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/4
+                formato: jpg
+                alt: Botão Criar oferta no rodapé da tela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 90.6
+                    largura: 9.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar oferta</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> <strong>Cancelar</strong> fecha a tela sem criar nada. Confirme em <strong>Sair sem criar oferta</strong> só se quiser descartar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece o aviso <strong>A oferta foi criada para o produto</strong>. A nova oferta entra na lista, com o seu próprio link de pagamento.</p>
+  - id: gerenciar
+    rotulo: Outra tarefa
+    titulo: Veja e divulgue as suas ofertas
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>A lista mostra todas as ofertas do produto. Busque pelo nome ou use os filtros <strong>Todas</strong>, <strong>Ativas</strong>, <strong>Inativas</strong>, <strong>Venda única</strong> e <strong>Recorrente</strong>.</p>
+      - tipo: passos
+        itens:
+          - titulo: Copie o link da oferta
+            onde: Produto › Ofertas › Ações
+            blocos:
+              - tipo: texto
+                html: "<p>Clique no link da oferta, na coluna <strong>Ações</strong>. Ele é copiado. Cole onde quiser divulgar: página de vendas, WhatsApp, redes sociais.</p>"
+              - tipo: figura
+                imagem: produtos-ofertas/5
+                formato: jpg
+                alt: Lista de ofertas com a oferta base e uma segunda oferta, com chave de status, link e menu (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.25
+                    topo: 63.2
+                    largura: 17.25
+                    altura: 10
+                  - letra: B
+                    esquerda: 11.5
+                    topo: 77.8
+                    largura: 4.88
+                    altura: 5.4
+                  - letra: C
+                    esquerda: 18
+                    topo: 75.8
+                    largura: 15.88
+                    altura: 10
+                  - letra: D
+                    esquerda: 78.25
+                    topo: 77.8
+                    largura: 11
+                    altura: 6
+                  - letra: E
+                    esquerda: 88.88
+                    topo: 77.8
+                    largura: 3.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: A <strong>OFERTA BASE</strong>, criada junto com o produto. Ela fica sempre <strong>Ativo</strong>.
+                  - letra: B
+                    html: "Chave de status: liga ou desliga a oferta na hora."
+                  - letra: C
+                    html: O nome da oferta. Clique para editar.
+                  - letra: D
+                    html: O link de pagamento. Clique para copiar.
+                  - letra: E
+                    html: O menu <strong>Ações da oferta</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a chave de status vale na hora, sem confirmação. Desligada, a oferta fica <strong>Inativa</strong> e aparece no filtro <strong>Inativas</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O link está copiado. Quem abrir esse link compra com o preço e as condições desta oferta.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Edite uma oferta
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong>
+            onde: Produto › Ofertas › ⋯ › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Clique no <strong>⋯</strong> da oferta e em <strong>Editar</strong>. Clicar no nome da oferta faz o mesmo.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/6
+                formato: jpg
+                alt: Menu Ações da oferta aberto com Editar, Duplicar, Ver vendas desta oferta, Copiar ID e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.38
+                    topo: 52
+                    largura: 17.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Mude o que precisar e clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › Salvar alterações
+            blocos:
+              - tipo: texto
+                html: "<p>A tela é a mesma da criação. O <strong>Tipo de cobrança</strong> fica cinza: ele não muda depois de criado. Se deixar a descrição vazia, a atual é mantida.</p>"
+              - tipo: figura
+                imagem: produtos-ofertas/7
+                formato: jpg
+                alt: Tela Editar oferta com o nome, o preço, as abas e o botão Salvar alterações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.88
+                    topo: 10
+                    largura: 44
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 5.88
+                    topo: 19.2
+                    largura: 37.88
+                    altura: 10.2
+                  - letra: C
+                    esquerda: 5.88
+                    topo: 48.8
+                    largura: 37.88
+                    altura: 7
+                  - letra: D
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: "<strong>Editar oferta</strong>: você está mudando uma oferta que já existe."
+                  - letra: B
+                    html: Os campos, já preenchidos.
+                  - letra: C
+                    html: As abas, iguais às da criação.
+                  - letra: D
+                    html: Botão <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece o aviso <strong>Alterações salvas na oferta</strong>. O link continua o mesmo.</p>
+  - id: duplicar
+    rotulo: Outra tarefa
+    titulo: Duplique, copie o ID ou veja as vendas
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o menu <strong>⋯</strong> e escolha uma opção
+            onde: Produto › Ofertas › ⋯
+            blocos:
+              - tipo: texto
+                html: <p><strong>Duplicar</strong> abre a tela <strong>Duplicar oferta</strong> com tudo copiado e "(cópia)" no nome. A cópia só é criada quando você clica em <strong>Criar oferta</strong>.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/6
+                formato: jpg
+                alt: Menu Ações da oferta com Duplicar, Ver vendas desta oferta e Copiar ID
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.38
+                    topo: 57
+                    largura: 17.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 75.38
+                    topo: 62
+                    largura: 17.25
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 75.38
+                    topo: 67
+                    largura: 17.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Duplicar</strong>: cria uma oferta parecida, para você só mudar o que for diferente."
+                  - letra: B
+                    html: "<strong>Ver vendas desta oferta</strong>: abre as vendas já filtradas por ela."
+                  - letra: C
+                    html: "<strong>Copiar ID</strong>: copia o código da oferta, pedido por algumas integrações."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você duplicou a oferta, viu as vendas dela ou copiou o seu ID.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Exclua uma oferta
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Excluir apaga a oferta, e o link dela para de funcionar. Para só pausar as vendas, desligue a chave de status. A <strong>OFERTA BASE</strong> não pode ser excluída.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Excluir</strong>
+            onde: Produto › Ofertas › ⋯ › Excluir
+            blocos:
+              - tipo: figura
+                imagem: produtos-ofertas/6
+                formato: jpg
+                alt: Menu Ações da oferta com a opção Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.38
+                    topo: 72
+                    largura: 17.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir</strong>.
+          - titulo: Confirme em <strong>Excluir oferta</strong>
+            onde: Excluir oferta
+            blocos:
+              - tipo: texto
+                html: <p>A janela avisa que todas as informações serão perdidas. Para desistir, clique em <strong>Voltar</strong>.</p>
+              - tipo: figura
+                imagem: produtos-ofertas/8
+                formato: jpg
+                alt: Janela Excluir oferta com os botões Voltar e Excluir oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.5
+                    topo: 60.2
+                    largura: 15.88
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 52
+                    topo: 60.2
+                    largura: 15.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Voltar</strong>: não exclui."
+                  - letra: B
+                    html: "<strong>Excluir oferta</strong>: apaga a oferta."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece o aviso <strong>A oferta foi excluída do produto</strong>, e ela sai da lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que é a OFERTA BASE?
+            html: <p>É a primeira oferta, criada junto com o produto, com o preço que você digitou. Ela não pode ser desligada nem excluída. As outras ofertas são versões do mesmo produto.</p>
+          - pergunta: Por que criar outra oferta em vez de mudar o preço?
+            html: <p>Assim você faz uma promoção sem mexer na oferta principal. Cada oferta tem o seu link. Quando a promoção acabar, desligue a oferta.</p>
+          - pergunta: Quem compra por outra oferta recebe o mesmo conteúdo?
+            html: <p>Sim. As ofertas são do mesmo produto, então liberam o mesmo conteúdo.</p>
+          - pergunta: Posso trocar uma oferta de venda única para recorrente?
+            html: <p>Não. O <strong>Tipo de cobrança</strong> não muda depois que a oferta é criada. Crie uma oferta nova com o tipo certo.</p>
+          - pergunta: Como mudo o preço ou a data de cobrança de quem já assina?
+            html: <p>Isso se faz na assinatura, não na oferta. Em <strong>Vendas › Assinaturas</strong>, abra a assinatura. <a href="guia:vendas/assinaturas#preco">Veja como mudar o preço</a> e <a href="guia:vendas/assinaturas#data">como mudar a data da próxima cobrança</a>.</p>
+relacionados:
+  - produtos/checkout-pagamento
+  - produtos/parcelamento-juros
+  - produtos/templates-oferta
+  - produtos/pagina-obrigado-exit-popup

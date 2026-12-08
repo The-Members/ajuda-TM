@@ -1,0 +1,230 @@
+slug: plataformas/editar-modulo
+area: plataformas
+idioma: pt
+titulo: Como editar um módulo
+resumo: Mude o nome, a descrição, o banner ou o formato de um módulo que já existe.
+resumo_busca: No curso, abra o menu do módulo e clique em Editar. Mude o Nome do módulo, a descrição, o banner, o formato ou o upsell e clique em Salvar alterações.
+palavras_chave:
+  - editar módulo
+  - alterar módulo
+  - mudar nome do módulo
+  - renomear módulo
+  - módulo
+  - módulos
+  - banner do módulo
+  - salvar alterações
+  - editar em nova aba
+fatos:
+  - "<b>1</b> campo obrigatório: o nome"
+  - Abra pelo <b>menu do módulo</b>
+  - Salve em <b>Salvar alterações</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir um módulo que já existe, mudar o que precisar e salvar.</p><p>Use para corrigir o nome, trocar o banner ou mudar o formato de exibição.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - Um curso com ao menos um módulo. <a href="guia:plataformas/criar-modulo">Veja como criar um módulo</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o curso
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong> da sua Área de membros, clique no curso do módulo.</p>
+              - tipo: figura
+                imagem: editar-modulo/1
+                formato: jpg
+                alt: Página do curso com a lista de módulos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.1
+                    topo: 45.44
+                    largura: 7.42
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 89.24
+                    topo: 45.44
+                    largura: 3.61
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Cada módulo tem o botão <strong>Nova aula</strong>.
+                  - letra: B
+                    html: O menu de opções do módulo (três pontos).
+                claro: true
+          - titulo: Abra o menu do módulo e clique em <strong>Editar</strong>
+            onde: Conteúdo › Curso › Módulos
+            blocos:
+              - tipo: texto
+                html: <p>Clique nos três pontos ao lado de <strong>Nova aula</strong> e escolha <strong>Editar</strong>. Para manter o curso aberto, escolha <strong>Editar em nova aba</strong>.</p>
+              - tipo: figura
+                imagem: editar-modulo/2
+                formato: jpg
+                alt: Menu do módulo aberto com as opções Editar, Editar em nova aba, Duplicar, Despublicar e Deletar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.14
+                    topo: 50.89
+                    largura: 12.36
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 80.14
+                    topo: 55.44
+                    largura: 12.36
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: "<strong>Editar</strong>: abre o módulo nesta aba."
+                  - letra: B
+                    html: "<strong>Editar em nova aba</strong>: abre em outra aba do navegador."
+                claro: true
+          - titulo: Mude o <strong>Nome do módulo</strong>
+            onde: Editar módulo › Nome do módulo
+            blocos:
+              - tipo: texto
+                html: <p>A página <strong>Editar módulo</strong> abre com os dados atuais. O nome tem de 3 a 191 caracteres.</p>
+              - tipo: figura
+                imagem: editar-modulo/3
+                formato: jpg
+                alt: Página Editar módulo com o campo Nome do módulo preenchido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 40.14
+                    largura: 36.25
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do módulo</strong>.
+                claro: true
+          - titulo: Mude a descrição ou o banner (opcional)
+            onde: Editar módulo › Configurações de módulo
+            blocos:
+              - tipo: texto
+                html: <p>Logo abaixo ficam a <strong>Descrição do módulo</strong> e os banners. <a href="guia:plataformas/criar-modulo">Veja o que é cada campo</a>.</p>
+              - tipo: figura
+                imagem: editar-modulo/3
+                formato: jpg
+                alt: Página Editar módulo com a descrição e o banner vertical
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 46.81
+                    largura: 36.25
+                    altura: 3.47
+                  - letra: B
+                    esquerda: 11.04
+                    topo: 58.5
+                    largura: 36.25
+                    altura: 3.47
+                legenda:
+                  - letra: A
+                    html: <strong>Descrição do módulo</strong>.
+                  - letra: B
+                    html: <strong>Banner Vertical</strong>. Mais abaixo ficam os outros banners.
+                claro: true
+          - titulo: Mude o formato ou o upsell (opcional)
+            onde: Editar módulo › Formato de exibição
+            blocos:
+              - tipo: texto
+                html: <p>Desça a tela. Em <strong>Formato de exibição</strong>, escolha como as aulas aparecem. Em <strong>Upsell</strong>, mude o texto e o link do botão.</p>
+              - tipo: figura
+                imagem: editar-modulo/4
+                formato: jpg
+                alt: Fim da página Editar módulo com Formato de exibição, Upsell e os botões Salvar alterações e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 27.86
+                    largura: 36.25
+                    altura: 3.47
+                  - letra: B
+                    esquerda: 11.04
+                    topo: 58
+                    largura: 4.28
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: <strong>Formato de exibição</strong>.
+                  - letra: B
+                    html: <strong>Upsell</strong>.
+                claro: true
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar módulo › Salvar alterações
+            blocos:
+              - tipo: texto
+                html: <p>Aparece o aviso <strong>O módulo foi atualizado com sucesso</strong>. Para sair sem salvar, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: editar-modulo/4
+                formato: jpg
+                alt: Fim da página Editar módulo com os botões Salvar alterações e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.04
+                    topo: 87.17
+                    largura: 18.19
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 40.25
+                    topo: 87.17
+                    largura: 7.05
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar alterações</strong>.
+                  - letra: B
+                    html: "<strong>Cancelar</strong>: volta sem salvar."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O módulo foi atualizado. Os alunos já veem a mudança.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: As aulas do módulo mudam quando eu edito?
+            html: <p>Não. Editar o módulo muda só os dados do módulo. As aulas continuam como estão.</p>
+          - pergunta: O que mais tem no menu do módulo?
+            html: <p><strong>Duplicar</strong> cria uma cópia. <strong>Despublicar</strong> esconde o módulo dos alunos, e <strong>Publicar</strong> mostra de novo. <strong>Deletar</strong> apaga o módulo.</p>
+          - pergunta: Como mudo a ordem dos módulos?
+            html: <p>Na página do curso, arraste o módulo para cima ou para baixo.</p>
+          - pergunta: Editei e não gostei. Dá para desfazer?
+            html: <p>Antes de salvar, clique em <strong>Cancelar</strong>. Depois de salvar, abra o módulo de novo e corrija.</p>
+relacionados:
+  - plataformas/criar-modulo
+  - plataformas/criar-aula
+  - plataformas/publicar-duplicar-curso
+  - plataformas/criar-curso

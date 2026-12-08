@@ -1,0 +1,398 @@
+slug: plataformas/acesso-aluno
+area: plataformas
+idioma: pt
+titulo: Como ajudar um aluno que não consegue acessar
+resumo: Reenvie o acesso, mande um link de entrada sem senha, confira se o e-mail saiu e corrija um e-mail errado.
+resumo_busca: "No perfil do aluno: reenvie o acesso, crie um link de acesso, veja os Logs de e-mail e corrija um e-mail errado."
+palavras_chave:
+  - aluno não consegue acessar
+  - não recebeu o acesso
+  - reenviar acesso
+  - reenviar senha
+  - redefinição de senha
+  - link mágico
+  - link de acesso
+  - criar link
+  - acesso sem senha
+  - link inexistente
+  - e-mail errado
+  - alterar e-mail do aluno
+  - trocar e-mail
+  - remover acesso
+  - logs de e-mail
+  - conteúdo bloqueado
+  - bloquear acesso
+  - alunos
+fatos:
+  - O link de acesso vale <b>24 horas</b>
+  - O e-mail do aluno <b>não pode ser editado</b>
+  - <b>Remover acesso</b> pede o nome do aluno
+  - Tudo fica em <b>Dados pessoais</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Um aluno não consegue entrar na plataforma. Você vai abrir o perfil dele e usar a solução certa: reenviar o acesso, mandar um link, conferir o e-mail ou corrigir um e-mail errado.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - O e-mail do aluno. Peça a ele o e-mail que usou na compra ou no cadastro.
+  - id: passo-a-passo
+    rotulo: Passo a passo
+    titulo: Abra o perfil do aluno
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a lista de alunos
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Alunos</strong>. No menu à esquerda, fica aberto o item <strong>Alunos</strong>.</p>
+              - tipo: figura
+                imagem: acesso-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.25
+                    topo: 23
+                    largura: 4.38
+                    altura: 7
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 34.6
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Alunos</strong>.
+                  - letra: B
+                    html: Item <strong>Alunos</strong> do menu.
+          - titulo: Digite o e-mail do aluno
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>No campo de busca, digite o e-mail do aluno.</p>
+              - tipo: figura
+                imagem: acesso-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 52.2
+                    largura: 63.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo de busca.
+          - titulo: Clique na lupa
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na lupa, ao lado do campo. O aluno aparece na lista.</p>
+              - tipo: figura
+                imagem: acesso-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.88
+                    topo: 52.2
+                    largura: 4.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lupa de busca.
+              - tipo: aviso
+                estilo: info
+                html: <p>Não achou o aluno? Ele pode ter usado outro e-mail. Tente pelo nome ou pelo CPF. <a href="guia:plataformas/gerenciar-aluno">Veja como buscar um aluno</a>.</p>
+          - titulo: Abra o perfil
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do aluno, clique na engrenagem (<strong>Gerenciar</strong>). O perfil abre na aba <strong>Dados pessoais</strong>.</p>
+              - tipo: figura
+                imagem: acesso-aluno/1
+                formato: jpg
+                alt: Aba Alunos com uma busca por e-mail e o aluno encontrado na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.12
+                    topo: 66.8
+                    largura: 3.88
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Engrenagem <strong>Gerenciar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você está no perfil do aluno. Agora escolha a solução nas seções abaixo.</p>
+  - id: reenviar
+    rotulo: Outra tarefa
+    titulo: Reenviar o acesso
+    nota: O aluno recebe um novo e-mail para criar a senha.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Reenviar redefinição de senha</strong>
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Dados pessoais</strong>, desça até o fim. Clique em <strong>Reenviar redefinição de senha</strong>.</p>
+              - tipo: figura
+                imagem: acesso-aluno/3
+                formato: jpg
+                alt: Aba Dados pessoais com Enviar um link de acesso, Moderação, Reenviar redefinição de senha e Remover acesso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 86
+                    largura: 18.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Reenviar redefinição de senha</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Peça ao aluno para olhar também a caixa de spam e a aba Promoções do Gmail.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O e-mail de acesso foi enviado de novo.</p>
+  - id: link
+    rotulo: Outra tarefa
+    titulo: Enviar um link de acesso
+    nota: Com esse link, o aluno entra sem digitar a senha. Bom para quando o e-mail não chega.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Criar link</strong>
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Enviar um link de acesso</strong>, clique em <strong>Criar link</strong>. O link aparece no campo e já fica copiado. Você vê a mensagem <strong>Link copiado com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: acesso-aluno/3
+                formato: jpg
+                alt: Aba Dados pessoais com Enviar um link de acesso, Moderação, Reenviar redefinição de senha e Remover acesso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 54.4
+                    largura: 37
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 45
+                    topo: 54.4
+                    largura: 8.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo onde o link aparece. Clique nele para copiar de novo.
+                  - letra: B
+                    html: <strong>Criar link</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>O link vale por 24 horas. Depois disso, crie um novo.</p>
+          - titulo: Envie o link ao aluno
+            onde: No seu WhatsApp ou e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Cole o link em uma mensagem para o aluno e envie.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno abre o link e entra na plataforma.</p>
+  - id: logs
+    rotulo: Outra tarefa
+    titulo: Conferir se o e-mail saiu
+    nota: Veja se a plataforma enviou e-mails para o aluno.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Logs de e-mail</strong>
+            onde: Plataformas › Área de membros › Alunos › Logs de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Volte para a aba <strong>Alunos</strong> da Área de membros. No menu à esquerda, clique em <strong>Logs de e-mail</strong>.</p>
+              - tipo: figura
+                imagem: acesso-aluno/5
+                formato: jpg
+                alt: Tela Logs de e-mail com um e-mail digitado na busca (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 73
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Logs de e-mail</strong>.
+          - titulo: Digite o e-mail do aluno
+            onde: Plataformas › Área de membros › Alunos › Logs de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>No campo <strong>E-MAIL</strong>, digite o e-mail do aluno. A lista mostra os e-mails enviados para ele e o <strong>STATUS</strong> de cada um.</p>
+              - tipo: figura
+                imagem: acesso-aluno/5
+                formato: jpg
+                alt: Tela Logs de e-mail com um e-mail digitado na busca (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33
+                    topo: 62.4
+                    largura: 40.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Busca por <strong>E-MAIL</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Se o e-mail está na lista, ele saiu. Se nada aparece, confira se o e-mail do aluno está certo. <a href="#email-errado">Veja como corrigir um e-mail errado</a>. <a href="guia:plataformas/email-boas-vindas#status">Veja o que quer dizer cada STATUS</a>.</p>
+  - id: email-errado
+    rotulo: Outra tarefa
+    titulo: Corrigir um e-mail errado
+    nota: O e-mail do aluno não pode ser editado. Remova o acesso e cadastre o aluno de novo, com o e-mail certo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Confira o e-mail no perfil
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: "<p>No topo do perfil, veja o campo <strong>E-mail</strong>. Ele fica bloqueado: não dá para mudar ali.</p>"
+              - tipo: figura
+                imagem: acesso-aluno/2
+                formato: jpg
+                alt: Perfil do aluno com os campos Nome completo e E-mail bloqueados (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22.12
+                    topo: 41.8
+                    largura: 40
+                    altura: 9.8
+                legenda:
+                  - letra: A
+                    html: Campo <strong>E-mail</strong>, bloqueado.
+          - titulo: Clique em <strong>Remover acesso</strong>
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Dados pessoais</strong>, desça até o fim. Clique em <strong>Remover acesso</strong>. Abre uma janela de confirmação.</p>
+              - tipo: figura
+                imagem: acesso-aluno/3
+                formato: jpg
+                alt: Aba Dados pessoais com Enviar um link de acesso, Moderação, Reenviar redefinição de senha e Remover acesso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.25
+                    topo: 86
+                    largura: 11.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Remover acesso</strong>.
+          - titulo: Digite o nome do aluno
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Na janela <strong>Remover acesso</strong>, digite o nome do aluno igual ao que aparece no campo.</p>
+              - tipo: figura
+                imagem: acesso-aluno/4
+                formato: jpg
+                alt: Janela Remover acesso pedindo o nome do aluno, com os botões Fechar e Confirmar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.12
+                    topo: 56.8
+                    largura: 32.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo do nome do aluno.
+          - titulo: Clique em <strong>Confirmar</strong>
+            onde: Alunos › Gerenciar › Dados pessoais
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Confirmar</strong>. O botão só funciona depois que o nome está certo.</p>
+              - tipo: figura
+                imagem: acesso-aluno/4
+                formato: jpg
+                alt: Janela Remover acesso pedindo o nome do aluno, com os botões Fechar e Confirmar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.5
+                    topo: 65.4
+                    largura: 8.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Confirmar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Isso remove todos os acessos do aluno. Para sair sem remover, clique em <strong>Fechar</strong>.</p>
+          - titulo: Cadastre o aluno com o e-mail certo
+            onde: Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Adicione o aluno de novo, com o e-mail certo e os produtos dele. <a href="guia:plataformas/adicionar-alunos">Veja como adicionar alunos</a>.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>O aluno comprou por uma plataforma de vendas, como Hotmart ou Eduzz? Corrija o e-mail lá também. Os dois precisam ser iguais.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aluno agora tem o cadastro com o e-mail certo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O aluno diz que o link não existe ou não abre.
+            html: <p>Confira três coisas. A chave <strong>Bloquear acesso</strong>, em <strong>Moderação</strong>, deve estar desligada. O link vale só 24 horas. E, se você mudou o endereço da plataforma, links antigos param de funcionar. <a href="guia:plataformas/dominio">Veja o domínio da plataforma</a>. Depois, crie um novo link.</p>
+          - pergunta: O conteúdo aparece bloqueado para o aluno.
+            html: <p>Na aba <strong>Produtos do aluno</strong>, veja se o produto está <strong>Ativo</strong>. <a href="guia:plataformas/gerenciar-aluno#inscricao">Veja como editar a inscrição</a>. Confira também se o conteúdo está nos <strong>Entregáveis</strong> do produto.</p>
+          - pergunta: Dá para trocar o e-mail sem perder o histórico do aluno?
+            html: <p>Pelo painel, não. Fale com o suporte da TheMembers e envie o e-mail atual e o novo.</p>
+          - pergunta: Dá para o aluno entrar sem digitar a senha?
+            html: '<p>Sim. Ligue o acesso direto: o e-mail de boas-vindas passa a levar um link que já entra na plataforma. <a href="guia:plataformas/primeiro-acesso#acesso-direto">Veja como ligar o acesso direto</a>.</p>'
+relacionados:
+  - plataformas/gerenciar-aluno
+  - plataformas/adicionar-alunos
+  - plataformas/menu-alunos
+  - plataformas/dominio

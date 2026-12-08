@@ -1,0 +1,421 @@
+slug: plataformas/aparencia
+area: plataformas
+idioma: pt
+titulo: Como mudar as cores, os logos e a fonte da plataforma
+resumo: "Deixe a plataforma dos alunos com a cara da sua marca: cores, logos, fundo, fonte e o modelo da página de aula."
+resumo_busca: Em Edição › Aparência, escolha a cor principal, a cor do texto, os logos, o fundo e a fonte e clique em Salvar. O modelo da página de aula fica em Edição › Página de aula › Ajustes gerais.
+palavras_chave:
+  - aparência
+  - cor
+  - cores
+  - cor principal
+  - cor dos botões
+  - cor do texto
+  - logo
+  - logotipo
+  - logos
+  - favicon
+  - ícone da aba
+  - fundo
+  - background
+  - degradê
+  - fonte
+  - família da fonte
+  - letra
+  - tema da aula
+  - página de aula
+  - template de aula
+  - Lista
+  - Sequência
+  - Tela cheia
+  - dimensões
+  - tamanho das imagens
+  - medidas
+  - Edição
+  - modo edição
+  - personalizar
+fatos:
+  - Fica em <b>Edição › Aparência</b>, na plataforma do aluno
+  - Logo quadrado <b>200x200px</b>, horizontal <b>480x260px</b>
+  - <b>8</b> fontes e <b>3</b> modelos de página de aula
+  - Nada muda até você clicar em <b>Salvar</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai escolher as cores, os logos, o fundo e a fonte da plataforma que os seus alunos veem. Depois, vai escolher o modelo da página de aula.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Abrir a sua plataforma e entrar com a sua conta de dono. <a href="guia:plataformas/ver-como-aluno">Veja como abrir a plataforma do aluno</a>.
+          - "Os seus logos em imagem: um quadrado (200x200px), um horizontal (480x260px) e um ícone quadrado para a aba do navegador (200x200px)."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: Tudo fica em <strong>Edição › Aparência</strong>. Nada muda para os alunos até você clicar em <strong>Salvar</strong>, no fim.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Edição</strong>
+            onde: Plataforma do aluno › Edição
+            blocos:
+              - tipo: texto
+                html: <p>Na sua plataforma, com a sua conta de dono, clique em <strong>Edição</strong> no canto de cima.</p>
+              - tipo: figura
+                imagem: vitrine-cursos/1
+                formato: jpg
+                alt: Página inicial da plataforma do aluno com o botão Edição no alto, à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.38
+                    topo: 2
+                    largura: 7.75
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Edição</strong>.
+          - titulo: Clique em <strong>Aparência</strong>
+            onde: Edição › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>O menu de edição abre do lado direito.</p>
+              - tipo: figura
+                imagem: aparencia/1
+                formato: jpg
+                alt: Menu Você está no modo edição com as opções Aparência e Página de aula
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 51
+                    largura: 35
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Aparência</strong>.
+          - titulo: Escolha a <strong>Cor Principal da plataforma</strong>
+            onde: Edição › Aparência › Cor
+            blocos:
+              - tipo: texto
+                html: <p>Clique no quadrado de cor e escolha uma cor. Ela vale para os botões e alguns textos da plataforma.</p>
+              - tipo: figura
+                imagem: aparencia/2
+                formato: jpg
+                alt: Painel Aparência aberto na parte Cor, com o quadrado Cor Principal da plataforma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 29.2
+                    largura: 6.5
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Cor Principal da plataforma</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: "<p>Evite a cor preta: o fundo da plataforma é escuro e os botões somem.</p>"
+          - titulo: Escolha a <strong>Cor do texto</strong>
+            onde: Edição › Aparência › Botões
+            blocos:
+              - tipo: texto
+                html: <p>Desça até <strong>Botões</strong>. Clique no quadrado de <strong>Cor do texto</strong> e escolha uma cor clara, como o branco.</p>
+              - tipo: figura
+                imagem: aparencia/3
+                formato: jpg
+                alt: Painel Aparência nas partes Botões e Logos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 17.4
+                    largura: 6.5
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: <strong>Cor do texto</strong>. Use uma cor diferente da cor principal, para o texto aparecer.
+          - titulo: Envie os seus logos
+            onde: Edição › Aparência › Logos
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Logos</strong>, arraste cada imagem para o seu quadro, ou clique no quadro e escolha a imagem. Para trocar um logo, clique no <strong>×</strong> e envie o novo.</p>
+              - tipo: figura
+                imagem: aparencia/3
+                formato: jpg
+                alt: Parte Logos com os quadros Logo padrão quadrado, Logo padrão horizontal e Favicon
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 42.8
+                    largura: 8.88
+                    altura: 12.8
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 59.8
+                    largura: 21.38
+                    altura: 19
+                  - letra: C
+                    esquerda: 63.25
+                    topo: 83
+                    largura: 8.88
+                    altura: 12.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Logo padrão quadrado</strong>: 200x200px."
+                  - letra: B
+                    html: "<strong>Logo padrão horizontal</strong>: 480x260px. Aparece na barra de cima da plataforma."
+                  - letra: C
+                    html: "<strong>Favicon</strong>: 200x200px. É o ícone na aba do navegador."
+          - titulo: Escolha a cor do fundo
+            onde: Edição › Aparência › Background
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Cor do background</strong>, clique em uma cor. Ela vira um fundo suave atrás da vitrine.</p>
+              - tipo: figura
+                imagem: aparencia/4
+                formato: jpg
+                alt: Partes Background e Fontes do painel Aparência, com as cores de fundo e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 19.8
+                    largura: 19.75
+                    altura: 25.2
+                  - letra: B
+                    esquerda: 63.25
+                    topo: 46
+                    largura: 16.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: As cores de <strong>Cor do background</strong>. A escolhida fica com a borda destacada.
+                  - letra: B
+                    html: "<strong>Remover Background</strong>: deixa o fundo preto, sem cor."
+          - titulo: Escolha a fonte
+            onde: Edição › Aparência › Fontes
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Família</strong>, escolha o tipo de letra da plataforma.</p>
+              - tipo: figura
+                imagem: aparencia/4
+                formato: jpg
+                alt: Parte Fontes com a lista Família
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 72.4
+                    largura: 20.5
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: "Lista <strong>Família</strong>: Poppins, Inter, Aboreto, Roboto, Open Sans, Lato, Montserrat ou Oswald."
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Edição › Aparência
+            blocos:
+              - tipo: texto
+                html: <p>Aparece <strong>Dados alterados com sucesso</strong> e a página recarrega com o visual novo.</p>
+              - tipo: figura
+                imagem: aparencia/4
+                formato: jpg
+                alt: Botão Salvar no fim do painel Aparência
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 78.8
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A plataforma está com as suas cores, logos, fundo e fonte. Os alunos já veem o visual novo.</p>
+  - id: tema-aula
+    rotulo: Outra tarefa
+    titulo: Escolher o modelo da página de aula
+    nota: 'Escolha como o vídeo e a lista de aulas aparecem para o aluno. O <strong>Letreiro</strong>, no mesmo menu, tem o seu guia: <a href="guia:plataformas/letreiro">Como criar o letreiro das aulas</a>.'
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Página de aula</strong>
+            onde: Edição › Página de aula
+            blocos:
+              - tipo: texto
+                html: <p>Abra <strong>Edição</strong> (passo 1) e clique em <strong>Página de aula</strong>.</p>
+              - tipo: figura
+                imagem: aparencia/1
+                formato: jpg
+                alt: Menu Você está no modo edição com a opção Página de aula
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 86.4
+                    largura: 35
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: <strong>Página de aula</strong>.
+          - titulo: Clique em <strong>Ajustes gerais</strong>
+            onde: Edição › Página de aula › Ajustes gerais
+            blocos:
+              - tipo: figura
+                imagem: aparencia/5
+                formato: jpg
+                alt: Menu Página de aula com as opções Ajustes gerais e Letreiro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 12.8
+                    largura: 35.75
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Ajustes gerais</strong>.
+          - titulo: Escolha o modelo
+            onde: Ajustes gerais da aula › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Template de tela de aula</strong>, escolha um modelo. A <strong>Pré-visualização</strong> mostra como ele fica.</p>
+              - tipo: figura
+                imagem: aparencia/6
+                formato: jpg
+                alt: Ajustes gerais da aula com a lista Template de tela de aula, a pré-visualização e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.25
+                    topo: 23.4
+                    largura: 20.5
+                    altura: 5.2
+                  - letra: B
+                    esquerda: 66.5
+                    topo: 34.8
+                    largura: 29.25
+                    altura: 45.2
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Template de tela de aula</strong>.
+                  - letra: B
+                    html: <strong>Pré-visualização</strong> do modelo escolhido.
+              - tipo: tabela
+                cabecalho:
+                  - Modelo
+                  - Como fica
+                linhas:
+                  - - <strong>Lista</strong>
+                    - Vídeo à esquerda e a lista das aulas à direita.
+                  - - <strong>Sequência</strong>
+                    - Vídeo no meio, com setas para a aula anterior e a próxima. A lista fica embaixo.
+                  - - <strong>Tela cheia</strong>
+                    - Vídeo ocupa toda a largura da tela. O resto fica embaixo.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: Ajustes gerais da aula
+            blocos:
+              - tipo: texto
+                html: <p>Aparece <strong>Template alterado com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: aparencia/6
+                formato: jpg
+                alt: Botão Salvar em Ajustes gerais da aula
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.62
+                    topo: 92.4
+                    largura: 7.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Habilitar comentários</strong>, logo acima, liga ou desliga os comentários das aulas na hora, sem <strong>Salvar</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As aulas abrem no modelo que você escolheu.</p>
+  - id: tamanhos
+    rotulo: Referência
+    titulo: Tamanhos das imagens
+    nota: Use estes tamanhos para as imagens ficarem nítidas e sem cortes.
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Imagem
+          - Tamanho
+          - Onde fica
+        linhas:
+          - - Logo padrão quadrado
+            - <strong>200x200px</strong>
+            - Nesta página, passo 5
+          - - Logo padrão horizontal
+            - <strong>480x260px</strong>
+            - Nesta página, passo 5
+          - - Favicon
+            - <strong>200x200px</strong>
+            - Nesta página, passo 5
+          - - Banner horizontal do curso
+            - <strong>1440x730px</strong>
+            - <a href="guia:plataformas/criar-curso">Como criar um curso</a>
+          - - Banner vertical do curso
+            - <strong>300x580px</strong>
+            - <a href="guia:plataformas/criar-curso">Como criar um curso</a>
+          - - Banner quadrado e circular do curso
+            - <strong>400x400px</strong>
+            - <a href="guia:plataformas/criar-curso">Como criar um curso</a>
+          - - Banner horizontal do módulo
+            - <strong>1440x730px</strong>
+            - <a href="guia:plataformas/criar-modulo">Como criar um módulo</a>
+          - - Banner horizontal da aula
+            - <strong>1200x768px</strong>
+            - <a href="guia:plataformas/criar-aula">Como criar uma aula</a>
+          - - Fundo do certificado
+            - <strong>1080x720px</strong>
+            - <a href="guia:plataformas/certificado-curso">Como criar o certificado do curso</a>
+      - tipo: texto
+        html: <p>Os tamanhos do banner principal estão no guia <a href="guia:plataformas/banners-principais">Como criar e organizar os banners principais da vitrine</a>. Os da página de login estão em <a href="guia:plataformas/pagina-login">Como personalizar a página de login e abrir a vitrine</a>. Os da gamificação ficam no guia dela (em breve).</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Mudei as cores, mas nada mudou. Por quê?
+            html: <p>As mudanças só valem depois de <strong>Salvar</strong>, no fim do painel. Se sair antes, elas se perdem.</p>
+          - pergunta: Posso usar outra fonte?
+            html: <p>Não. A plataforma tem 8 fontes, todas na lista <strong>Família</strong>.</p>
+          - pergunta: O que são Barra lateral, Vitrine aberta e Indicador de páginas?
+            html: <p>Também ficam em <strong>Aparência</strong>, mas mudam na hora, sem <strong>Salvar</strong>. Eles são explicados nos guias <a href="guia:plataformas/vitrine-menu-cabecalho-rodape">Como configurar o menu lateral, o cabeçalho e o rodapé da vitrine</a> e <a href="guia:plataformas/pagina-login#vitrine-aberta">Como personalizar a página de login e abrir a vitrine</a>.</p>
+relacionados:
+  - plataformas/vitrine-cursos
+  - plataformas/carrosseis
+  - plataformas/ver-como-aluno
+  - plataformas/pagina-login

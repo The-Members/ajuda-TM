@@ -1,0 +1,287 @@
+slug: conta/equipe
+area: conta
+idioma: pt
+titulo: Como adicionar e gerenciar a equipe da empresa
+resumo: Dê acesso ao painel para outras pessoas, escolha o cargo de cada uma e retire quem saiu.
+resumo_busca: Em Equipe da empresa, clique em Criar novo, informe o e-mail e o cargo (Designer, Suporte ou Diretoria), mude o cargo ou retire um membro.
+palavras_chave:
+  - equipe
+  - equipe da empresa
+  - time
+  - membro
+  - adicionar membro
+  - convidar
+  - dar acesso
+  - cargo
+  - designer
+  - suporte
+  - diretoria
+  - admin
+  - retirar membro
+  - remover membro
+  - excluir membro
+  - permissões
+fatos:
+  - "<b>3</b> cargos: Designer, Suporte e Diretoria"
+  - Retirar um membro <b>não tem volta</b>
+  - Só o <b>Admin</b> pede saque
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai adicionar uma pessoa à equipe da sua empresa. Depois, vai ver como mudar o cargo e como retirar um membro.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O e-mail da pessoa que vai entrar na equipe.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Adicione um membro
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Equipe da empresa</strong>
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto superior direito. Depois, clique em <strong>Equipe da empresa</strong>.</p>
+              - tipo: figura
+                imagem: equipe/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Equipe da empresa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 15.83
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Equipe da empresa</strong>.
+                claro: true
+          - titulo: Clique em <strong>Criar novo</strong>
+            onde: Barra superior › nome da conta › Equipe da empresa
+            blocos:
+              - tipo: texto
+                html: <p>Acima da lista, clique em <strong>Criar novo</strong>. Abre a janela <strong>Adicionar membro</strong>.</p>
+              - tipo: figura
+                imagem: equipe/2
+                formato: jpg
+                alt: Tela Equipe da empresa com a busca, o botão Criar novo e a lista com Email, Cargo e Ações (e-mails de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.52
+                    topo: 29.89
+                    largura: 7.33
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar novo</strong>.
+                claro: true
+          - titulo: Digite o <strong>Email</strong>
+            onde: Barra superior › nome da conta › Equipe da empresa › Adicionar membro
+            blocos:
+              - tipo: texto
+                html: <p>No campo <strong>Email</strong>, digite o e-mail da pessoa.</p>
+              - tipo: figura
+                imagem: equipe/3
+                formato: jpg
+                alt: Janela Adicionar membro com os campos Email e Cargo e os botões Adicionar e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.76
+                    topo: 24.22
+                    largura: 28.47
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Email</strong>.
+                claro: true
+          - titulo: Escolha o <strong>Cargo</strong>
+            onde: Barra superior › nome da conta › Equipe da empresa › Adicionar membro
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Cargo</strong>, escolha <strong>Designer</strong>, <strong>Suporte</strong> ou <strong>Diretoria</strong>.</p>
+              - tipo: figura
+                imagem: equipe/3
+                formato: jpg
+                alt: Janela Adicionar membro com os campos Email e Cargo e os botões Adicionar e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.76
+                    topo: 34.22
+                    largura: 28.47
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Cargo</strong>.
+                claro: true
+          - titulo: Clique em <strong>Adicionar</strong>
+            onde: Barra superior › nome da conta › Equipe da empresa › Adicionar membro
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: equipe/3
+                formato: jpg
+                alt: Janela Adicionar membro com os campos Email e Cargo e os botões Adicionar e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.76
+                    topo: 41.78
+                    largura: 7.42
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 43.46
+                    topo: 41.78
+                    largura: 4.82
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Adicionar</strong>.
+                  - letra: B
+                    html: "<strong>Cancelar</strong>: fecha a janela."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece a mensagem <strong>Membro cadastrado com sucesso</strong>. A pessoa entra na lista da equipe.</p>
+  - id: cargo
+    rotulo: Cargo
+    titulo: Mude o cargo de um membro
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha o novo cargo
+            onde: Barra superior › nome da conta › Equipe da empresa
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do membro, clique na coluna <strong>Cargo</strong> e escolha o novo cargo. Para achar a pessoa, use <strong>Buscar...</strong>.</p>
+              - tipo: figura
+                imagem: equipe/2
+                formato: jpg
+                alt: Tela Equipe da empresa com a busca, o botão Criar novo e a lista com Email, Cargo e Ações (e-mails de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 47.79
+                    topo: 36.56
+                    largura: 32.67
+                    altura: 5.83
+                  - letra: B
+                    esquerda: 11.04
+                    topo: 29.89
+                    largura: 27.5
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Cargo</strong>.
+                  - letra: B
+                    html: Campo <strong>Buscar...</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O cargo muda na hora. Aparece a mensagem <strong>Hierarquia alterada!</strong></p>
+  - id: retirar
+    rotulo: Retirar
+    titulo: Retire um membro
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na lixeira
+            onde: Barra superior › nome da conta › Equipe da empresa
+            blocos:
+              - tipo: texto
+                html: <p>Na linha do membro, na coluna <strong>Ações</strong>, clique no ícone de lixeira.</p>
+              - tipo: figura
+                imagem: equipe/2
+                formato: jpg
+                alt: Tela Equipe da empresa com a busca, o botão Criar novo e a lista com Email, Cargo e Ações (e-mails de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.73
+                    topo: 42.44
+                    largura: 3.61
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Ícone de lixeira, na coluna <strong>Ações</strong>.
+                claro: true
+          - titulo: Clique em <strong>Deletar</strong>
+            onde: Barra superior › nome da conta › Equipe da empresa › Retirar Membro
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Retirar Membro</strong>. Clique em <strong>Deletar</strong>. Para manter o membro, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: equipe/4
+                formato: jpg
+                alt: Janela Retirar Membro com os botões Cancelar e Deletar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.18
+                    topo: 53.61
+                    largura: 4.82
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 57.84
+                    topo: 53.61
+                    largura: 6.4
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: "<strong>Cancelar</strong>: fecha a janela sem mudar nada."
+                  - letra: B
+                    html: "<strong>Deletar</strong>: retira o membro."
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> essa ação não tem volta. Para devolver o acesso, adicione a pessoa de novo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O membro saiu da equipe. Aparece a mensagem <strong>Membro excluído com sucesso</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que só o Admin pode fazer?
+            html: <p>Só o cargo <strong>Admin</strong> conclui o cadastro para receber, verifica a identidade e pede saque.</p>
+          - pergunta: O que a Diretoria vê a mais?
+            html: <p>Os cargos <strong>Admin</strong> e <strong>Diretoria</strong> veem a aba <strong>Conta TheBank</strong> em <strong>Minha conta</strong> e o aviso de atualização de cadastro em <strong>Vendas</strong>.</p>
+          - pergunta: Posso dar o cargo Admin para alguém da equipe?
+            html: <p>Não por essa tela. Aqui os cargos são <strong>Designer</strong>, <strong>Suporte</strong> e <strong>Diretoria</strong>.</p>
+          - pergunta: A lista mostra “Nenhum membro encontrado”. O que faço?
+            html: <p>Apague o texto da busca. Se a equipe estiver vazia, clique em <strong>Criar novo</strong>.</p>
+relacionados:
+  - conta/dados-da-conta
+  - conta/notificacoes
+  - conta/trocar-organizacao
+  - primeiros-passos/barra-superior

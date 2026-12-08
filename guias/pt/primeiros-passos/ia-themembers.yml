@@ -1,0 +1,396 @@
+slug: primeiros-passos/ia-themembers
+area: primeiros-passos
+idioma: pt
+titulo: Como pedir ajuda à IA TheMembers
+resumo: A IA TheMembers responde suas dúvidas e faz tarefas no painel por você. Veja como pedir, confirmar e liberar para a equipe.
+resumo_busca: Peça tarefas à IA TheMembers, escolha o modo, confirme alterações e libere o acesso da equipe.
+palavras_chave:
+  - ia
+  - inteligência artificial
+  - assistente
+  - chat
+  - ia themembers
+  - perguntar antes
+  - automático
+  - cartão
+  - confirmar
+  - tarefas agendadas
+  - créditos de ia
+  - memória
+  - acesso da equipe
+fatos:
+  - Peça por <b>texto, arquivo ou áudio</b>
+  - "<b>2</b> modos: Perguntar antes ou Automático"
+  - O que não tem volta <b>sempre pede confirmação</b>
+  - Arquivos de até <b>10 MB</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai pedir uma tarefa à IA TheMembers e confirmar o que ela fizer. Depois, vai ver onde ficam suas conversas e como liberar a IA para a equipe.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a IA TheMembers
+            onde: Menu › IA TheMembers
+            blocos:
+              - tipo: texto
+                html: <p>Clique no primeiro ícone do menu, o das estrelinhas. A tela mostra <strong>O que vamos fazer hoje?</strong></p>
+              - tipo: figura
+                imagem: ia-themembers/1
+                formato: jpg
+                alt: Tela da IA TheMembers com a saudação Olá, School. e a caixa Peça qualquer coisa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 8.4
+                    largura: 3.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>IA TheMembers</strong> no menu.
+          - titulo: Escreva o que você quer
+            onde: IA TheMembers › Peça qualquer coisa…
+            blocos:
+              - tipo: texto
+                html: "<p>Escreva o pedido com suas palavras. Exemplo: “crie uma aula no módulo 1”. Depois, clique na seta para enviar.</p>"
+              - tipo: texto
+                html: <p>Você também pode anexar um arquivo no <strong>+</strong>, gravar um áudio no microfone ou clicar numa sugestão.</p>
+              - tipo: figura
+                imagem: ia-themembers/1
+                formato: jpg
+                alt: Caixa de mensagem com os botões de anexo, modo, microfone e enviar, e três sugestões embaixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 22
+                    topo: 45.4
+                    largura: 60.38
+                    altura: 11.4
+                  - letra: B
+                    esquerda: 23
+                    topo: 56.2
+                    largura: 3.62
+                    altura: 6
+                  - letra: C
+                    esquerda: 74.5
+                    topo: 56.6
+                    largura: 3.38
+                    altura: 5.2
+                  - letra: D
+                    esquerda: 77.62
+                    topo: 56.2
+                    largura: 3.75
+                    altura: 6
+                  - letra: E
+                    esquerda: 23.75
+                    topo: 65.4
+                    largura: 56.88
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: "Caixa <strong>Peça qualquer coisa…</strong>: escreva aqui."
+                  - letra: B
+                    html: "<strong>+</strong>: anexa planilha, documento, imagem ou áudio de até 10 MB."
+                  - letra: C
+                    html: "Microfone: grava o pedido em áudio."
+                  - letra: D
+                    html: "Seta: envia o pedido."
+                  - letra: E
+                    html: Sugestões feitas para a sua conta. Clique para pedir.
+          - titulo: Escolha quando a IA pede confirmação
+            onde: IA TheMembers › Perguntar antes / Automático
+            blocos:
+              - tipo: texto
+                html: <p>Na tela inicial, os dois modos ficam embaixo da caixa. Numa conversa, clique no botão do modo para ver as opções.</p>
+              - tipo: figura
+                imagem: ia-themembers/2
+                formato: jpg
+                alt: Lista Antes de alterar algo com as opções Perguntar antes e Automático e o quadro Ações liberadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11
+                    topo: 53.6
+                    largura: 24
+                    altura: 10
+                  - letra: B
+                    esquerda: 11
+                    topo: 63.2
+                    largura: 24
+                    altura: 13.8
+                  - letra: C
+                    esquerda: 10.12
+                    topo: 77.6
+                    largura: 25.62
+                    altura: 11.2
+                  - letra: D
+                    esquerda: 10
+                    topo: 88.6
+                    largura: 20.88
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Perguntar antes</strong>: toda alteração vira um cartão para você confirmar."
+                  - letra: B
+                    html: "<strong>Automático</strong>: alterações simples são feitas na hora."
+                  - letra: C
+                    html: "<strong>Ações liberadas</strong>: tipos de ação que você liberou para não perguntar mais."
+                  - letra: D
+                    html: Botão do modo, embaixo da conversa.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> nos dois modos, apagar, cancelar, envio em massa e desconectar sempre pedem confirmação.</p>
+          - titulo: Confirme a alteração no cartão
+            onde: IA TheMembers › Conversa
+            blocos:
+              - tipo: texto
+                html: <p>Quando o pedido muda algo na conta, a IA mostra um cartão. Nada é salvo antes de você confirmar. Leia o cartão e clique em <strong>Confirmar</strong>.</p>
+              - tipo: texto
+                html: <p>Depois, o cartão mostra <strong>Feito</strong>. O resultado aparece no painel à direita.</p>
+              - tipo: figura
+                imagem: ia-themembers/3
+                formato: jpg
+                alt: Conversa com o aviso Nada foi salvo ainda, o cartão Criar 1 aula marcado como Feito e o painel do curso à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.88
+                    topo: 28.4
+                    largura: 35.62
+                    altura: 8
+                  - letra: B
+                    esquerda: 9
+                    topo: 38.4
+                    largura: 35.5
+                    altura: 21.8
+                  - letra: C
+                    esquerda: 46.5
+                    topo: 11.6
+                    largura: 53
+                    altura: 83.6
+                legenda:
+                  - letra: A
+                    html: A IA avisa que falta confirmar no cartão.
+                  - letra: B
+                    html: Cartão da alteração. Aqui ele já mostra <strong>Feito</strong>.
+                  - letra: C
+                    html: Painel com o resultado. Use <strong>Abrir como aluno</strong> ou <strong>Editar no painel</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> a IA pode errar. Leia o cartão antes de confirmar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A IA TheMembers fez a tarefa para você.</p>
+  - id: mais
+    rotulo: Como fazer
+    titulo: Conversas, tarefas e créditos
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra suas conversas
+            onde: IA TheMembers › ícone de balão (canto superior esquerdo)
+            blocos:
+              - tipo: texto
+                html: <p>Clique no ícone de balão. A lista <strong>Conversas</strong> mostra tudo o que você já pediu.</p>
+              - tipo: figura
+                imagem: ia-themembers/4
+                formato: jpg
+                alt: Painel Conversas com o botão Nova conversa, o item Agendadas e a lista de conversas anteriores
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 4.75
+                    topo: 12.8
+                    largura: 25.75
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 4.75
+                    topo: 18.8
+                    largura: 25.75
+                    altura: 5.2
+                  - letra: C
+                    esquerda: 4.75
+                    topo: 24.8
+                    largura: 25.75
+                    altura: 75.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Nova conversa</strong>: começa um pedido do zero."
+                  - letra: B
+                    html: "<strong>Agendadas</strong>: conversas das tarefas agendadas."
+                  - letra: C
+                    html: Conversas anteriores. Clique numa para continuar.
+          - titulo: Veja as tarefas agendadas
+            onde: IA TheMembers › ícone de relógio (canto superior direito)
+            blocos:
+              - tipo: texto
+                html: <p>Clique no ícone de relógio. Aqui ficam as tarefas que a IA faz sozinha, no horário de Brasília. Para criar uma, peça no chat.</p>
+              - tipo: figura
+                imagem: ia-themembers/5
+                formato: jpg
+                alt: Painel Tarefas agendadas com a mensagem Nenhuma tarefa agendada ainda e um exemplo de pedido no rodapé
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.12
+                    topo: 7.2
+                    largura: 34.75
+                    altura: 8
+                  - letra: B
+                    esquerda: 65.12
+                    topo: 91.6
+                    largura: 34.75
+                    altura: 8.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Tarefas agendadas</strong>: a lista das suas tarefas."
+                  - letra: B
+                    html: "Exemplo de pedido: “toda segunda às 9h me mande um resumo das vendas da semana”."
+          - titulo: Confira os créditos de IA
+            onde: IA TheMembers › ícone de engrenagem › Uso de IA
+            blocos:
+              - tipo: texto
+                html: <p>Clique na engrenagem e depois em <strong>Uso de IA</strong>. Você vê quanto usou no mês e em quê.</p>
+              - tipo: figura
+                imagem: ia-themembers/6
+                formato: jpg
+                alt: Configurações na aba Uso de IA com os Créditos de IA no mês e a lista Onde foi gasto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.62
+                    topo: 14.4
+                    largura: 6.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 83
+                    topo: 14.4
+                    largura: 6.25
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 71.75
+                    topo: 20.8
+                    largura: 26.88
+                    altura: 12
+                  - letra: D
+                    esquerda: 71.75
+                    topo: 35.2
+                    largura: 26.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Uso de IA</strong>.
+                  - letra: B
+                    html: "Aba <strong>Memória</strong>: o que a IA guardou sobre você e a conta."
+                  - letra: C
+                    html: "<strong>Créditos de IA no mês</strong>: quanto você já usou do limite."
+                  - letra: D
+                    html: "<strong>Onde foi gasto</strong>: em que os créditos foram usados."
+  - id: equipe
+    rotulo: Como fazer
+    titulo: Liberar para a equipe
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>O dono da conta e a diretoria sempre usam a IA. As outras pessoas da equipe precisam ser liberadas. Para adicionar alguém à equipe, veja o guia <strong>Equipe da empresa: convidar e gerenciar membros</strong> (em breve).</p>"
+      - tipo: passos
+        itens:
+          - titulo: Clique em Gerenciar acesso da equipe
+            onde: IA TheMembers › ícone de engrenagem › Equipe
+            blocos:
+              - tipo: texto
+                html: <p>Clique na engrenagem e na aba <strong>Equipe</strong>. Depois, clique em <strong>Gerenciar acesso da equipe</strong>.</p>
+              - tipo: figura
+                imagem: ia-themembers/7
+                formato: jpg
+                alt: Configurações na aba Equipe com o botão Gerenciar acesso da equipe
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.25
+                    topo: 14.4
+                    largura: 6.62
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 72
+                    topo: 30.8
+                    largura: 26.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Equipe</strong>.
+                  - letra: B
+                    html: <strong>Gerenciar acesso da equipe</strong>.
+          - titulo: Ligue a chave de quem pode usar
+            onde: IA TheMembers › Acesso à IA TheMembers
+            blocos:
+              - tipo: texto
+                html: <p>Ache a pessoa na lista ou pela busca. Clique na chave ao lado do nome para liberar.</p>
+              - tipo: figura
+                imagem: ia-themembers/8
+                formato: jpg
+                alt: Página Acesso à IA TheMembers com a busca e a lista da equipe (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.38
+                    topo: 50.2
+                    largura: 61
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 56.25
+                    topo: 59.2
+                    largura: 10.12
+                    altura: 4.8
+                  - letra: C
+                    esquerda: 61.75
+                    topo: 66.8
+                    largura: 4.75
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: Busca por nome, e-mail ou papel.
+                  - letra: B
+                    html: "<strong>Sempre tem acesso</strong>: dono e diretoria."
+                  - letra: C
+                    html: Chave que libera a IA para essa pessoa.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A IA pode apagar algo sem eu ver?
+            html: <p>Não. Apagar, cancelar, envio em massa e desconectar sempre pedem a sua confirmação.</p>
+          - pergunta: Que arquivos posso enviar?
+            html: <p>Planilha (CSV ou Excel), documento (PDF, Word, PowerPoint, TXT, HTML, JSON), imagem ou áudio, de até 10 MB.</p>
+          - pergunta: Como faço a IA lembrar do meu jeito?
+            html: <p>Diga no chat “lembra que…”. O que ela guardar aparece na aba <strong>Memória</strong> da engrenagem.</p>
+          - pergunta: Mudar o tema muda a IA?
+            html: <p>Não. A aba <strong>Aparência</strong> muda só a luz e as cores da tela.</p>
+relacionados:
+  - primeiros-passos/barra-superior
+  - primeiros-passos/inicio
+  - plataformas/area-de-membros
+  - plataformas/visao-geral

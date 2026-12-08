@@ -1,0 +1,360 @@
+slug: plataformas/certificado-curso
+area: plataformas
+idioma: pt
+titulo: Como criar o certificado do curso
+resumo: Monte o certificado que o aluno baixa ao terminar o curso. Coloque sua arte, as informações do aluno e um código para conferir se ele é verdadeiro.
+resumo_busca: "Certificado do curso: monte a arte e as tags na aba Certificado, clique em Criar certificado e defina as regras de emissão. O código de validação confirma o certificado."
+palavras_chave:
+  - certificado
+  - diploma
+  - criar certificado
+  - emitir certificado
+  - certificado do curso
+  - porcentagem
+  - avaliação
+  - prova
+  - certificado após avaliação
+  - validação
+  - código de validação
+  - link de validação
+  - validar certificado
+  - autenticidade
+  - tags
+  - nome do estudante
+  - CPF
+  - imagem de fundo
+  - arte do certificado
+fatos:
+  - Fica na aba <b>Certificado</b> do curso
+  - Imagem de fundo em <b>1080x720px</b>
+  - Regras em <b>Regras de emissão</b>
+  - Conferência pelo <b>código de validação</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai montar o certificado de um curso e definir quando o aluno pode baixá-lo. Depois, veja como alguém confere se um certificado é verdadeiro.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso criado. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+          - "A arte do certificado, se quiser usar a sua: uma imagem PNG ou JPG de 1080x720px."
+          - 'Para liberar o certificado só para quem passou numa prova: uma aula de avaliação publicada no curso (<a href="guia:plataformas/aula-avaliacao">veja como criar uma aula de avaliação</a>).'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o curso
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Conteúdo</strong>, clique no curso.</p>
+              - tipo: figura
+                imagem: criar-modulo/1
+                formato: jpg
+                alt: Aba Conteúdo da Área de membros com a lista de cursos (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.25
+                    topo: 56
+                    largura: 29.88
+                    altura: 39.4
+                legenda:
+                  - letra: A
+                    html: O curso.
+          - titulo: Clique em <strong>Certificado</strong>
+            onde: Conteúdo › Curso › Certificado
+            blocos:
+              - tipo: texto
+                html: <p>A página do curso abre na aba <strong>Módulos</strong>. Clique na aba <strong>Certificado</strong>. Em um curso sem certificado, aparece <strong>Personalização do certificado</strong> com um modelo pronto.</p>
+              - tipo: figura
+                imagem: certificado-curso/1
+                formato: jpg
+                alt: Aba Certificado de um curso sem certificado, com as chaves de emissão e a barra de ferramentas do editor (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.62
+                    topo: 23.4
+                    largura: 6.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Certificado</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Deixe as chaves e os campos acima da barra de ferramentas para depois. Você define as regras com calma no passo 7, em <strong>Regras de emissão</strong>.</p>
+          - titulo: Escolha a imagem de fundo
+            onde: Certificado › Imagem de background
+            blocos:
+              - tipo: texto
+                html: <p>Quer usar a sua arte? Clique no segundo ícone da barra, <strong>Imagem de background</strong>, e escolha uma imagem PNG ou JPG. Ela ocupa o certificado inteiro. Se preferir, mantenha o modelo pronto.</p>
+              - tipo: figura
+                imagem: certificado-curso/1
+                formato: jpg
+                alt: Aba Certificado com a barra de ferramentas do editor; o segundo ícone é Imagem de background (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 12.12
+                    topo: 91.4
+                    largura: 4.12
+                    altura: 7.8
+                legenda:
+                  - letra: A
+                    html: <strong>Imagem de background</strong>. O tamanho recomendado é 1080x720px.
+          - titulo: Adicione as tags
+            onde: Certificado › Tags
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Tags</strong> e escolha uma tag. Ela aparece no canto de cima do certificado. Cada tag é trocada pelos dados do aluno quando ele baixa o certificado.</p>
+              - tipo: figura
+                imagem: certificado-curso/2
+                formato: jpg
+                alt: Lista Tags aberta com Meu curso, Nome do estudante, Data de conclusão, Link de validação, Código de validação e Número do documento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.75
+                    topo: 20.4
+                    largura: 17
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 76.75
+                    topo: 26
+                    largura: 17.12
+                    altura: 26.8
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Tags</strong>.
+                  - letra: B
+                    html: "<strong>Meu curso</strong>: nome do curso. <strong>Nome do estudante</strong>: nome do aluno. <strong>Data de conclusão</strong>: dia em que ele terminou. <strong>Link de validação</strong> e <strong>Código de validação</strong>: para conferir o certificado. <strong>Número do documento</strong>: o documento do aluno, se ele preencheu no perfil."
+              - tipo: aviso
+                estilo: warn
+                html: <p>Não apague <strong>*Nome do estudante*</strong>, <strong>*Meu curso*</strong> e <strong>*Data de conclusão*</strong>. Sem elas, o certificado sai sem os dados do aluno e do curso.</p>
+          - titulo: Arraste cada tag para o lugar
+            onde: Certificado › Personalização do certificado
+            blocos:
+              - tipo: texto
+                html: <p>Clique na tag no certificado e arraste até onde ela deve aparecer. Com um texto selecionado, use a barra para mudar a fonte, o tamanho e a cor. Para apagar um texto, selecione e aperte <strong>Delete</strong>.</p>
+              - tipo: figura
+                imagem: certificado-curso/3
+                formato: jpg
+                alt: Certificado com as tags Link de validação e Código de validação no rodapé e os botões Criar certificado e Reiniciar layout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 65
+                    largura: 10.75
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: Tags <strong>*Link de validação*</strong> e <strong>*Código de validação*</strong> já no lugar.
+          - titulo: Clique em <strong>Criar certificado</strong>
+            onde: Certificado › Criar certificado
+            blocos:
+              - tipo: texto
+                html: <p>O certificado é salvo. Se a seção <strong>Regras de emissão</strong> não aparecer no topo da aba, atualize a página.</p>
+              - tipo: figura
+                imagem: certificado-curso/3
+                formato: jpg
+                alt: Certificado com as tags Link de validação e Código de validação no rodapé e os botões Criar certificado e Reiniciar layout
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 85.6
+                    largura: 11.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 20.5
+                    topo: 85.6
+                    largura: 11
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar certificado</strong>. Num certificado que já existe, ele se chama <strong>Atualizar</strong>.
+                  - letra: B
+                    html: <strong>Reiniciar layout</strong> volta ao modelo pronto, sem salvar.
+          - titulo: Ligue <strong>Ativar Certificado para alunos</strong>
+            onde: Certificado › Regras de emissão
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Regras de emissão</strong>, clique na chave <strong>Ativar Certificado para alunos</strong>. Ligada, ela fica azul. Desligada, o aluno não consegue baixar o certificado.</p>
+              - tipo: figura
+                imagem: certificado-curso/4
+                formato: jpg
+                alt: Seção Regras de emissão com as chaves, a porcentagem, a avaliação e o botão Salvar atualizações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.38
+                    topo: 34.2
+                    largura: 4.38
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 28.38
+                    topo: 40.8
+                    largura: 4.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Ativar Certificado para alunos</strong>.
+                  - letra: B
+                    html: "<strong>Exibir progresso do curso</strong>: mostra ao aluno quanto do curso ele já fez. Opcional."
+          - titulo: Digite a porcentagem do curso
+            onde: Regras de emissão › Porcentagem consumida para adquirir o certificado (%)
+            blocos:
+              - tipo: texto
+                html: <p>Digite quanto do curso o aluno precisa assistir para baixar o certificado. Por exemplo, <strong>100</strong> para o curso inteiro. Com <strong>0</strong>, não há mínimo.</p>
+              - tipo: figura
+                imagem: certificado-curso/4
+                formato: jpg
+                alt: Seção Regras de emissão com as chaves, a porcentagem, a avaliação e o botão Salvar atualizações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 50.6
+                    largura: 8.75
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Porcentagem consumida para adquirir o certificado (%)</strong>.
+          - titulo: Escolha uma avaliação (opcional)
+            onde: Regras de emissão › Emissão após aprovação na avaliação
+            blocos:
+              - tipo: texto
+                html: <p>Quer liberar o certificado só para quem passou numa prova? Em <strong>Emissão após aprovação na avaliação</strong>, escolha a avaliação. A nota para passar é a da própria avaliação.</p>
+              - tipo: figura
+                imagem: certificado-curso/4
+                formato: jpg
+                alt: Seção Regras de emissão com as chaves, a porcentagem, a avaliação e o botão Salvar atualizações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 62.6
+                    largura: 25.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Selecione uma avaliação</strong>. Aparecem as avaliações publicadas; a escolhida precisa estar numa aula do curso.
+          - titulo: Clique em <strong>Salvar atualizações</strong>
+            onde: Regras de emissão › Salvar atualizações
+            blocos:
+              - tipo: texto
+                html: <p>As regras só valem depois que você salva. Aparece o aviso <strong>Regras de emissão atualizadas com sucesso</strong>.</p>
+              - tipo: figura
+                imagem: certificado-curso/4
+                formato: jpg
+                alt: Seção Regras de emissão com as chaves, a porcentagem, a avaliação e o botão Salvar atualizações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 71
+                    largura: 16
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar atualizações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O curso tem certificado. Quando o aluno cumprir as regras, ele baixa o certificado com o nome dele, o nome do curso e a data de conclusão.</p>
+  - id: validar
+    rotulo: Outra tarefa
+    titulo: Validar um certificado
+    nota: Qualquer pessoa confere se um certificado é verdadeiro.
+    blocos:
+      - tipo: texto
+        html: <p>Use as tags <strong>Link de validação</strong> e <strong>Código de validação</strong> no passo 4. O link leva para a página de validação da sua plataforma, que termina em <code>/certificate</code> (por exemplo, <code>https://suaplataforma.themembers.com.br/certificate</code>).</p>
+      - tipo: passos
+        itens:
+          - titulo: Digite o código do certificado
+            onde: Plataforma › /certificate
+            blocos:
+              - tipo: texto
+                html: <p>Abra o link de validação impresso no certificado. Em <strong>Insira o código do certificado</strong>, digite o código que aparece no certificado.</p>
+              - tipo: figura
+                imagem: certificado-curso/5
+                formato: jpg
+                alt: Página de validação do certificado na plataforma do aluno, com o campo do código e o botão Visualizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.88
+                    topo: 58.2
+                    largura: 36.25
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Insira o código do certificado</strong>.
+          - titulo: Clique em <strong>Visualizar</strong>
+            onde: /certificate › Visualizar
+            blocos:
+              - tipo: texto
+                html: <p>A página mostra os dados do certificado. Se o código estiver errado, aparece o aviso <strong>Código inválido ou certificado não encontrado</strong>.</p>
+              - tipo: figura
+                imagem: certificado-curso/5
+                formato: jpg
+                alt: Página de validação do certificado na plataforma do aluno, com o campo do código e o botão Visualizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.62
+                    topo: 65.8
+                    largura: 12.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Visualizar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Se os dados aparecem, o certificado é verdadeiro e foi emitido pela sua plataforma.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como mudo um certificado que já existe?
+            html: <p>Abra a aba <strong>Certificado</strong> do curso, faça as mudanças no editor e clique em <strong>Atualizar</strong>. As regras de cima são salvas à parte, em <strong>Salvar atualizações</strong>.</p>
+          - pergunta: Cliquei em Reiniciar layout por engano. Perdi o certificado?
+            html: <p>Não. <strong>Reiniciar layout</strong> só troca o editor pelo modelo pronto. O certificado salvo continua o mesmo enquanto você não clicar em <strong>Atualizar</strong>. Recarregue a página para ver o salvo de novo.</p>
+          - pergunta: Onde está o botão Exportar graduados?
+            html: <p>Ele saiu da aba <strong>Certificado</strong>. Para ver quem emitiu certificados, use a aba <strong>Relatórios</strong> da Área de membros.</p>
+          - pergunta: O Número do documento aparece vazio. Por quê?
+            html: <p>Ele mostra o documento que o aluno preencheu no perfil. Se o aluno não preencheu, o espaço fica vazio.</p>
+relacionados:
+  - plataformas/publicar-duplicar-curso
+  - plataformas/jornada-obrigatoria
+  - plataformas/avaliacoes
+  - plataformas/relatorios-avaliacoes-certificados-convites

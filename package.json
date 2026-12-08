@@ -15,9 +15,13 @@
     "gravar": "node scripts/gravar.ts",
     "montar": "node scripts/montar.ts",
     "produzir": "node scripts/produzir.ts",
-    "painel": "node scripts/painel.ts"
+    "painel": "node scripts/painel.ts",
+    "importar": "node scripts/importar.ts",
+    "capturar": "node scripts/capturar.ts",
+    "publicar": "node scripts/publicar.ts"
   },
   "dependencies": {
+    "node-html-parser": "^9.0.14",
     "playwright": "^1.57.0",
     "yaml": "^2.8.0"
   },

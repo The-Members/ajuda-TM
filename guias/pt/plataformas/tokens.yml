@@ -1,0 +1,276 @@
+slug: plataformas/tokens
+area: plataformas
+idioma: pt
+titulo: Como criar um token
+resumo: Crie a chave que conecta a sua plataforma a outras ferramentas.
+resumo_busca: Em Configurações › Tokens, clique em Novo Token, dê um nome e copie o token. Veja também como atualizar o Token legado.
+palavras_chave:
+  - token
+  - criar token
+  - api token
+  - novo token
+  - token legado
+  - atualizar token
+  - chave de api
+  - integração
+  - api
+  - importar alunos csv
+  - token de integração
+fatos:
+  - "Caminho: <b>Configurações › Tokens</b>"
+  - O token novo aparece <b>uma vez só</b>
+  - "Importação por CSV: <b>Token legado</b> atualizado"
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um <strong>token</strong>: um código secreto que deixa outra ferramenta acessar a sua plataforma. Depois, você vai copiar esse código e colar na ferramenta.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - A ferramenta onde você vai colar o token.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou o que conferir.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong>
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: tokens/1
+                formato: jpg
+                alt: Área de membros na aba Configurações, com o item Tokens no menu da esquerda (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.5
+                    topo: 23
+                    largura: 8.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Tokens</strong>
+            onde: Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Tokens</strong>.</p>
+              - tipo: figura
+                imagem: tokens/1
+                formato: jpg
+                alt: Menu da esquerda com o item Tokens selecionado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 51
+                    largura: 18.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Item <strong>Tokens</strong>.
+          - titulo: Clique na aba <strong>API Token</strong>
+            onde: Configurações › Tokens
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>API Token</strong>. A lista mostra os tokens que você já criou.</p>
+              - tipo: figura
+                imagem: tokens/1
+                formato: jpg
+                alt: Aba API Token aberta, com a lista de tokens (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.75
+                    topo: 53.4
+                    largura: 8.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>API Token</strong>.
+          - titulo: Clique em <strong>Novo Token</strong>
+            onde: Configurações › Tokens › API Token
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Novo Token</strong>. A janela <strong>Criar novo token</strong> abre.</p>
+              - tipo: figura
+                imagem: tokens/1
+                formato: jpg
+                alt: Botão Novo Token acima da lista de tokens (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87
+                    topo: 61.6
+                    largura: 9.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo Token</strong>.
+          - titulo: Digite um nome
+            onde: Tokens › Criar novo token
+            blocos:
+              - tipo: texto
+                html: "<p>Em <strong>Nome do token</strong>, digite um nome que lembre onde você vai usar o token. Exemplo: o nome da ferramenta.</p>"
+              - tipo: figura
+                imagem: tokens/2
+                formato: jpg
+                alt: Janela Criar novo token com o nome Integração exemplo digitado (exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.12
+                    topo: 49.4
+                    largura: 32.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome do token</strong>.
+          - titulo: Clique em <strong>Criar</strong>
+            onde: Tokens › Criar novo token
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar</strong>.</p>
+              - tipo: figura
+                imagem: tokens/2
+                formato: jpg
+                alt: Botão Criar na janela Criar novo token
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.12
+                    topo: 56.4
+                    largura: 6.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar</strong>.
+          - titulo: Copie o token
+            onde: Tokens › Token criado com sucesso!
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Token criado com sucesso!</strong> mostra o token. Copie o token e cole na sua ferramenta.</p>
+              - tipo: aviso
+                estilo: warn
+                html: "<p>Copie o token na hora. O painel avisa: <strong>você não poderá visualizá-lo novamente depois</strong>.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O seu token está criado e aparece na lista com o nome que você deu.</p>
+  - id: token-legado
+    rotulo: Outra tarefa
+    titulo: Atualize o Token legado
+    nota: O Token legado é o token antigo da plataforma. A importação de alunos por CSV pede que ele esteja atualizado.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Token legado</strong>
+            onde: Configurações › Tokens
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tokens</strong>, clique na aba <strong>Token legado</strong>. O token atual aparece em <strong>Adicionar token</strong>.</p>
+              - tipo: figura
+                imagem: tokens/3
+                formato: jpg
+                alt: Aba Token legado com o token atual escondido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29
+                    topo: 53.4
+                    largura: 10
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 28.62
+                    topo: 71.8
+                    largura: 56.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Token legado</strong>.
+                  - letra: B
+                    html: O token atual.
+          - titulo: Clique em <strong>Atualizar token</strong>
+            onde: Configurações › Tokens › Token legado
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Atualizar token</strong>. A janela <strong>Atualização de token</strong> abre.</p>
+              - tipo: figura
+                imagem: tokens/3
+                formato: jpg
+                alt: Botão Atualizar token ao lado do campo do token (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.38
+                    topo: 71.8
+                    largura: 11
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Atualizar token</strong>.
+          - titulo: Clique em <strong>Atualizar</strong>
+            onde: Tokens › Atualização de token
+            blocos:
+              - tipo: texto
+                html: <p>A janela pergunta se você tem certeza. Clique em <strong>Atualizar</strong>. Mudou de ideia? Clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: tokens/4
+                formato: jpg
+                alt: Janela Atualização de token com os botões Cancelar e Atualizar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.25
+                    topo: 55.8
+                    largura: 8
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Atualizar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A mensagem <strong>Token atualizado com sucesso.</strong> aparece, e o campo mostra o token novo.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual a diferença entre API Token e Token legado?
+            html: "<p>O <strong>API Token</strong> é o token novo: você pode criar vários, cada um com um nome. O <strong>Token legado</strong> é o token antigo da plataforma, um só.</p>"
+          - pergunta: Perdi o token que criei. E agora?
+            html: <p>Ele não aparece de novo. Crie outro com <strong>Novo Token</strong>. Para apagar o antigo, clique na lixeira ao lado do nome dele e confirme.</p>
+          - pergunta: Onde está a documentação da API?
+            html: <p>Em cada aba há um link. Na aba <strong>API Token</strong>, clique em <strong>Acesse aqui a documentação da api de tokens v1</strong>.</p>
+          - pergunta: Preciso de uma chave para o checkout. É aqui?
+            html: <p>Não. O token dá acesso à Área de membros (alunos, assinaturas e cursos). Para produtos, ofertas e webhooks do checkout, crie uma chave em <strong>Vendas › Ferramentas › Chaves de Api</strong>. <a href="guia:vendas/chaves-api">Veja como criar uma chave de API do checkout</a>.</p>
+relacionados:
+  - plataformas/email-boas-vindas
+  - plataformas/importar-alunos-csv
+  - plataformas/integracoes
+  - plataformas/area-de-membros

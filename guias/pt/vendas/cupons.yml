@@ -1,0 +1,379 @@
+slug: vendas/cupons
+area: vendas
+idioma: pt
+titulo: Como criar um cupom de desconto
+resumo: Crie um código que dá desconto na compra, como “BEMVINDO10”. O comprador digita o código no checkout e paga menos.
+resumo_busca: "Crie um cupom em porcentagem ou em R$, escolha as ofertas e a data de expiração, edite e ligue ou desligue: Vendas › Ferramentas › Cupons."
+palavras_chave:
+  - cupom
+  - cupons
+  - cupom de desconto
+  - desconto
+  - código de desconto
+  - promoção
+  - porcentagem
+  - valor em reais
+  - expiração
+  - validade
+  - desativar cupom
+  - editar cupom
+  - ferramentas
+fatos:
+  - <b>8</b> passos
+  - Desconto em <b>%</b> (até 90%) ou em <b>R$</b>
+  - Código de <b>3 a 30</b> caracteres
+  - Vale na hora; a <b>expiração</b> é opcional
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um <strong>cupom</strong>: um código que dá desconto em uma ou mais ofertas. Depois, é só divulgar o código para os seus compradores.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso ao checkout da TheMembers, no menu <strong>Vendas</strong>. <a href="guia:vendas/ferramentas">Veja as ferramentas do checkout</a>.
+          - Um produto com pelo menos uma oferta. <a href="guia:produtos/ofertas">Veja como criar uma oferta</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar. As telas usam dados de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Ferramentas</strong> e clique em <strong>Configurar</strong> no cartão <strong>Cupons</strong>
+            onde: Menu › Vendas › Ferramentas › Cupons
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Clique na aba <strong>Ferramentas</strong>. Desça até o cartão <strong>Cupons</strong> e clique em <strong>Configurar</strong>.</p>
+              - tipo: figura
+                imagem: vendas-cupons/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Cupons e o botão Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.25
+                    topo: 26.4
+                    largura: 3.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 61
+                    topo: 6
+                    largura: 9.88
+                    altura: 7.6
+                  - letra: C
+                    esquerda: 55.38
+                    topo: 86.8
+                    largura: 8.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Vendas</strong>, no menu à esquerda.
+                  - letra: B
+                    html: A aba <strong>Ferramentas</strong>.
+                  - letra: C
+                    html: <strong>Configurar</strong>, no cartão <strong>Cupons</strong>.
+          - titulo: Clique em <strong>Novo cupom</strong>
+            onde: Ferramentas › Cupons
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Criar novo cupom</strong>, à direita.</p>
+              - tipo: figura
+                imagem: vendas-cupons/6
+                formato: jpg
+                alt: Página Cupons com o botão Novo cupom e a lista de cupons (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.12
+                    topo: 41
+                    largura: 11.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Novo cupom</strong>.
+          - titulo: Digite o <strong>Código</strong>
+            onde: Cupons › Criar novo cupom
+            blocos:
+              - tipo: texto
+                html: <p>É o que o comprador vai digitar no checkout. Use de 3 a 30 caracteres, por exemplo “BEMVINDO10”. Se preferir, clique em <strong>Gerar</strong> para criar um código aleatório.</p>
+              - tipo: figura
+                imagem: vendas-cupons/2
+                formato: jpg
+                alt: Janela Criar novo cupom com o código BEMVINDO10, Porcentagem e 10 no valor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.75
+                    topo: 17.8
+                    largura: 14.62
+                    altura: 7
+                  - letra: B
+                    esquerda: 88
+                    topo: 17.8
+                    largura: 8.38
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Código</strong>.
+                  - letra: B
+                    html: "<strong>Gerar</strong>: cria um código aleatório."
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> o código não muda depois de criado. Escolha com calma.</p>
+          - titulo: Escolha o <strong>Tipo de desconto</strong>
+            onde: Cupons › Criar novo cupom
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Porcentagem</strong> para dar um percentual de desconto, ou em <strong>Valor em R$</strong> para tirar um valor fixo do preço.</p>
+              - tipo: figura
+                imagem: vendas-cupons/2
+                formato: jpg
+                alt: Opções Porcentagem e Valor em R$ do tipo de desconto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74
+                    topo: 29.4
+                    largura: 22
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Porcentagem</strong> ou <strong>Valor em R$</strong>.
+          - titulo: Digite o <strong>Valor do desconto</strong>
+            onde: Cupons › Criar novo cupom
+            blocos:
+              - tipo: texto
+                html: <p>Em porcentagem, o máximo é 90%. Em reais, o desconto não pode ser maior que o preço das ofertas escolhidas.</p>
+              - tipo: figura
+                imagem: vendas-cupons/2
+                formato: jpg
+                alt: Campo Valor do desconto com 10%
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.75
+                    topo: 41.2
+                    largura: 22.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Valor do desconto</strong>. Exemplo: 10%."
+          - titulo: Escolha as ofertas do cupom
+            onde: Cupons › Criar novo cupom › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Selecione uma ou mais ofertas</strong> e marque as ofertas onde o cupom vale. Para ver mais, clique em <strong>Carregar mais ofertas</strong>.</p>
+              - tipo: figura
+                imagem: vendas-cupons/3
+                formato: jpg
+                alt: Lista de ofertas aberta com a opção Todos e uma oferta marcada (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.12
+                    topo: 6.4
+                    largura: 21.12
+                    altura: 5.4
+                  - letra: B
+                    esquerda: 74.12
+                    topo: 10.4
+                    largura: 21.12
+                    altura: 10
+                legenda:
+                  - letra: A
+                    html: "<strong>Todos</strong>: vale em todas as ofertas, também nas que você criar depois."
+                  - letra: B
+                    html: Um produto e a sua oferta, com o preço.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> em produtos de assinatura, o desconto vale só no primeiro pagamento. As próximas cobranças voltam ao preço normal.</p>
+          - titulo: Ligue <strong>Habilitar data de expiração?</strong>, se o cupom tiver prazo
+            onde: Cupons › Criar novo cupom › Personalize seu cupom
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o dia no calendário e digite a hora. Depois dessa data, o código para de funcionar. Sem expiração, o cupom vale até você desligá-lo.</p>
+              - tipo: figura
+                imagem: vendas-cupons/4
+                formato: jpg
+                alt: Chave Habilitar data de expiração ligada, com os campos de data e hora
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 92.12
+                    topo: 72.6
+                    largura: 4.38
+                    altura: 4.6
+                  - letra: B
+                    esquerda: 73.62
+                    topo: 77.6
+                    largura: 15.62
+                    altura: 7
+                  - letra: C
+                    esquerda: 88.88
+                    topo: 77.6
+                    largura: 7.62
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Habilitar data de expiração?</strong>
+                  - letra: B
+                    html: A data (DD/MM/AAAA).
+                  - letra: C
+                    html: A hora.
+          - titulo: Clique em <strong>Criar cupom</strong>
+            onde: Cupons › Criar novo cupom
+            blocos:
+              - tipo: texto
+                html: <p>Aparece a mensagem <strong>Novo cupom criado!</strong>, e o cupom entra na lista já ligado. Se faltar algo, o campo mostra o erro em vermelho.</p>
+              - tipo: figura
+                imagem: vendas-cupons/4
+                formato: jpg
+                alt: Botão Criar cupom no canto inferior direito da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.88
+                    topo: 90.8
+                    largura: 9.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Criar cupom</strong>. O <strong>X</strong> no alto fecha sem criar.
+      - tipo: aviso
+        estilo: done
+        html: "<p><strong>Pronto!</strong> Seu cupom está criado e já vale no checkout. Divulgue o código: o comprador digita no checkout e o desconto entra no valor.</p>"
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Edite um cupom
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no lápis do cupom
+            onde: Ferramentas › Cupons
+            blocos:
+              - tipo: texto
+                html: <p>O lápis fica no fim da linha do cupom.</p>
+              - tipo: figura
+                imagem: vendas-cupons/6
+                formato: jpg
+                alt: Lista de cupons com o lápis no fim da linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88.38
+                    topo: 69.8
+                    largura: 2.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "O lápis: <strong>Editar cupom</strong>."
+          - titulo: Mude o que precisar e clique em <strong>Salvar alterações</strong>
+            onde: Cupons › Editar cupom
+            blocos:
+              - tipo: texto
+                html: "<p>Você pode mudar o tipo, o valor, as ofertas e a expiração. O <strong>Código</strong> fica cinza: ele não pode ser mudado.</p>"
+              - tipo: figura
+                imagem: vendas-cupons/5
+                formato: jpg
+                alt: Janela Editar cupom com o código bloqueado e o botão Salvar alterações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 71.5
+                    topo: 8
+                    largura: 9.25
+                    altura: 5
+                  - letra: B
+                    esquerda: 72.75
+                    topo: 17.8
+                    largura: 24.62
+                    altura: 7
+                  - letra: C
+                    esquerda: 86.5
+                    topo: 90.8
+                    largura: 12.12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Editar cupom</strong>.
+                  - letra: B
+                    html: O <strong>Código</strong>, que não muda.
+                  - letra: C
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As mudanças valem para as próximas compras com esse código.</p>
+  - id: ligar-desligar
+    rotulo: Outra tarefa
+    titulo: Ligue ou desligue um cupom
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique na chave <strong>Status</strong> do cupom
+            onde: Ferramentas › Cupons
+            blocos:
+              - tipo: texto
+                html: <p>Azul quer dizer ligado. Ao clicar, aparece <strong>Cupom desativado</strong> ou <strong>Cupom ativado!</strong>. A mudança vale na hora, sem botão de salvar.</p>
+              - tipo: figura
+                imagem: vendas-cupons/6
+                formato: jpg
+                alt: Chave Status do primeiro cupom com a dica Desativar cupom (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77
+                    topo: 70.8
+                    largura: 4.5
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "A chave <strong>Status</strong>. A dica diz o que o clique faz: <strong>Desativar cupom</strong> ou <strong>Ativar cupom</strong>."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> para ver só os cupons ligados ou desligados, use o filtro <strong>Status</strong> acima da lista (<strong>Ativo</strong> ou <strong>Desativado</strong>).</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Desligado, o código não pode mais ser usado no checkout. Ligue de novo quando quiser.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quando o cupom começa a valer?
+            html: <p>Na hora em que você clica em <strong>Criar cupom</strong>. Não há data de início.</p>
+          - pergunta: Posso mudar o código de um cupom?
+            html: <p>Não. Crie um cupom novo com o código que quiser e desligue o antigo.</p>
+          - pergunta: Como apago um cupom?
+            html: "<p>A lista não tem botão de excluir. Desligue a chave <strong>Status</strong>: o código para de funcionar no checkout.</p>"
+          - pergunta: Onde vejo as vendas feitas com cupom?
+            html: <p>Na aba <strong>Vendas</strong>, o código do cupom aparece no pedido. <a href="guia:vendas/historico-vendas">Veja como acompanhar as suas vendas</a>.</p>
+relacionados:
+  - vendas/ferramentas
+  - produtos/ofertas
+  - vendas/assinaturas
+  - vendas/checkout-builder

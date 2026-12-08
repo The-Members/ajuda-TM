@@ -1,0 +1,367 @@
+slug: produtos/instant-bump
+area: produtos
+idioma: pt
+titulo: Como criar um Instant Bump (oferta de um clique)
+resumo: Ofereça mais produtos numa janela que abre quando o comprador clica em comprar. Ele aceita com um clique, sem digitar os dados de novo.
+resumo_busca: "Em Editar oferta › Estratégias › Instant Bump: escolha até 5 ofertas, defina o preço no combo, personalize a janela e salve. Inclui a compra rápida com os dados salvos do comprador."
+palavras_chave:
+  - instant bump
+  - upsell one click
+  - upsell de um clique
+  - one click
+  - compra com um clique
+  - oferta de um clique
+  - upsell
+  - combo
+  - oferta única
+  - oferta exclusiva
+  - janela ao comprar
+  - estratégias
+  - order bump
+  - aumentar o ticket
+  - dados salvos
+  - salvar dados para as próximas compras
+  - carteira do comprador
+  - wallet
+  - cartão salvo
+  - código de verificação
+  - OTP
+  - recompra
+fatos:
+  - <b>10</b> passos
+  - Até <b>5</b> ofertas no combo
+  - Aparece <b>uma vez</b> por compra
+  - Nada muda antes de <b>Salvar alterações</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai criar um Instant Bump: uma janela com uma oferta extra. Ela abre quando o comprador clica em comprar.</p> <p>O comprador aceita o combo com um clique ou segue só com o produto principal.</p>"
+  - id: entenda
+    rotulo: Entenda
+    titulo: Três jeitos de vender com um clique
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Order bump
+            html: <p>Uma caixa no checkout, antes da compra. O comprador marca os itens que quer levar junto.</p>
+          - titulo: Instant Bump
+            html: <p>Uma janela que abre ao clicar em comprar. O comprador aceita o combo inteiro com um clique.</p>
+          - titulo: Dados salvos
+            html: <p>O comprador salva os dados e o cartão. Na próxima compra, não precisa digitar tudo de novo.</p>
+      - tipo: texto
+        html: <p>Este guia mostra o Instant Bump e, no fim, os dados salvos. <a href="guia:produtos/order-bump">Veja como criar um order bump</a>.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto com o checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Uma oferta nesse produto. Todo produto já vem com a <strong>OFERTA BASE</strong>. <a href="guia:produtos/ofertas">Veja como criar e editar uma oferta</a>.
+          - Outro produto para oferecer no combo, com uma oferta paga.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a oferta e clique em <strong>Estratégias</strong>
+            onde: Menu › Produtos › Editar › Ofertas › nome da oferta › Estratégias
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Ofertas</strong> do produto, clique no nome da oferta. A tela <strong>Editar oferta</strong> abre.</p>
+              - tipo: figura
+                imagem: instant-bump/1
+                formato: jpg
+                alt: Tela Editar oferta na aba Estratégias, com as seções Order bump e Instant Bump
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 23.75
+                    topo: 19.2
+                    largura: 8
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 1.5
+                    topo: 46.8
+                    largura: 37.88
+                    altura: 16
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Estratégias</strong>.
+                  - letra: B
+                    html: A seção <strong>Instant Bump</strong>, com o selo <strong>NOVO</strong>.
+          - titulo: Clique em <strong>Novo Instant Bump</strong>
+            onde: Editar oferta › Estratégias › Instant Bump
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Instant Bump</strong> abre.</p>
+              - tipo: figura
+                imagem: instant-bump/1
+                formato: jpg
+                alt: Botão Novo Instant Bump na aba Estratégias
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 1.5
+                    topo: 55.8
+                    largura: 37.88
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Novo Instant Bump</strong>.
+          - titulo: Escolha uma oferta para o combo
+            onde: Instant Bump › Ofertas no combo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Adicionar oferta ao combo</strong>. A lista mostra cada produto com as suas ofertas e preços. Clique na oferta.</p>
+              - tipo: figura
+                imagem: instant-bump/2
+                formato: jpg
+                alt: Lista de ofertas aberta em Adicionar oferta ao combo, com a busca Selecione uma oferta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 26.2
+                    largura: 49.62
+                    altura: 56.6
+                legenda:
+                  - letra: A
+                    html: Digite em <strong>Selecione uma oferta</strong> para buscar. <strong>Carregar mais 20</strong> mostra mais ofertas.
+          - titulo: Defina o preço no combo
+            onde: Instant Bump › Ofertas no combo
+            blocos:
+              - tipo: texto
+                html: <p>O campo já vem com o preço normal. Digite um preço menor para dar desconto. Esse preço vale só dentro do Instant Bump.</p>
+              - tipo: figura
+                imagem: instant-bump/3
+                formato: jpg
+                alt: Oferta Produto 1 no combo, com o campo de preço, o Preço normal e o Valor do combo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.62
+                    topo: 25.8
+                    largura: 11.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 27.38
+                    topo: 44.6
+                    largura: 49.62
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O preço no combo. Ele não pode passar do <strong>Preço normal</strong>.
+                  - letra: B
+                    html: "<strong>Valor do combo</strong>: a soma de todas as ofertas."
+          - titulo: Se quiser, adicione mais ofertas
+            onde: Instant Bump › Ofertas no combo
+            blocos:
+              - tipo: texto
+                html: <p>Clique de novo em <strong>Adicionar oferta ao combo</strong>. O combo aceita até 5 ofertas. Para tirar uma, clique no <strong>x</strong> ao lado dela.</p>
+              - tipo: figura
+                imagem: instant-bump/3
+                formato: jpg
+                alt: Campo Adicionar oferta ao combo, abaixo da oferta já escolhida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 33
+                    largura: 49.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar oferta ao combo</strong>.
+          - titulo: Escolha se a janela aparece só no cartão
+            onde: Instant Bump
+            blocos:
+              - tipo: texto
+                html: <p>Marque <strong>Mostrar só para pagamento com cartão de crédito</strong> se quiser. Assim, quem paga com Pix ou boleto não vê o Instant Bump.</p>
+              - tipo: figura
+                imagem: instant-bump/3
+                formato: jpg
+                alt: Caixa Mostrar só para pagamento com cartão de crédito, desmarcada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 52
+                    largura: 49.62
+                    altura: 9.2
+                legenda:
+                  - letra: A
+                    html: <strong>Mostrar só para pagamento com cartão de crédito</strong>.
+          - titulo: Confira a prévia
+            onde: "Instant Bump › Veja como vai ser apresentado:"
+            blocos:
+              - tipo: texto
+                html: <p>Role a janela para baixo. O título, o texto e os botões já vêm preenchidos com o nome da oferta.</p>
+              - tipo: figura
+                imagem: instant-bump/4
+                formato: jpg
+                alt: "Prévia do Instant Bump: Oferta exclusiva desta compra, Espere! Leve também Produto 1, com os botões de aceitar e recusar"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 36.6
+                    largura: 49.62
+                    altura: 37.6
+                legenda:
+                  - letra: A
+                    html: A janela que o comprador vai ver, com o botão <strong>Sim, quero adicionar</strong> e o link <strong>Não quero o adicional</strong>.
+          - titulo: Se quiser, clique em <strong>Personalizar</strong>
+            onde: Instant Bump › Personalizar
+            blocos:
+              - tipo: texto
+                html: <p>Mude o que quiser. A prévia acompanha as mudanças.</p>
+              - tipo: figura
+                imagem: instant-bump/5
+                formato: jpg
+                alt: "Seção Personalizar aberta: Mídia, Título da janela, Texto, Botão de aceitar, Botão de recusar e Permitir fechar no X"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.62
+                    topo: 33
+                    largura: 18.88
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 28.38
+                    topo: 42.6
+                    largura: 47.62
+                    altura: 7.2
+                  - letra: C
+                    esquerda: 28.38
+                    topo: 53.4
+                    largura: 47.62
+                    altura: 11.6
+                  - letra: D
+                    esquerda: 28.38
+                    topo: 68.6
+                    largura: 47.62
+                    altura: 7.2
+                  - letra: E
+                    esquerda: 28.38
+                    topo: 76.6
+                    largura: 47.62
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Mídia</strong>: <strong>Sem mídia</strong>, <strong>Imagem</strong> (JPG ou PNG até 5 MB) ou <strong>Vídeo</strong> (link do YouTube ou do Vimeo)."
+                  - letra: B
+                    html: <strong>Título da janela</strong>, com até 150 caracteres.
+                  - letra: C
+                    html: <strong>Texto</strong>, com até 600 caracteres.
+                  - letra: D
+                    html: <strong>Botão de aceitar</strong> e <strong>Botão de recusar</strong>.
+                  - letra: E
+                    html: "<strong>Permitir fechar no X</strong>: fechar a janela é o mesmo que seguir sem o combo."
+          - titulo: Clique em <strong>Salvar Instant Bump</strong>
+            onde: Instant Bump › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>A janela fecha. Na aba <strong>Estratégias</strong>, o combo aparece no lugar do botão <strong>Novo Instant Bump</strong>.</p>
+              - tipo: figura
+                imagem: instant-bump/5
+                formato: jpg
+                alt: Botão Salvar Instant Bump no rodapé da janela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.5
+                    topo: 86.8
+                    largura: 13.5
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar Instant Bump</strong>.
+          - titulo: Clique em <strong>Salvar alterações</strong>
+            onde: Editar oferta › rodapé
+            blocos:
+              - tipo: texto
+                html: <p>Nada muda no checkout antes de salvar a oferta. <strong>Cancelar</strong> fecha sem salvar.</p>
+              - tipo: figura
+                imagem: instant-bump/1
+                formato: jpg
+                alt: Botão Salvar alterações no rodapé da tela Editar oferta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.5
+                    topo: 90.6
+                    largura: 12
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar alterações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quando o comprador clicar em comprar, a janela do Instant Bump abre uma vez. Ele aceita o combo com um clique ou segue só com o produto principal.</p>
+  - id: depois
+    rotulo: Depois de salvar
+    titulo: Pausar, mudar ou excluir
+    nota: Tudo fica na seção Instant Bump da aba Estratégias.
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cartão <strong>Combo</strong> mostra as ofertas e quantas são, por exemplo “1 de 5 ofertas · aparece ao clicar em comprar”. Se você marcou o cartão de crédito, ele mostra <strong>Só no cartão de crédito</strong>.
+          - <strong>Configurar</strong> abre a janela de novo, para mudar as ofertas, os preços ou a aparência.
+          - No menu <strong>Ações do Instant Bump</strong>, use <strong>Pausar</strong> para esconder o combo sem perder nada, e <strong>Ativar</strong> para mostrar de novo.
+          - Para tirar o Instant Bump, use <strong>Excluir</strong>. A tela pergunta <strong>Excluir Instant Bump?</strong>. O combo some do checkout quando você salvar as alterações.
+          - Depois de cada mudança, clique em <strong>Salvar alterações</strong>.
+  - id: dados-salvos
+    rotulo: Do lado do comprador
+    titulo: Compra rápida com os dados salvos
+    nota: "Não há nada para ligar no painel: isso acontece no checkout."
+    blocos:
+      - tipo: sequencia
+        itens:
+          - No checkout, o comprador pode marcar <strong>Salvar dados para as próximas compras</strong>. O cartão fica salvo para compras futuras.
+          - Na próxima compra, ele digita o e-mail. O checkout mostra <strong>Compre mais rápido com seus dados salvos</strong> e o botão <strong>Usar</strong>.
+          - Ele recebe por e-mail um código de 6 dígitos e digita em <strong>Código de verificação</strong>. Os dados e o cartão aparecem preenchidos.
+          - Ele também pode usar um <strong>Novo cartão</strong>, excluir um cartão salvo ou clicar em <strong>Encerrar sessão</strong> para sair.
+      - tipo: texto
+        html: <p>Com os dados salvos e o Instant Bump, o comprador leva mais com menos cliques.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quais ofertas não aparecem na lista?
+            html: <p>Assinaturas com teste grátis, eventos e ofertas gratuitas não entram no combo. Ofertas que você já usa num order bump também não aparecem. Uma assinatura entra com o preço normal.</p>
+          - pergunta: O comprador pode recusar?
+            html: <p>Sim. Ele clica no botão de recusar e compra só o produto principal. Com <strong>Permitir fechar no X</strong> ligado, fechar a janela também recusa.</p>
+          - pergunta: A janela aparece toda vez?
+            html: <p>Não. Ela abre uma vez por compra, quando o comprador clica em comprar.</p>
+          - pergunta: Como vejo a janela no checkout antes de vender?
+            html: <p>Depois de <strong>Salvar Instant Bump</strong>, clique no botão de compra da prévia do checkout, à direita da tela <strong>Editar oferta</strong>. A janela abre na prévia.</p>
+relacionados:
+  - produtos/order-bump
+  - produtos/ofertas
+  - produtos/checkout-pagamento
+  - produtos/pagina-obrigado-exit-popup

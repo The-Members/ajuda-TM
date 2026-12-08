@@ -1,0 +1,267 @@
+slug: plataformas/turmas
+area: plataformas
+idioma: pt
+titulo: Como separar os alunos em turmas
+resumo: Crie um produto para cada turma, entregue o mesmo curso em todas e veja quem está em cada uma.
+resumo_busca: "Turmas na TheMembers: um produto para cada turma, com o mesmo curso, e o relatório que mostra os alunos de cada uma."
+palavras_chave:
+  - turma
+  - turmas
+  - classe
+  - grupo de alunos
+  - separar alunos
+  - dividir alunos
+  - edição
+  - lote
+  - nova turma
+  - produto por turma
+  - alunos por produto
+  - matrículas
+  - relatório de alunos
+fatos:
+  - <b>1 produto</b> para cada turma
+  - O mesmo curso pode estar em <b>várias turmas</b>
+  - Veja os alunos de cada turma em <b>Relatórios</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>A TheMembers não tem uma opção chamada “turma”. Para separar os alunos, crie um <strong>produto</strong> para cada turma. Todos entregam o mesmo curso.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um curso pronto na sua plataforma. <a href="guia:plataformas/criar-curso">Veja como criar um curso</a>.
+          - Saber criar um produto. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>. <a href="guia:primeiros-passos/organizacao">Entenda como produto e curso se ligam</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Criar as turmas
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Crie um produto para cada turma
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Criar produto</strong>. Dê ao produto o nome do curso e da turma, por exemplo “Curso exemplo – Turma 1”.</p>
+              - tipo: figura
+                imagem: turmas/1
+                formato: jpg
+                alt: Lista de Produtos com o botão Criar produto e dois produtos com nome de turma (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.75
+                    topo: 35.6
+                    largura: 10.25
+                    altura: 7
+                  - letra: B
+                    esquerda: 12.38
+                    topo: 56.4
+                    largura: 23.75
+                    altura: 20.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Criar produto</strong>: crie a turma nova."
+                  - letra: B
+                    html: Um produto para cada turma, com o nome da turma.
+          - titulo: Abra a aba <strong>Entregáveis</strong> da turma
+            onde: Menu › Produtos › Editar › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Na lista de produtos, clique em <strong>Editar</strong> na turma. Depois clique na aba <strong>Entregáveis</strong>.</p>
+              - tipo: figura
+                imagem: turmas/2
+                formato: jpg
+                alt: Aba Entregáveis do produto Curso exemplo – Turma 1, com a plataforma School Music (nome de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 26.75
+                    topo: 23.4
+                    largura: 9.25
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Entregáveis</strong>: o que o aluno da turma recebe."
+          - titulo: Clique em <strong>+ Curso</strong> e escolha o curso
+            onde: Menu › Produtos › Editar › Entregáveis
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o curso da turma. Faça o mesmo em cada turma, com o mesmo curso.</p>
+              - tipo: figura
+                imagem: turmas/2
+                formato: jpg
+                alt: Botão + Curso na linha da plataforma, na aba Entregáveis
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 84.75
+                    topo: 81.6
+                    largura: 8
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>+ Curso</strong>: coloca um curso da plataforma nesta turma."
+          - titulo: Coloque os alunos na turma
+            onde: Menu › Plataformas › Área de membros › Alunos › Novo
+            blocos:
+              - tipo: texto
+                html: <p>Ao adicionar um aluno, clique em <strong>Selecione o produto do aluno</strong> e escolha o produto da turma.</p>
+              - tipo: figura
+                imagem: turmas/3
+                formato: jpg
+                alt: Janela Adicionar Aluno com a lista Selecione o produto do aluno (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.38
+                    topo: 70.8
+                    largura: 49.62
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Selecione o produto do aluno</strong>: escolha a turma."
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> quem compra o produto da turma entra nela sozinho. Para trazer uma turma inteira, use <strong>Importar de CSV</strong>. <a href="guia:plataformas/importar-alunos-csv">Veja como importar alunos de um CSV</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cada turma é um produto com o mesmo curso, e cada aluno está na sua turma.</p>
+  - id: ver-turma
+    rotulo: Outra tarefa
+    titulo: Ver os alunos de uma turma
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O relatório <strong>Alunos e matrículas</strong> mostra quem tem cada produto. Filtre pela turma.</p>
+      - tipo: passos
+        itens:
+          - titulo: Clique na aba <strong>Relatórios</strong>
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Abra a sua plataforma e clique em <strong>Relatórios</strong>.</p>
+              - tipo: figura
+                imagem: turmas/4
+                formato: jpg
+                alt: Central de Relatórios com a aba Relatórios, o filtro Alunos e o relatório Alunos e matrículas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.62
+                    topo: 6.8
+                    largura: 6
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Relatórios</strong>.
+          - titulo: Abra <strong>Alunos e matrículas</strong>
+            onde: Área de membros › Relatórios › Catálogo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Alunos</strong> para ver só os relatórios de alunos. Depois clique em <strong>Abrir</strong> no relatório <strong>Alunos e matrículas</strong>.</p>
+              - tipo: figura
+                imagem: turmas/4
+                formato: jpg
+                alt: Filtro Alunos e o cartão do relatório Alunos e matrículas com o botão Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82
+                    topo: 42.8
+                    largura: 6.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 6.38
+                    topo: 65.8
+                    largura: 30.38
+                    altura: 29.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Alunos</strong>: mostra só os relatórios de alunos."
+                  - letra: B
+                    html: "<strong>Alunos e matrículas</strong>: clique em <strong>Abrir</strong>."
+          - titulo: Em <strong>Produtos</strong>, escolha a turma
+            onde: Relatórios › Alunos e matrículas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Produtos</strong> e marque o produto da turma.</p>
+              - tipo: figura
+                imagem: turmas/5
+                formato: jpg
+                alt: Filtro Produtos com a turma escolhida e a tabela com os alunos dela (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 54.6
+                    largura: 22.75
+                    altura: 9.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Produtos</strong>: a turma escolhida."
+          - titulo: Clique em <strong>Aplicar filtros</strong>
+            onde: Relatórios › Alunos e matrículas › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>A tabela mostra só os alunos da turma.</p>
+              - tipo: figura
+                imagem: turmas/5
+                formato: jpg
+                alt: Botão Aplicar filtros e a tabela com os alunos da turma na coluna PRODUTO (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.75
+                    topo: 35.2
+                    largura: 9.88
+                    altura: 12.2
+                  - letra: B
+                    esquerda: 8
+                    topo: 68
+                    largura: 22.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>PRODUTO</strong>: a turma de cada aluno."
+                  - letra: B
+                    html: <strong>Aplicar filtros</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê todos os alunos da turma. Para guardar a lista, clique em <strong>Baixar</strong>. <a href="guia:plataformas/exportar-alunos">Veja como exportar a base de alunos</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Existe uma opção chamada Turmas?
+            html: <p>Não. Na TheMembers, cada turma é um produto. O curso fica o mesmo para todas.</p>
+          - pergunta: Como mudo um aluno de turma?
+            html: <p>Dê a ele o produto da turma nova. Depois mude o produto da turma antiga para <strong>Inativo</strong>. <a href="guia:plataformas/gerenciar-aluno#inscricao">Veja como editar a inscrição de um aluno</a>.</p>
+          - pergunta: Cada turma pode ter um preço diferente?
+            html: <p>Sim. Cada produto tem as suas próprias ofertas e preços.</p>
+relacionados:
+  - plataformas/adicionar-alunos
+  - plataformas/importar-alunos-csv
+  - plataformas/gerenciar-aluno
+  - primeiros-passos/organizacao

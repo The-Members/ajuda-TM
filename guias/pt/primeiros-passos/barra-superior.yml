@@ -1,0 +1,264 @@
+slug: primeiros-passos/barra-superior
+area: primeiros-passos
+idioma: pt
+titulo: Como usar a barra superior do painel
+resumo: A barra no topo do painel troca o idioma, mostra avisos, abre a ajuda e o menu da sua conta.
+resumo_busca: Troque o idioma, veja os avisos, peça ajuda e abra o menu da sua conta.
+palavras_chave:
+  - barra superior
+  - topo
+  - idioma
+  - inglês
+  - espanhol
+  - avisos
+  - novidades
+  - enquetes
+  - ajuda
+  - atendimento
+  - suporte
+  - menu da conta
+  - minha conta
+  - tema
+  - modo escuro
+  - desconectar
+  - sair
+fatos:
+  - "<b>3</b> idiomas: PT, EN e ES"
+  - Fica no topo de <b>todas</b> as telas
+  - Tema <b>Claro</b>, <b>Escuro</b> ou <b>Sistema</b>
+atualizado_em: 2026-12-06
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai conhecer os botões do topo do painel: idioma, avisos, ajuda e o menu da sua conta.</p>"
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Encontre a barra superior
+            onde: Topo de qualquer tela do painel
+            blocos:
+              - tipo: texto
+                html: <p>A barra fica no topo de todas as telas. Os botões ficam no canto direito.</p>
+              - tipo: figura
+                imagem: barra-superior/1
+                formato: jpg
+                alt: "Tela Início com a barra superior: idioma PT, avisos, ajuda e o nome da conta"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.5
+                    topo: 0.4
+                    largura: 5.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 79.25
+                    topo: 0.4
+                    largura: 3.25
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 82.12
+                    topo: 0.4
+                    largura: 3.38
+                    altura: 5.6
+                  - letra: D
+                    esquerda: 86.5
+                    topo: 0
+                    largura: 12.75
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: Idioma do painel.
+                  - letra: B
+                    html: "<strong>Avisos</strong>: novidades da TheMembers."
+                  - letra: C
+                    html: "<strong>?</strong>: abre a <strong>Central de Ajuda</strong>."
+                  - letra: D
+                    html: Menu da sua conta.
+          - titulo: Troque o idioma
+            onde: Barra superior › PT
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>PT</strong>. Depois, escolha <strong>EN</strong> (inglês) ou <strong>ES</strong> (espanhol). O painel muda de idioma na hora.</p>
+              - tipo: figura
+                imagem: barra-superior/2
+                formato: jpg
+                alt: Lista de idiomas aberta com as opções EN e ES
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.5
+                    topo: 0.4
+                    largura: 5.75
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 66.88
+                    topo: 6.6
+                    largura: 12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: Idioma atual.
+                  - letra: B
+                    html: Os outros idiomas. Clique em um.
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> algumas telas, como a <strong>IA TheMembers</strong>, existem só em português.</p>
+          - titulo: Veja os avisos
+            onde: Barra superior › ícone de megafone
+            blocos:
+              - tipo: texto
+                html: <p>Clique no megafone. O painel <strong>Avisos</strong> mostra as novidades da TheMembers, com a data de cada uma.</p>
+              - tipo: figura
+                imagem: barra-superior/3
+                formato: jpg
+                alt: Painel Avisos com as abas Todos, Novidades e Enquetes e três avisos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.25
+                    topo: 0.4
+                    largura: 3.25
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 72.38
+                    topo: 13
+                    largura: 15.25
+                    altura: 4.8
+                  - letra: C
+                    esquerda: 71.5
+                    topo: 16.8
+                    largura: 28.5
+                    altura: 29
+                legenda:
+                  - letra: A
+                    html: Megafone que abre os avisos.
+                  - letra: B
+                    html: Abas <strong>Todos</strong>, <strong>Novidades</strong> e <strong>Enquetes</strong>.
+                  - letra: C
+                    html: Lista de avisos. Clique em um para ler.
+          - titulo: Peça ajuda
+            onde: Barra superior › ?  ·  Canto inferior direito
+            blocos:
+              - tipo: texto
+                html: <p>Clique no <strong>?</strong> para abrir a <strong>Central de Ajuda</strong>. Para falar com a equipe, use o quadro <strong>TheMembers - Central de Atendimento</strong>, no canto inferior direito.</p>
+              - tipo: figura
+                imagem: barra-superior/1
+                formato: jpg
+                alt: Botão de ajuda na barra superior e o quadro Central de Atendimento com Iniciar conversa e Pesquisar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.12
+                    topo: 0.4
+                    largura: 3.38
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 68.88
+                    topo: 90.8
+                    largura: 14.62
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 83
+                    topo: 90.8
+                    largura: 10.62
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: "<strong>?</strong>: abre a <strong>Central de Ajuda</strong>."
+                  - letra: B
+                    html: "<strong>Iniciar conversa</strong>: fala com o atendimento."
+                  - letra: C
+                    html: "<strong>Pesquisar</strong>: busca artigos de ajuda."
+          - titulo: Abra o menu da conta
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto direito. O menu mostra seus dados e as opções da conta.</p>
+              - tipo: figura
+                imagem: barra-superior/4
+                formato: jpg
+                alt: Menu da conta aberto com Minha conta, Equipe da empresa, Notificações, Acessar plataforma, Tema e Desconectar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 79.88
+                    topo: 6
+                    largura: 19
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 79.88
+                    topo: 12.8
+                    largura: 19
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 79.88
+                    topo: 17.4
+                    largura: 19
+                    altura: 5.6
+                  - letra: D
+                    esquerda: 79.88
+                    topo: 22
+                    largura: 19
+                    altura: 5.6
+                  - letra: E
+                    esquerda: 79.88
+                    topo: 26.6
+                    largura: 19
+                    altura: 5.6
+                  - letra: F
+                    esquerda: 79.88
+                    topo: 31.6
+                    largura: 19
+                    altura: 9.8
+                  - letra: G
+                    esquerda: 79.88
+                    topo: 41.2
+                    largura: 19
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Seu nome, a empresa e o seu papel.
+                  - letra: B
+                    html: "<strong>Minha conta</strong>: seus dados e o seu plano."
+                  - letra: C
+                    html: "<strong>Equipe da empresa</strong>: as pessoas que usam o painel com você."
+                  - letra: D
+                    html: "<strong>Notificações</strong>: escolha os avisos que você recebe."
+                  - letra: E
+                    html: "<strong>Acessar plataforma</strong>: abre a área do aluno."
+                  - letra: F
+                    html: "<strong>Tema</strong>: <strong>Claro</strong>, <strong>Escuro</strong> ou <strong>Sistema</strong> (segue o seu aparelho)."
+                  - letra: G
+                    html: "<strong>Desconectar</strong>: sai do painel."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Agora você sabe usar todos os botões da barra superior.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como vejo a plataforma como aluno?
+            html: <p>Abra o menu da conta e clique em <strong>Acessar plataforma</strong>. <a href="guia:plataformas/ver-como-aluno">Veja o passo a passo</a>. Para montar o que o aluno vê, veja <a href="guia:plataformas/area-de-membros">a área de membros</a>.</p>
+          - pergunta: Onde convido alguém para a minha equipe?
+            html: "<p>Em <strong>Equipe da empresa</strong>, no menu da conta. O guia <strong>Equipe da empresa: convidar e gerenciar membros</strong> está em produção.</p>"
+relacionados:
+  - primeiros-passos/ia-themembers
+  - primeiros-passos/inicio
+  - plataformas/area-de-membros
+  - plataformas/ver-como-aluno
