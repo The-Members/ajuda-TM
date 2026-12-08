@@ -1,0 +1,295 @@
+slug: conta/entrar-com-codigo
+area: conta
+idioma: pt
+titulo: Como entrar no painel com o código de 6 dígitos
+resumo: "Entre no painel sem senha: digite o seu e-mail e use o código que chega na sua caixa de entrada."
+resumo_busca: Na tela de entrada, digite o e-mail, clique em Entrar e informe o código de 6 dígitos enviado por e-mail. Também dá para entrar por WhatsApp, senha ou Google.
+palavras_chave:
+  - entrar
+  - login
+  - acessar o painel
+  - código de 6 dígitos
+  - código de acesso
+  - código por e-mail
+  - código no WhatsApp
+  - sem senha
+  - entrar com senha
+  - entrar com Google
+  - confiar neste dispositivo
+  - código expirado
+  - reenviar código
+  - não recebi o código
+fatos:
+  - Código de <b>6 dígitos</b>
+  - Vale por <b>10 minutos</b>
+  - Dispositivo confiável por <b>30 dias</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai entrar no painel com um código de 6 dígitos enviado para o seu e-mail. Não precisa de senha.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O e-mail cadastrado na sua conta TheMembers.
+          - Acesso à caixa de entrada desse e-mail.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Digite o seu e-mail
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Abra o painel. No campo <strong>E-mail</strong>, digite o e-mail da sua conta.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/1
+                formato: jpg
+                alt: Tela de entrada do painel com o campo E-mail, o botão Entrar e as opções Receber código no WhatsApp, Entrar com senha e Continuar com Google
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 40.02
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>E-mail</strong>.
+                claro: true
+          - titulo: Clique em <strong>Entrar</strong>
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Entrar</strong>. O painel envia um código para o seu e-mail.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/1
+                formato: jpg
+                alt: Tela de entrada do painel com o campo E-mail, o botão Entrar e as opções Receber código no WhatsApp, Entrar com senha e Continuar com Google
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 46.69
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Entrar</strong>.
+                claro: true
+          - titulo: Pegue o código no seu e-mail
+            onde: Sua caixa de entrada
+            blocos:
+              - tipo: texto
+                html: <p>Abra o seu e-mail e copie o código de 6 dígitos. Ele vale por 10 minutos.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/2
+                formato: jpg
+                alt: Tela Digite o código com o campo Código de 6 dígitos, a opção Confiar neste dispositivo por 30 dias e o botão Entrar (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 38.02
+                    largura: 28.61
+                    altura: 2.89
+                legenda:
+                  - letra: A
+                    html: O aviso mostra para qual e-mail o código foi enviado.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Não chegou?</strong> Veja também o spam e a aba Promoções.</p>
+          - titulo: Digite o <strong>Código de 6 dígitos</strong>
+            onde: Tela de entrada do painel › Digite o código
+            blocos:
+              - tipo: texto
+                html: <p>De volta ao painel, digite o código em <strong>Código de 6 dígitos</strong>.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/2
+                formato: jpg
+                alt: Tela Digite o código com o campo Código de 6 dígitos, a opção Confiar neste dispositivo por 30 dias e o botão Entrar (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 40.47
+                    largura: 31.39
+                    altura: 7.56
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Código de 6 dígitos</strong>.
+                claro: true
+          - titulo: Marque <strong>Confiar neste dispositivo por 30 dias</strong>, se quiser
+            onde: Tela de entrada do painel › Digite o código
+            blocos:
+              - tipo: texto
+                html: <p>Marque essa opção só no seu computador ou no seu celular.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/2
+                formato: jpg
+                alt: Tela Digite o código com o campo Código de 6 dígitos, a opção Confiar neste dispositivo por 30 dias e o botão Entrar (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 48.69
+                    largura: 1.94
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Opção <strong>Confiar neste dispositivo por 30 dias</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> não marque essa opção em um computador de outra pessoa.</p>
+          - titulo: Clique em <strong>Entrar</strong>
+            onde: Tela de entrada do painel › Digite o código
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Entrar</strong>. Se você tem acesso a mais de uma organização, escolha em qual quer entrar.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/2
+                formato: jpg
+                alt: Tela Digite o código com o campo Código de 6 dígitos, a opção Confiar neste dispositivo por 30 dias e o botão Entrar (e-mail de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 52.47
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Entrar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você entrou no painel.</p>
+  - id: outras-formas
+    rotulo: Outras formas
+    titulo: Outras formas de entrar
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Receber código no WhatsApp</strong>
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>Celular com DDD</strong> cadastrado na sua conta e clique em <strong>Enviar código</strong>. O código chega no WhatsApp.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/3
+                formato: jpg
+                alt: Tela Código no WhatsApp com o campo Celular com DDD e o botão Enviar código
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 45.91
+                    largura: 28.61
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 3.47
+                    topo: 52.58
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Celular com DDD</strong>.
+                  - letra: B
+                    html: Botão <strong>Enviar código</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O código aparece só no WhatsApp do celular. No WhatsApp Web e no computador, o WhatsApp esconde códigos de acesso.</p>
+          - titulo: Clique em <strong>Entrar com senha</strong>
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Digite o <strong>E-mail</strong> e a <strong>Senha</strong> e clique em <strong>Entrar</strong>. Para voltar ao código, clique em <strong>Entrar com código</strong>.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/4
+                formato: jpg
+                alt: Tela de entrada com os campos E-mail e Senha e o link Esqueci minha senha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 46.53
+                    largura: 28.61
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 3.47
+                    topo: 70.53
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Senha</strong>.
+                  - letra: B
+                    html: "<strong>Entrar com código</strong>: volta para a entrada sem senha."
+                claro: true
+          - titulo: Clique em <strong>Continuar com Google</strong>
+            onde: Tela de entrada do painel
+            blocos:
+              - tipo: texto
+                html: <p>Escolha a sua conta Google e siga as telas do Google.</p>
+              - tipo: figura
+                imagem: entrar-com-codigo/1
+                formato: jpg
+                alt: Tela de entrada do painel com o campo E-mail, o botão Entrar e as opções Receber código no WhatsApp, Entrar com senha e Continuar com Google
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 3.47
+                    topo: 57.8
+                    largura: 28.61
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Continuar com Google</strong>.
+                claro: true
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O código não chegou. O que faço?
+            html: <p>Veja o spam e a aba Promoções. Depois de alguns segundos, o link <strong>Reenviar código</strong> fica disponível. Você também pode clicar em <strong>Receber código no WhatsApp</strong> ou em <strong>Entrar com senha</strong>.</p>
+          - pergunta: Apareceu “Código expirado”. E agora?
+            html: <p>O código vale por 10 minutos. Clique em <strong>Enviar outro código</strong> e use o código novo.</p>
+          - pergunta: Errei o código várias vezes. O que acontece?
+            html: <p>O painel bloqueia novas tentativas por alguns minutos. Espere o tempo indicado ou entre com a sua senha.</p>
+          - pergunta: Digitei o e-mail errado. Como corrijo?
+            html: <p>Na tela do código, clique em <strong>Trocar e-mail</strong>.</p>
+          - pergunta: Esqueci a minha senha. O que faço?
+            html: <p>Você pode entrar com o código, sem senha. Para criar uma senha nova, <a href="guia:conta/recuperar-senha">veja como criar uma nova senha</a>.</p>
+relacionados:
+  - conta/recuperar-senha
+  - conta/trocar-organizacao
+  - conta/dados-da-conta
+  - primeiros-passos/inicio

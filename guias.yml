@@ -794,3 +794,17 @@ financeiro/cadastro-para-receber:
     - admin:/checkout
   pedido_ia: null
   antigos: []
+conta/entrar-com-codigo:
+  telas:
+    - admin:/
+  pedido_ia: null
+  antigos: []
+conta/trocar-organizacao:
+  telas:
+    - admin:/organization
+  pedido_ia: null
+  antigos: []
+conta/notificacoes:
+  telas: []
+  pedido_ia: null
+  antigos: []

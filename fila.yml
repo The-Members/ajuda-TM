@@ -80,7 +80,7 @@ ondas:
       - slug: integracoes/cloudflare
         estado: publicado
       - slug: conta/entrar-com-codigo
-        estado: rascunho
+        estado: publicado
       - slug: conta/recuperar-senha
         estado: publicado
       - slug: conta/dados-da-conta
@@ -91,11 +91,11 @@ ondas:
         area: conta
         estado: falta
       - slug: conta/trocar-organizacao
-        estado: rascunho
+        estado: publicado
       - slug: conta/plano
         estado: publicado
       - slug: conta/notificacoes
-        estado: rascunho
+        estado: publicado
       - tema: Criar conta na The Members
         area: conta
         estado: falta

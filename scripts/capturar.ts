@@ -37,7 +37,8 @@ type Acao = { clicar?: string; preencher?: string; valor?: string; esperar?: str
 type Alvo = { letra: string; texto?: string; papel?: string; seletor?: string | null; folga?: number };
 // `encaminhar` busca a mesma rota em outra origem (ex.: o iframe de homologação servido pelo servidor local).
 type Resposta = { rota: string; metodo?: string; status?: number; corpo?: unknown; encaminhar?: string };
-type Cenario = { cookies?: Record<string, string>; armazenamento?: Record<string, string>; respostas?: Resposta[] };
+// `ambiente` acrescenta variáveis públicas do painel (window.__RUNTIME_ENV__), para telas que dependem de uma chave que o local não tem.
+type Cenario = { cookies?: Record<string, string>; armazenamento?: Record<string, string>; ambiente?: Record<string, string>; respostas?: Resposta[] };
 type Captura = { url: string; preparar?: string | null; acoes?: Acao[]; alvos?: Alvo[]; cenarios?: string[]; sem_login?: boolean; quadro?: string };
 // `quadro` é o seletor de um iframe: as ações e os alvos passam a ser procurados dentro dele.
 type Raiz = Page | FrameLocator;
@@ -98,11 +99,12 @@ if (grupos.size === 0) {
  * A rota casa por trecho da URL; a última resposta que casa ganha (dentro do arquivo e entre cenários).
  */
 function carregarCenarios(nomes: string[] = []): Cenario {
-  const junto: Cenario = { cookies: {}, armazenamento: {}, respostas: [] };
+  const junto: Cenario = { cookies: {}, armazenamento: {}, ambiente: {}, respostas: [] };
   for (const nome of nomes) {
     const c = parse(readFileSync(path.join(RAIZ, 'cenarios', `${nome}.yml`), 'utf8')) as Cenario;
     Object.assign(junto.cookies!, c.cookies ?? {});
     Object.assign(junto.armazenamento!, c.armazenamento ?? {});
+    Object.assign(junto.ambiente!, c.ambiente ?? {});
     junto.respostas!.push(...(c.respostas ?? []));
   }
   return junto;
@@ -238,6 +240,19 @@ try {
         await ctx.addInitScript((itens) => {
           for (const [chave, valor] of Object.entries(itens)) localStorage.setItem(chave, valor);
         }, cenario.armazenamento ?? {});
+        if (Object.keys(cenario.ambiente ?? {}).length) {
+          // O painel grava window.__RUNTIME_ENV__ ao carregar; aqui as chaves do cenário entram por cima.
+          await ctx.addInitScript((extras) => {
+            let valor: Record<string, string> = { ...extras };
+            Object.defineProperty(window, '__RUNTIME_ENV__', {
+              configurable: true,
+              get: () => valor,
+              set: (novo) => {
+                valor = { ...novo, ...extras };
+              },
+            });
+          }, cenario.ambiente ?? {});
+        }
         for (const r of cenario.respostas ?? []) {
           await ctx.route(
             (url) => url.href.includes(r.rota),

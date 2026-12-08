@@ -1,0 +1,172 @@
+slug: conta/notificacoes
+area: conta
+idioma: pt
+titulo: Como escolher os e-mails que você recebe
+resumo: Ligue ou desligue os e-mails de venda e os avisos da IA para você e para a sua equipe.
+resumo_busca: Em Notificações, no menu da conta, marque os e-mails de venda (Pix gerado, Boleto gerado, Venda aprovada) e o aviso de venda assistida pela IA.
+palavras_chave:
+  - notificações
+  - e-mails
+  - e-mail de venda
+  - aviso de venda
+  - pix gerado
+  - boleto gerado
+  - venda aprovada
+  - venda assistida pela IA
+  - desligar e-mail
+  - parar de receber e-mail
+  - preferências
+  - avisos
+fatos:
+  - <b>3</b> e-mails de venda
+  - Salva <b>sozinho</b> ao marcar
+  - Só o <b>dono da conta</b> muda os e-mails de venda
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a tela <strong>Notificações</strong> e escolher quais e-mails chegam para você e para a sua equipe.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Ser o dono da conta, para mudar os e-mails de venda e os avisos da equipe. Os outros membros mudam só os próprios avisos.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Notificações</strong>
+            onde: Barra superior › nome da conta
+            blocos:
+              - tipo: texto
+                html: <p>Clique no nome da sua conta, no canto superior direito. Depois, clique em <strong>Notificações</strong>.</p>
+              - tipo: figura
+                imagem: notificacoes/1
+                formato: jpg
+                alt: Menu da conta aberto com a opção Notificações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 82.15
+                    topo: 19.94
+                    largura: 16.81
+                    altura: 5.44
+                legenda:
+                  - letra: A
+                    html: <strong>Notificações</strong>.
+                claro: true
+          - titulo: Escolha os e-mails de <strong>Vendas</strong>
+            onde: Barra superior › nome da conta › Notificações
+            blocos:
+              - tipo: texto
+                html: "<p>No bloco <strong>Vendas</strong>, marque os e-mails que você quer receber: <strong>Pix gerado</strong>, <strong>Boleto gerado</strong> e <strong>Venda aprovada</strong>.</p>"
+              - tipo: figura
+                imagem: notificacoes/2
+                formato: jpg
+                alt: Tela Notificações com os blocos Vendas, Conta e Você e as caixas de cada e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 11.25
+                    topo: 42.93
+                    largura: 5.44
+                    altura: 3.33
+                  - letra: B
+                    esquerda: 11.25
+                    topo: 49.38
+                    largura: 7.01
+                    altura: 3.33
+                  - letra: C
+                    esquerda: 11.25
+                    topo: 55.82
+                    largura: 8.09
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: "<strong>Pix gerado</strong>: o comprador gerou o QR Code. A venda ainda não foi paga."
+                  - letra: B
+                    html: "<strong>Boleto gerado</strong>: o comprador gerou um boleto. A venda ainda não foi paga."
+                  - letra: C
+                    html: "<strong>Venda aprovada</strong>: o pagamento foi aprovado."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Esses e-mails chegam para o dono da conta. A escolha vale para todas as contas do mesmo dono.</p>
+          - titulo: Escolha o aviso da <strong>Conta</strong>
+            onde: Barra superior › nome da conta › Notificações
+            blocos:
+              - tipo: texto
+                html: <p>No bloco <strong>Conta</strong>, marque <strong>Venda assistida pela IA</strong> para a equipe receber um e-mail quando a IA ajuda em uma venda.</p>
+              - tipo: figura
+                imagem: notificacoes/2
+                formato: jpg
+                alt: Tela Notificações com os blocos Vendas, Conta e Você e as caixas de cada e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.31
+                    topo: 74.04
+                    largura: 40.58
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: "Bloco <strong>Conta</strong>: vale para a equipe toda."
+                claro: true
+          - titulo: Escolha o seu aviso em <strong>Você</strong>
+            onde: Barra superior › nome da conta › Notificações
+            blocos:
+              - tipo: texto
+                html: <p>No bloco <strong>Você</strong>, desmarque <strong>Venda assistida pela IA</strong> se não quiser receber esse e-mail.</p>
+              - tipo: figura
+                imagem: notificacoes/2
+                formato: jpg
+                alt: Tela Notificações com os blocos Vendas, Conta e Você e as caixas de cada e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.31
+                    topo: 94.82
+                    largura: 22.84
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: "Bloco <strong>Você</strong>: vale só para o seu e-mail."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Não precisa clicar em salvar. Ao marcar, aparece <strong>Preferência da conta salva.</strong> ou <strong>Sua preferência foi salva.</strong></p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que não consigo mudar os e-mails de venda?
+            html: <p>Só o dono da conta muda. Para os outros membros, a tela mostra <strong>Só o dono da conta muda os e-mails de venda.</strong></p>
+          - pergunta: Qual a diferença entre os blocos Conta e Você?
+            html: <p><strong>Conta</strong> decide se a equipe recebe o aviso. <strong>Você</strong> decide se o aviso chega no seu e-mail.</p>
+          - pergunta: Marquei o aviso em Você e ele não chega. Por quê?
+            html: <p>Porque a conta desligou esse aviso. A tela mostra <strong>A conta desligou este aviso.</strong> Peça ao dono da conta para ligar de novo.</p>
+          - pergunta: Apareceu “Não deu para carregar os e-mails de venda”. O que faço?
+            html: <p>Clique em <strong>Tentar de novo</strong>.</p>
+relacionados:
+  - conta/equipe
+  - conta/dados-da-conta
+  - primeiros-passos/barra-superior
+  - vendas/historico-vendas

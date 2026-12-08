@@ -1,0 +1,4 @@
+# Tela de entrada com o botão Continuar com Google. O botão só aparece quando o painel tem a chave do Google;
+# o local não tem, então o cenário informa uma chave de exemplo (não faz login de verdade).
+ambiente:
+  NEXT_PUBLIC_GOOGLE_CLIENT_ID: exemplo.apps.googleusercontent.com

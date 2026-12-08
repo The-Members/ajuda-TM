@@ -15,3 +15,13 @@ respostas:
           - { id: 6, organization_id: 6, name: Curso exemplo 5, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Suporte }
           - { id: 7, organization_id: 7, name: Curso exemplo 6, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Designer }
           - { id: 8, organization_id: 8, name: Curso exemplo 7, description: "", logo_square: null, logo_horizontal: null, favicon: null, role: Suporte }
+  # A barra superior só mostra "Trocar acesso" quando o /shell/context diz que há mais de uma organização.
+  - rota: /shell/context
+    corpo:
+      user: { name: Admin Apple, firstName: Admin Apple, avatarUrl: null }
+      organization: { id: "1", name: Plataforma Apple, role: Admin, count: 8 }
+      platform: { id: "1", url: "https://apple.themembers.com.br" }
+      permissions: { checkout: true, thebank: true, grupos: true }
+      features: { "checkout:live-view": true, "mcp:clientes": true, "checkout:smart-links": true, "ajuda:painel": true, "ia:todas-telas": true }
+      usage: null
+      frame: false

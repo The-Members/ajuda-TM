@@ -196,10 +196,13 @@ areas:
     descricao: Os seus dados de acesso, a equipe da empresa e as preferências do painel.
     onde: Menu da conta › canto superior direito
     guias:
+      - conta/entrar-com-codigo
       - conta/recuperar-senha
       - conta/dados-da-conta
       - conta/equipe
+      - conta/trocar-organizacao
       - conta/plano
+      - conta/notificacoes
   - slug: integracoes
     rotulo: Conexões
     titulo: Integrações
