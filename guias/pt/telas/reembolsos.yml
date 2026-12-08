@@ -1,0 +1,121 @@
+slug: telas/reembolsos
+area: telas
+idioma: pt
+titulo: Conheça a tela Reembolsos
+resumo: "Um passeio rápido pela aba Reembolsos: os pedidos, a data em que o dinheiro volta e o status de cada um."
+resumo_busca: A aba Reembolsos lista os pedidos de reembolso com o cliente, a data programada em Reembolsa em, o status e o valor. Clique em um pedido para ver os detalhes.
+palavras_chave:
+  - reembolsos
+  - tour de reembolsos
+  - pedido de reembolso
+  - reembolsa em
+  - estorno
+  - devolução
+  - garantia
+fatos:
+  - Um pedido por <b>linha</b>
+  - Data em <b>Reembolsa em</b>
+  - Clique para ver os <b>detalhes</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>A lista</strong>: os pedidos de reembolso"
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um pedido de reembolso feito por um comprador. A tela mostra o <strong>Cliente</strong>, a data de <strong>Reembolsa em</strong>, o <strong>Status</strong> e o <strong>Valor</strong>.</p>
+              - tipo: figura
+                imagem: telas-reembolsos/1
+                formato: jpg
+                alt: Aba Reembolsos com a lista de pedidos, com cliente, data de reembolso, status e valor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.08
+                    topo: 41.78
+                    largura: 69.72
+                    altura: 36.22
+                legenda:
+                  - letra: A
+                    html: Lista de pedidos de reembolso.
+                claro: true
+          - titulo: "<strong>Reembolsa em</strong>: quando o dinheiro volta"
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Esta coluna mostra a data programada do reembolso. Se nada mudar até lá, o valor volta para o comprador nessa data, sem você precisar fazer nada.</p>
+              - tipo: figura
+                imagem: telas-reembolsos/1
+                formato: jpg
+                alt: Aba Reembolsos com a coluna Reembolsa em em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 32.81
+                    topo: 42.06
+                    largura: 16.11
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Reembolsa em</strong>, com a data programada.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Até essa data você pode conversar com o comprador e cancelar o reembolso, se ele desistir.</p>
+          - titulo: "<strong>Status</strong>: em que ponto o pedido está"
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: "<p>O status mostra o andamento: <strong>Reembolso solicitado</strong>, <strong>Em negociação</strong>, <strong>Processando reembolso</strong>, <strong>Reembolsada</strong> ou <strong>Recusado</strong>.</p>"
+              - tipo: figura
+                imagem: telas-reembolsos/1
+                formato: jpg
+                alt: Aba Reembolsos com a coluna Status em destaque, com pedidos em andamentos diferentes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 48.36
+                    topo: 42.06
+                    largura: 24.59
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Status</strong>.
+                claro: true
+          - titulo: "<strong>Um pedido</strong>: clique para ver e responder"
+            onde: Menu › Vendas › Reembolsos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em uma linha para abrir a venda. Lá ficam os detalhes, a forma de pagamento, a data do reembolso automático e o botão <strong>Cancelar reembolso</strong>.</p>
+              - tipo: figura
+                imagem: telas-reembolsos/1
+                formato: jpg
+                alt: Aba Reembolsos com a primeira linha da lista em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.4
+                    topo: 47.61
+                    largura: 69.1
+                    altura: 6.33
+                legenda:
+                  - letra: A
+                    html: Um pedido de reembolso. Clique na linha para abrir.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:vendas/reembolsos">Veja como acompanhar e responder aos pedidos de reembolso</a>.</p>
+relacionados:
+  - vendas/reembolsos
+  - vendas/detalhes-pedido
+  - telas/chargeback

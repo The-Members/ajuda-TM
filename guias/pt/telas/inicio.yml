@@ -1,0 +1,149 @@
+slug: telas/inicio
+area: telas
+idioma: pt
+titulo: Conheça o Início
+resumo: "Um passeio rápido pelo Início de quem já vende: período, vendas por dia, os números e os atalhos."
+resumo_busca: "O Início mostra a sua operação: período e filtros, vendas líquidas por dia, os cartões de vendas líquidas, pagamentos aprovados, ticket médio, aprovação no cartão e reembolsos, e Mais sobre as suas vendas."
+palavras_chave:
+  - início
+  - tour do início
+  - sua operação
+  - vendas líquidas
+  - ticket médio
+  - pagamentos aprovados
+  - aprovação no cartão
+  - reembolsos
+  - painel
+  - resumo
+fatos:
+  - Compara com o <b>período anterior</b>
+  - <b>5 números</b> das suas vendas
+  - Filtros valem para a <b>tela toda</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Período e filtros</strong>: escolha o que ver"
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: <p>Escolha <strong>Hoje</strong>, <strong>7 dias</strong>, <strong>30 dias</strong>, <strong>90 dias</strong> ou um período seu no campo de datas. À direita, <strong>Status</strong>, <strong>Produtos / Ofertas</strong> e <strong>Pagamento</strong> filtram as vendas. Tudo o que aparece abaixo segue essa escolha.</p>
+              - tipo: figura
+                imagem: telas-inicio/1
+                formato: jpg
+                alt: Início com o título Sua operação e a barra de período e filtros em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.69
+                    topo: 29.56
+                    largura: 82.5
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: Período e filtros <strong>Status</strong>, <strong>Produtos / Ofertas</strong> e <strong>Pagamento</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>A frase abaixo de <strong>Sua operação</strong> diz com qual período os números estão sendo comparados.</p>
+          - titulo: "<strong>Vendas líquidas por dia</strong>: o ritmo das vendas"
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: <p>O gráfico mostra quanto você vendeu em cada dia do período, já sem as taxas. Passe o mouse sobre a linha para ver o valor de um dia.</p>
+              - tipo: figura
+                imagem: telas-inicio/1
+                formato: jpg
+                alt: Início com o gráfico Vendas líquidas por dia em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.69
+                    topo: 36.44
+                    largura: 82.5
+                    altura: 42.22
+                legenda:
+                  - letra: A
+                    html: Gráfico <strong>Vendas líquidas por dia</strong>.
+                claro: true
+          - titulo: "<strong>Os números</strong>: como foi o período"
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: <p><strong>Vendas líquidas</strong> é o total dos pagamentos aprovados. <strong>Pagamentos aprovados</strong> é a quantidade de cobranças pagas. <strong>Ticket médio</strong> é quanto cada pagamento rende, em média. <strong>Aprovação no cartão</strong> mostra quantas tentativas no cartão passaram. <strong>Reembolsos</strong> é o valor devolvido.</p>
+              - tipo: figura
+                imagem: telas-inicio/2
+                formato: jpg
+                alt: Início com os cartões Vendas líquidas, Pagamentos aprovados, Ticket médio, Aprovação no cartão e Reembolsos em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.69
+                    topo: 74.33
+                    largura: 82.5
+                    altura: 25.67
+                legenda:
+                  - letra: A
+                    html: Cartões com os números do período e a comparação com o período anterior.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>A última linha de cada cartão compara com o período anterior. Verde quer dizer que melhorou.</p>
+          - titulo: "<strong>Mais sobre as suas vendas</strong>: os detalhes"
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: <p>Estes quadros usam o mesmo período e os mesmos filtros. <strong>Conversão de Pix e boleto</strong> mostra quantos dos gerados foram pagos. <strong>Reembolso e chargeback</strong> mostra as taxas sobre as vendas aprovadas. <strong>Formas de pagamento</strong> mostra como os clientes pagaram. <strong>Produtos que mais venderam</strong> lista os campeões. <strong>Vendas por dia da semana</strong> aponta o seu melhor dia.</p>
+              - tipo: figura
+                imagem: telas-inicio/3
+                formato: jpg
+                alt: Início rolado até Mais sobre as suas vendas, com os quadros de conversão de Pix e boleto, reembolso e chargeback, formas de pagamento e produtos que mais venderam (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.69
+                    topo: 0
+                    largura: 82.5
+                    altura: 100
+                legenda:
+                  - letra: A
+                    html: Seção <strong>Mais sobre as suas vendas</strong>.
+                claro: true
+          - titulo: "<strong>Ferramentas</strong>: atalhos para o resto do painel"
+            onde: Menu › Início
+            blocos:
+              - tipo: texto
+                html: "<p>No fim da página, <strong>Ferramentas</strong> reúne atalhos para o que você usa para vender, receber e entregar: vendas, carteira e saques, reembolsos, cupons, produtos, área de membros e mais.</p>"
+              - tipo: figura
+                imagem: telas-inicio/4
+                formato: jpg
+                alt: Início rolado até a seção Ferramentas, com os atalhos agrupados em Vendas, Dinheiro, Checkout e Produtos e entrega (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.69
+                    topo: 0
+                    largura: 82.5
+                    altura: 87
+                legenda:
+                  - letra: A
+                    html: Seção <strong>Ferramentas</strong>, com os atalhos.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>No topo, <strong>Criar produto</strong> e <strong>Ver vendas</strong> levam direto para as duas tarefas mais comuns.</p>
+relacionados:
+  - telas/vendas
+  - telas/carteira
+  - vendas/historico-vendas
+  - primeiros-passos/metricas

@@ -1,0 +1,118 @@
+slug: telas/chargeback
+area: telas
+idioma: pt
+titulo: Conheça a tela Chargeback
+resumo: "Um passeio rápido pela aba Chargeback: as contestações, o prazo de resposta e o status de cada uma."
+resumo_busca: A aba Chargeback lista as contestações das suas vendas com e-mail, ID do pedido, valor em disputa, data limite de resposta e status. Clique em uma para responder.
+palavras_chave:
+  - chargeback
+  - tour de chargeback
+  - contestação
+  - disputa
+  - valor em disputa
+  - data limite de resposta
+  - evidências
+fatos:
+  - Uma contestação por <b>linha</b>
+  - Prazo em <b>Data limite de resposta</b>
+  - <b>5 status</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>A lista</strong>: as contestações das suas vendas"
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p>Chargeback é quando o comprador contesta a compra direto com o banco do cartão. Cada linha é uma contestação, com o <strong>Email</strong> do comprador, o <strong>ID do pedido</strong> e o <strong>Valor em disputa</strong>.</p>
+              - tipo: figura
+                imagem: telas-chargeback/1
+                formato: jpg
+                alt: Aba Chargeback com a lista de contestações, com e-mail, ID do pedido, valor em disputa, data limite e status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.08
+                    topo: 41.78
+                    largura: 69.72
+                    altura: 24.11
+                legenda:
+                  - letra: A
+                    html: Lista de contestações.
+                claro: true
+          - titulo: "<strong>Data limite de resposta</strong>: o seu prazo"
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p>Esta coluna mostra até quando você pode enviar as provas de que a venda foi legítima. Depois dessa data não dá mais para responder.</p>
+              - tipo: figura
+                imagem: telas-chargeback/1
+                formato: jpg
+                alt: Aba Chargeback com a coluna Data limite de resposta em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 63.6
+                    topo: 42.06
+                    largura: 10.39
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Data limite de resposta</strong>.
+                claro: true
+          - titulo: "<strong>Status</strong>: em que ponto a disputa está"
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p><strong>Evidências pendentes</strong> quer dizer que falta a sua resposta. <strong>Submetido</strong> é resposta enviada e em análise. <strong>Ganhou</strong> e <strong>Perdeu</strong> mostram o resultado. <strong>Expirado</strong> é quando o prazo passou sem resposta.</p>
+              - tipo: figura
+                imagem: telas-chargeback/1
+                formato: jpg
+                alt: Aba Chargeback com a coluna Status em destaque, com contestações em situações diferentes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.43
+                    topo: 42.06
+                    largura: 13.2
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Coluna <strong>Status</strong>.
+                claro: true
+          - titulo: "<strong>Uma contestação</strong>: clique para responder"
+            onde: Menu › Vendas › Chargeback
+            blocos:
+              - tipo: texto
+                html: <p>Clique em uma linha para abrir os detalhes. Nas que estão com <strong>Evidências pendentes</strong>, o botão <strong>Responder à Contestação</strong> abre o formulário para anexar as provas.</p>
+              - tipo: figura
+                imagem: telas-chargeback/1
+                formato: jpg
+                alt: Aba Chargeback com a primeira linha da lista em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 17.4
+                    topo: 47.61
+                    largura: 69.1
+                    altura: 4.78
+                legenda:
+                  - letra: A
+                    html: Uma contestação. Clique na linha para abrir.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:vendas/chargeback">Veja como responder a um chargeback</a>.</p>
+relacionados:
+  - vendas/chargeback
+  - vendas/reembolsos
+  - telas/reembolsos

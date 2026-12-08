@@ -1,0 +1,128 @@
+area: telas
+idioma: pt
+observacao: "Tours das telas: um guia curto por tela ou aba. Chave de tela no formato do CONTRATO.md, seção 1."
+guias:
+  - slug: telas/carteira
+    telas:
+      - chave: admin:/checkout#carteira
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/vendas
+    telas:
+      - chave: admin:/checkout#vendas
+        existe_em_telas_yml: true
+      - chave: admin:/checkout
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/ferramentas-do-checkout
+    telas:
+      - chave: admin:/checkout#ferramentas
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/assinaturas
+    telas:
+      - chave: admin:/checkout#assinaturas
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/reembolsos
+    telas:
+      - chave: admin:/checkout#solicitarreembolso
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/chargeback
+    telas:
+      - chave: admin:/checkout#chargeback
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/coprodutores
+    telas:
+      - chave: admin:/checkout#coprodutores
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/afiliados
+    telas:
+      - chave: admin:/checkout#afiliados
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/inicio
+    telas:
+      - chave: admin:/inicio
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/ao-vivo
+    telas:
+      - chave: admin:/checkout/ao-vivo
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/analytics
+    telas:
+      - chave: admin:/checkout#analytics
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/auditoria-carteira
+    telas:
+      - chave: admin:/checkout#auditoria-carteira
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/teste-ab
+    telas:
+      - chave: admin:/checkout/funis
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/plataformas
+    telas:
+      - chave: admin:/apps
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/conteudo
+    telas:
+      - chave: admin:/plataformas/edit/:id#conteudo
+        existe_em_telas_yml: true
+      - chave: admin:/plataformas/edit/:id
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/produtos
+    telas:
+      - chave: admin:/produto
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/alunos
+    telas:
+      - chave: admin:/plataformas/edit/:id#community
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/configuracoes-da-plataforma
+    telas:
+      - chave: admin:/plataformas/edit/:id#settings
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/relatorios
+    telas:
+      - chave: admin:/plataformas/edit/:id#reports
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []
+  - slug: telas/ferramentas-da-plataforma
+    telas:
+      - chave: admin:/plataformas/edit/:id#tools
+        existe_em_telas_yml: true
+    pedido_ia: null
+    antigos: []

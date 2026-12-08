@@ -1,0 +1,151 @@
+slug: telas/carteira
+area: telas
+idioma: pt
+titulo: Conheça a Carteira
+resumo: "Um passeio rápido pela Carteira: saldo, valor a receber, conta recebedora e histórico de saques."
+resumo_busca: A Carteira mostra o saldo disponível para saque, a reserva de segurança, o valor a receber, a conta recebedora e o histórico de saques.
+palavras_chave:
+  - carteira
+  - tour da carteira
+  - saldo
+  - disponível para saque
+  - valor a receber
+  - reserva de segurança
+  - conta recebedora
+  - histórico de saques
+  - financeiro
+fatos:
+  - <b>4 blocos</b> na tela
+  - Saque a partir de <b>R$ 50,00</b>
+  - Saques com <b>status</b> no histórico
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Disponível para saque</strong>: o dinheiro que já é seu"
+            onde: Menu › Financeiro
+            blocos:
+              - tipo: texto
+                html: <p>O primeiro cartão mostra quanto você pode sacar agora. Logo abaixo ficam a <strong>Reserva de segurança</strong>, que é a parte do saldo guardada por um tempo, e o <strong>Saldo total</strong>. O botão <strong>Solicitar saque</strong> pede a transferência para a sua conta.</p>
+              - tipo: figura
+                imagem: telas-carteira/1
+                formato: jpg
+                alt: Carteira com o cartão Disponível para saque em destaque, com a reserva de segurança, o saldo total e o botão Solicitar saque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 45.67
+                    largura: 49.07
+                    altura: 25.56
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Disponível para saque</strong>, com a reserva de segurança e o botão <strong>Solicitar saque</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O saque mínimo é de <strong>R$ 50,00</strong>. <a href="guia:financeiro/sacar">Veja como solicitar um saque</a>.</p>
+          - titulo: "<strong>Valor a receber</strong>: o que ainda vai cair"
+            onde: Menu › Financeiro
+            blocos:
+              - tipo: texto
+                html: <p>O segundo cartão soma as vendas que ainda estão em processamento. Esse dinheiro passa para o <strong>Disponível para saque</strong> quando o prazo de cada venda termina.</p>
+              - tipo: figura
+                imagem: telas-carteira/1
+                formato: jpg
+                alt: Carteira com o cartão Valor a receber em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 72.11
+                    largura: 49.07
+                    altura: 18
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Valor a receber</strong>, com as vendas em processamento.
+                claro: true
+          - titulo: "<strong>Conta recebedora</strong>: para onde o saque vai"
+            onde: Menu › Financeiro
+            blocos:
+              - tipo: texto
+                html: <p>À direita fica a conta bancária que recebe os seus saques, com banco, <strong>Agência</strong> e <strong>Conta</strong>. Para trocar, clique em <strong>Alterar conta</strong>.</p>
+              - tipo: figura
+                imagem: telas-carteira/1
+                formato: jpg
+                alt: Carteira com o cartão Conta recebedora em destaque, com banco, agência, conta e o botão Alterar conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.63
+                    topo: 45.67
+                    largura: 24.26
+                    altura: 44.44
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Conta recebedora</strong>, com o botão <strong>Alterar conta</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>A conta precisa estar no mesmo CPF ou CNPJ do seu cadastro. <a href="guia:financeiro/conta-recebedora">Veja como alterar a conta recebedora</a>.</p>
+          - titulo: "<strong>Ver detalhes de Auditoria</strong>: a conta do seu saldo"
+            onde: Menu › Financeiro
+            blocos:
+              - tipo: texto
+                html: "<p>O link <strong>Ver detalhes de Auditoria</strong> abre a página que explica como o disponível para saque foi calculado: reserva de segurança, taxas, pedidos e saques do período.</p>"
+              - tipo: figura
+                imagem: telas-carteira/1
+                formato: jpg
+                alt: Carteira com o link Ver detalhes de Auditoria em destaque, dentro do cartão Disponível para saque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 65.56
+                    largura: 10.44
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Link <strong>Ver detalhes de Auditoria</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:financeiro/auditoria-carteira">Veja como ler a Auditoria da carteira</a>.</p>
+          - titulo: "<strong>Histórico de saques</strong>: tudo o que você já pediu"
+            onde: Menu › Financeiro
+            blocos:
+              - tipo: texto
+                html: "<p>No fim da página, cada linha é um saque: quando foi pedido, o <strong>ID</strong>, a <strong>Conta</strong>, o <strong>Valor</strong>, o <strong>Status</strong> e a data de <strong>Liberação</strong>. Os botões <strong>Filtrar período</strong>, <strong>Conta</strong> e <strong>Status</strong> encurtam a lista, e <strong>Visualizar</strong> escolhe as colunas.</p>"
+              - tipo: figura
+                imagem: telas-carteira/2
+                formato: jpg
+                alt: Carteira rolada até o Histórico de saques, com filtros e a lista de saques com data, valor e status (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 45.33
+                    largura: 73.89
+                    altura: 52.44
+                legenda:
+                  - letra: A
+                    html: Bloco <strong>Histórico de saques</strong>, com os filtros e a lista.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O status mostra se o saque está em análise, em processamento, concluído ou negado. <a href="guia:financeiro/saldo-e-extrato">Veja o que cada status quer dizer</a>.</p>
+relacionados:
+  - financeiro/sacar
+  - financeiro/saldo-e-extrato
+  - financeiro/conta-recebedora
+  - financeiro/auditoria-carteira

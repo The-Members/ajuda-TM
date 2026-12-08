@@ -1,0 +1,120 @@
+slug: telas/plataformas
+area: telas
+idioma: pt
+titulo: Conheça a tela Plataformas
+resumo: "Um passeio rápido pela tela Plataformas: área de membros, mentorias, grupos e vídeos."
+resumo_busca: "A tela Plataformas reúne tudo o que você entrega aos seus clientes: área de membros com cursos e aulas, mentorias, grupos de WhatsApp e Telegram e os vídeos no ThePlayer, além do botão Criar."
+palavras_chave:
+  - plataformas
+  - tour plataformas
+  - área de membros
+  - mentorias
+  - grupos
+  - vídeos
+  - theplayer
+  - criar curso
+  - entrega
+fatos:
+  - <b>4 formas</b> de entregar
+  - Tudo em <b>um só lugar</b>
+  - <b>Criar</b> começa qualquer uma
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Área de membros</strong>: seus cursos e aulas"
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>É o site onde os seus alunos assistem às aulas, com a sua marca. O cartão mostra quantos cursos você já criou. <strong>Abrir</strong> leva para a área de membros e <strong>Criar curso</strong> começa um curso novo.</p>
+              - tipo: figura
+                imagem: telas-plataformas/1
+                formato: jpg
+                alt: Tela Plataformas com o cartão Área de membros em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10
+                    topo: 24.44
+                    largura: 41.81
+                    altura: 25.56
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Área de membros</strong>.
+                claro: true
+          - titulo: "<strong>Mentorias</strong>: sessões e acompanhamento"
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você organiza as sessões e o acompanhamento dos seus mentorados. <strong>Abrir</strong> mostra as mentorias que já existem e <strong>Criar mentoria</strong> começa uma nova.</p>
+              - tipo: figura
+                imagem: telas-plataformas/1
+                formato: jpg
+                alt: Tela Plataformas com o cartão Mentorias em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.08
+                    topo: 24.44
+                    largura: 41.81
+                    altura: 25.56
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Mentorias</strong>.
+                claro: true
+          - titulo: "<strong>Grupos</strong>: WhatsApp e Telegram para quem compra"
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>Com os grupos, quem compra ganha acesso a um grupo de WhatsApp ou de Telegram. <strong>Abrir</strong> mostra os seus grupos e <strong>Criar grupo</strong> começa um novo.</p>
+              - tipo: figura
+                imagem: telas-plataformas/1
+                formato: jpg
+                alt: Tela Plataformas com o cartão Grupos em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10
+                    topo: 50.44
+                    largura: 41.81
+                    altura: 32.33
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Grupos</strong>.
+                claro: true
+          - titulo: "<strong>Vídeos</strong>: o espaço das suas aulas"
+            onde: Menu › Plataformas
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você envia e organiza os vídeos das aulas no ThePlayer. As barras mostram quanto do <strong>armazenamento</strong> e da <strong>banda</strong> do seu plano já foi usado.</p>
+              - tipo: figura
+                imagem: telas-plataformas/1
+                formato: jpg
+                alt: Tela Plataformas com o cartão Vídeos em destaque, com as barras de armazenamento e banda (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.08
+                    topo: 50.44
+                    largura: 41.81
+                    altura: 32.33
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Vídeos</strong>, com o uso de armazenamento e banda.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: "<p>O botão <strong>Criar</strong>, no topo, começa qualquer um dos quatro: curso, mentoria, grupo ou envio de vídeo.</p>"
+relacionados:
+  - plataformas/visao-geral
+  - telas/conteudo
+  - telas/produtos

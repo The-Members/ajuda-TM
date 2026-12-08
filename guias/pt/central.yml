@@ -18,6 +18,32 @@ areas:
       - primeiros-passos/antes-de-lancar
       - primeiros-passos/organizacao
       - primeiros-passos/metricas
+  - slug: telas
+    rotulo: Tours
+    titulo: Tours das telas
+    descricao: "Um passeio curto por cada tela do painel: o que é, o que cada parte mostra e o que dá para fazer ali."
+    onde: Botão Tour, ao lado do título de cada tela
+    guias:
+      - telas/carteira
+      - telas/vendas
+      - telas/ferramentas-do-checkout
+      - telas/assinaturas
+      - telas/reembolsos
+      - telas/chargeback
+      - telas/coprodutores
+      - telas/afiliados
+      - telas/inicio
+      - telas/ao-vivo
+      - telas/analytics
+      - telas/auditoria-carteira
+      - telas/teste-ab
+      - telas/plataformas
+      - telas/conteudo
+      - telas/produtos
+      - telas/alunos
+      - telas/configuracoes-da-plataforma
+      - telas/relatorios
+      - telas/ferramentas-da-plataforma
   - slug: plataformas
     rotulo: Área de membros
     titulo: Plataformas

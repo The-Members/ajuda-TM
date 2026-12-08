@@ -1,0 +1,119 @@
+slug: telas/teste-ab
+area: telas
+idioma: pt
+titulo: Conheça a tela Teste A/B
+resumo: "Um passeio rápido pela tela Teste A/B: criar um teste, as abas, as colunas e a lista de testes."
+resumo_busca: A tela Teste A/B lista os seus testes de página, de checkout e de preço, com origens, visitantes, vendas, faturamento e links, e tem a aba UTMs e o botão Novo teste.
+palavras_chave:
+  - teste a/b
+  - tour do teste a/b
+  - teste de checkout
+  - teste de página
+  - teste de preço
+  - utms
+  - novo teste
+  - funis
+fatos:
+  - Compare <b>páginas</b>, <b>checkouts</b> e <b>preços</b>
+  - Veja <b>visitantes</b> e <b>vendas</b> por teste
+  - Um <b>link</b> por teste
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Novo teste</strong>: comece por aqui"
+            onde: Menu › Checkout › Ferramentas › Teste A/B
+            blocos:
+              - tipo: texto
+                html: <p>Um teste A/B divide os visitantes entre duas ou mais versões e mostra qual vende mais. Clique em <strong>Novo teste</strong> para comparar páginas, checkouts ou preços.</p>
+              - tipo: figura
+                imagem: telas-teste-ab/1
+                formato: jpg
+                alt: Tela Teste A/B com o botão Novo teste em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.09
+                    topo: 9.33
+                    largura: 9.49
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo teste</strong>.
+                claro: true
+          - titulo: "<strong>Testes e UTMs</strong>: as duas abas"
+            onde: Menu › Checkout › Ferramentas › Teste A/B
+            blocos:
+              - tipo: texto
+                html: <p><strong>Testes</strong> lista tudo o que você já criou. <strong>UTMs</strong> mostra de onde vieram os visitantes e as vendas, pelas marcações dos seus links.</p>
+              - tipo: figura
+                imagem: telas-teste-ab/1
+                formato: jpg
+                alt: Tela Teste A/B com as abas Testes e UTMs em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.58
+                    topo: 18.22
+                    largura: 84.72
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Testes</strong> e <strong>UTMs</strong>.
+                claro: true
+          - titulo: "<strong>As colunas</strong>: o resultado de cada teste"
+            onde: Menu › Checkout › Ferramentas › Teste A/B
+            blocos:
+              - tipo: texto
+                html: <p><strong>Origens</strong> mostra de onde vem o tráfego. <strong>Testes A/B</strong> conta quantas comparações o teste tem. <strong>Visitantes</strong>, <strong>Vendas</strong> e <strong>Faturamento</strong> mostram o resultado até agora. <strong>Links</strong> diz se o link do teste já está no ar.</p>
+              - tipo: figura
+                imagem: telas-teste-ab/1
+                formato: jpg
+                alt: "Tela Teste A/B com o cabeçalho da lista em destaque: Teste, Origens, Testes A/B, Visitantes, Vendas, Faturamento e Links (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.51
+                    topo: 27.44
+                    largura: 84.86
+                    altura: 5.39
+                legenda:
+                  - letra: A
+                    html: Colunas da lista de testes.
+                claro: true
+          - titulo: "<strong>A lista</strong>: abra um teste para ver os detalhes"
+            onde: Menu › Checkout › Ferramentas › Teste A/B
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é um teste. Abaixo do nome aparece se ele está <strong>No ar</strong> ou em <strong>Rascunho</strong> e quando foi editado. Clique no nome para abrir o teste, ver os números de cada versão e fazer ajustes.</p>
+              - tipo: figura
+                imagem: telas-teste-ab/1
+                formato: jpg
+                alt: Tela Teste A/B com a primeira linha da lista de testes em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.51
+                    topo: 31.94
+                    largura: 84.86
+                    altura: 8.11
+                legenda:
+                  - letra: A
+                    html: Um teste da lista, com o estado e os números.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Um teste em rascunho só gera link depois de publicado.</p>
+relacionados:
+  - telas/ferramentas-do-checkout
+  - telas/analytics
+  - telas/vendas

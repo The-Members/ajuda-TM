@@ -1,0 +1,127 @@
+# Lista de produtos de exemplo (cinco produtos com ofertas e vendas), para o tour de Produtos. Dados fictícios.
+respostas:
+  - rota: /api/auth/admin/products/overview
+    corpo:
+      data:
+        - id: aeebc6ec-3ff4-4dc3-bc73-88d58f6ef2e8
+          payments_product_id: "7531443030424915968"
+          offer_ids: []
+          title: Curso Fundamentos de Vendas
+          status: active
+          item_type: product
+          checkout: thebank
+          billing_type: single
+          offers:
+            count: 3
+            min_price: 49700
+            periodicity: null
+            interval: null
+          access:
+            type: lifetime
+            days: null
+          sales:
+            revenue: 36874300
+            count: 742
+          checkout_url: https://checkout.thebank.com.br/7531443030424915968
+          created_at: 2026-03-10T10:12:00-03:00
+        - id: 2c940762-d4ab-3277-a213-626f8059605e
+          payments_product_id: "7531443030424915969"
+          offer_ids: []
+          title: Mentoria Escala 90 dias
+          status: active
+          item_type: product
+          checkout: thebank
+          billing_type: single
+          offers:
+            count: 2
+            min_price: 199700
+            periodicity: null
+            interval: null
+          access:
+            type: days
+            days: 90
+          sales:
+            revenue: 27459600
+            count: 138
+          checkout_url: https://checkout.thebank.com.br/7531443030424915969
+          created_at: 2026-05-22T15:40:00-03:00
+        - id: 44780135-2591-3425-a42b-68e63e76ad79
+          payments_product_id: "7531443030424915970"
+          offer_ids: []
+          title: Comunidade Premium
+          status: active
+          item_type: product
+          checkout: thebank
+          billing_type: recurring
+          offers:
+            count: 2
+            min_price: 9700
+            periodicity: monthly
+            interval: 1
+          access:
+            type: while_subscribed
+            days: null
+          sales:
+            revenue: 9414700
+            count: 487
+          checkout_url: https://checkout.thebank.com.br/7531443030424915970
+          created_at: 2026-07-01T09:05:00-03:00
+        - id: e61b341d-722b-3338-b94d-7d764605ed1e
+          payments_product_id: "7531443030424915971"
+          offer_ids: []
+          title: Workshop ao vivo
+          status: active
+          item_type: product
+          checkout: thebank
+          billing_type: single
+          offers:
+            count: 1
+            min_price: 39700
+            periodicity: null
+            interval: null
+          access:
+            type: days
+            days: 30
+          sales:
+            revenue: 4707400
+            count: 119
+          checkout_url: https://checkout.thebank.com.br/7531443030424915971
+          created_at: 2026-09-14T18:30:00-03:00
+        - id: 5d1c2a90-8b43-4f0e-9c11-2f3a4b5c6d7e
+          payments_product_id: "7531443030424915972"
+          offer_ids: []
+          title: E-book Primeiras Vendas
+          status: inactive
+          item_type: product
+          checkout: thebank
+          billing_type: single
+          offers:
+            count: 1
+            min_price: 4700
+            periodicity: null
+            interval: null
+          access:
+            type: lifetime
+            days: null
+          sales:
+            revenue: 1235600
+            count: 263
+          checkout_url: https://checkout.thebank.com.br/7531443030424915972
+          created_at: 2026-01-18T11:00:00-03:00
+      meta:
+        current_page: 1
+        per_page: 10
+        total: 5
+        last_page: 1
+        from: 1
+        to: 5
+      counts:
+        all: 5
+        single: 4
+        recurring: 1
+        active: 4
+        inactive: 1
+      analytics:
+        available: true
+        sales_visible: true
+        generated_at: 2026-12-08T09:00:00-03:00

@@ -2,6 +2,7 @@
 # Mesma ordem de guias/pt/central.yml. Quando dois guias apontam para a mesma tela, o primeiro é o principal.
 
 primeiros-passos/inicio:
+  setup: vendas
   telas:
     - admin:/inicio
   pedido_ia: null
@@ -726,17 +727,20 @@ integracoes/cloudflare:
     - constante: admin-TM:cloudflare
       url: https://ajuda.themembers.com.br/pt-br/article/como-fazer-a-integracao-com-a-cloudflare-u6h8c5/
 financeiro/verificar-identidade:
+  setup: checkout
   telas:
     - admin:/checkout
     - admin:/checkout#carteira
   pedido_ia: null
   antigos: []
 financeiro/identidade-nao-confirmada:
+  setup: checkout
   telas:
     - admin:/checkout#carteira
   pedido_ia: null
   antigos: []
 financeiro/regularizacao-cadastral:
+  setup: checkout
   telas:
     - admin:/cadastro-checkout/atualizacao
     - admin:/cadastro-checkout/atualizacao/formulario
@@ -790,6 +794,7 @@ conta/plano:
   pedido_ia: null
   antigos: []
 financeiro/cadastro-para-receber:
+  setup: checkout
   telas:
     - admin:/checkout
   pedido_ia: null
@@ -991,6 +996,7 @@ crm/nova-conversa:
   pedido_ia: null
   antigos: []
 crm/conectar-whatsapp:
+  setup: whatsapp
   telas:
     - ai:/crm/configuracoes/canais
     - ai:/crm/configuracoes#canais
@@ -1086,6 +1092,7 @@ agentes-ia/base-de-conhecimento:
   pedido_ia: null
   antigos: []
 crm/ativar-crm:
+  setup: crm
   telas:
     - ai:/crm/ativar
   pedido_ia: null
@@ -1136,6 +1143,7 @@ agentes-ia/desempenho:
   pedido_ia: null
   antigos: []
 mcp/conectar-ia:
+  setup: mcp
   telas:
     - admin:/construir-com-ia/mcp
     - admin:/configuracoes/mcp/autorizar
@@ -1172,5 +1180,107 @@ crm/auditoria:
 crm/campanha-whatsapp:
   telas:
     - ai:/crm/campanhas
+  pedido_ia: null
+  antigos: []
+telas/carteira:
+  telas:
+    - admin:/checkout#carteira
+  pedido_ia: null
+  antigos: []
+telas/vendas:
+  telas:
+    - admin:/checkout#vendas
+    - admin:/checkout
+  pedido_ia: null
+  antigos: []
+telas/ferramentas-do-checkout:
+  telas:
+    - admin:/checkout#ferramentas
+  pedido_ia: null
+  antigos: []
+telas/assinaturas:
+  telas:
+    - admin:/checkout#assinaturas
+  pedido_ia: null
+  antigos: []
+telas/reembolsos:
+  telas:
+    - admin:/checkout#solicitarreembolso
+  pedido_ia: null
+  antigos: []
+telas/chargeback:
+  telas:
+    - admin:/checkout#chargeback
+  pedido_ia: null
+  antigos: []
+telas/coprodutores:
+  telas:
+    - admin:/checkout#coprodutores
+  pedido_ia: null
+  antigos: []
+telas/afiliados:
+  telas:
+    - admin:/checkout#afiliados
+  pedido_ia: null
+  antigos: []
+telas/inicio:
+  telas:
+    - admin:/inicio
+  pedido_ia: null
+  antigos: []
+telas/ao-vivo:
+  telas:
+    - admin:/checkout/ao-vivo
+  pedido_ia: null
+  antigos: []
+telas/analytics:
+  telas:
+    - admin:/checkout#analytics
+  pedido_ia: null
+  antigos: []
+telas/auditoria-carteira:
+  telas:
+    - admin:/checkout#auditoria-carteira
+  pedido_ia: null
+  antigos: []
+telas/teste-ab:
+  telas:
+    - admin:/checkout/funis
+  pedido_ia: null
+  antigos: []
+telas/plataformas:
+  telas:
+    - admin:/apps
+  pedido_ia: null
+  antigos: []
+telas/conteudo:
+  telas:
+    - admin:/plataformas/edit/:id#conteudo
+    - admin:/plataformas/edit/:id
+  pedido_ia: null
+  antigos: []
+telas/produtos:
+  telas:
+    - admin:/produto
+  pedido_ia: null
+  antigos: []
+telas/alunos:
+  telas:
+    - admin:/plataformas/edit/:id#community
+  pedido_ia: null
+  antigos: []
+telas/configuracoes-da-plataforma:
+  telas:
+    - admin:/plataformas/edit/:id#settings
+  pedido_ia: null
+  antigos: []
+telas/relatorios:
+  telas:
+    - admin:/plataformas/edit/:id#reports
+  pedido_ia: null
+  antigos: []
+telas/ferramentas-da-plataforma:
+  telas:
+    - admin:/plataformas/edit/:id#tools
   pedido_ia: null
   antigos: []

@@ -1,0 +1,95 @@
+slug: telas/ferramentas-da-plataforma
+area: telas
+idioma: pt
+titulo: Conheça as Ferramentas da plataforma
+resumo: "Um passeio rápido pela aba Ferramentas da área de membros: anúncios de upselling, notificação de app e webhooks."
+resumo_busca: A aba Ferramentas da área de membros tem os Anúncios de upselling, a Notificação de app e os Webhooks da plataforma.
+palavras_chave:
+  - ferramentas da plataforma
+  - tour ferramentas
+  - anúncios de upselling
+  - upselling
+  - notificação de app
+  - push
+  - webhooks
+fatos:
+  - <b>3 ferramentas</b> da área de membros
+  - Venda mais <b>para quem já é aluno</b>
+  - Avise outros sistemas <b>em tempo real</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Anúncios de upselling</strong>: venda para quem já é aluno"
+            onde: Menu › Plataformas › Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Crie anúncios dos seus outros produtos para aparecer dentro da área de membros, para quem já comprou de você.</p>
+              - tipo: figura
+                imagem: telas-ferramentas-da-plataforma/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Anúncios de upselling em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.63
+                    topo: 34.61
+                    largura: 25.6
+                    altura: 8.39
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Anúncios de upselling</strong>.
+                claro: true
+          - titulo: "<strong>Notificação de app</strong>: fale com o aluno no celular"
+            onde: Menu › Plataformas › Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Envie notificações para o aplicativo da sua plataforma, como o aviso de uma aula nova ou de uma live.</p>
+              - tipo: figura
+                imagem: telas-ferramentas-da-plataforma/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Notificação de app em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.14
+                    topo: 34.61
+                    largura: 25.6
+                    altura: 8.39
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Notificação de app</strong>.
+                claro: true
+          - titulo: "<strong>Webhooks</strong>: avise outros sistemas"
+            onde: Menu › Plataformas › Área de membros › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Um webhook avisa outro sistema na hora em que algo acontece na plataforma, como um aluno novo ou uma aula concluída.</p>
+              - tipo: figura
+                imagem: telas-ferramentas-da-plataforma/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Webhooks em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 67.66
+                    topo: 34.61
+                    largura: 25.6
+                    altura: 8.39
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Webhooks</strong>.
+                claro: true
+relacionados:
+  - plataformas/ferramentas
+  - plataformas/anuncios-upselling
+  - plataformas/notificacao-de-app
+  - plataformas/webhooks

@@ -1,0 +1,126 @@
+slug: telas/ao-vivo
+area: telas
+idioma: pt
+titulo: Conheça a tela Ao vivo
+resumo: "Um passeio rápido pela tela Ao vivo: os controles, os números de hoje, o mapa e o painel Agora."
+resumo_busca: "A tela Ao vivo mostra em tempo real quem está no seu checkout: visitantes agora, vendas de hoje, metas, comportamento no checkout, o mapa com visitas, Pix e vendas, o painel Agora, o som das vendas e o Modo TV."
+palavras_chave:
+  - ao vivo
+  - tour ao vivo
+  - tempo real
+  - visitantes agora
+  - mapa de vendas
+  - modo tv
+  - metas
+  - conquistas
+  - som das vendas
+fatos:
+  - Atualiza <b>sozinha</b>
+  - Mapa do <b>Brasil</b> ou do <b>mundo</b>
+  - <b>Modo TV</b> para a tela grande
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Os controles</strong>: como você quer ver a tela"
+            onde: Menu › Checkout › Ao vivo
+            blocos:
+              - tipo: texto
+                html: "<p>No topo você escolhe a visão do mapa: <strong>Brasil</strong>, <strong>Globo</strong> ou <strong>Mapa-múndi</strong>. Ao lado ficam os <strong>Ajustes</strong>, o <strong>som</strong> das vendas e o <strong>Modo TV</strong>, que deixa a tela pronta para um telão. <strong>Conquistas</strong> e <strong>TheMembers Rewards</strong> mostram seus recordes e prêmios.</p>"
+              - tipo: figura
+                imagem: telas-ao-vivo/1
+                formato: jpg
+                alt: "Tela Ao vivo com os controles do topo em destaque: TheMembers Rewards, Conquistas, visões do mapa, Ajustes, som e Modo TV"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 34.31
+                    topo: 10.11
+                    largura: 64.02
+                    altura: 4.67
+                legenda:
+                  - letra: A
+                    html: "Controles da tela: visão do mapa, <strong>Ajustes</strong>, som e <strong>Modo TV</strong>."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Para sair do <strong>Modo TV</strong>, aperte <strong>Esc</strong>.</p>
+          - titulo: "<strong>Os números de hoje</strong>: visitas, vendas e conversão"
+            onde: Menu › Checkout › Ao vivo
+            blocos:
+              - tipo: texto
+                html: <p><strong>Visitantes agora</strong> mostra quantas pessoas estão no seu checkout neste momento. Abaixo ficam as <strong>vendas de hoje</strong>, os <strong>pedidos</strong> e a <strong>conversão</strong>. Em <strong>Definir metas</strong> você cria uma meta para acompanhar o dia.</p>
+              - tipo: figura
+                imagem: telas-ao-vivo/1
+                formato: jpg
+                alt: "Tela Ao vivo com o painel da esquerda em destaque: Visitantes agora, Vendas hoje, Pedidos, Conversão e Comportamento no checkout"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.56
+                    topo: 21.61
+                    largura: 21.39
+                    altura: 70.61
+                legenda:
+                  - letra: A
+                    html: Painel com os números de hoje e o comportamento no checkout.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: "<p><strong>Comportamento no checkout</strong> mostra em que etapa as pessoas estão: vendo a página, preenchendo, pagando ou com o Pix aguardando.</p>"
+          - titulo: "<strong>O mapa</strong>: de onde vêm as visitas e as vendas"
+            onde: Menu › Checkout › Ao vivo
+            blocos:
+              - tipo: texto
+                html: <p>Cada visita ao seu checkout acende um ponto no mapa. Use <strong>Tudo</strong>, <strong>Visitantes</strong>, <strong>Pix</strong> e <strong>Vendas</strong> para escolher quais pontos aparecem.</p>
+              - tipo: figura
+                imagem: telas-ao-vivo/1
+                formato: jpg
+                alt: "Tela Ao vivo com os filtros do mapa em destaque: Tudo, Visitantes, Pix e Vendas"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.86
+                    topo: 21.61
+                    largura: 20.18
+                    altura: 3.78
+                legenda:
+                  - letra: A
+                    html: "Filtros dos pontos do mapa: <strong>Tudo</strong>, <strong>Visitantes</strong>, <strong>Pix</strong> e <strong>Vendas</strong>."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Os botões <strong>+</strong> e <strong>−</strong> no canto do mapa aproximam e afastam.</p>
+          - titulo: "<strong>Agora</strong>: o que está acontecendo"
+            onde: Menu › Checkout › Ao vivo
+            blocos:
+              - tipo: texto
+                html: "<p>O painel <strong>Agora</strong> lista o que acontece no seu checkout na hora: quem entrou, quem gerou um Pix e quem comprou. Enquanto ninguém visita, ele avisa que o mapa está ligado e esperando.</p>"
+              - tipo: figura
+                imagem: telas-ao-vivo/1
+                formato: jpg
+                alt: Tela Ao vivo com o painel Agora em destaque, à direita do mapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.94
+                    topo: 21.61
+                    largura: 21.39
+                    altura: 70.61
+                legenda:
+                  - letra: A
+                    html: Painel <strong>Agora</strong>, com os acontecimentos em tempo real.
+                claro: true
+relacionados:
+  - vendas/ao-vivo
+  - telas/vendas
+  - telas/inicio

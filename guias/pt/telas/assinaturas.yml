@@ -1,0 +1,122 @@
+slug: telas/assinaturas
+area: telas
+idioma: pt
+titulo: Conheça a tela Assinaturas
+resumo: "Um passeio rápido pela aba Assinaturas: filtros, números da recorrência e a lista de assinaturas."
+resumo_busca: A aba Assinaturas mostra novas assinaturas, cancelamentos, MRR, ARR e MRR em risco, os filtros e a lista de assinaturas com status e pagamento.
+palavras_chave:
+  - assinaturas
+  - tour de assinaturas
+  - recorrência
+  - mrr
+  - arr
+  - cancelamentos
+  - novas assinaturas
+  - vendas recorrentes
+fatos:
+  - <b>5 números</b> da recorrência
+  - Filtro por <b>status</b> e <b>pagamento</b>
+  - Clique na linha para <b>gerenciar</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Período e filtros</strong>: escolha o que ver"
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>O primeiro botão define o período. <strong>Status</strong>, <strong>Pagamento</strong> e <strong>Produtos / Ofertas</strong> encurtam a lista. Os números e a lista seguem o que você escolher aqui.</p>
+              - tipo: figura
+                imagem: telas-assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com o período e os filtros Status, Pagamento e Produtos / Ofertas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.86
+                    topo: 44.56
+                    largura: 74.17
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Período e filtros <strong>Status</strong>, <strong>Pagamento</strong> e <strong>Produtos / Ofertas</strong>.
+                claro: true
+          - titulo: "<strong>Os números</strong>: como anda a sua recorrência"
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>O gráfico mostra a receita de assinaturas no período. Os cartões mostram as <strong>Novas assinaturas</strong>, os <strong>Cancelamentos</strong>, o <strong>MRR</strong>, que é a receita que se repete todo mês, o <strong>ARR</strong>, que é o MRR de 12 meses, e o <strong>MRR em risco</strong>, das assinaturas com cancelamento agendado.</p>
+              - tipo: figura
+                imagem: telas-assinaturas/1
+                formato: jpg
+                alt: Aba Assinaturas com o gráfico e os cartões Novas assinaturas, Cancelamentos, MRR, ARR e MRR em risco, com o MRR em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 80.11
+                    largura: 24.26
+                    altura: 19.89
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>MRR</strong>. Em volta, o gráfico e os outros números da recorrência.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O ícone de informação de cada cartão explica como o número é calculado.</p>
+          - titulo: "<strong>A lista</strong>: cada assinatura em uma linha"
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra o <strong>Início</strong>, o <strong>Status</strong>, o <strong>Produto / Oferta</strong>, o <strong>Cliente</strong> e o <strong>Pagamento</strong>. Use <strong>Buscar assinaturas...</strong> para achar um comprador e <strong>Visualizar</strong> para escolher as colunas.</p>
+              - tipo: figura
+                imagem: telas-assinaturas/2
+                formato: jpg
+                alt: Aba Assinaturas rolada até a lista, com busca e as colunas Início, Status, Produto / Oferta, Cliente e Pagamento (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 34.22
+                    largura: 70.69
+                    altura: 61
+                legenda:
+                  - letra: A
+                    html: Lista de assinaturas.
+                claro: true
+          - titulo: "<strong>Uma assinatura</strong>: clique para gerenciar"
+            onde: Menu › Vendas › Assinaturas
+            blocos:
+              - tipo: texto
+                html: <p>Clique em uma linha para abrir a assinatura. Lá você vê os detalhes, o comprador, o histórico e os ciclos, e pode mudar a data, o preço ou cancelar.</p>
+              - tipo: figura
+                imagem: telas-assinaturas/2
+                formato: jpg
+                alt: Aba Assinaturas com a primeira linha da lista em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.91
+                    topo: 40.06
+                    largura: 70.07
+                    altura: 7.22
+                legenda:
+                  - letra: A
+                    html: Uma assinatura. Clique na linha para abrir.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:vendas/assinaturas">Veja como gerenciar uma assinatura</a>.</p>
+relacionados:
+  - vendas/assinaturas
+  - vendas/cancelamento-comprador
+  - telas/vendas

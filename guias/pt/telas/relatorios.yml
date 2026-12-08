@@ -1,0 +1,99 @@
+slug: telas/relatorios
+area: telas
+idioma: pt
+titulo: Conheça a Central de Relatórios
+resumo: "Um passeio rápido pela aba Relatórios da área de membros: as abas, a busca e os relatórios."
+resumo_busca: A Central de Relatórios da área de membros tem o Catálogo com relatórios de consumo, avaliações, alunos e comunidade, os Modelos salvos e o Envio automático, com busca e filtro por categoria.
+palavras_chave:
+  - relatórios
+  - tour relatórios
+  - central de relatórios
+  - catálogo
+  - modelos salvos
+  - envio automático
+  - progresso nas aulas
+  - consumo
+  - exportar
+fatos:
+  - Relatórios de <b>consumo</b>, <b>alunos</b> e mais
+  - Veja <b>na tela</b> antes de baixar
+  - Receba por <b>envio automático</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>As abas</strong>: catálogo, modelos e envios"
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p><strong>Catálogo</strong> lista todos os relatórios. <strong>Modelos salvos</strong> guarda os filtros que você usa sempre. <strong>Envio automático</strong> manda um relatório para o seu e-mail de tempos em tempos.</p>
+              - tipo: figura
+                imagem: telas-relatorios/1
+                formato: jpg
+                alt: Central de Relatórios com as abas Catálogo, Modelos salvos e Envio automático em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.58
+                    topo: 38.22
+                    largura: 84.72
+                    altura: 5.83
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Catálogo</strong>, <strong>Modelos salvos</strong> e <strong>Envio automático</strong>.
+                claro: true
+          - titulo: "<strong>Busca e categorias</strong>: ache o relatório"
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: "<p>Digite o que procura em <strong>Buscar relatório</strong> ou escolha uma categoria: <strong>Consumo</strong>, <strong>Avaliações</strong>, <strong>Alunos</strong> ou <strong>Comunidade</strong>.</p>"
+              - tipo: figura
+                imagem: telas-relatorios/1
+                formato: jpg
+                alt: "Central de Relatórios com os filtros de categoria em destaque: Todos, Consumo, Avaliações, Alunos e Comunidade (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.66
+                    topo: 52.25
+                    largura: 32.78
+                    altura: 5.56
+                legenda:
+                  - letra: A
+                    html: Categorias dos relatórios.
+                claro: true
+          - titulo: "<strong>Os relatórios</strong>: abra, filtre e baixe"
+            onde: Menu › Plataformas › Área de membros › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Cada cartão explica o que o relatório mostra e quantos filtros ele tem. Clique em <strong>Abrir</strong>, escolha o período e veja o resultado na tela antes de baixar.</p>
+              - tipo: figura
+                imagem: telas-relatorios/1
+                formato: jpg
+                alt: Central de Relatórios com o cartão do relatório Progresso nas aulas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.76
+                    topo: 81.03
+                    largura: 18.19
+                    altura: 12.03
+                legenda:
+                  - letra: A
+                    html: Cartão de um relatório, com o botão <strong>Abrir</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Os números se atualizam a cada poucos minutos. O que acabou de acontecer pode demorar um pouco para aparecer.</p>
+relacionados:
+  - plataformas/relatorios
+  - plataformas/exportar-alunos
+  - telas/alunos

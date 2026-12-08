@@ -1,0 +1,128 @@
+# Tela Início ("Sua operação") de uma conta que já vende, com os 5 cartões, a comparação com o período anterior
+# e os quadros de "Mais sobre as suas vendas" preenchidos. Valores fictícios, coerentes com o vendas-exemplo
+# (R$ 784.560,00 em 1.486 pagamentos aprovados, 96% de aprovação, R$ 12.540,00 em 23 reembolsos).
+# Usar junto, nesta ordem: [vendas-exemplo, inicio-exemplo, cadastro-concluido].
+#
+# URL do print: /inicio?de=2026-11-09&ate=2026-12-08
+# O período anterior é pedido pelas MESMAS rotas, só muda filter[date_range] na URL. O cenário casa por trecho fixo,
+# então as respostas do período anterior abaixo valem só para o intervalo 2026-10-10,2026-11-08, que é o anterior de
+# 2026-11-09 a 2026-12-08. Sem os parâmetros "de" e "ate" a tela usa "30 dias" a partir de hoje: fora do dia
+# 2026-12-08 as datas mudam, o período anterior recebe a mesma resposta do atual e a comparação vira 0%.
+# Com "de" e "ate" na URL, nenhum botão de período fica marcado e aparece o botão "Limpar" nos filtros.
+#
+# Por que só 3 cartões apareciam: "Pagamentos aprovados" e "Ticket médio" saem da legenda (caption) de
+# /store/stats/balance, lida por /^\s*(\d+)(?=\s|$)/ (metrics.ts, parseOccurrences). A legenda "1.486 pagamentos
+# aprovados" do vendas-exemplo tem ponto de milhar, a leitura falha e os dois cartões somem. Aqui vai "1486".
+# Os quadros davam erro porque /store/stats/breakdown ainda não existe na the-payments-api local.
+#
+# As rotas de saldo terminam em "?" para não pegar /store/stats/balance-chart. Como a última que casa ganha,
+# a de reembolso é repetida depois da de saldo, e as do período anterior ficam por último.
+respostas:
+  # Vendas líquidas, Pagamentos aprovados (legenda) e Ticket médio (valor / pagamentos = R$ 527,97). Centavos.
+  - rota: /store/stats/balance?
+    corpo: { type: card, code: balance, title: Vendas, data: { sensitive: false, type: currency, value: 78456000 }, caption: 1486 pagamentos aprovados }
+  # Reembolsos (mesma rota de saldo com filter[status]=refunded).
+  - rota: status%5D=refunded
+    corpo: { type: card, code: refunds, title: Reembolsos, data: { sensitive: false, type: currency, value: 1254000 }, caption: 23 estornos confirmados }
+
+  # Período anterior (2026-10-10 a 2026-11-08): R$ 688.200,00 em 1.338 pagamentos, 94,5% de aprovação, R$ 14.250,00 em 26 reembolsos.
+  # Resultado: vendas +14%, pagamentos +11,1%, ticket médio +2,6%, aprovação +1,5 p.p., reembolsos -12%.
+  - rota: /store/stats/balance?filter%5Bdate_range%5D=2026-10-10,2026-11-08
+    corpo: { type: card, code: balance, title: Vendas, data: { sensitive: false, type: currency, value: 68820000 }, caption: 1338 pagamentos aprovados }
+  - rota: date_range%5D=2026-10-10,2026-11-08&filter%5Bstatus%5D=refunded
+    corpo: { type: card, code: refunds, title: Reembolsos, data: { sensitive: false, type: currency, value: 1425000 }, caption: 26 estornos confirmados }
+  - rota: /store/stats/credit-card-approval-rate?filter%5Bdate_range%5D=2026-10-10,2026-11-08
+    corpo: { type: card, code: credit-card-approval-rate, title: Taxa de aprovação do cartão, data: { sensitive: false, type: percentage, value: 94.5 }, caption: 812 pagamentos aprovados }
+
+  # Gráfico "Vendas líquidas por dia" e quadro "Vendas por dia da semana": 30 dias que somam R$ 784.560,00.
+  - rota: /store/stats/balance-chart
+    corpo:
+      type: chart
+      code: balance-chart
+      title: Visão Geral
+      labels: { value: Valor Líquido }
+      data:
+        - { date: "2026-11-09", value: 2669000 }
+        - { date: "2026-11-10", value: 2560000 }
+        - { date: "2026-11-11", value: 2261000 }
+        - { date: "2026-11-12", value: 2273000 }
+        - { date: "2026-11-13", value: 2688000 }
+        - { date: "2026-11-14", value: 2215000 }
+        - { date: "2026-11-15", value: 1859000 }
+        - { date: "2026-11-16", value: 2708000 }
+        - { date: "2026-11-17", value: 2676000 }
+        - { date: "2026-11-18", value: 2476000 }
+        - { date: "2026-11-19", value: 2387000 }
+        - { date: "2026-11-20", value: 2722000 }
+        - { date: "2026-11-21", value: 2356000 }
+        - { date: "2026-11-22", value: 2026000 }
+        - { date: "2026-11-23", value: 2783000 }
+        - { date: "2026-11-24", value: 2731000 }
+        - { date: "2026-11-25", value: 2673000 }
+        - { date: "2026-11-26", value: 2565000 }
+        - { date: "2026-11-27", value: 4273000 }
+        - { date: "2026-11-28", value: 2440000 }
+        - { date: "2026-11-29", value: 2207000 }
+        - { date: "2026-11-30", value: 2930000 }
+        - { date: "2026-12-01", value: 2752000 }
+        - { date: "2026-12-02", value: 2818000 }
+        - { date: "2026-12-03", value: 2792000 }
+        - { date: "2026-12-04", value: 2838000 }
+        - { date: "2026-12-05", value: 2473000 }
+        - { date: "2026-12-06", value: 2365000 }
+        - { date: "2026-12-07", value: 3153000 }
+        - { date: "2026-12-08", value: 2787000 }
+
+  # "Mais sobre as suas vendas": uma chamada só alimenta os 4 quadros. Valores em centavos, occurrences = pedidos.
+  # methods, status paid: soma R$ 784.560,00 em 1.486 pedidos (cartão 66%, Pix 28%, boleto 5%, Apple Pay 1%).
+  # Conversão: Pix 498 pagos de 612 gerados (81,4%), boleto 86 de 184 (46,7%).
+  # Perdas: 23 reembolsos e 4 chargebacks sobre 1.513 vendas (1,5% e 0,3%).
+  - rota: /store/stats/breakdown
+    corpo:
+      methods:
+        - { status: paid, method: credit_card, amount: 51781000, occurrences: 884 }
+        - { status: paid, method: pix, amount: 21967500, occurrences: 498 }
+        - { status: paid, method: boleto, amount: 3922800, occurrences: 86 }
+        - { status: paid, method: apple_pay, amount: 784700, occurrences: 18 }
+        - { status: waiting_payment, method: pix, amount: 529200, occurrences: 12 }
+        - { status: expired, method: pix, amount: 4498200, occurrences: 102 }
+        - { status: waiting_payment, method: boleto, amount: 912000, occurrences: 20 }
+        - { status: expired, method: boleto, amount: 3556800, occurrences: 78 }
+        - { status: refunded, method: credit_card, amount: 818000, occurrences: 15 }
+        - { status: refunded, method: pix, amount: 436000, occurrences: 8 }
+        - { status: charged_back, method: credit_card, amount: 218800, occurrences: 4 }
+      products:
+        - { status: paid, product_id: "7301000000000000001", amount: 36874300, occurrences: 742 }
+        - { status: paid, product_id: "7301000000000000002", amount: 27459600, occurrences: 138 }
+        - { status: paid, product_id: "7301000000000000003", amount: 9414700, occurrences: 487 }
+        - { status: paid, product_id: "7301000000000000004", amount: 4707400, occurrences: 119 }
+        - { status: refunded, product_id: "7301000000000000001", amount: 745500, occurrences: 15 }
+        - { status: refunded, product_id: "7301000000000000003", amount: 508500, occurrences: 8 }
+
+  # Nomes dos produtos do quadro "Produtos que mais venderam": o product_id do breakdown é cruzado com a lista de
+  # produtos da conta. Com a flag products:overview_v2 a lista vem do overview; sem ela, da lista antiga (api2).
+  - rota: /api/auth/admin/products/overview?
+    corpo:
+      data:
+        - { id: "9101", payments_product_id: "7301000000000000001", offer_ids: ["7301000000000000001"], title: Curso Fundamentos de Vendas, status: active, item_type: null, checkout: thepayments, billing_type: single, offers: null, access: null, sales: { revenue: 412650000, count: 8312 }, checkout_url: null, created_at: "2026-03-10T14:00:00.000000Z" }
+        - { id: "9102", payments_product_id: "7301000000000000002", offer_ids: ["7301000000000000002"], title: Mentoria Escala 90 dias, status: active, item_type: null, checkout: thepayments, billing_type: single, offers: null, access: null, sales: { revenue: 298470000, count: 1502 }, checkout_url: null, created_at: "2026-04-22T14:00:00.000000Z" }
+        - { id: "9103", payments_product_id: "7301000000000000003", offer_ids: ["7301000000000000003"], title: Comunidade Premium, status: active, item_type: null, checkout: thepayments, billing_type: recurring, offers: null, access: null, sales: { revenue: 96380000, count: 4986 }, checkout_url: null, created_at: "2026-06-05T14:00:00.000000Z" }
+        - { id: "9104", payments_product_id: "7301000000000000004", offer_ids: ["7301000000000000004"], title: Workshop ao vivo, status: active, item_type: null, checkout: thepayments, billing_type: single, offers: null, access: null, sales: { revenue: 21150000, count: 534 }, checkout_url: null, created_at: "2026-09-18T14:00:00.000000Z" }
+      meta: { current_page: 1, per_page: 50, total: 4, last_page: 1, from: 1, to: 4 }
+      counts: { all: 4, active: 4, inactive: 0 }
+      analytics: { available: true, generated_at: "2026-12-08T12:00:00.000000Z", sales_visible: true }
+  - rota: /dashboard/auth/products?page=
+    corpo:
+      data:
+        current_page: 1
+        per_page: 50
+        total: 4
+        last_page: 1
+        from: 1
+        to: 4
+        links: []
+        data:
+          - { id: "9101", product_id: "7301000000000000001", title: Curso Fundamentos de Vendas, type: null, period: null, status: active, checkout_id: null, checkout: thepayments, have_checkout: true, manageable: true, recurrent: false, url_image: null, subscriptions: null, created_at: "2026-03-10T14:00:00.000000Z", origin: thebank }
+          - { id: "9102", product_id: "7301000000000000002", title: Mentoria Escala 90 dias, type: null, period: null, status: active, checkout_id: null, checkout: thepayments, have_checkout: true, manageable: true, recurrent: false, url_image: null, subscriptions: null, created_at: "2026-04-22T14:00:00.000000Z", origin: thebank }
+          - { id: "9103", product_id: "7301000000000000003", title: Comunidade Premium, type: null, period: null, status: active, checkout_id: null, checkout: thepayments, have_checkout: true, manageable: true, recurrent: true, url_image: null, subscriptions: null, created_at: "2026-06-05T14:00:00.000000Z", origin: thebank }
+          - { id: "9104", product_id: "7301000000000000004", title: Workshop ao vivo, type: null, period: null, status: active, checkout_id: null, checkout: thepayments, have_checkout: true, manageable: true, recurrent: false, url_image: null, subscriptions: null, created_at: "2026-09-18T14:00:00.000000Z", origin: thebank }
