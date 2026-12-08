@@ -27,7 +27,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import type { BrowserContext, Locator, Page } from 'playwright';
+import type { BrowserContext, FrameLocator, Locator, Page, Route } from 'playwright';
 import { parse, stringify } from 'yaml';
 import { RAIZ, carregarEnv } from './lib/comum.ts';
 import type { Bloco, Guia, Marca } from './lib/guia.ts';
@@ -35,9 +35,13 @@ import { ALTURA, ESTADO, LARGURA, abrirNavegador, baseUrl, garantirLogin, limpar
 
 type Acao = { clicar?: string; preencher?: string; valor?: string; esperar?: string; rolar?: string; pausa?: number; seletor?: string };
 type Alvo = { letra: string; texto?: string; papel?: string; seletor?: string | null; folga?: number };
-type Resposta = { rota: string; metodo?: string; status?: number; corpo?: unknown };
+// `encaminhar` busca a mesma rota em outra origem (ex.: o iframe de homologação servido pelo servidor local).
+type Resposta = { rota: string; metodo?: string; status?: number; corpo?: unknown; encaminhar?: string };
 type Cenario = { cookies?: Record<string, string>; armazenamento?: Record<string, string>; respostas?: Resposta[] };
-type Captura = { url: string; preparar?: string | null; acoes?: Acao[]; alvos?: Alvo[]; cenarios?: string[]; sem_login?: boolean };
+type Captura = { url: string; preparar?: string | null; acoes?: Acao[]; alvos?: Alvo[]; cenarios?: string[]; sem_login?: boolean; quadro?: string };
+// `quadro` é o seletor de um iframe: as ações e os alvos passam a ser procurados dentro dele.
+type Raiz = Page | FrameLocator;
+const raizDe = (page: Page, quadro?: string): Raiz => (quadro ? page.frameLocator(quadro) : page);
 type Figura = Extract<Bloco, { tipo: 'figura' }> & { captura?: Captura; claro?: boolean };
 
 const SAIDA_L = 800;
@@ -104,7 +108,28 @@ function carregarCenarios(nomes: string[] = []): Cenario {
   return junto;
 }
 
-function localizar(page: Page, alvo: { texto?: string; papel?: string; seletor?: string | null }): Locator {
+/**
+ * Serve a rota por outra origem. Se o caminho veio com barra dupla (erro do endereço local do iframe),
+ * a página recebe um script que corrige o endereço antes de o aplicativo dela ler a rota.
+ * (Redirecionar não serve: o pedido redirecionado não passa mais por aqui.)
+ */
+async function encaminhar(rota: Route, origem: string): Promise<void> {
+  const url = new URL(rota.request().url());
+  const caminho = url.pathname.replace(/\/{2,}/g, '/');
+  try {
+    const resposta = await rota.fetch({ url: origem + caminho + url.search });
+    if (caminho === url.pathname || rota.request().resourceType() !== 'document') {
+      await rota.fulfill({ response: resposta });
+      return;
+    }
+    const corrige = `<script>history.replaceState(null, '', ${JSON.stringify(caminho)} + location.search + location.hash)</script>`;
+    await rota.fulfill({ response: resposta, body: (await resposta.text()).replace(/<head[^>]*>/i, (cabeca) => cabeca + corrige) });
+  } catch {
+    await rota.abort().catch(() => {});
+  }
+}
+
+function localizar(page: Raiz, alvo: { texto?: string; papel?: string; seletor?: string | null }): Locator {
   if (alvo.seletor) return page.locator(alvo.seletor).first();
   const nome = alvo.texto ?? '';
   switch (alvo.papel) {
@@ -121,7 +146,8 @@ function localizar(page: Page, alvo: { texto?: string; papel?: string; seletor?:
   }
 }
 
-async function executar(page: Page, acoes: Acao[]): Promise<void> {
+async function executar(pagina: Page, acoes: Acao[], quadro?: string): Promise<void> {
+  const page = raizDe(pagina, quadro);
   for (const acao of acoes) {
     if (acao.clicar) {
       const alvo = acao.seletor
@@ -136,7 +162,7 @@ async function executar(page: Page, acoes: Acao[]): Promise<void> {
     } else if (acao.rolar) {
       await (acao.seletor ? page.locator(acao.seletor).first() : page.getByText(acao.rolar, { exact: false }).first()).scrollIntoViewIfNeeded({ timeout: 20_000 });
     }
-    await page.waitForTimeout(acao.pausa ?? 400);
+    await pagina.waitForTimeout(acao.pausa ?? 400);
   }
 }
 
@@ -217,7 +243,9 @@ try {
             (url) => url.href.includes(r.rota),
             (rota) =>
               !r.metodo || rota.request().method() === r.metodo.toUpperCase()
-                ? rota.fulfill({ status: r.status ?? 200, json: r.corpo ?? {} })
+                ? r.encaminhar
+                  ? encaminhar(rota, r.encaminhar)
+                  : rota.fulfill({ status: r.status ?? 200, json: r.corpo ?? {} })
                 : rota.fallback(),
           );
         }
@@ -227,10 +255,10 @@ try {
       try {
         await page.goto((/^https?:/.test(pedido.url) ? "" : baseUrl()) + pedido.url, { waitUntil: 'domcontentloaded', timeout: 180_000 });
         await page.waitForLoadState('networkidle', { timeout: 60_000 }).catch(() => {});
-        await executar(page, grupo.find((f) => f.captura?.acoes?.length)?.captura?.acoes ?? []);
+        await executar(page, grupo.find((f) => f.captura?.acoes?.length)?.captura?.acoes ?? [], pedido.quadro);
 
         const primeiro = grupo.flatMap((f) => f.captura?.alvos ?? [])[0];
-        if (primeiro) await localizar(page, primeiro).scrollIntoViewIfNeeded({ timeout: 20_000 }).catch(() => {});
+        if (primeiro) await localizar(raizDe(page, pedido.quadro), primeiro).scrollIntoViewIfNeeded({ timeout: 20_000 }).catch(() => {});
         // Longe do menu lateral (ele abre ao passar o mouse) e de qualquer botão.
         await page.mouse.move(LARGURA / 2, 2);
         await page.waitForTimeout(600);
@@ -238,7 +266,7 @@ try {
         for (const figura of grupo) {
           const marcas: Marca[] = [];
           for (const alvo of figura.captura?.alvos ?? []) {
-            const caixa = await localizar(page, alvo).boundingBox({ timeout: 15_000 }).catch(() => null);
+            const caixa = await localizar(raizDe(page, figura.captura?.quadro ?? pedido.quadro), alvo).boundingBox({ timeout: 15_000 }).catch(() => null);
             if (!caixa || caixa.y + caixa.height < 0 || caixa.y > ALTURA) {
               problemas.push(`${imagem} (${tema}): não achei na tela o alvo ${alvo.letra} "${alvo.texto ?? alvo.seletor}".`);
               continue;

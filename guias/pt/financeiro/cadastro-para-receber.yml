@@ -1,0 +1,328 @@
+slug: financeiro/cadastro-para-receber
+area: financeiro
+idioma: pt
+titulo: Como concluir o cadastro para receber as suas vendas
+resumo: Crie a sua conta no checkout TheMembers e informe o endereço e a conta bancária para receber o dinheiro das vendas.
+resumo_busca: Em Vendas, crie a conta no checkout, finalize o cadastro com endereço e dados bancários e libere o recebimento das suas vendas.
+palavras_chave:
+  - cadastro
+  - cadastro do checkout
+  - finalizar cadastro
+  - concluir cadastro
+  - receber vendas
+  - conta no checkout
+  - pessoa física
+  - pessoa jurídica
+  - CPF
+  - CNPJ
+  - dados bancários
+  - conta bancária
+  - faturamento anual
+  - TheBank
+  - abas bloqueadas
+fatos:
+  - Conta de <b>pessoa física</b> ou <b>jurídica</b>
+  - Conta bancária no <b>mesmo CPF ou CNPJ</b>
+  - Só o <b>Admin</b> conclui o cadastro
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar a sua conta no checkout TheMembers. Depois, vai informar o seu endereço e a conta bancária onde quer receber.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O cargo <strong>Admin</strong> na organização. Os outros cargos só veem o aviso.
+          - O seu CPF. Se a conta for de empresa, também o CNPJ e os dados da empresa.
+          - O seu endereço com CEP.
+          - Uma conta bancária no mesmo CPF ou CNPJ do cadastro.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Crie a sua conta no checkout
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Vendas</strong>
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>No menu à esquerda, clique em <strong>Vendas</strong>. Se você ainda não tem conta no checkout, a janela de cadastro abre sozinha.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/1
+                formato: jpg
+                alt: Janela de cadastro do checkout com as opções Pessoa jurídica e Pessoa física e os campos do cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.76
+                    topo: 22.72
+                    largura: 6.99
+                    altura: 3.33
+                legenda:
+                  - letra: A
+                    html: A janela de cadastro, com o campo <strong>Tipo de conta</strong>.
+                claro: true
+          - titulo: Escolha o <strong>Tipo de conta</strong>
+            onde: Menu › Vendas › janela de cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Pessoa jurídica</strong> se você vende com CNPJ. Clique em <strong>Pessoa física</strong> se você vende com CPF.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/1
+                formato: jpg
+                alt: Janela de cadastro do checkout com as opções Pessoa jurídica e Pessoa física e os campos do cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 51.04
+                    topo: 25.5
+                    largura: 16.25
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 66.46
+                    topo: 25.5
+                    largura: 16.25
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: "<strong>Pessoa jurídica</strong>: cadastro com CNPJ."
+                  - letra: B
+                    html: "<strong>Pessoa física</strong>: cadastro com CPF."
+                claro: true
+          - titulo: Preencha os seus dados
+            onde: Menu › Vendas › janela de cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Pessoa física</strong>, preencha <strong>CPF</strong>, <strong>Nome completo</strong>, <strong>E-mail</strong>, <strong>Celular</strong> e <strong>Data de nascimento</strong>.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/1
+                formato: jpg
+                alt: Janela de cadastro do checkout com as opções Pessoa jurídica e Pessoa física e os campos do cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.76
+                    topo: 35.94
+                    largura: 32.22
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 50.76
+                    topo: 44.61
+                    largura: 32.22
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>CPF</strong>.
+                  - letra: B
+                    html: Campo <strong>Nome completo</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: "<p>Em <strong>Pessoa jurídica</strong>, o cadastro tem 2 partes. Primeiro, os dados da empresa: <strong>CNPJ</strong>, <strong>Razão Social</strong>, <strong>Nome fantasia</strong>, <strong>E-mail da empresa</strong>, <strong>Telefone ou celular</strong> e <strong>Data de abertura</strong>. Clique em <strong>Continuar</strong>. Depois, os dados do dono: <strong>CPF do proprietário</strong>, <strong>Nome completo</strong>, <strong>E-mail</strong>, <strong>Celular</strong> e <strong>Data de nascimento</strong>.</p>"
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> o CPF deve ser do proprietário ou sócio do CNPJ informado.</p>
+          - titulo: Clique em <strong>Criar conta</strong>
+            onde: Menu › Vendas › janela de cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Confira os dados e clique em <strong>Criar conta</strong>.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/1
+                formato: jpg
+                alt: Janela de cadastro do checkout com as opções Pessoa jurídica e Pessoa física e os campos do cadastro (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.76
+                    topo: 75.28
+                    largura: 32.22
+                    altura: 6.67
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Criar conta</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A sua conta no checkout foi criada. Agora finalize o cadastro, na seção abaixo.</p>
+  - id: finalizar
+    rotulo: Finalizar
+    titulo: Finalize o cadastro
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Clique aqui para ser redirecionado.</strong>
+            onde: Menu › Vendas
+            blocos:
+              - tipo: texto
+                html: "<p>No topo da tela <strong>Vendas</strong>, uma faixa amarela diz: <strong>Para começar a receber suas vendas com o checkout TheMembers, finalize seu cadastro.</strong> Clique no link da faixa.</p>"
+              - tipo: figura
+                imagem: cadastro-para-receber/2
+                formato: jpg
+                alt: Tela Vendas com a faixa amarela pedindo para finalizar o cadastro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.38
+                    topo: 28
+                    largura: 16.32
+                    altura: 3.56
+                legenda:
+                  - letra: A
+                    html: Link <strong>Clique aqui para ser redirecionado.</strong>
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Enquanto o cadastro não termina, as abas de Vendas ficam bloqueadas.</p>
+          - titulo: Informe o seu endereço
+            onde: Menu › Vendas › Finalize seu cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Na etapa <strong>Informe seu endereço residencial</strong>, digite o <strong>CEP</strong>. Confira <strong>Logradouro</strong>, <strong>Bairro</strong>, <strong>Cidade</strong> e <strong>Estado</strong>. Digite o <strong>Número</strong> ou marque <strong>Sem número</strong>. Clique em <strong>Continuar</strong>.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/3
+                formato: jpg
+                alt: Janela Finalize seu cadastro na etapa Informe seu endereço residencial, com CEP, Logradouro, Bairro, Número, Cidade e Estado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.76
+                    topo: 23.06
+                    largura: 9.86
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 73.57
+                    topo: 71.94
+                    largura: 9.41
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>CEP</strong>.
+                  - letra: B
+                    html: Botão <strong>Continuar</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: "<p>Conta de empresa? Aparece mais uma etapa: <strong>Cadastre o endereço da empresa</strong>. Se for o mesmo endereço, marque <strong>Usar o mesmo endereço residencial</strong>.</p>"
+          - titulo: Informe o faturamento anual
+            onde: Menu › Vendas › Finalize seu cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Na etapa <strong>Adicione os dados financeiros</strong>, preencha <strong>Qual seu faturamento anual?</strong>. Informe o valor bruto.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/4
+                formato: jpg
+                alt: Janela Finalize seu cadastro na etapa Adicione os dados financeiros, com faturamento anual, tipo de conta, banco, agência e conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.76
+                    topo: 23.06
+                    largura: 32.22
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Qual seu faturamento anual?</strong>
+                claro: true
+          - titulo: Informe a conta bancária
+            onde: Menu › Vendas › Finalize seu cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Tipo de conta</strong>, escolha <strong>Conta corrente</strong> ou <strong>Conta poupança</strong>. Escolha o <strong>Banco</strong>. Digite a <strong>Agência</strong> e a <strong>Conta</strong>, com o <strong>Dígito</strong>.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/4
+                formato: jpg
+                alt: Janela Finalize seu cadastro na etapa Adicione os dados financeiros, com faturamento anual, tipo de conta, banco, agência e conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.76
+                    topo: 43.83
+                    largura: 6.99
+                    altura: 3.33
+                  - letra: B
+                    esquerda: 50.76
+                    topo: 53.94
+                    largura: 32.22
+                    altura: 5.78
+                  - letra: C
+                    esquerda: 50.76
+                    topo: 63.5
+                    largura: 8.47
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: <strong>Tipo de conta</strong>.
+                  - letra: B
+                    html: Campo <strong>Banco</strong>.
+                  - letra: C
+                    html: Campos <strong>Agência</strong> e <strong>Conta</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção ao documento:</strong> a conta bancária precisa estar no mesmo CPF ou CNPJ do cadastro.</p>
+          - titulo: Clique em <strong>Finalizar</strong>
+            onde: Menu › Vendas › Finalize seu cadastro
+            blocos:
+              - tipo: texto
+                html: <p>Confira tudo e clique em <strong>Finalizar</strong>. Para corrigir uma etapa, clique em <strong>Voltar</strong>.</p>
+              - tipo: figura
+                imagem: cadastro-para-receber/4
+                formato: jpg
+                alt: Janela Finalize seu cadastro na etapa Adicione os dados financeiros, com faturamento anual, tipo de conta, banco, agência e conta (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.38
+                    topo: 71.06
+                    largura: 8.61
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Finalizar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cadastro enviado. O próximo passo é <a href="guia:financeiro/verificar-identidade">verificar a sua identidade</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Fechei a janela sem terminar. Perdi o cadastro?
+            html: <p>Não. Ao fechar, o painel pergunta <strong>Deseja realmente cancelar sem finalizar o cadastro?</strong>. Se você sair, a faixa amarela continua em <strong>Vendas</strong>. Clique nela para voltar.</p>
+          - pergunta: Não sou o administrador. O que eu vejo?
+            html: <p>Você vê o aviso <strong>O cadastro da organização está quase pronto! Contate o Administrador para concluir o envio de documentos.</strong> Só quem tem o cargo <strong>Admin</strong> conclui o cadastro.</p>
+          - pergunta: Por que as abas de Vendas estão bloqueadas?
+            html: <p>Porque o cadastro do checkout ainda não terminou. Finalize o cadastro e as abas voltam a funcionar.</p>
+          - pergunta: Enviei tudo. E agora?
+            html: <p>A faixa muda para <strong>Seu cadastro está em análise. Em breve você poderá receber suas vendas.</strong> A confirmação dos dados pode levar até 48 horas.</p>
+          - pergunta: O meu cadastro foi recusado. O que faço?
+            html: <p>A faixa mostra <strong>Seu cadastro foi recusado. Entre em contato com o suporte para mais detalhes.</strong> Fale com o atendimento pelo chat do painel.</p>
+relacionados:
+  - financeiro/verificar-identidade
+  - financeiro/conta-recebedora
+  - financeiro/saldo-e-extrato
+  - primeiros-passos/antes-de-lancar

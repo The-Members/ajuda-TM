@@ -789,3 +789,8 @@ conta/plano:
     - admin:/minhaconta#plan
   pedido_ia: null
   antigos: []
+financeiro/cadastro-para-receber:
+  telas:
+    - admin:/checkout
+  pedido_ia: null
+  antigos: []

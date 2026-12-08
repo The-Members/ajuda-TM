@@ -1,0 +1,4 @@
+# Conta que ainda não criou a conta no checkout: a janela de cadastro abre sozinha em Vendas.
+respostas:
+  - rota: /integration/thepayments
+    corpo: { integrated: false }

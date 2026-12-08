@@ -16,7 +16,7 @@ ondas:
     motivo: "Trava dinheiro: sem cadastro aprovado o cliente vende e não recebe."
     guias:
       - slug: financeiro/cadastro-para-receber
-        estado: rascunho
+        estado: publicado
       - slug: financeiro/verificar-identidade
         estado: publicado
       - slug: financeiro/identidade-nao-confirmada

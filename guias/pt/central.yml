@@ -163,6 +163,7 @@ areas:
     descricao: Conclua o cadastro para receber, acompanhe o saldo e faça saques.
     onde: Menu › Dinheiro › Financeiro
     guias:
+      - financeiro/cadastro-para-receber
       - financeiro/verificar-identidade
       - financeiro/identidade-nao-confirmada
       - financeiro/regularizacao-cadastral
