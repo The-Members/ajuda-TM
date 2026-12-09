@@ -1,0 +1,309 @@
+slug: crm/conectar-whatsapp
+area: crm
+idioma: pt
+titulo: Como conectar o seu WhatsApp ao CRM
+resumo: Veja por onde o CRM envia mensagens e e-mails, conecte o seu próprio número de WhatsApp e confira os templates aprovados.
+resumo_busca: Em CRM › Configurações › Canais, veja o número da TheMembers e o remetente de e-mail, conecte o seu WhatsApp pela API oficial e confira os templates.
+palavras_chave:
+  - canais
+  - WhatsApp
+  - conectar WhatsApp
+  - API oficial
+  - WhatsApp Business
+  - Meta
+  - número
+  - templates
+  - modelos de mensagem
+  - template aprovado
+  - e-mail
+  - remetente
+  - configurações do CRM
+  - CRM
+fatos:
+  - "Número da TheMembers: <b>pronto</b>, sem configurar"
+  - Seu número entra pela <b>API oficial</b> da Meta
+  - "Depois de <b>24h</b> sem resposta: só template"
+  - Só template <b>Aprovado</b> é enviado
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ver por onde o CRM envia mensagens e conectar o seu próprio número de WhatsApp. Sem conectar nada, as automações já enviam pelo número da TheMembers.</p>
+  - id: antes
+    rotulo: Preparação
+    titulo: Antes de começar
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <li>Uma conta Business verificada na Meta (a empresa dona do Facebook e do WhatsApp).</li> <li>Acesso à conta do Facebook que administra essa empresa. Você vai entrar com ela.</li>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Conectar o seu WhatsApp
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong> do CRM
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>A seção <strong>Canais</strong> já abre selecionada.</p>
+              - tipo: figura
+                imagem: crm-canais/1
+                formato: jpg
+                alt: Configurações do CRM com a seção Canais aberta e o cartão WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 7
+                    topo: 41.4
+                    largura: 6.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+                  - letra: B
+                    html: A seção <strong>Canais</strong>.
+          - titulo: Veja o <strong>Número da TheMembers</strong>
+            onde: CRM › Configurações › Canais › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Ele aparece como <strong>Em uso</strong>. É por ele que as automações enviam hoje, sem nenhuma configuração.</p>
+              - tipo: figura
+                imagem: crm-canais/1
+                formato: jpg
+                alt: Linha Número da TheMembers com a etiqueta Em uso
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 63.6
+                    largura: 52.62
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 61.25
+                    topo: 65.6
+                    largura: 5.12
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Número da TheMembers</strong>.
+                  - letra: B
+                    html: A etiqueta <strong>Em uso</strong>.
+          - titulo: Clique em <strong>Conectar API oficial</strong>
+            onde: CRM › Configurações › Canais › Meu número pela API oficial
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página do WhatsApp.</p>
+              - tipo: figura
+                imagem: crm-canais/1
+                formato: jpg
+                alt: Cartão Meu número pela API oficial com o botão Conectar API oficial
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 51.75
+                    topo: 76.2
+                    largura: 13.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar API oficial</strong>.
+          - titulo: Clique em <strong>Conectar meu WhatsApp</strong>
+            onde: CRM › Configurações › Canais › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Enquanto nada está conectado, aparece <strong>Nenhum WhatsApp conectado</strong>. Os dois botões fazem a mesma coisa.</p>
+              - tipo: figura
+                imagem: crm-canais/3
+                formato: jpg
+                alt: Página WhatsApp com o aviso Nenhum WhatsApp conectado e dois botões Conectar meu WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.25
+                    topo: 31.8
+                    largura: 16.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 44.12
+                    topo: 66
+                    largura: 16.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar meu WhatsApp</strong>, no topo.
+                  - letra: B
+                    html: <strong>Conectar meu WhatsApp</strong>, no centro.
+          - titulo: Conclua a autorização na janela da Meta
+            onde: Janela do Facebook
+            blocos:
+              - tipo: texto
+                html: <p>Uma janela do Facebook abre. Entre com a conta que administra a sua empresa. Escolha a conta do WhatsApp Business e o número, e confirme.</p>
+              - tipo: texto
+                html: <p>De volta ao CRM, aparece <strong>Conectando conta e importando números…</strong>. Espere terminar.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Se você fechar a janela antes do fim, aparece <strong>A autorização não foi concluída.</strong> Clique em <strong>Conectar meu WhatsApp</strong> de novo.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece <strong>WhatsApp conectado.</strong> e o seu número entra na página. Agora você atende pelo seu número e pode fazer <a href="guia:crm/campanha-whatsapp">campanhas de WhatsApp</a>.</p>
+  - id: templates
+    rotulo: Outra tarefa
+    titulo: Ver os templates
+    nota: Template é um modelo de mensagem aprovado pela Meta. Depois de 24h sem resposta do cliente, a automação só pode enviar um template.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Role a página até <strong>Templates</strong>
+            onde: CRM › Configurações › Canais › WhatsApp › Templates
+            blocos:
+              - tipo: texto
+                html: <p>Sem número conectado, a lista mostra os <strong>Templates do número The Members</strong>, que as automações já usam. Com o seu número conectado, você cria e acompanha os seus.</p>
+              - tipo: figura
+                imagem: crm-canais/4
+                formato: jpg
+                alt: Seção Templates com a lista Templates do número The Members e a dica Status dos templates aberta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 29.6
+                    largura: 17.12
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 31.38
+                    topo: 30
+                    largura: 11.38
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: O nome do template.
+                  - letra: B
+                    html: O tipo, <strong>Utilidade</strong> ou <strong>Marketing</strong>, e de quem é o número.
+          - titulo: Confira o status de cada template
+            onde: CRM › Configurações › Canais › Templates › Status dos templates
+            blocos:
+              - tipo: texto
+                html: <p>Passe o mouse no <strong>?</strong> de <strong>Status dos templates</strong> para ler a regra. Só <strong>Aprovado</strong> pode ser usado. <strong>Em análise</strong> espera a Meta. <strong>Rejeitado</strong>, <strong>Pausado</strong> ou <strong>Desativado</strong> não envia.</p>
+              - tipo: figura
+                imagem: crm-canais/4
+                formato: jpg
+                alt: Dica Status dos templates aberta e o status Aprovado no primeiro template
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.5
+                    topo: 8
+                    largura: 11.88
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 76.38
+                    topo: 11
+                    largura: 23.5
+                    altura: 12
+                  - letra: C
+                    esquerda: 25.38
+                    topo: 29.6
+                    largura: 6.38
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Status dos templates</strong> e o <strong>?</strong>.
+                  - letra: B
+                    html: A explicação dos status.
+                  - letra: C
+                    html: O status <strong>Aprovado</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quais templates podem ser enviados.</p>
+  - id: email
+    rotulo: Outra tarefa
+    titulo: Ver o remetente de e-mail
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Veja o cartão <strong>E-mail</strong>
+            onde: CRM › Configurações › Canais › E-mail
+            blocos:
+              - tipo: texto
+                html: <p>Os e-mails do CRM saem de <strong>nao-responda@themembers.com.br</strong>, o <strong>Remetente padrão</strong>. Ele já entrega e aparece como <strong>Ativo</strong>.</p>
+              - tipo: figura
+                imagem: crm-canais/2
+                formato: jpg
+                alt: Cartão E-mail com o remetente padrão nao-responda@themembers.com.br, a etiqueta Ativo e o link Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 86.8
+                    largura: 47.75
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 56.38
+                    topo: 88.4
+                    largura: 4.25
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: O <strong>Remetente padrão</strong>.
+                  - letra: B
+                    html: A etiqueta <strong>Ativo</strong>.
+          - titulo: Para usar o seu e-mail, clique em <strong>Configurar</strong>
+            onde: CRM › Configurações › Canais › E-mail › Configurar
+            blocos:
+              - tipo: texto
+                html: <p>Abre a seção <strong>Remetentes de e-mail</strong> (<a href="guia:crm/remetentes-email">veja como usar o seu próprio remetente</a>).</p>
+              - tipo: figura
+                imagem: crm-canais/2
+                formato: jpg
+                alt: Link Configurar no cartão E-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.5
+                    topo: 88.6
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Configurar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe de onde saem os e-mails do CRM.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso conectar o meu WhatsApp?
+            html: <p>Não. As <a href="guia:crm/criar-automacao">automações</a> já funcionam pelo número da TheMembers. Conecte o seu para atender pelo seu número, ver e assumir as <a href="guia:crm/conversas">conversas</a>, criar templates e fazer campanhas de WhatsApp.</p>
+          - pergunta: Por que o CRM usa templates?
+            html: <p>É uma regra do WhatsApp. Depois de 24h sem resposta do cliente, só um modelo aprovado pela Meta pode ser enviado.</p>
+          - pergunta: Como desconecto o meu número?
+            html: <p>Na página do WhatsApp, use a opção de desconectar do seu número e confirme em <strong>Desconectar conta</strong>. O número sai dos agentes, as conversas ficam no histórico e as automações ativas são pausadas.</p>
+relacionados:
+  - crm/ia-regras-seguranca
+  - crm/criar-automacao
+  - crm/campanha-whatsapp
+  - agentes-ia/configurar-agente

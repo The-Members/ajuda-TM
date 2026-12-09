@@ -1,0 +1,149 @@
+slug: mcp/desconectar-ia
+area: mcp
+idioma: pt
+titulo: Como desconectar uma IA da sua conta
+resumo: Corte o acesso de um app de IA à sua plataforma. O acesso acaba na hora e você pode conectar de novo quando quiser.
+resumo_busca: Em Construir com IA › MCP, clique em IAs conectadas, depois em Desconectar e em Sim, desconectar. A IA perde o acesso na hora.
+palavras_chave:
+  - mcp
+  - desconectar ia
+  - desconectar
+  - remover ia
+  - tirar acesso
+  - ias conectadas
+  - sim, desconectar
+  - claude
+  - chatgpt
+  - cursor
+  - construir com ia
+fatos:
+  - A IA perde o acesso <b>na hora</b>
+  - Pede <b>confirmação</b> antes
+  - Dá para <b>conectar de novo</b> depois
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai desconectar um app de IA, como o Claude ou o Cursor, da sua conta. Depois disso, ele não vê nem muda mais nada na sua plataforma.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma IA conectada à sua conta. <a href="guia:mcp/conectar-ia">Veja como conectar uma IA</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>IAs conectadas</strong>
+            onde: Menu › Construir com IA › MCP
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Construir com IA</strong> e depois em <strong>MCP</strong>. No rodapé da tela, clique em <strong>IAs conectadas</strong>.</p>
+              - tipo: figura
+                imagem: desconectar-ia/1
+                formato: jpg
+                alt: Tela MCP com uma IA ao vivo e o botão IAs conectadas no rodapé (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.91
+                    topo: 92.75
+                    largura: 7.32
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>IAs conectadas</strong>.
+                claro: true
+          - titulo: Clique em <strong>Desconectar</strong>
+            onde: MCP › IAs conectadas
+            blocos:
+              - tipo: texto
+                html: <p>Ache a IA na lista. Confira o nome do app e da pessoa que conectou. Clique em <strong>Desconectar</strong> na linha dela.</p>
+              - tipo: figura
+                imagem: desconectar-ia/2
+                formato: jpg
+                alt: Painel IAs conectadas aberto com duas IAs e o botão Desconectar em cada linha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.34
+                    topo: 37.16
+                    largura: 19.47
+                    altura: 8.73
+                  - letra: B
+                    esquerda: 84.12
+                    topo: 79.72
+                    largura: 7.9
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: O app de IA e a pessoa que conectou.
+                  - letra: B
+                    html: Botão <strong>Desconectar</strong>.
+                claro: true
+          - titulo: Clique em <strong>Sim, desconectar</strong>
+            onde: MCP › IAs conectadas
+            blocos:
+              - tipo: texto
+                html: <p>A linha pergunta <strong>Desconectar o Claude? Ele perde o acesso na hora.</strong> Clique em <strong>Sim, desconectar</strong>. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: desconectar-ia/3
+                formato: jpg
+                alt: Linha do Claude com a pergunta Desconectar o Claude? e os botões Sim, desconectar e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.22
+                    topo: 79.72
+                    largura: 9.78
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 87.14
+                    topo: 79.72
+                    largura: 4.88
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Sim, desconectar</strong>.
+                  - letra: B
+                    html: Botão <strong>Cancelar</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> a IA para na hora, mesmo no meio de uma tarefa. O que ela já fez continua na plataforma.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A IA saiu da lista e não tem mais acesso. Se era a única, a tela volta a mostrar <strong>Conectar uma IA</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que a IA fez é apagado quando eu desconecto?
+            html: <p>Não. Os cursos, aulas e outras mudanças que ela fez continuam na sua plataforma. Só o acesso acaba.</p>
+          - pergunta: Posso conectar a mesma IA de novo?
+            html: <p>Pode. Faça a conexão do começo e escolha as áreas de novo. <a href="guia:mcp/conectar-ia">Veja como conectar uma IA</a>.</p>
+          - pergunta: Apareceu Não deu para desconectar agora. O que faço?
+            html: <p>Confira a sua internet e clique em <strong>Desconectar</strong> de novo. Se continuar, fale com o suporte.</p>
+          - pergunta: Preciso remover o conector no app de IA também?
+            html: <p>Não é preciso para cortar o acesso. Mas é bom remover lá também, para o app não tentar usar uma conexão que não existe mais.</p>
+relacionados:
+  - mcp/conectar-ia
+  - mcp/acompanhar-ia
+  - primeiros-passos/ia-themembers

@@ -1,0 +1,281 @@
+slug: crm/campanha-whatsapp
+area: crm
+idioma: pt
+titulo: Como enviar uma campanha por WhatsApp
+resumo: Mande uma mensagem de WhatsApp de uma vez para um grupo de clientes, pelo seu próprio número. Veja como escolher o público, montar a mensagem e agendar.
+resumo_busca: Em CRM › Campanhas › WhatsApp, escolha o público, conecte o seu número, escolha um template aprovado, confira a prévia e agende a campanha.
+palavras_chave:
+  - campanha de whatsapp
+  - disparo de whatsapp
+  - whatsapp em massa
+  - mensagem em massa
+  - enviar whatsapp
+  - template
+  - modelo de mensagem
+  - agendar campanha
+  - conectar whatsapp
+  - segmento
+  - CRM
+fatos:
+  - Sai pelo <b>seu próprio número</b> de WhatsApp
+  - A mensagem usa um <b>template aprovado</b> pela Meta
+  - Quem recebeu mensagem nos <b>últimos 3 dias</b> fica de fora
+  - No máximo <b>4 mensagens</b> por pessoa em 7 dias
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai montar uma campanha de WhatsApp no CRM: o público, o template e quando ela sai. Depois, vai conferir a prévia e agendar o envio.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O seu número de WhatsApp conectado ao CRM. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.
+          - Um template com o status <strong>Aprovado</strong>. <a href="guia:crm/conectar-whatsapp">Veja os seus templates</a>.
+          - 'Para mandar para um grupo salvo: um segmento criado em <strong>Clientes</strong>. <a href="guia:crm/clientes">Veja como salvar o filtro como segmento</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar. O nome da campanha nas imagens é de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Campanhas</strong>
+            onde: Menu › CRM › Campanhas
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique no ícone do <strong>CRM</strong>. Depois, clique na aba <strong>Campanhas</strong>. A tela já abre no <strong>WhatsApp</strong>.</p>
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/1
+                formato: jpg
+                alt: Aba Campanhas do CRM, com o canal WhatsApp escolhido e a parte Para quem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35
+                    topo: 22.6
+                    largura: 7.38
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 43
+                    largura: 7.62
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Campanhas</strong>.
+                  - letra: B
+                    html: O canal <strong>WhatsApp</strong>, já escolhido.
+          - titulo: Digite o <strong>Nome da campanha</strong>
+            onde: CRM › Campanhas › WhatsApp › Para quem
+            blocos:
+              - tipo: texto
+                html: '<p>Use um nome que ajude você a achar a campanha depois. Por exemplo: "Reativação de dezembro".</p>'
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/1
+                formato: jpg
+                alt: Campo Nome da campanha preenchido com Reativação de dezembro
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 58.4
+                    largura: 43.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Nome da campanha</strong>.
+          - titulo: Escolha quem vai receber
+            onde: CRM › Campanhas › WhatsApp › Para quem
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Segmento salvo</strong>, escolha um grupo salvo em <strong>Clientes</strong>. Em <strong>Momento</strong>, escolha a etapa da jornada. Em <strong>Busca</strong>, procure pelo nome, telefone ou e-mail. Você pode usar um, dois ou os três.</p>
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/1
+                formato: jpg
+                alt: Campos Segmento salvo, Momento e Busca na parte Para quem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.12
+                    topo: 58.4
+                    largura: 43.62
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 67.2
+                    largura: 43.62
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 52.12
+                    topo: 67.2
+                    largura: 43.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Segmento salvo</strong>: um grupo salvo em Clientes."
+                  - letra: B
+                    html: "<strong>Momento</strong>: a etapa da jornada, como <strong>Abandonou o checkout</strong>."
+                  - letra: C
+                    html: "<strong>Busca</strong>: nome, telefone ou e-mail."
+              - tipo: aviso
+                estilo: info
+                html: <p>Quer um grupo novo? Clique em <strong>Salvar novos segmentos em Clientes</strong> e salve o filtro lá.</p>
+          - titulo: Confira quantas pessoas vão receber
+            onde: CRM › Campanhas › WhatsApp › Para quem
+            blocos:
+              - tipo: texto
+                html: <p>O número no canto mostra quantas pessoas vão receber. O texto embaixo dos campos diz quem fica de fora.</p>
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/1
+                formato: jpg
+                alt: Contador de pessoas e o texto sobre quem fica de fora da campanha de WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.88
+                    topo: 51.6
+                    largura: 6
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 73.4
+                    largura: 86.75
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Quantas pessoas vão receber.
+                  - letra: B
+                    html: Quem fica de fora.
+          - titulo: Se a tela pedir, clique em <strong>Conectar meu WhatsApp</strong>
+            onde: CRM › Campanhas › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>As campanhas saem pelo seu próprio número. Se ele ainda não está conectado, aparece <strong>Conecte seu número para fazer campanhas</strong>. O botão leva para <strong>Configurações › Canais</strong>. <a href="guia:crm/conectar-whatsapp">Veja como conectar</a>.</p>
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/2
+                formato: jpg
+                alt: Aviso Conecte seu número para fazer campanhas, com o botão Conectar meu WhatsApp, e os painéis Como vai chegar e Últimas campanhas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 34.4
+                    largura: 43.75
+                    altura: 9.2
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 45.2
+                    largura: 16.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O aviso <strong>Conecte seu número para fazer campanhas</strong>.
+                  - letra: B
+                    html: <strong>Conectar meu WhatsApp</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O número da TheMembers é usado só para avisos de pagamento, não para campanhas.</p>
+          - titulo: Escolha o <strong>Template</strong>
+            onde: CRM › Campanhas › WhatsApp › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>Com o seu número conectado, a tela mostra a parte da mensagem. Escolha um dos seus templates. Só os que estão <strong>Aprovado</strong> podem ser enviados.</p>
+          - titulo: Preencha as variáveis e o link do botão
+            onde: CRM › Campanhas › WhatsApp › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>Se o template tem partes que mudam, como o nome da pessoa, preencha cada uma. Se ele tem um botão, cole em <strong>Link do botão</strong> o endereço que o botão abre.</p>
+          - titulo: Escolha <strong>Quem responde</strong>
+            onde: CRM › Campanhas › WhatsApp › O que dizer
+            blocos:
+              - tipo: texto
+                html: <p>Quando alguém responder à campanha, a conversa vai para quem você escolher aqui. A tela já vem com a IA escolhida.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>As respostas chegam na aba <strong>Conversas</strong>. <a href="guia:crm/conversas">Veja como atender as conversas</a>.</p>
+          - titulo: Confira a prévia em <strong>Como vai chegar</strong>
+            onde: CRM › Campanhas › WhatsApp › Como vai chegar
+            blocos:
+              - tipo: texto
+                html: <p>A prévia mostra a mensagem como a pessoa vai receber, com os dados reais de cada pessoa.</p>
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/2
+                formato: jpg
+                alt: Painel Como vai chegar, com o balão da mensagem
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 57.2
+                    largura: 90.38
+                    altura: 26.6
+                legenda:
+                  - letra: A
+                    html: A mensagem como vai chegar.
+          - titulo: Escolha <strong>Quando</strong> a campanha sai
+            onde: CRM › Campanhas › WhatsApp › Quando
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Agora</strong> para começar o envio assim que você agendar. Para outro dia, escolha a data e a hora.</p>
+          - titulo: Clique em <strong>Agendar campanha</strong>
+            onde: CRM › Campanhas › WhatsApp
+            blocos:
+              - tipo: texto
+                html: "<p>Ao lado, confira o resumo: quantas mensagens saem, quantas pessoas ficam de fora e o custo estimado. Depois, clique em <strong>Agendar campanha</strong>.</p>"
+          - titulo: Acompanhe em <strong>Últimas campanhas</strong>
+            onde: CRM › Campanhas › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Depois do primeiro envio, a campanha aparece neste painel, no fim da tela.</p>
+              - tipo: figura
+                imagem: crm-campanha-whatsapp/2
+                formato: jpg
+                alt: Painel Últimas campanhas, ainda sem campanhas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 84.4
+                    largura: 90.38
+                    altura: 15.6
+                legenda:
+                  - letra: A
+                    html: <strong>Últimas campanhas</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua campanha de WhatsApp está agendada. Ela sai pelo seu número e aparece em <strong>Últimas campanhas</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem fica de fora de uma campanha de WhatsApp?
+            html: <p>Quem já comprou, quem pediu para sair, quem recebeu mensagem nos últimos 3 dias, quem já recebeu 4 mensagens nos últimos 7 dias e quem está no meio de uma régua.</p>
+          - pergunta: Por que preciso de um template?
+            html: <p>O WhatsApp só deixa a empresa começar uma conversa com um template aprovado pela Meta. Veja o status dos seus em <a href="guia:crm/conectar-whatsapp">Configurações › Canais</a>.</p>
+          - pergunta: Posso usar o número da TheMembers?
+            html: <p>Não. O número da TheMembers é usado só para avisos de pagamento. As campanhas saem pelo seu próprio número.</p>
+          - pergunta: Como começo uma campanha do zero?
+            html: <p>Clique em <strong>Limpar formulário</strong>, no canto de cima da tela. Os campos voltam a ficar vazios.</p>
+relacionados:
+  - crm/conectar-whatsapp
+  - crm/campanha-email
+  - crm/clientes

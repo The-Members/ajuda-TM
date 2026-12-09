@@ -1,0 +1,377 @@
+slug: agentes-ia/base-de-conhecimento
+area: agentes-ia
+idioma: pt
+titulo: Como acompanhar as bases de conhecimento
+resumo: Veja o que os seus agentes de IA sabem. Confira a nota de cada base e as perguntas que eles já respondem bem.
+resumo_busca: Em Autopilot › Base de conhecimento, busque uma base, veja a Avaliação e os Agentes que a usam, abra-a em Ações › Editar para conferir os 4 temas, a nota e as perguntas cobertas, ou apague-a em Ações › Remover.
+palavras_chave:
+  - base de conhecimento
+  - bases
+  - conhecimento
+  - agentes de IA
+  - autopilot
+  - avaliação
+  - nota
+  - pontos
+  - temas
+  - fontes
+  - promessa
+  - público-alvo
+  - entrega
+  - produtor
+  - confiança
+  - perguntas cobertas
+  - parcial
+  - editar base
+  - remover base
+  - apagar base
+  - IA
+fatos:
+  - <b>4</b> temas em cada base
+  - Nota de <b>0 a 100</b>
+  - <b>10</b> perguntas de teste por base
+  - Apagar uma base <b>não tem volta</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>A <strong>Base de conhecimento</strong> é o que os agentes de IA sabem sobre o seu produto. Você vai abrir uma base, ver a nota dela e as perguntas que ela já responde.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ver uma base
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Base de conhecimento</strong>
+            onde: Menu › Autopilot › Base de conhecimento
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Autopilot</strong>. Depois clique na aba <strong>Base de conhecimento</strong>.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/1
+                formato: jpg
+                alt: Aba Base de conhecimento do Autopilot com a lista de bases (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.5
+                    topo: 57
+                    largura: 3.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 13.25
+                    topo: 23.8
+                    largura: 13.12
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Autopilot</strong>, no menu da esquerda.
+                  - letra: B
+                    html: A aba <strong>Base de conhecimento</strong>.
+          - titulo: Busque a base pelo nome
+            onde: Base de conhecimento › Buscar por nome…
+            blocos:
+              - tipo: texto
+                html: <p>Digite parte do nome. A lista mostra só as bases que combinam.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/1
+                formato: jpg
+                alt: Campo Buscar por nome acima da lista de bases
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 45
+                    largura: 30.75
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Buscar por nome…</strong>.
+          - titulo: Confira a linha da base
+            onde: Base de conhecimento › lista
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra a nota da base e quais agentes a usam.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/1
+                formato: jpg
+                alt: Colunas Avaliação, Agentes e Atualizada em da lista de bases (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 28.25
+                    topo: 54
+                    largura: 13.5
+                    altura: 12.4
+                  - letra: B
+                    esquerda: 44.75
+                    topo: 54
+                    largura: 14.5
+                    altura: 12.4
+                  - letra: C
+                    esquerda: 62.25
+                    topo: 54
+                    largura: 13.25
+                    altura: 12.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Avaliação</strong>: a nota da base, como <strong>Bom · 85/100</strong>. <strong>Sem avaliação</strong> quer dizer que ela ainda não tem nota."
+                  - letra: B
+                    html: "<strong>Agentes</strong>: os agentes que usam a base. <strong>Nenhum agente</strong> quer dizer que nenhum a usa."
+                  - letra: C
+                    html: "<strong>Atualizada em</strong>: a última mudança na base."
+          - titulo: Clique em <strong>Ações</strong> e depois em <strong>Editar</strong>
+            onde: Base de conhecimento › Ações › Editar
+            blocos:
+              - tipo: texto
+                html: <p>A base abre na tela <strong>Edição da base</strong>.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/2
+                formato: jpg
+                alt: Menu Ações aberto com as opções Editar e Remover (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88
+                    topo: 60.2
+                    largura: 7.75
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 79.88
+                    topo: 65.8
+                    largura: 15.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O botão <strong>Ações</strong> da base.
+                  - letra: B
+                    html: <strong>Editar</strong>.
+          - titulo: Confira quantos temas têm conteúdo
+            onde: Edição da base › temas com fontes
+            blocos:
+              - tipo: texto
+                html: <p>Toda base tem 4 temas. A barra fica cheia quando todos têm um texto ou arquivo.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/3
+                formato: jpg
+                alt: Tela Edição da base com o nome da base e a contagem 4 de 4 temas com fontes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9
+                    topo: 39.2
+                    largura: 46
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 7
+                    topo: 52.4
+                    largura: 53.5
+                    altura: 4
+                  - letra: C
+                    esquerda: 81.5
+                    topo: 58.6
+                    largura: 15.88
+                    altura: 4.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Nome da base</strong>. Cuidado: ele é salvo assim que você sai do campo."
+                  - letra: B
+                    html: Quantos temas já têm conteúdo, como <strong>4 de 4 temas com fontes</strong>.
+                  - letra: C
+                    html: A barra de temas preenchidos.
+          - titulo: Veja cada tema
+            onde: Edição da base › Promessa, Público-alvo, Entrega, Produtor
+            blocos:
+              - tipo: texto
+                html: <p>Os temas são <strong>Promessa</strong>, <strong>Público-alvo</strong>, <strong>Entrega</strong> e <strong>Produtor</strong>. Cada um diz o que o agente precisa saber.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/4
+                formato: jpg
+                alt: Cartões dos temas Promessa, Público-alvo, Entrega e Produtor com o selo de confiança (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9
+                    topo: 14.2
+                    largura: 12.75
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 55.5
+                    topo: 14.2
+                    largura: 9.25
+                    altura: 4
+                  - letra: C
+                    esquerda: 9
+                    topo: 22.8
+                    largura: 55.75
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: O nome do tema e quantas fontes ele tem, como <strong>1 fonte</strong>.
+                  - letra: B
+                    html: "O selo de confiança: <strong>Alta Confiança</strong> ou <strong>Média Confiança</strong>."
+                  - letra: C
+                    html: "<strong>Texto</strong>, <strong>Arquivo</strong> e <strong>Gerar com IA</strong>: as formas de pôr conteúdo no tema. O verde mostra o que já está preenchido."
+          - titulo: Veja a nota e as perguntas
+            onde: Edição da base › Seu agente consegue responder…
+            blocos:
+              - tipo: texto
+                html: <p>A IA testa a base com 10 perguntas que um comprador faria. A nota muda a cada texto ou arquivo novo.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/4
+                formato: jpg
+                alt: Quadro com a nota 85, Bom, e a lista Seu agente consegue responder com perguntas cobertas e parciais (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.88
+                    topo: 14.2
+                    largura: 15.62
+                    altura: 9.6
+                  - letra: B
+                    esquerda: 69.75
+                    topo: 37.2
+                    largura: 24.75
+                    altura: 21.6
+                  - letra: C
+                    esquerda: 69.75
+                    topo: 59.2
+                    largura: 24.75
+                    altura: 7.6
+                  - letra: D
+                    esquerda: 69.88
+                    topo: 94.8
+                    largura: 19.62
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: A nota da base, como <strong>85</strong> e <strong>Bom</strong>.
+                  - letra: B
+                    html: "Perguntas com o sinal verde: o agente sabe responder."
+                  - letra: C
+                    html: "Perguntas com um número e um anel amarelo: a resposta é parcial e precisa melhorar."
+                  - letra: D
+                    html: O total de perguntas <strong>cobertas</strong>, <strong>parciais</strong> e <strong>sem resposta</strong>.
+          - titulo: Clique em <strong>Voltar para bases</strong>
+            onde: Edição da base › Voltar para bases
+            blocos:
+              - tipo: texto
+                html: <p>Você volta para a lista de bases.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/3
+                formato: jpg
+                alt: Link Voltar para bases no topo da tela Edição da base
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 9
+                    largura: 11.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: O link <strong>Voltar para bases</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p>Para melhorar uma pergunta parcial, ponha mais texto no tema que fala dela. Veja o guia <strong>Criar uma base e adicionar textos</strong> (em breve).</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe a nota da base e quais perguntas os agentes já respondem bem.</p>
+  - id: remover
+    rotulo: Outra tarefa
+    titulo: Apagar uma base
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ações</strong> e depois em <strong>Remover</strong>
+            onde: Base de conhecimento › Ações › Remover
+            blocos:
+              - tipo: texto
+                html: <p>Abre uma janela para você confirmar.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/2
+                formato: jpg
+                alt: Menu Ações aberto com a opção Remover (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 88
+                    topo: 60.2
+                    largura: 7.75
+                    altura: 5.8
+                  - letra: B
+                    esquerda: 79.88
+                    topo: 70.2
+                    largura: 15.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: O botão <strong>Ações</strong> da base.
+                  - letra: B
+                    html: <strong>Remover</strong>.
+          - titulo: Clique em <strong>Apagar base</strong>
+            onde: Apagar base de conhecimento › Apagar base
+            blocos:
+              - tipo: texto
+                html: <p>Os agentes que usam a base ficam sem ela. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: agentes-base-conhecimento/5
+                formato: jpg
+                alt: Janela Apagar base de conhecimento com os botões Cancelar e Apagar base (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.12
+                    topo: 47.2
+                    largura: 28.75
+                    altura: 7
+                  - letra: B
+                    esquerda: 54
+                    topo: 56.6
+                    largura: 9.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "O aviso: <strong>Esta ação não pode ser desfeita.</strong>"
+                  - letra: B
+                    html: O botão <strong>Apagar base</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>Não dá para recuperar uma base apagada. Confira o nome na janela antes de clicar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A base saiu da lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que a base está Sem avaliação?
+            html: <p>A base ainda não foi avaliada. A nota aparece depois que os temas recebem texto ou arquivo.</p>
+          - pergunta: A nota muda sozinha?
+            html: <p>Ela muda quando o conteúdo muda. A cada texto ou arquivo preenchido ou editado, a IA testa as perguntas de novo.</p>
+          - pergunta: Abrir uma base em Editar muda alguma coisa?
+            html: <p>Só se você mexer nela. O <strong>Nome da base</strong> é salvo quando você sai do campo. Para só olhar, não clique nele.</p>
+relacionados:
+  - agentes-ia/agentes
+  - crm/ia-regras-seguranca
+  - crm/conversas
+  - crm/configuracoes

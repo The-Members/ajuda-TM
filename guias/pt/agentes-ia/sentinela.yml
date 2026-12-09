@@ -1,0 +1,231 @@
+slug: agentes-ia/sentinela
+area: agentes-ia
+idioma: pt
+titulo: Como usar o Sentinela para recuperar vendas
+resumo: Abra o Sentinela, o agente de IA que fala com quem não pagou, veja quantas respostas ele já deu, confira se está ligado e se a base de conhecimento está boa.
+resumo_busca: Em Autopilot › Agentes › Sentinela, veja o uso do mês, ligue ou desligue o agente, confira a base de conhecimento e as perguntas cobertas, e abra cada área para ajustar.
+palavras_chave:
+  - Sentinela
+  - recuperação
+  - recuperar vendas
+  - agente de recuperação
+  - carrinho abandonado
+  - Pix
+  - boleto
+  - cartão recusado
+  - agentes de IA
+  - Autopilot
+  - uso mensal
+  - status
+  - ligar
+  - desligar
+  - base de conhecimento
+  - perguntas cobertas
+  - persona
+  - WhatsApp
+fatos:
+  - "Fala com quem não pagou: <b>carrinho, Pix, boleto e cartão recusado</b>"
+  - Até <b>250</b> respostas por mês
+  - "Já vem <b>pronto</b>: ajuste só se quiser"
+  - Responde nas <b>Conversas</b> do CRM
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O <strong>Sentinela</strong> é o agente de IA que conversa com quem não terminou de pagar. Você vai abrir a página dele e conferir se ele está pronto para trabalhar.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: No cartão <strong>Sentinela</strong>, clique em <strong>Abrir</strong>
+            onde: Menu › Autopilot › Agentes › Sentinela
+            blocos:
+              - tipo: texto
+                html: <p>O cartão fica em <strong>Recuperação</strong>. No canto, você vê se ele está <strong>Ligado</strong> ou <strong>Desligado</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-sentinela/1
+                formato: jpg
+                alt: Aba Agentes do Autopilot com o cartão Sentinela, do tipo Recuperação, ligado, e o link Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.75
+                    topo: 58.2
+                    largura: 4.88
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 8.5
+                    topo: 77.2
+                    largura: 3.12
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: "O estado: <strong>Ligado</strong>."
+                  - letra: B
+                    html: <strong>Abrir</strong>.
+          - titulo: Veja o <strong>Uso mensal</strong>
+            onde: Autopilot › Agentes › Sentinela › Uso mensal
+            blocos:
+              - tipo: texto
+                html: <p>Mostra quantas respostas o Sentinela já deu no mês. Do lado direito, você vê quantas restam e quando o total renova.</p>
+              - tipo: figura
+                imagem: agentes-ia-sentinela/2
+                formato: jpg
+                alt: Página do Sentinela com o Uso mensal em 0 de 250 respostas e a data de renovação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9
+                    topo: 19.2
+                    largura: 16.75
+                    altura: 4
+                  - letra: B
+                    esquerda: 77.5
+                    topo: 19.4
+                    largura: 18
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Uso mensal</strong>: respostas usadas no mês."
+                  - letra: B
+                    html: Respostas <strong>restantes</strong> e a data em que <strong>renova</strong>.
+          - titulo: Confira se o <strong>Status</strong> está <strong>Ligado</strong>
+            onde: Autopilot › Agentes › Sentinela › Resumo do agente › Status
+            blocos:
+              - tipo: texto
+                html: <p><strong>Ligado</strong> quer dizer que o Sentinela está respondendo as conversas sozinho. Para pausar, clique na chave.</p>
+              - tipo: figura
+                imagem: agentes-ia-sentinela/2
+                formato: jpg
+                alt: Quadro Status do Sentinela, Ligado, com a chave verde
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.12
+                    topo: 38
+                    largura: 4.38
+                    altura: 3.8
+                  - letra: B
+                    esquerda: 29.88
+                    topo: 38.4
+                    largura: 4.88
+                    altura: 5.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Ligado</strong>: respondendo conversas automaticamente."
+                  - letra: B
+                    html: A chave para ligar ou desligar.
+              - tipo: aviso
+                estilo: warn
+                html: <p>A chave salva na hora. Desligado, o Sentinela para de responder quem não pagou.</p>
+          - titulo: Confira a <strong>Base de conhecimento</strong>
+            onde: Autopilot › Agentes › Sentinela › Resumo do agente
+            blocos:
+              - tipo: texto
+                html: <p>A base é o que o Sentinela sabe sobre o seu produto. <strong>Perguntas cobertas</strong> mostra quantas dúvidas comuns ele consegue responder. Passe o mouse no <strong>?</strong> para ler a explicação.</p>
+              - tipo: figura
+                imagem: agentes-ia-sentinela/3
+                formato: jpg
+                alt: Resumo do agente com a explicação da Base de conhecimento aberta, Perguntas cobertas em 0 de 10 e a Persona definida
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9
+                    topo: 48.2
+                    largura: 26.88
+                    altura: 12
+                  - letra: B
+                    esquerda: 9
+                    topo: 60.4
+                    largura: 26.88
+                    altura: 14
+                  - letra: C
+                    esquerda: 9
+                    topo: 74.6
+                    largura: 26.88
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Base de conhecimento</strong>: quantos temas têm conteúdo."
+                  - letra: B
+                    html: "<strong>Perguntas cobertas</strong>: dúvidas que ele já sabe responder."
+                  - letra: C
+                    html: "<strong>Persona</strong>: o jeito de falar do agente."
+              - tipo: aviso
+                estilo: info
+                html: <p>Esses números são só uma orientação. Mesmo baixos, eles não desligam o agente.</p>
+          - titulo: Para ajustar, clique em <strong>Abrir</strong> na área
+            onde: Autopilot › Agentes › Sentinela › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Cada área já vem <strong>Pronto</strong>. Abra uma só se quiser mudar algo. Veja <a href="guia:agentes-ia/configurar-agente">como configurar um agente de IA</a>.</p>
+              - tipo: figura
+                imagem: agentes-ia-sentinela/2
+                formato: jpg
+                alt: Configurações do Sentinela com quatro áreas prontas e o link Abrir em cada uma
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.5
+                    topo: 35.6
+                    largura: 4.5
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 89.5
+                    topo: 49.8
+                    largura: 4.5
+                    altura: 4.2
+                  - letra: C
+                    esquerda: 89.5
+                    topo: 64
+                    largura: 4.5
+                    altura: 4.2
+                  - letra: D
+                    esquerda: 89.5
+                    topo: 78.2
+                    largura: 4.5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Configurações do agente</strong>: nome e contato de suporte."
+                  - letra: B
+                    html: "<strong>Base de conhecimento</strong>: os textos sobre o produto."
+                  - letra: C
+                    html: "<strong>Persona</strong>: nome e personalidade."
+                  - letra: D
+                    html: "<strong>WhatsApp</strong>: o número que ele usa."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Sentinela está ligado e pronto para recuperar as vendas de quem não pagou.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Onde vejo as conversas do Sentinela?
+            html: <p>Nas <a href="guia:crm/conversas">Conversas</a> do CRM. Lá você lê o que a IA respondeu e pode assumir a conversa.</p>
+          - pergunta: Como sei se ele recuperou vendas?
+            html: <p>Na aba <a href="guia:agentes-ia/desempenho">Desempenho</a>. Ela mostra os carrinhos, Pix e boletos recuperados e o resultado de cada agente.</p>
+          - pergunta: Preciso conectar o meu WhatsApp?
+            html: <p>Não. O número da The Members já funciona. Conecte o seu número se quiser ver e assumir as conversas no painel.</p>
+          - pergunta: Quantas respostas ele pode dar por mês?
+            html: <p>Até 250. O <strong>Uso mensal</strong> mostra quantas restam e a data em que o total renova.</p>
+relacionados:
+  - agentes-ia/configurar-agente
+  - agentes-ia/desempenho
+  - crm/conversas
+  - crm/automacoes-recuperar-vendas

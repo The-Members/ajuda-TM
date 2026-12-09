@@ -1,0 +1,477 @@
+slug: crm/funil
+area: crm
+idioma: pt
+titulo: Como usar o funil do CRM
+resumo: Acompanhe cada negócio pelas etapas do funil, crie um novo negócio e veja tudo em quadro, em lista ou na previsão de vendas.
+resumo_busca: Em CRM › Funil, leia o quadro de etapas, crie um negócio, mude um negócio de etapa, encontre negócios com Meu dia e Filtros e veja a Lista e o Forecast.
+palavras_chave:
+  - funil
+  - funil de vendas
+  - pipeline
+  - kanban
+  - quadro
+  - lista
+  - forecast
+  - previsão de vendas
+  - negócio
+  - novo negócio
+  - oportunidade
+  - etapa
+  - meu dia
+  - filtros
+  - parado
+  - ganho
+  - perdido
+  - CRM
+fatos:
+  - Cada coluna é uma <b>etapa</b>, cada cartão é um <b>negócio</b>
+  - "<b>3</b> formas de ver: Quadro, Lista e Forecast"
+  - <b>Meu dia</b> mostra o que precisa da sua atenção
+  - Arraste o cartão para mudar de etapa
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir o <strong>Funil</strong> do CRM e entender o quadro. Depois, vai ver como criar um negócio, mudar ele de etapa, encontrar negócios e usar a <strong>Lista</strong> e o <strong>Forecast</strong>.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Funil, etapa e negócio
+    nota: null
+    blocos:
+      - tipo: pilares
+        itens:
+          - titulo: Funil
+            html: <p>O caminho que uma pessoa faz até comprar, ou até ser atendida. A conta já vem com alguns funis, como <strong>Vendas</strong>.</p>
+          - titulo: Etapa
+            html: <p>Cada passo do caminho. No quadro, cada etapa é uma coluna, como <strong>Entrada</strong> ou <strong>Proposta enviada</strong>.</p>
+          - titulo: Negócio
+            html: <p>Uma pessoa dentro do funil. No quadro, cada negócio é um cartão que anda de coluna em coluna.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Abrir e ler o funil
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o <strong>Funil</strong>
+            onde: Menu › CRM › Funil
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique no ícone do <strong>CRM</strong>. A aba <strong>Funil</strong> abre primeiro.</p>
+              - tipo: figura
+                imagem: crm-funil/1
+                formato: jpg
+                alt: CRM na aba Funil, no modo Quadro, com o funil Vendas, as etapas em colunas e um cartão de negócio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.38
+                    topo: 52.8
+                    largura: 3.62
+                    altura: 6
+                  - letra: B
+                    esquerda: 7
+                    topo: 7
+                    largura: 3.62
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: <strong>CRM</strong>, no menu da esquerda.
+                  - letra: B
+                    html: Aba <strong>Funil</strong>.
+          - titulo: Leia as colunas e os cartões
+            onde: Menu › CRM › Funil › Quadro
+            blocos:
+              - tipo: texto
+                html: <p>O nome do funil aparece em cima, por exemplo <strong>Vendas</strong>. Cada coluna é uma etapa e cada cartão é um negócio.</p>
+              - tipo: figura
+                imagem: crm-funil/1
+                formato: jpg
+                alt: Quadro do funil Vendas com a etapa Contato feito e um cartão de negócio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.88
+                    topo: 37.8
+                    largura: 22.75
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 29.88
+                    topo: 46.2
+                    largura: 22.88
+                    altura: 22.8
+                legenda:
+                  - letra: A
+                    html: "Topo da etapa: o nome, quantos negócios tem e o valor somado. O número azul mostra as automações da etapa."
+                  - letra: B
+                    html: "Cartão do negócio: a pessoa, o momento dela, a temperatura (<strong>Frio</strong>), a próxima tarefa, o dono e há quantos dias está na etapa."
+              - tipo: aviso
+                estilo: info
+                html: "<p>A faixa laranja à esquerda do cartão quer dizer <strong>Parado ou fora do prazo</strong>: o negócio passou do tempo da etapa.</p>"
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você já sabe ler o funil. Clique num cartão para abrir o negócio.</p>
+  - id: novo-negocio
+    rotulo: Outra tarefa
+    titulo: Crie um negócio
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Novo negócio</strong>
+            onde: Menu › CRM › Funil
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no canto de cima, à direita.</p>
+              - tipo: figura
+                imagem: crm-funil/1
+                formato: jpg
+                alt: Funil Vendas com o botão Novo negócio em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.25
+                    topo: 16.2
+                    largura: 12.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Novo negócio</strong>.
+          - titulo: Escolha a pessoa
+            onde: Menu › CRM › Funil › Novo negócio
+            blocos:
+              - tipo: texto
+                html: <p>Aparecem dois campos embaixo do botão. Escolha uma pessoa que já está no CRM. Se ela ainda não estiver, deixe <strong>Nova pessoa…</strong> e digite o <strong>Nome</strong>.</p>
+              - tipo: figura
+                imagem: crm-funil/2
+                formato: jpg
+                alt: "Campos do novo negócio abertos: a lista de pessoas com Nova pessoa… e o campo Nome (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.25
+                    topo: 23.2
+                    largura: 16
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 83.88
+                    topo: 23.2
+                    largura: 13.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: Lista de pessoas, com <strong>Nova pessoa…</strong> no topo.
+                  - letra: B
+                    html: "<strong>Nome</strong>: só aparece com <strong>Nova pessoa…</strong>."
+          - titulo: Clique em <strong>Novo negócio</strong> de novo
+            onde: Menu › CRM › Funil › Novo negócio
+            blocos:
+              - tipo: texto
+                html: <p>Esse segundo clique cria o negócio.</p>
+              - tipo: figura
+                imagem: crm-funil/2
+                formato: jpg
+                alt: Campos do novo negócio preenchidos e o botão Novo negócio em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.25
+                    topo: 16.2
+                    largura: 12.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Novo negócio</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O negócio entra no funil como um novo cartão.</p>
+  - id: mover
+    rotulo: Outra tarefa
+    titulo: Mude um negócio de etapa
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Arraste o cartão para outra coluna
+            onde: Menu › CRM › Funil › Quadro
+            blocos:
+              - tipo: texto
+                html: <p>Clique no cartão, segure e solte na coluna da nova etapa.</p>
+              - tipo: figura
+                imagem: crm-funil/1
+                formato: jpg
+                alt: Quadro do funil com um cartão na etapa Contato feito e a etapa Proposta enviada ao lado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.88
+                    topo: 46.2
+                    largura: 22.88
+                    altura: 22.8
+                  - letra: B
+                    esquerda: 52.62
+                    topo: 37.8
+                    largura: 22.75
+                    altura: 8.6
+                legenda:
+                  - letra: A
+                    html: O cartão que você vai arrastar.
+                  - letra: B
+                    html: A etapa onde você vai soltar.
+          - titulo: Para fechar, solte em <strong>Ganho</strong> ou <strong>Perdido</strong>
+            onde: Menu › CRM › Funil › Quadro
+            blocos:
+              - tipo: texto
+                html: <p>Enquanto você arrasta, aparece uma barra embaixo. Solte o cartão em <strong>Ganho</strong> se a pessoa comprou, ou em <strong>Perdido</strong> se não comprou.</p>
+              - tipo: figura
+                imagem: crm-funil/3
+                formato: jpg
+                alt: Quadro durante o arraste, com a barra Ganho e Perdido na parte de baixo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 5.12
+                    topo: 88.8
+                    largura: 47.12
+                    altura: 10.6
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 88.8
+                    largura: 47.12
+                    altura: 10.6
+                legenda:
+                  - letra: A
+                    html: <strong>Ganho</strong>.
+                  - letra: B
+                    html: <strong>Perdido</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O negócio mudou de etapa.</p>
+  - id: encontrar
+    rotulo: Outra tarefa
+    titulo: Encontre negócios
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Use <strong>Meu dia</strong> ou a busca
+            onde: Menu › CRM › Funil
+            blocos:
+              - tipo: texto
+                html: <p>Clique num atalho de <strong>Meu dia</strong> para ver só esses negócios. Ou digite em <strong>Buscar no funil</strong>.</p>
+              - tipo: figura
+                imagem: crm-funil/1
+                formato: jpg
+                alt: Faixa Meu dia com Para mim hoje, Atrasadas, Esperando resposta, Sem próxima tarefa e Tudo, a busca, Filtros e o aviso 1 parado (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 13.62
+                    topo: 25.4
+                    largura: 48.5
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 72.25
+                    topo: 25.4
+                    largura: 16.62
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 89
+                    topo: 25.4
+                    largura: 6.88
+                    altura: 5.6
+                  - letra: D
+                    esquerda: 33.88
+                    topo: 32.4
+                    largura: 5.12
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: "<strong>Meu dia</strong>: <strong>Para mim hoje</strong>, <strong>Atrasadas</strong>, <strong>Esperando resposta</strong>, <strong>Sem próxima tarefa</strong> e <strong>Tudo</strong>, com o número de negócios."
+                  - letra: B
+                    html: <strong>Buscar no funil</strong>.
+                  - letra: C
+                    html: "<strong>Filtros</strong>: veja o próximo passo."
+                  - letra: D
+                    html: "<strong>parado</strong>: mostra só os negócios que passaram do prazo."
+          - titulo: Clique em <strong>Filtros</strong> e escolha
+            onde: Menu › CRM › Funil › Filtros
+            blocos:
+              - tipo: texto
+                html: <p>O quadro muda assim que você escolhe. Clique em <strong>Filtros</strong> de novo para fechar.</p>
+              - tipo: figura
+                imagem: crm-funil/4
+                formato: jpg
+                alt: "Filtros abertos: Status, Dono, datas de Criação, Ganho, Perda e Fechamento previsto, Tag, Fonte, Campanha, Motivo de perda e Valor"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89
+                    topo: 25.4
+                    largura: 6.88
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 8.5
+                    topo: 34.6
+                    largura: 43.25
+                    altura: 8.8
+                  - letra: C
+                    esquerda: 52.62
+                    topo: 34.6
+                    largura: 43.25
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: <strong>Filtros</strong>.
+                  - letra: B
+                    html: "<strong>Status</strong>: <strong>Abertos</strong>, <strong>Ganhos</strong>, <strong>Perdidos</strong> ou <strong>Todos</strong>."
+                  - letra: C
+                    html: "<strong>Dono</strong>: quem cuida do negócio."
+              - tipo: aviso
+                estilo: info
+                html: <p>Também dá para filtrar por datas, <strong>Tag</strong>, <strong>Fonte (utm_source)</strong>, <strong>Campanha (utm_campaign)</strong>, <strong>Motivo de perda</strong> e <strong>Valor (R$)</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O funil mostra só os negócios que você procura.</p>
+  - id: lista
+    rotulo: Outra tarefa
+    titulo: Veja os negócios em lista
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Lista</strong>
+            onde: Menu › CRM › Funil › Lista
+            blocos:
+              - tipo: texto
+                html: <p>Os negócios aparecem numa tabela, um por linha. Clique no nome da pessoa para abrir o negócio.</p>
+              - tipo: figura
+                imagem: crm-funil/5
+                formato: jpg
+                alt: Funil no modo Lista, com as colunas Pessoa, Produto, Valor, Etapa, Status, Fechamento previsto, Próxima tarefa, Dono e Tempo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.75
+                    topo: 16.4
+                    largura: 4.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 37.6
+                    largura: 90.12
+                    altura: 10.2
+                legenda:
+                  - letra: A
+                    html: <strong>Lista</strong>.
+                  - letra: B
+                    html: "A tabela: <strong>Pessoa</strong>, <strong>Produto</strong>, <strong>Valor</strong>, <strong>Etapa</strong>, <strong>Status</strong>, <strong>Fechamento previsto</strong>, <strong>Próxima tarefa</strong>, <strong>Dono</strong> e <strong>Tempo</strong>."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Para voltar às colunas, clique em <strong>Quadro</strong>.</p>
+  - id: forecast
+    rotulo: Outra tarefa
+    titulo: Veja a previsão de vendas
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Forecast</strong> e escolha o período
+            onde: Menu › CRM › Funil › Forecast
+            blocos:
+              - tipo: texto
+                html: <p>O <strong>Forecast</strong> soma os negócios abertos pela data de fechamento prevista. Escolha o <strong>Período</strong>.</p>
+              - tipo: figura
+                imagem: crm-funil/6
+                formato: jpg
+                alt: Funil no modo Forecast, com o Período e os cartões Total previsto, Vendas previstas, Pago em 90 dias, Conversão do forecast em venda e Atrasados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 78.62
+                    topo: 16.4
+                    largura: 6.62
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 13.62
+                    topo: 39.2
+                    largura: 43.25
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 7
+                    topo: 46.8
+                    largura: 90.38
+                    altura: 41.8
+                legenda:
+                  - letra: A
+                    html: <strong>Forecast</strong>.
+                  - letra: B
+                    html: "<strong>Período</strong>: <strong>Este mês</strong>, <strong>Próximo mês</strong>, <strong>Próximos 30 dias</strong>, <strong>Próximos 90 dias</strong> ou <strong>Últimos 30 dias</strong>."
+                  - letra: C
+                    html: "Os números: <strong>Total previsto</strong>, <strong>Vendas previstas</strong>, <strong>Pago em 90 dias</strong>, <strong>Conversão do forecast em venda</strong> e <strong>Atrasados</strong>."
+          - titulo: Desça até o gráfico
+            onde: Menu › CRM › Funil › Forecast
+            blocos:
+              - tipo: texto
+                html: <p>O gráfico compara, dia a dia, o que estava previsto e o que foi pago. Para ver os números, clique em <strong>Ver em tabela</strong>.</p>
+              - tipo: figura
+                imagem: crm-funil/7
+                formato: jpg
+                alt: Gráfico Previsto x pago por dia, com Previsto em aberto, Previsto vencido e Pago, e o link Ver em tabela
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 44.2
+                    largura: 90.25
+                    altura: 35
+                  - letra: B
+                    esquerda: 8.5
+                    topo: 79.8
+                    largura: 8.25
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Previsto x pago por dia</strong>: <strong>Previsto em aberto</strong>, <strong>Previsto vencido</strong> e <strong>Pago</strong>."
+                  - letra: B
+                    html: <strong>Ver em tabela</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Importante:</strong> o Forecast é uma previsão, não dinheiro recebido. Só entram negócios com <strong>Fechamento previsto</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quanto pode vender no período. Para ver o que já foi ganho e onde os negócios param, abra os <a href="guia:crm/relatorios">relatórios do CRM</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como troco de funil?
+            html: <p>Clique na seta ao lado do nome do funil, em cima do quadro, e escolha outro. Veja <a href="guia:crm/trocar-funil">como trocar de funil e conhecer os funis prontos</a>.</p>
+          - pergunta: Como mudo as etapas, as cores ou os prazos?
+            html: <p>Clique na engrenagem <strong>Editar funil</strong>, ao lado do nome do funil. Veja <a href="guia:crm/configurar-funil-campos">como ajustar as etapas</a>.</p>
+          - pergunta: Por que um negócio aparece sozinho no funil?
+            html: <p>Além do <strong>Novo negócio</strong>, um negócio também nasce de uma compra, de um pagamento não concluído no checkout, de uma conversa ou de um negócio ganho em outro funil.</p>
+relacionados:
+  - crm/trocar-funil
+  - crm/conversas
+  - crm/clientes
+  - vendas/recovery-ai

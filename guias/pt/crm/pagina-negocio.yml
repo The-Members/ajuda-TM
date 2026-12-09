@@ -1,0 +1,299 @@
+slug: crm/pagina-negocio
+area: crm
+idioma: pt
+titulo: Como acompanhar um negócio com tarefas, notas e anexos
+resumo: A página do negócio junta tudo sobre uma oportunidade. Crie tarefas, escreva notas, guarde arquivos e preencha o produto e o valor.
+resumo_busca: Clique em um cartão do funil para abrir o negócio. Use as abas Atividade, Conversa, Tarefas e Anexos, o botão Nota e Editar campos em Dados do negócio.
+palavras_chave:
+  - página do negócio
+  - negócio
+  - tarefa
+  - nova tarefa
+  - nota
+  - anexos
+  - dados do negócio
+  - editar campos
+  - produto
+  - valor
+  - fechamento previsto
+  - tags
+  - dono
+  - reabrir
+  - excluir negócio
+  - linha do tempo
+fatos:
+  - "<b>4</b> abas: Atividade, Conversa, Tarefas e Anexos"
+  - Anexos de até <b>20 MB</b> cada
+  - Até <b>10 tags</b> por negócio
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir um negócio, preencher o produto e o valor, criar a próxima tarefa e guardar uma nota. Assim, qualquer pessoa do time sabe em que pé está a conversa.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um negócio no funil. <a href="guia:crm/funil">Veja como criar um negócio</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no cartão do negócio
+            onde: Menu › Clientes › CRM › Funil
+            blocos:
+              - tipo: texto
+                html: <p>No quadro, clique no cartão. A página do negócio abre. No alto ficam o nome da pessoa, o valor e as etapas do funil.</p>
+              - tipo: figura
+                imagem: crm-pagina-negocio/1
+                formato: jpg
+                alt: Página do negócio com o nome da pessoa, as etapas do funil, as abas Atividade, Conversa, Tarefas e Anexos e o painel Dados do negócio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.62
+                    topo: 42.32
+                    largura: 22.74
+                    altura: 5.33
+                  - letra: B
+                    esquerda: 91.14
+                    topo: 35.1
+                    largura: 5.04
+                    altura: 4.89
+                  - letra: C
+                    esquerda: 7.71
+                    topo: 52.43
+                    largura: 6.39
+                    altura: 4.67
+                  - letra: D
+                    esquerda: 70.35
+                    topo: 52.54
+                    largura: 19.17
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: As etapas do funil. Clique em uma para mover o negócio.
+                  - letra: B
+                    html: Botões <strong>Perdido</strong> e <strong>Ganho</strong>.
+                  - letra: C
+                    html: Abas do negócio.
+                  - letra: D
+                    html: Painel <strong>Dados do negócio</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> clicar em uma etapa move o negócio na hora, sem pedir confirmação.</p>
+          - titulo: Clique em <strong>Editar campos</strong>
+            onde: CRM › Negócio › Dados do negócio
+            blocos:
+              - tipo: texto
+                html: <p>No painel <strong>Dados do negócio</strong>, clique em <strong>Editar campos</strong>. Preencha <strong>Produto</strong>, <strong>Valor</strong> e <strong>Fechamento previsto</strong>. Clique em <strong>Salvar</strong>. Aparece <strong>Negócio atualizado.</strong></p>
+              - tipo: figura
+                imagem: crm-pagina-negocio/2
+                formato: jpg
+                alt: Painel Dados do negócio com as linhas Produto, Valor e Fechamento previsto e o link Editar campos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.52
+                    topo: 52.71
+                    largura: 6.8
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 70.35
+                    topo: 66.04
+                    largura: 4.18
+                    altura: 3.5
+                  - letra: C
+                    esquerda: 70.35
+                    topo: 69.88
+                    largura: 2.98
+                    altura: 3.5
+                  - letra: D
+                    esquerda: 70.35
+                    topo: 73.71
+                    largura: 9.69
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: Link <strong>Editar campos</strong>.
+                  - letra: B
+                    html: Linha <strong>Produto</strong>.
+                  - letra: C
+                    html: Linha <strong>Valor</strong>.
+                  - letra: D
+                    html: Linha <strong>Fechamento previsto</strong>.
+                claro: true
+          - titulo: Crie a próxima tarefa
+            onde: CRM › Negócio › Tarefas
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Tarefas</strong> e em <strong>Nova tarefa</strong>. Escreva o que fazer, escolha o <strong>Prazo</strong> e o <strong>Dono</strong>. Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: crm-pagina-negocio/3
+                formato: jpg
+                alt: Aba Tarefas com o formulário Nova tarefa, os campos Prazo e Dono e a lista de tarefas (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.71
+                    topo: 59.1
+                    largura: 6.41
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 30.08
+                    topo: 59.1
+                    largura: 3.6
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 50.82
+                    topo: 69.88
+                    largura: 4.26
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: Formulário <strong>Nova tarefa</strong>.
+                  - letra: B
+                    html: Campo <strong>Prazo</strong>.
+                  - letra: C
+                    html: "Ações da tarefa: <strong>Concluir</strong>, <strong>Reagendar</strong>, <strong>Editar</strong> e <strong>Excluir</strong>."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> <strong>Reagendar</strong> passa a tarefa para amanhã às 09:00, sem perguntar a data.</p>
+          - titulo: Escreva uma <strong>Nota</strong>
+            onde: CRM › Negócio › Atividade
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Nota</strong>, escreva o que aconteceu e clique em <strong>Salvar nota</strong>. A nota entra na linha do tempo da aba <strong>Atividade</strong>, com o seu nome e a hora.</p>
+              - tipo: figura
+                imagem: crm-pagina-negocio/1
+                formato: jpg
+                alt: Aba Atividade com a linha do tempo do negócio e o botão Nota (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.89
+                    topo: 52.32
+                    largura: 6.13
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 10.28
+                    topo: 61.49
+                    largura: 48.25
+                    altura: 3.27
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nota</strong>.
+                  - letra: B
+                    html: A linha do tempo.
+                claro: true
+          - titulo: Guarde arquivos em <strong>Anexos</strong>
+            onde: CRM › Negócio › Anexos
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Anexos</strong>. Arraste o arquivo para a área ou clique nela para escolher. Aparece <strong>Anexado</strong> com o nome do arquivo.</p>
+              - tipo: figura
+                imagem: crm-pagina-negocio/4
+                formato: jpg
+                alt: Aba Anexos com a área Arraste arquivos aqui ou clique para escolher e um arquivo na lista (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.73
+                    topo: 61.88
+                    largura: 19.27
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 62.58
+                    topo: 72.35
+                    largura: 4.44
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: Área de envio. Até 20 MB por arquivo.
+                  - letra: B
+                    html: Um arquivo anexado, com <strong>Abrir</strong> e <strong>Remover</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O negócio tem dados, tarefa e histórico. Quando fechar a venda, clique em <strong>Ganho</strong>.</p>
+  - id: fechar
+    rotulo: Outra tarefa
+    titulo: Marque como ganho ou perdido
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ganho</strong> ou <strong>Perdido</strong>
+            onde: CRM › Negócio
+            blocos:
+              - tipo: texto
+                html: <p>No alto da página, clique em <strong>Ganho</strong> e depois em <strong>Confirmar</strong>. Para perder, clique em <strong>Perdido</strong>, escolha o <strong>Motivo da perda</strong> e clique em <strong>Confirmar perda</strong>.</p>
+              - tipo: figura
+                imagem: crm-pagina-negocio/5
+                formato: jpg
+                alt: Alto da página do negócio com a faixa Motivo da perda e os botões Confirmar perda e Cancelar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.75
+                    topo: 49.32
+                    largura: 8.45
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 80.77
+                    topo: 51.54
+                    largura: 8.75
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Motivo da perda</strong>.
+                  - letra: B
+                    html: Botão <strong>Confirmar perda</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Fechou sem querer?</strong> Clique em <strong>Reabrir</strong>, escolha a etapa e clique em <strong>Confirmar reabertura</strong>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O negócio fica na etapa onde fechou, as tarefas abertas são concluídas e ele sai do quadro.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Consigo responder o cliente por aqui?
+            html: <p>Não. A aba <strong>Conversa</strong> mostra as últimas mensagens. Para responder, clique em <strong>Abrir conversa para responder</strong>. <a href="guia:crm/conversas">Veja como atender nas Conversas</a>.</p>
+          - pergunta: Como troco o dono do negócio?
+            html: <p>Em <strong>Dados do negócio</strong>, escolha a pessoa na lista <strong>Dono</strong>. Muda na hora e aparece <strong>Dono atualizado.</strong></p>
+          - pergunta: Que arquivos posso anexar?
+            html: <p>PDF, imagens, planilhas, documentos e outros, de até 20 MB cada. Arquivos que executam código, como .exe, não são aceitos.</p>
+          - pergunta: Como excluo um negócio?
+            html: <p>No fim da coluna da direita, clique em <strong>Excluir negócio</strong>, digite <strong>excluir</strong> e clique em <strong>Excluir de vez</strong>. Não dá para desfazer. Só o dono da conta e a diretoria veem esse link.</p>
+          - pergunta: O que é o aviso Sem próxima tarefa?
+            html: <p>O negócio não tem nenhuma tarefa em aberto. Clique em <strong>Adicionar tarefa</strong> para dizer qual é o próximo passo.</p>
+relacionados:
+  - crm/funil
+  - crm/conversas
+  - crm/clientes
+  - crm/criar-automacao

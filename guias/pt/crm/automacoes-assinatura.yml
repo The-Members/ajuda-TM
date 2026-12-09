@@ -1,0 +1,409 @@
+slug: crm/automacoes-assinatura
+area: crm
+idioma: pt
+titulo: Como avisar os assinantes antes da cobrança
+resumo: Mande uma mensagem automática pelo WhatsApp para quem tem uma cobrança de assinatura chegando, vencendo hoje ou atrasada.
+resumo_busca: Em CRM › Automações › Assinatura › Cobrança a vencer, crie uma automação por produto e evento (dias antes do vencimento, no dia, depois), ajuste o tempo de espera, pause, veja o histórico ou exclua.
+palavras_chave:
+  - cobrança a vencer
+  - assinatura
+  - assinaturas
+  - aviso de cobrança
+  - lembrete de pagamento
+  - vencimento
+  - cobrança atrasada
+  - recorrência
+  - recorrente
+  - evento da assinatura
+  - data de cobrança alterada
+  - nova assinatura criada
+  - régua
+  - construtor
+  - tempo de espera
+  - automações
+  - WhatsApp
+  - CRM
+fatos:
+  - <b>7</b> eventos para começar o aviso
+  - <b>Uma automação</b> por produto e evento
+  - Sai pelo <b>WhatsApp</b>
+  - <b>Pausar</b> e <b>Ativar</b> salvam na hora
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um aviso automático para os assinantes de um produto. O CRM manda a mensagem pelo WhatsApp no momento que você escolher.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Entenda os eventos
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Cada automação é de <strong>um produto</strong> e começa em <strong>um evento</strong> da assinatura. Para avisar em mais de um momento, crie uma automação para cada evento.</p>
+      - tipo: tabela
+        cabecalho:
+          - Evento da assinatura
+          - Quando a mensagem começa
+        linhas:
+          - - <strong>5 dias antes do vencimento</strong>
+            - Cinco dias antes da próxima cobrança.
+          - - <strong>3 dias antes do vencimento</strong>
+            - Três dias antes.
+          - - <strong>1 dia antes do vencimento</strong>
+            - Na véspera.
+          - - <strong>No dia do vencimento</strong>
+            - No dia da cobrança.
+          - - <strong>1 dia após o vencimento</strong>
+            - Um dia depois, se a cobrança atrasou.
+          - - <strong>Data de cobrança alterada</strong>
+            - Quando a data da cobrança muda.
+          - - <strong>Nova assinatura criada</strong>
+            - Quando alguém assina o produto.
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto vendido por assinatura no checkout da TheMembers. <a href="guia:produtos/produto-recorrente">Veja como criar um produto recorrente</a>.
+          - 'Opcional: o seu número de WhatsApp conectado, para usar os seus próprios textos. Sem ele, as mensagens usam os modelos da TheMembers. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Criar um aviso de cobrança
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> ao lado de <strong>Cobrança a vencer</strong>
+            onde: Menu › CRM › Automações › Assinatura
+            blocos:
+              - tipo: texto
+                html: <p>O grupo <strong>Assinatura</strong> fica no fim da página. A chave à esquerda liga ou desliga todos os avisos de uma vez e salva na hora.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/1
+                formato: jpg
+                alt: Grupo Assinatura no fim da página Automações, com a chave e o link Configurar de Cobrança a vencer
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 87.6
+                    largura: 3.88
+                    altura: 4.4
+                  - letra: B
+                    esquerda: 89.75
+                    topo: 87.8
+                    largura: 6
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: A chave de <strong>Cobrança a vencer</strong>.
+                  - letra: B
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Nova automação</strong>
+            onde: CRM › Automações › Assinatura
+            blocos:
+              - tipo: texto
+                html: "<p>A lista mostra as automações que você já tem: o produto, o <strong>Evento</strong> e o <strong>Status</strong>.</p>"
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/2
+                formato: jpg
+                alt: Tela Assinatura com o botão Nova automação e a lista de automações por produto e evento (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.38
+                    topo: 34.2
+                    largura: 12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 28.75
+                    topo: 67.4
+                    largura: 12.5
+                    altura: 4.4
+                  - letra: C
+                    esquerda: 59.5
+                    topo: 67.4
+                    largura: 5.38
+                    altura: 4.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+                  - letra: B
+                    html: O <strong>Evento</strong> de cada automação.
+                  - letra: C
+                    html: O <strong>Status</strong>.
+          - titulo: Escolha o <strong>Produto da assinatura</strong>
+            onde: CRM › Automações › Assinatura › Nova automação de assinatura
+            blocos:
+              - tipo: texto
+                html: <p>Clique na caixa e escolha o produto. Você pode digitar o nome em <strong>Buscar produto…</strong>.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/3
+                formato: jpg
+                alt: Janela Nova automação de assinatura com Produto da assinatura, Evento da assinatura e os botões Cancelar e Criar automação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.88
+                    topo: 47.2
+                    largura: 32.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: <strong>Produto da assinatura</strong>.
+          - titulo: Escolha o <strong>Evento da assinatura</strong>
+            onde: CRM › Automações › Assinatura › Nova automação de assinatura
+            blocos:
+              - tipo: texto
+                html: <p>É o momento em que o aviso começa, por exemplo <strong>3 dias antes do vencimento</strong>. Veja os eventos em <a href="#entenda">Entenda os eventos</a>.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/3
+                formato: jpg
+                alt: Caixa Evento da assinatura com Selecione um evento
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.88
+                    topo: 61.2
+                    largura: 32.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: <strong>Evento da assinatura</strong>.
+          - titulo: Clique em <strong>Criar automação</strong>
+            onde: CRM › Automações › Assinatura › Nova automação de assinatura
+            blocos:
+              - tipo: texto
+                html: <p><strong>Cancelar</strong> fecha a janela sem criar nada.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/3
+                formato: jpg
+                alt: Botões Cancelar e Criar automação na janela Nova automação de assinatura
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.62
+                    topo: 69.2
+                    largura: 11.88
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: <strong>Criar automação</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A nova automação aparece na lista com o produto e o evento. Os assinantes desse produto recebem o aviso no momento escolhido.</p>
+  - id: ajustar
+    rotulo: Outra tarefa
+    titulo: Ajustar o tempo de espera
+    nota: Cada automação manda uma mensagem, espera um tempo e confere se a pessoa pagou.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ações</strong> › <strong>Editar</strong>
+            onde: CRM › Automações › Assinatura › Ações › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Abre o <strong>Construtor</strong>, a tela da automação. Clicar no nome do produto também abre.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/4
+                formato: jpg
+                alt: Menu Ações aberto com Pausar, Editar, Histórico e Excluir (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 77.4
+                    largura: 15.88
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Confira o evento e o produto
+            onde: CRM › Automações › Assinatura › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você também pode trocar o <strong>Evento da assinatura</strong> ou o produto.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/5
+                formato: jpg
+                alt: Construtor com Produto no checkout, o Evento da assinatura No dia do vencimento e o produto escolhido (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.38
+                    topo: 65.2
+                    largura: 37.62
+                    altura: 6.8
+                  - letra: B
+                    esquerda: 33.38
+                    topo: 72.2
+                    largura: 37.62
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: <strong>Evento da assinatura</strong>.
+                  - letra: B
+                    html: O produto.
+          - titulo: Role a tela e clique em <strong>Configurar</strong> no <strong>Esperar</strong>
+            onde: CRM › Automações › Assinatura › Construtor › Esperar
+            blocos:
+              - tipo: texto
+                html: "<p>As etapas já vêm prontas: <strong>Enviar mensagem</strong>, <strong>Esperar</strong> e a pergunta <strong>A pessoa comprou?</strong>. Depois dela, a automação acaba.</p>"
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/6
+                formato: jpg
+                alt: "Etapas da automação: Gatilho escolhido No dia do vencimento, Enviar mensagem, Esperar 1 dia com Configurar e a Condição A pessoa comprou?"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.25
+                    topo: 27.8
+                    largura: 45.88
+                    altura: 10.4
+                  - letra: B
+                    esquerda: 68.25
+                    topo: 44
+                    largura: 5.75
+                    altura: 4
+                  - letra: C
+                    esquerda: 29.25
+                    topo: 54
+                    largura: 45.88
+                    altura: 10.4
+                legenda:
+                  - letra: A
+                    html: "<strong>Enviar mensagem</strong>: o aviso."
+                  - letra: B
+                    html: <strong>Configurar</strong> no <strong>Esperar</strong>.
+                  - letra: C
+                    html: <strong>A pessoa comprou?</strong>
+          - titulo: Mude o <strong>Tempo de espera</strong> e clique em <strong>Salvar etapa</strong>
+            onde: CRM › Automações › Construtor › Configurar etapa
+            blocos:
+              - tipo: texto
+                html: "<p>Digite o número e escolha a unidade: <strong>minutos</strong>, <strong>horas</strong>, <strong>dias</strong> e outras.</p>"
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/7
+                formato: jpg
+                alt: Janela Configurar etapa com o Tempo de espera 1 dia e o botão Salvar etapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 20
+                    largura: 37.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 89
+                    topo: 92.2
+                    largura: 9.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Tempo de espera</strong>: número e unidade."
+                  - letra: B
+                    html: <strong>Salvar etapa</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Assinatura › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no rodapé. <strong>Cancelar</strong> desfaz o que você mudou.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/5
+                formato: jpg
+                alt: Rodapé do Construtor com Etapas configuradas 6/6 e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.12
+                    topo: 92.6
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A automação passa a esperar o novo tempo.</p>
+  - id: pausar
+    rotulo: Outra tarefa
+    titulo: Pausar, ver o histórico ou excluir
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ações</strong> e escolha uma opção
+            onde: CRM › Automações › Assinatura › Ações
+            blocos:
+              - tipo: texto
+                html: <p><strong>Pausar</strong> para os envios e salva na hora. Numa automação pausada, a opção vira <strong>Ativar</strong>. <strong>Histórico</strong> mostra quem recebeu o aviso. <strong>Excluir</strong> pede confirmação e apaga também o histórico.</p>
+              - tipo: figura
+                imagem: crm-automacoes-assinatura/4
+                formato: jpg
+                alt: Menu Ações com Pausar, Histórico e Excluir (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 73
+                    largura: 15.88
+                    altura: 5
+                  - letra: B
+                    esquerda: 80.12
+                    topo: 81.8
+                    largura: 15.88
+                    altura: 5
+                  - letra: C
+                    esquerda: 80.12
+                    topo: 86.4
+                    largura: 15.88
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: <strong>Pausar</strong>.
+                  - letra: B
+                    html: <strong>Histórico</strong>.
+                  - letra: C
+                    html: <strong>Excluir</strong>.
+      - tipo: aviso
+        estilo: info
+        html: <p>O <strong>Histórico</strong> e a janela <strong>Excluir automação</strong> são iguais aos das outras automações. Veja como <a href="guia:crm/automacoes-recuperar-vendas#historico">usar o histórico</a> e como <a href="guia:crm/automacoes-recuperar-vendas#excluir">confirmar a exclusão</a>.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você controla quando cada aviso sai.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso avisar 3 dias antes e no dia do vencimento?
+            html: <p>Sim. Crie uma automação para cada evento, com o mesmo produto.</p>
+          - pergunta: Que texto a pessoa recebe?
+            html: <p>Sem o seu número conectado, a mensagem usa um modelo pronto da TheMembers. Para usar os seus textos, clique em <strong>Conectar meu WhatsApp</strong>.</p>
+          - pergunta: Como paro todos os avisos de uma vez?
+            html: <p>Desligue a chave de <strong>Cobrança a vencer</strong> em <strong>CRM › Automações</strong>. A mudança salva na hora.</p>
+relacionados:
+  - crm/criar-automacao
+  - crm/automacoes-recuperar-vendas
+  - vendas/assinaturas
+  - produtos/produto-recorrente

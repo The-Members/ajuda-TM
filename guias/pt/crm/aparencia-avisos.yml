@@ -1,0 +1,329 @@
+slug: crm/aparencia-avisos
+area: crm
+idioma: pt
+titulo: Como ajustar a aparência e os avisos do CRM
+resumo: Escolha quais selos e avisos o CRM mostra no funil e nas conversas, e ajuste o Lead Score do seu jeito.
+resumo_busca: Em CRM › Configurações › Aparência e avisos, ligue ou desligue os 7 selos e avisos e, em Ajustar, mude as faixas, os sinais e os pontos do Lead Score.
+palavras_chave:
+  - aparência
+  - avisos
+  - selos
+  - lead score
+  - score
+  - quente
+  - morno
+  - frio
+  - sinais
+  - pontos
+  - faixas
+  - marca laranja
+  - negócio parado
+  - sem próxima tarefa
+  - selo de origem
+  - selo IA
+  - campo no cartão
+  - kanban
+  - meu dia
+  - voltar ao padrão
+  - configurações do CRM
+  - CRM
+fatos:
+  - <b>7</b> selos e avisos
+  - Tudo já vem <b>ligado</b>
+  - "Sem botão Salvar: <b>salva na hora</b>"
+  - "Lead Score: <b>Quente</b> a partir de 70"
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai desligar os selos e avisos do CRM que atrapalham a sua equipe. Depois, se quiser, vai ajustar o Lead Score, a nota de cada cliente.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Tudo já vem ligado e pronto. Mude só se precisar.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ligar ou desligar um aviso
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurações</strong>
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No CRM, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/1
+                formato: jpg
+                alt: Configurações do CRM com a aba Configurações em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 7
+                    largura: 8.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Aparência e avisos</strong>
+            onde: CRM › Configurações › Aparência e avisos
+            blocos:
+              - tipo: texto
+                html: <p>Abre a lista de selos e avisos. Ao lado de cada um há um exemplo de como ele aparece.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/1
+                formato: jpg
+                alt: Botão Aparência e avisos escolhido e o quadro com os selos, os exemplos e as chaves
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40.12
+                    topo: 25.8
+                    largura: 11.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: O botão <strong>Aparência e avisos</strong>.
+          - titulo: Clique na chave do aviso
+            onde: CRM › Configurações › Aparência e avisos › chave
+            blocos:
+              - tipo: texto
+                html: <p>Desça a página para ver os 7 avisos. Azul é ligado. Clique na chave do aviso que você quer desligar.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/2
+                formato: jpg
+                alt: Os sete selos e avisos, cada um com o seu exemplo e a sua chave ligada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62
+                    topo: 24
+                    largura: 4.25
+                    altura: 68.2
+                legenda:
+                  - letra: A
+                    html: A chave de cada aviso.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> a chave salva na hora. Não há botão de salvar.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O aviso some do CRM. Para trazê-lo de volta, clique de novo na chave.</p>
+  - id: lead-score
+    rotulo: Outra tarefa
+    titulo: Ajustar o Lead Score
+    nota: O Lead Score é uma nota que o CRM dá a cada cliente. Ele soma pontos de sinais, como “Gerou Pix ou boleto”, e coloca a pessoa em Quente, Morno ou Frio.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ajustar</strong>
+            onde: CRM › Configurações › Aparência e avisos › Ajustar
+            blocos:
+              - tipo: texto
+                html: <p>O link fica na linha <strong>Selo de Lead Score no negócio e na conversa</strong>.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/1
+                formato: jpg
+                alt: Linha Selo de Lead Score com o link Ajustar ao lado da chave
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 57.75
+                    topo: 51
+                    largura: 4.25
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: <strong>Ajustar</strong>.
+          - titulo: Mude o nome das faixas, se quiser
+            onde: CRM › Configurações › Lead Score
+            blocos:
+              - tipo: texto
+                html: <p>São três faixas. <strong>Quente</strong> vai para uma pessoa da equipe na hora. <strong>Morno</strong> fica com a IA e vira tarefa se não avançar em 24h. <strong>Frio</strong> recebe só mensagens automáticas. Clique no nome e digite outro.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/3
+                formato: jpg
+                alt: Página Lead Score com as faixas Quente, Morno e Frio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15.62
+                    topo: 35.4
+                    largura: 14.75
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 45.38
+                    topo: 35.4
+                    largura: 16.62
+                    altura: 6.2
+                  - letra: C
+                    esquerda: 74.5
+                    topo: 35.4
+                    largura: 15.25
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Quente</strong>: 70 ou mais."
+                  - letra: B
+                    html: "<strong>Morno</strong>: 40 a 69."
+                  - letra: C
+                    html: "<strong>Frio</strong>: abaixo de 40."
+          - titulo: Digite os pontos de um sinal
+            onde: CRM › Configurações › Lead Score › Sinais
+            blocos:
+              - tipo: texto
+                html: <p>Cada sinal soma ou tira pontos da nota. Clique no número e digite outro valor. Use um número negativo para tirar pontos.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/3
+                formato: jpg
+                alt: Quadro Sinais com o sinal Oferta acima de R$ 5.000 valendo 30 pontos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.88
+                    topo: 61.8
+                    largura: 6.88
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: Os pontos do sinal.
+          - titulo: Desligue ou remova um sinal
+            onde: CRM › Configurações › Lead Score › Sinais
+            blocos:
+              - tipo: texto
+                html: <p>Clique na chave para desligar o sinal, ou no <strong>×</strong> para tirá-lo da lista. Para mudar a ordem, arraste pelos pontinhos à esquerda.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/3
+                formato: jpg
+                alt: Linha de um sinal com os pontinhos para arrastar, a chave e o botão de remover
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 62.8
+                    largura: 2.12
+                    altura: 3.4
+                  - letra: B
+                    esquerda: 10.62
+                    topo: 62.6
+                    largura: 3.88
+                    altura: 4
+                  - letra: C
+                    esquerda: 93.62
+                    topo: 62.8
+                    largura: 2.12
+                    altura: 3.4
+                legenda:
+                  - letra: A
+                    html: Arraste para mudar a ordem.
+                  - letra: B
+                    html: A chave do sinal.
+                  - letra: C
+                    html: "<strong>×</strong>: remove o sinal."
+          - titulo: Mude onde cortam as faixas
+            onde: CRM › Configurações › Lead Score › Onde cortam as faixas
+            blocos:
+              - tipo: texto
+                html: <p>Desça até o fim da página. Digite a nota mínima de <strong>Quente a partir de</strong> e de <strong>Morno a partir de</strong>. Só mexa se tiver motivo.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/4
+                formato: jpg
+                alt: Quadro Onde cortam as faixas com Quente a partir de 70 e Morno a partir de 40
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 40.4
+                    largura: 43.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 40.4
+                    largura: 43.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Quente a partir de</strong>.
+                  - letra: B
+                    html: <strong>Morno a partir de</strong>.
+          - titulo: Clique em <strong>Adicionar sinal</strong>, se quiser um sinal seu
+            onde: CRM › Configurações › Lead Score › Sinais seus
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página de campos. Marque <strong>Entra no Lead Score</strong> num campo personalizado. <a href="guia:crm/configurar-funil-campos">Veja como criar um campo personalizado</a>.</p>
+              - tipo: figura
+                imagem: crm-aparencia-avisos/4
+                formato: jpg
+                alt: Quadro Sinais seus, ainda sem campos, e o link Adicionar sinal
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 66.4
+                    largura: 7.75
+                    altura: 3.6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar sinal</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p><strong>Importante:</strong> tudo salva na hora. <strong>Voltar ao padrão</strong>, no topo da página, desfaz todas as suas mudanças.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O Lead Score está do seu jeito. A nota aparece no negócio, na conversa e como coluna em <strong>Clientes</strong>.</p>
+  - id: avisos
+    rotulo: Referência
+    titulo: O que cada aviso mostra
+    nota: null
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Aviso
+          - O que mostra
+        linhas:
+          - - <strong>Selo de Lead Score no negócio e na conversa</strong>
+            - Quente, morno e frio com as barrinhas.
+          - - <strong>Marca laranja de negócio que pede atenção</strong>
+            - Uma borda no quadro quando a tarefa atrasou e um aviso de negócio parado na etapa.
+          - - <strong>“Sem próxima tarefa” em vermelho</strong>
+            - Um aviso no negócio que não tem a próxima tarefa marcada.
+          - - <strong>Selo de origem no funil de Recuperação</strong>
+            - "De onde veio o cliente: carrinho, Pix, boleto ou cartão recusado."
+          - - <strong>Selo IA no negócio e na conversa</strong>
+            - Quando a IA está respondendo.
+          - - <strong>Campo personalizado no negócio no kanban</strong>
+            - Um campo seu no cartão do negócio, como o orçamento. No máximo um.
+          - - <strong>Barra Meu dia no topo do funil</strong>
+            - As tarefas para hoje, as atrasadas, as que estão esperando e os negócios sem tarefa.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Como escolho o campo que aparece no cartão do funil?
+            html: <p>No campo personalizado, marque <strong>Aparece no negócio no kanban</strong>. <a href="guia:crm/configurar-funil-campos">Veja como criar um campo personalizado</a>.</p>
+          - pergunta: Por que o Lead Score não tem cor?
+            html: <p>No CRM, a cor já mostra a etapa do funil. Por isso o score usa barrinhas.</p>
+          - pergunta: Mudei tudo e quero voltar ao começo. Como faço?
+            html: <p>Na página <strong>Lead Score</strong>, clique em <strong>Voltar ao padrão</strong>. Os valores voltam a ser os de fábrica.</p>
+relacionados:
+  - crm/configurar-funil-campos
+  - crm/funil
+  - crm/clientes
+  - crm/configuracoes

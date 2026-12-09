@@ -1,0 +1,183 @@
+slug: crm/importar-exportar-clientes
+area: crm
+idioma: pt
+titulo: Como importar e exportar os seus clientes em CSV
+resumo: Traga contatos de uma planilha para o CRM e baixe a sua lista de clientes em um arquivo CSV.
+resumo_busca: Em CRM › Clientes, importe contatos de um arquivo CSV com Importar CSV e baixe a lista com Exportar CSV.
+palavras_chave:
+  - importar
+  - exportar
+  - CSV
+  - planilha
+  - importar contatos
+  - importar clientes
+  - baixar clientes
+  - baixar lista
+  - exportar contatos
+  - leads
+  - Excel
+  - CRM
+fatos:
+  - "Colunas: <b>nome, telefone, email</b>"
+  - Arquivos de até <b>50 MB</b>
+  - Contatos repetidos são <b>atualizados</b>
+  - A exportação segue os <b>filtros</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai trazer contatos de uma planilha para a tela <strong>Clientes</strong> do CRM. Depois, vai ver como baixar a lista de clientes em um arquivo.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma planilha com os contatos, salva como <strong>CSV</strong>. No Excel ou no Google Planilhas, use <strong>Salvar como</strong> ou <strong>Fazer download</strong> e escolha CSV.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Importar contatos
+    nota: O destaque laranja mostra onde olhar ou clicar. Os nomes e e-mails dos prints são dados de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Importar CSV</strong>
+            onde: Menu › CRM › Clientes › Importar CSV
+            blocos:
+              - tipo: texto
+                html: <p>A janela <strong>Importar contatos</strong> abre ao lado.</p>
+              - tipo: figura
+                imagem: crm-importar-exportar/1
+                formato: jpg
+                alt: Tela Clientes do CRM com os botões Exportar CSV e Importar CSV no topo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.12
+                    topo: 31.8
+                    largura: 10.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Importar CSV</strong>.
+          - titulo: Confira o arquivo em <strong>Como preparar o arquivo</strong>
+            onde: CRM › Clientes › Importar contatos
+            blocos:
+              - tipo: texto
+                html: "<p>A primeira linha precisa ser <code>nome,telefone,email</code>. Pode separar com vírgula ou ponto e vírgula. Cada linha precisa de um telefone ou de um e-mail: linhas sem os dois são puladas.</p>"
+              - tipo: figura
+                imagem: crm-importar-exportar/2
+                formato: jpg
+                alt: Janela Importar contatos com as regras do arquivo, o campo Arquivo CSV e o botão Iniciar importação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 19.6
+                    largura: 42.12
+                    altura: 17.4
+                legenda:
+                  - letra: A
+                    html: As regras em <strong>Como preparar o arquivo</strong>.
+              - tipo: aviso
+                estilo: info
+                html: "<p>Exemplo de linha: <code>Maria Silva,11999990000,maria@exemplo.com</code></p>"
+          - titulo: Escolha o arquivo em <strong>Arquivo CSV</strong>
+            onde: CRM › Clientes › Importar contatos › Arquivo CSV
+            blocos:
+              - tipo: texto
+                html: <p>Clique no campo e escolha o arquivo no seu computador. Enquanto ele sobe, aparece <strong>Enviando arquivo…</strong>.</p>
+              - tipo: figura
+                imagem: crm-importar-exportar/2
+                formato: jpg
+                alt: Campo Arquivo CSV na janela Importar contatos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.5
+                    topo: 37.4
+                    largura: 42.12
+                    altura: 8.8
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Arquivo CSV</strong>.
+          - titulo: Clique em <strong>Iniciar importação</strong>
+            onde: CRM › Clientes › Importar contatos › Iniciar importação
+            blocos:
+              - tipo: texto
+                html: <p>A importação roda em segundo plano. Para desistir antes, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: crm-importar-exportar/2
+                formato: jpg
+                alt: Botão Iniciar importação no rodapé da janela Importar contatos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.12
+                    topo: 92.2
+                    largura: 12.5
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Iniciar importação</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os contatos entram na lista de <a href="guia:crm/clientes">Clientes</a>. Quem já estava no CRM, com o mesmo telefone ou e-mail, é atualizado, sem duplicar.</p>
+  - id: exportar
+    rotulo: Outra tarefa
+    titulo: Exportar os clientes
+    nota: Quer só uma parte da lista? Antes, use a <strong>Busca</strong> ou <a href="guia:crm/clientes">filtre pelo Momento</a>. O arquivo traz só os clientes do filtro.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Exportar CSV</strong>
+            onde: Menu › CRM › Clientes › Exportar CSV
+            blocos:
+              - tipo: texto
+                html: <p>O navegador baixa um arquivo chamado <strong>contatos-</strong> com a data e a hora. Abra no Excel ou no Google Planilhas.</p>
+              - tipo: figura
+                imagem: crm-importar-exportar/1
+                formato: jpg
+                alt: Botão Exportar CSV no topo da tela Clientes (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 77.12
+                    topo: 31.8
+                    largura: 10.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Exportar CSV</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você baixou os clientes. O arquivo tem as colunas <code>nome</code>, <code>telefone</code>, <code>email</code>, <code>produto</code>, <code>momento</code> e <code>ultima_interacao</code>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Qual o tamanho máximo do arquivo?
+            html: <p>Até 50 MB, o que cabe centenas de milhares de linhas.</p>
+          - pergunta: Importar o mesmo contato duas vezes cria uma cópia?
+            html: <p>Não. Se o telefone ou o e-mail já existe no CRM, o contato é atualizado.</p>
+          - pergunta: Posso importar alunos para a área de membros do mesmo jeito?
+            html: <p>Não por aqui. Esta importação traz contatos só para o CRM. Para dar acesso a alunos, veja <a href="guia:plataformas/importar-alunos-csv">Como importar alunos de um CSV</a>.</p>
+relacionados:
+  - crm/clientes
+  - crm/campanha-whatsapp
+  - plataformas/importar-alunos-csv
+  - crm/funil

@@ -1,0 +1,447 @@
+slug: crm/desenvolvedor
+area: crm
+idioma: pt
+titulo: Como acompanhar o uso e testar as integrações do CRM
+resumo: Veja quanto a IA e o WhatsApp já usaram no mês, simule uma compra para testar o CRM e crie um webhook para receber leads de outras ferramentas.
+resumo_busca: Em CRM › Configurações, acompanhe o Uso e limites, simule um evento em Eventos do checkout, crie um webhook para receber leads e veja a parte Desenvolvedor.
+palavras_chave:
+  - desenvolvedor
+  - uso e limites
+  - limite da IA
+  - respostas da IA
+  - consumo
+  - aviso por e-mail
+  - eventos do checkout
+  - simular evento
+  - simulador
+  - testar automação
+  - webhook
+  - webhooks
+  - receber leads
+  - Leadster
+  - RD Station
+  - Zapier
+  - chave de API
+  - CRM
+fatos:
+  - <b>250</b> respostas da IA por agente no mês
+  - Tudo renova no dia <b>1º</b>
+  - Avisos por e-mail em <b>70%</b>, <b>90%</b> e <b>100%</b>
+  - Simulação fica <b>fora dos relatórios</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ver quanto o CRM já usou no mês e escolher quando receber um aviso. Depois, vai testar o CRM sem uma compra de verdade e receber leads de outras ferramentas.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Acompanhar o uso do mês
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong> do CRM
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No topo ficam os botões de cada parte das configurações.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/1
+                formato: jpg
+                alt: Configurações do CRM com os botões Desenvolvedor, Uso e limites, Eventos do checkout e Webhooks
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Uso e limites</strong>
+            onde: CRM › Configurações › Uso e limites
+            blocos:
+              - tipo: figura
+                imagem: crm-desenvolvedor/1
+                formato: jpg
+                alt: Botão Uso e limites no topo das Configurações do CRM
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61
+                    topo: 41.4
+                    largura: 8.88
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Uso e limites</strong>.
+          - titulo: Veja as <strong>Respostas da IA</strong> de cada agente
+            onde: CRM › Configurações › Uso e limites › Respostas da IA
+            blocos:
+              - tipo: texto
+                html: <p>Cada resposta enviada por um agente conta uma vez. A linha mostra quanto ele usou do limite, como <strong>0 de 250 · 0%</strong>. Tudo renova no dia 1º.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/2
+                formato: jpg
+                alt: Página Uso e limites com as respostas da IA dos agentes Recuperação, Tutor e Vendas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 35.4
+                    largura: 61
+                    altura: 8.6
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 45
+                    largura: 60.75
+                    altura: 33.6
+                legenda:
+                  - letra: A
+                    html: O mês e a data em que tudo renova.
+                  - letra: B
+                    html: <strong>Respostas da IA</strong> de cada agente.
+          - titulo: Veja o WhatsApp usado no mês
+            onde: CRM › Configurações › Uso e limites › WhatsApp enviado
+            blocos:
+              - tipo: texto
+                html: <p><strong>WhatsApp enviado</strong> conta as mensagens do mês. <strong>Templates</strong> conta os modelos aprovados enviados depois de 24h sem resposta do cliente.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/2
+                formato: jpg
+                alt: Quadros WhatsApp enviado e Templates com os totais do mês
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 80
+                    largura: 30.25
+                    altura: 12.6
+                  - letra: B
+                    esquerda: 37.62
+                    topo: 80
+                    largura: 30.25
+                    altura: 12.6
+                legenda:
+                  - letra: A
+                    html: <strong>WhatsApp enviado</strong>.
+                  - letra: B
+                    html: <strong>Templates</strong>.
+          - titulo: Escolha quando receber o aviso por e-mail
+            onde: CRM › Configurações › Uso e limites › Avisar por e-mail quando a IA chegar em
+            blocos:
+              - tipo: texto
+                html: <p>Role a página. Clique em <strong>70%</strong>, <strong>90%</strong> ou <strong>100%</strong> para ligar ou desligar cada aviso. Azul é ligado, e a mudança salva na hora. O e-mail vai para os donos da conta.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/3
+                formato: jpg
+                alt: Avisar por e-mail quando a IA chegar em, com os botões 70%, 90% e 100% ligados
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 66.6
+                    largura: 15.12
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 37.5
+                    topo: 75.2
+                    largura: 30.5
+                    altura: 19.6
+                legenda:
+                  - letra: A
+                    html: Os avisos <strong>70%</strong>, <strong>90%</strong> e <strong>100%</strong>.
+                  - letra: B
+                    html: "<strong>Se o limite acabar</strong>: o que acontece quando o limite termina."
+      - tipo: aviso
+        estilo: info
+        html: <p>Se o limite acabar, a IA para de responder e a mensagem fica para o time. Automações e campanhas continuam enviando.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quanto o CRM usou no mês e vai receber um e-mail nas faixas que escolheu.</p>
+  - id: simular
+    rotulo: Outra tarefa
+    titulo: Simular um evento do checkout
+    nota: "O simulador faz o mesmo caminho de uma compra real: cria o contato, abre os negócios, liga a régua e manda o WhatsApp. O teste fica fora dos relatórios."
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Eventos do checkout</strong>
+            onde: CRM › Configurações › Eventos do checkout
+            blocos:
+              - tipo: figura
+                imagem: crm-desenvolvedor/1
+                formato: jpg
+                alt: Botão Eventos do checkout no topo das Configurações do CRM
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 69.5
+                    topo: 41.4
+                    largura: 12.75
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Eventos do checkout</strong>.
+          - titulo: Escolha o <strong>Evento</strong> e o <strong>Produto</strong>
+            onde: CRM › Configurações › Eventos do checkout › Simular um evento
+            blocos:
+              - tipo: texto
+                html: <p>Os eventos são <strong>Carrinho abandonado</strong>, <strong>Pix gerado</strong>, <strong>Boleto gerado</strong>, <strong>Cartão recusado</strong> e <strong>Compra aprovada</strong>.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/4
+                formato: jpg
+                alt: Formulário Simular um evento com os campos Evento e Produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 43.8
+                    largura: 33.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 42.5
+                    topo: 43.8
+                    largura: 33.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Evento</strong>.
+                  - letra: B
+                    html: <strong>Produto</strong>.
+          - titulo: Preencha o celular, o nome e o valor
+            onde: CRM › Configurações › Eventos do checkout › Simular um evento
+            blocos:
+              - tipo: texto
+                html: "<p>Use o seu celular em <strong>Celular que recebe o teste</strong>: o WhatsApp é enviado de verdade para ele.</p>"
+              - tipo: figura
+                imagem: crm-desenvolvedor/4
+                formato: jpg
+                alt: Campos Celular que recebe o teste, Nome da pessoa e Valor (R$)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 52.4
+                    largura: 33.88
+                    altura: 6
+                  - letra: B
+                    esquerda: 42.5
+                    topo: 52.4
+                    largura: 33.88
+                    altura: 6
+                  - letra: C
+                    esquerda: 8.62
+                    topo: 60.8
+                    largura: 33.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Celular que recebe o teste</strong>.
+                  - letra: B
+                    html: <strong>Nome da pessoa</strong>.
+                  - letra: C
+                    html: <strong>Valor (R$)</strong>.
+          - titulo: Clique em <strong>Simular evento</strong>
+            onde: CRM › Configurações › Eventos do checkout › Simular evento
+            blocos:
+              - tipo: texto
+                html: <p>O resultado aparece em <strong>Últimos eventos</strong>. Use <strong>Todos</strong>, <strong>Processado</strong>, <strong>Ignorado</strong> ou <strong>Falhou</strong> para filtrar.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/4
+                formato: jpg
+                alt: Botão Simular evento e os filtros da lista Últimos eventos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 42.5
+                    topo: 60.8
+                    largura: 10.88
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 50.38
+                    topo: 78.2
+                    largura: 26
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Simular evento</strong>.
+                  - letra: B
+                    html: Os filtros de <strong>Últimos eventos</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>O WhatsApp do teste chega de verdade no celular informado. Não use o número de um cliente.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O evento aparece em <strong>Últimos eventos</strong>, marcado como teste.</p>
+  - id: webhook
+    rotulo: Outra tarefa
+    titulo: Criar um webhook para receber leads
+    nota: Um webhook é um link que outra ferramenta, como o Leadster, o RD Station ou um formulário do site, usa para mandar leads ao CRM.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Webhooks</strong>
+            onde: CRM › Configurações › Webhooks
+            blocos:
+              - tipo: figura
+                imagem: crm-desenvolvedor/1
+                formato: jpg
+                alt: Botão Webhooks no topo das Configurações do CRM
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.88
+                    topo: 41.4
+                    largura: 8
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Webhooks</strong>.
+          - titulo: Veja <strong>Para onde vão os leads</strong>
+            onde: CRM › Configurações › Webhooks › Para onde vão os leads
+            blocos:
+              - tipo: texto
+                html: '<p>O lead vira negócio nos funis que marcam <strong>Chegou por webhook</strong>. Se nenhum funil marca, aparece um aviso: o lead vira só contato. Clique em <strong>Editar um funil</strong> para marcar (veja <a href="guia:crm/configurar-funil-campos">como mudar as regras do funil</a>).</p>'
+              - tipo: figura
+                imagem: crm-desenvolvedor/5
+                formato: jpg
+                alt: Quadro Para onde vão os leads com o aviso de que nenhum funil recebe Chegou por webhook e o link Editar um funil
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 46
+                    largura: 47.62
+                    altura: 4.2
+                  - letra: B
+                    esquerda: 56.12
+                    topo: 46.2
+                    largura: 7.62
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: O aviso <strong>Nenhum funil recebe "Chegou por webhook"</strong>.
+                  - letra: B
+                    html: <strong>Editar um funil</strong>.
+          - titulo: Digite o <strong>Nome</strong> do webhook
+            onde: CRM › Configurações › Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: "<p>Use o nome da ferramenta. Crie um webhook por ferramenta: assim você sabe de onde veio cada lead e pode pausar um sem mexer nos outros.</p>"
+              - tipo: figura
+                imagem: crm-desenvolvedor/5
+                formato: jpg
+                alt: Campo Nome do quadro Novo webhook
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 66.4
+                    largura: 57
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong>.
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: CRM › Configurações › Webhooks › Criar webhook
+            blocos:
+              - tipo: texto
+                html: <p>O webhook ganha um link. Copie o link e cole na ferramenta que vai mandar os leads.</p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/5
+                formato: jpg
+                alt: Botão Criar webhook e a lista Últimos leads recebidos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.62
+                    topo: 66.4
+                    largura: 10.75
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 75.6
+                    largura: 70.75
+                    altura: 18.8
+                legenda:
+                  - letra: A
+                    html: <strong>Criar webhook</strong>.
+                  - letra: B
+                    html: "<strong>Últimos leads recebidos</strong>: os 30 mais recentes."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os leads que a ferramenta mandar aparecem em <strong>Últimos leads recebidos</strong>.</p>
+  - id: desenvolvedor
+    rotulo: Outra tarefa
+    titulo: Ver a chave de API
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Desenvolvedor</strong>
+            onde: CRM › Configurações › Desenvolvedor
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam o webhook e a chave de API da conta, usados por quem integra sistemas. Se a conta ainda não tem uma chave, aparece <strong>Esta conta ainda não tem uma chave.</strong></p>
+              - tipo: figura
+                imagem: crm-desenvolvedor/1
+                formato: jpg
+                alt: Seção Desenvolvedor com o aviso Esta conta ainda não tem uma chave
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 51.5
+                    topo: 41.4
+                    largura: 9.88
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 7.12
+                    topo: 53.6
+                    largura: 60.75
+                    altura: 17
+                legenda:
+                  - letra: A
+                    html: <strong>Desenvolvedor</strong>.
+                  - letra: B
+                    html: O quadro com o webhook e a chave de API.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quando a chave existir, ela aparece neste quadro.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que acontece quando a IA chega no limite?
+            html: <p>A IA para de responder e a mensagem fica para o time responder em <a href="guia:crm/conversas">Conversas</a>. Automações e campanhas continuam enviando. O limite renova no dia 1º.</p>
+          - pergunta: O simulador conta nos relatórios?
+            html: <p>Não. Tudo o que ele cria fica marcado como teste e fora dos relatórios. Só o WhatsApp é enviado de verdade.</p>
+          - pergunta: Este webhook é o mesmo do checkout?
+            html: <p>Não. Este webhook <strong>recebe</strong> leads de outras ferramentas no CRM. O webhook do checkout <strong>manda</strong> as suas vendas para outras ferramentas (veja <a href="guia:vendas/webhooks-checkout">como criar um webhook do checkout</a>).</p>
+relacionados:
+  - crm/agenda-reunioes
+  - crm/configuracoes
+  - crm/configurar-funil-campos
+  - vendas/webhooks-checkout

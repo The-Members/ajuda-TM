@@ -1,0 +1,336 @@
+slug: mcp/conectar-ia
+area: mcp
+idioma: pt
+titulo: Como conectar a sua conta ao Claude, ChatGPT ou Cursor
+resumo: Ligue a sua conta TheMembers à IA que você já usa. Depois, você pede as tarefas no chat dela e ela faz na sua plataforma.
+resumo_busca: "Conecte uma IA em Construir com IA › MCP: escolha o app, copie o endereço, cole no app e clique em Permitir. Funciona com Claude, ChatGPT, Cursor e outros apps com MCP."
+palavras_chave:
+  - mcp
+  - conectar ia
+  - conectar uma ia
+  - claude
+  - chatgpt
+  - cursor
+  - claude code
+  - codex
+  - gemini
+  - vs code
+  - n8n
+  - zapier
+  - make
+  - lovable
+  - conector
+  - endereço do mcp
+  - permitir
+  - construir com ia
+fatos:
+  - Conecta em <b>1 minuto</b>
+  - Você escolhe <b>o que a IA pode fazer</b>
+  - O pedido de acesso vence em <b>10 minutos</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conectar um app de IA, como o Claude ou o ChatGPT, à sua conta. O MCP é a ligação entre os dois. Com ele, a IA trabalha na sua plataforma só nas áreas que você liberar.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma conta no app de IA que você quer conectar, como Claude, ChatGPT ou Cursor.
+          - O app de IA aberto em outra aba ou janela.
+          - O MCP liberado para a sua conta. Ele chega aos poucos para todas as contas.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Conectar uma IA</strong>
+            onde: Menu › Construir com IA › MCP
+            blocos:
+              - tipo: texto
+                html: <p>No menu, clique em <strong>Construir com IA</strong> e depois em <strong>MCP</strong>. Na tela, clique em <strong>Conectar uma IA</strong>.</p>
+              - tipo: figura
+                imagem: conectar-ia/1
+                formato: jpg
+                alt: Tela MCP vazia com a frase Nenhuma IA trabalhando na sua plataforma ainda e o botão Conectar uma IA
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.14
+                    topo: 57.17
+                    largura: 13.28
+                    altura: 7.56
+                  - letra: B
+                    esquerda: 82.89
+                    topo: 93.39
+                    largura: 10.86
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Conectar uma IA</strong>.
+                  - letra: B
+                    html: "<strong>Limites e segurança</strong>: as regras que toda IA conectada segue."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Já tem uma IA conectada?</strong> O botão muda de nome. Clique em <strong>Conectar outra</strong>.</p>
+          - titulo: Escolha o app de IA
+            onde: MCP › Onde você usa IA?
+            blocos:
+              - tipo: texto
+                html: <p>Clique no app que você usa. Em <strong>No chat</strong> ficam o <strong>Claude</strong> e o <strong>ChatGPT</strong>. Em <strong>No editor</strong> fica o <strong>Cursor</strong>.</p>
+              - tipo: figura
+                imagem: conectar-ia/2
+                formato: jpg
+                alt: Tela Onde você usa IA? com os grupos No chat, No terminal, No editor e Em apps e automações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.14
+                    topo: 33.81
+                    largura: 11.25
+                    altura: 3.83
+                  - letra: B
+                    esquerda: 10.14
+                    topo: 49.36
+                    largura: 11.25
+                    altura: 3.83
+                  - letra: C
+                    esquerda: 19.03
+                    topo: 66.95
+                    largura: 23.69
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: "<strong>No chat</strong>: Claude e ChatGPT. Para qualquer pessoa."
+                  - letra: B
+                    html: "<strong>No editor</strong>: Cursor, VS Code e outros. Para quem programa."
+                  - letra: C
+                    html: "<strong>Qualquer app com MCP funciona: copie o endereço</strong>: use se o seu app não está na lista."
+                claro: true
+          - titulo: Clique em <strong>Copiar</strong>
+            onde: MCP › Esperando o Claude…
+            blocos:
+              - tipo: texto
+                html: <p>A tela mostra onde colar no app e o endereço da sua conta. Clique em <strong>Copiar</strong>. O botão passa a mostrar <strong>Copiado</strong>.</p>
+              - tipo: figura
+                imagem: conectar-ia/3
+                formato: jpg
+                alt: Tela Esperando o Claude… com a instrução de onde colar, o endereço do MCP e o botão Copiar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.14
+                    topo: 49.86
+                    largura: 53.61
+                    altura: 7.33
+                  - letra: B
+                    esquerda: 56.6
+                    topo: 57.53
+                    largura: 7.08
+                    altura: 7.11
+                  - letra: C
+                    esquerda: 10.14
+                    topo: 71.31
+                    largura: 6.26
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Onde colar o endereço dentro do app de IA.
+                  - letra: B
+                    html: Botão <strong>Copiar</strong>.
+                  - letra: C
+                    html: "<strong>Trocar de IA</strong>: volta para a lista de apps."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Usa o Cursor ou o VS Code?</strong> Clique em <strong>Adicionar ao Cursor</strong> ou <strong>Adicionar ao VS Code</strong>. O app abre e pede para confirmar.</p>
+          - titulo: Cole o endereço no app de IA
+            onde: No app de IA › Configurações › Conectores
+            blocos:
+              - tipo: texto
+                html: <p>Abra o app de IA e siga o caminho que a tela mostrou. No Claude, é <strong>Configurações</strong>, <strong>Conectores</strong>, <strong>Adicionar conector personalizado</strong>. Cole o endereço e confirme.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Usa outro app? <a href="#onde-colar">Veja onde colar em cada app</a>.</p>
+          - titulo: Escolha a plataforma
+            onde: Pedido de acesso › Em qual plataforma?
+            blocos:
+              - tipo: texto
+                html: <p>O app de IA abre uma página da TheMembers com o pedido de acesso. Em <strong>Em qual plataforma?</strong>, escolha a plataforma onde a IA vai trabalhar.</p>
+              - tipo: figura
+                imagem: conectar-ia/4
+                formato: jpg
+                alt: Página do pedido de acesso com a frase O Claude quer trabalhar na sua plataforma e os passos 01, 02 e 03
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.28
+                    topo: 34.04
+                    largura: 30
+                    altura: 6.33
+                  - letra: B
+                    esquerda: 16.25
+                    topo: 24.54
+                    largura: 67.5
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Em qual plataforma?</strong>
+                  - letra: B
+                    html: "<strong>vence em 10 minutos</strong>: o prazo para responder ao pedido."
+                claro: true
+          - titulo: Marque o que a IA pode fazer
+            onde: Pedido de acesso › O que ele pode fazer?
+            blocos:
+              - tipo: texto
+                html: <p>Clique nas áreas que você quer liberar. A página já vem com <strong>Conteúdo</strong>, <strong>Vídeos</strong>, <strong>Alunos</strong> e <strong>Relatórios</strong> marcados. A IA não enxerga as áreas desmarcadas.</p>
+              - tipo: figura
+                imagem: conectar-ia/4
+                formato: jpg
+                alt: Página do pedido de acesso com as áreas de O que ele pode fazer? e a opção Ações sensíveis
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.28
+                    topo: 41.21
+                    largura: 13.23
+                    altura: 4.33
+                  - letra: B
+                    esquerda: 77.08
+                    topo: 41.04
+                    largura: 6.67
+                    altura: 4.89
+                  - letra: C
+                    esquerda: 23.4
+                    topo: 63.04
+                    largura: 44.31
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: As áreas. Clique para marcar ou desmarcar.
+                  - letra: B
+                    html: "<strong>Marcar todas</strong>: libera todas as áreas de uma vez."
+                  - letra: C
+                    html: "<strong>Ações sensíveis</strong>: apagar, mandar mensagem para alunos, mexer em domínio, exportar dados em massa e gastar créditos."
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> só marque <strong>Ações sensíveis</strong> se a IA precisar apagar ou mandar mensagens. Sem essa opção, ela não faz nada disso.</p>
+          - titulo: Clique em <strong>Permitir</strong>
+            onde: Pedido de acesso › Permitir
+            blocos:
+              - tipo: texto
+                html: <p>Confira a plataforma e as áreas. Clique em <strong>Permitir</strong>. Para recusar, clique em <strong>Negar</strong>.</p>
+              - tipo: figura
+                imagem: conectar-ia/4
+                formato: jpg
+                alt: Página do pedido de acesso com os botões Permitir e Negar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 20.28
+                    topo: 71.49
+                    largura: 9.77
+                    altura: 7.56
+                  - letra: B
+                    esquerda: 30.33
+                    topo: 71.38
+                    largura: 7.28
+                    altura: 7.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Permitir</strong>.
+                  - letra: B
+                    html: Botão <strong>Negar</strong>.
+                claro: true
+          - titulo: Volte para o app de IA
+            onde: Pedido de acesso › Pronto.
+            blocos:
+              - tipo: texto
+                html: <p>A página mostra <strong>Pronto. Pode voltar para o Claude.</strong> Ela volta sozinha para o app em 3 segundos. Você pode fechar a aba.</p>
+              - tipo: figura
+                imagem: conectar-ia/5
+                formato: jpg
+                alt: Página com a mensagem Pronto. Pode voltar para o Claude e a lista das áreas liberadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.25
+                    topo: 31.25
+                    largura: 67.5
+                    altura: 4.33
+                legenda:
+                  - letra: A
+                    html: A plataforma e as áreas que a IA pode usar.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A IA está conectada. A tela <strong>MCP</strong> muda sozinha e mostra <strong>Ao vivo</strong>. <a href="guia:mcp/acompanhar-ia">Veja como acompanhar o que a IA faz</a>.</p>
+  - id: onde-colar
+    rotulo: Referência
+    titulo: Onde colar em cada app
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>A tela <strong>MCP</strong> mostra o caminho certo quando você escolhe o app. Os menus abaixo são do app de IA, não da TheMembers, e podem mudar.</p>
+      - tipo: tabela
+        cabecalho:
+          - App
+          - Onde colar
+        linhas:
+          - - <strong>Claude</strong>
+            - No Claude (web, app ou celular), <strong>Configurações</strong> › <strong>Conectores</strong> › <strong>Adicionar conector personalizado</strong>.
+          - - <strong>ChatGPT</strong>
+            - <strong>Configurações</strong> › <strong>Conectores</strong> › <strong>Criar</strong>. Dê o nome TheMembers e cole o endereço.
+          - - <strong>Cursor</strong>
+            - Clique em <strong>Adicionar ao Cursor</strong>. Ou cole em <strong>Configurações</strong> › <strong>MCP</strong>.
+          - - <strong>VS Code</strong>
+            - Clique em <strong>Adicionar ao VS Code</strong>. Ou use o comando <strong>MCP: Adicionar servidor</strong>, tipo HTTP.
+          - - <strong>Claude Code, Codex e Gemini CLI</strong>
+            - A tela mostra um comando pronto. Copie e rode no terminal.
+          - - <strong>Windsurf, Zed, Cline e JetBrains</strong>
+            - Adicione um servidor MCP nas configurações do editor e cole o endereço.
+          - - <strong>Lovable, Replit, n8n, Zapier e Make</strong>
+            - Adicione uma conexão ou ferramenta MCP no seu projeto, agente ou cenário e cole o endereço.
+          - - <strong>Outro app</strong>
+            - Adicione um servidor do tipo HTTP com o endereço copiado.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: A IA vê a minha senha ou mexe no meu dinheiro?
+            html: <p>Não. A IA nunca vê a sua senha. Nenhuma IA saca, estorna ou muda preço já vendido. As ofertas que ela cria nascem desligadas.</p>
+          - pergunta: Apareceu que o MCP ainda não está liberado. E agora?
+            html: <p>O MCP chega aos poucos para todas as contas. Enquanto isso, use a IA TheMembers, que já vem pronta no painel. <a href="guia:primeiros-passos/ia-themembers">Veja como pedir ajuda à IA TheMembers</a>.</p>
+          - pergunta: O pedido de acesso venceu. O que faço?
+            html: <p>O pedido vale por 10 minutos. No app de IA, peça para conectar de novo. Um pedido novo abre.</p>
+          - pergunta: Posso conectar mais de uma IA?
+            html: <p>Pode. Na tela <strong>MCP</strong>, clique em <strong>Conectar outra</strong> e repita os passos.</p>
+          - pergunta: Posso mudar as áreas depois?
+            html: <p>A tela <strong>MCP</strong> não tem um botão para mudar as áreas. Desconecte a IA e conecte de novo com as áreas certas. <a href="guia:mcp/desconectar-ia">Veja como desconectar uma IA</a>.</p>
+relacionados:
+  - mcp/acompanhar-ia
+  - mcp/desconectar-ia
+  - primeiros-passos/ia-themembers
+  - vendas/automacoes

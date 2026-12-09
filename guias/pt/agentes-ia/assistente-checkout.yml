@@ -1,0 +1,275 @@
+slug: agentes-ia/assistente-checkout
+area: agentes-ia
+idioma: pt
+titulo: Como criar um assistente do checkout
+resumo: Crie um agente que conversa com quem está no checkout pensando em comprar. Escolha os produtos que ele atende e a aparência do chat.
+resumo_busca: Em Agentes de IA › Assistente do checkout, clique em Novo assistente do checkout, escolha os Produtos atendidos, ajuste a Aparência do chat e ligue o agente.
+palavras_chave:
+  - assistente do checkout
+  - novo assistente do checkout
+  - agente de vendas
+  - chat no checkout
+  - produtos atendidos
+  - aparência do chat
+  - cor principal
+  - foto do agente
+  - visualizar widget
+  - dados do visitante
+  - mensagem de cta
+fatos:
+  - Cada produto só pode ter <b>1 agente</b>
+  - Sem produtos, o agente <b>não aparece</b> no checkout
+  - Foto em JPG, PNG ou WEBP, até <b>2 MB</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um <strong>Assistente do checkout</strong>, dizer em quais produtos ele aparece e deixar o chat com a cara da sua marca. Depois, vai ligar o agente.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto à venda no checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Uma foto para o agente, em JPG, PNG ou WEBP, de até 2 MB. É opcional.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra o <strong>Assistente do checkout</strong>
+            onde: Menu › Automação › Agentes de IA
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Agentes</strong>, clique em <strong>Abrir</strong> no cartão <strong>Assistente do checkout</strong>. Se você já tem mais de um, abre a lista de assistentes.</p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/1
+                formato: jpg
+                alt: Tela Agentes com o cartão Assistente do checkout e o link Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.57
+                    topo: 80.43
+                    largura: 42.92
+                    altura: 4.17
+                  - letra: B
+                    esquerda: 7.57
+                    topo: 93.71
+                    largura: 2.68
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Assistente do checkout</strong>.
+                  - letra: B
+                    html: <strong>Abrir</strong>.
+                claro: true
+          - titulo: Clique em <strong>Novo assistente do checkout</strong>
+            onde: Agentes de IA › Assistente do checkout
+            blocos:
+              - tipo: texto
+                html: <p>Na lista, clique em <strong>Novo assistente do checkout</strong>. O agente é criado na hora, com conteúdo e aparência iniciais, e a edição abre.</p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/2
+                formato: jpg
+                alt: Lista de assistentes do checkout com as colunas Agente, Status e Ações e o botão Novo assistente do checkout (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.32
+                    topo: 32.82
+                    largura: 15.79
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 52.21
+                    topo: 47.15
+                    largura: 12.58
+                    altura: 5.83
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo assistente do checkout</strong>.
+                  - letra: B
+                    html: "Coluna <strong>Status</strong>: <strong>Ativo</strong> ou <strong>Rascunho</strong>."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Já tem um assistente?</strong> Para editar, clique na linha dele ou em <strong>Personalizar</strong>, no menu de três pontos.</p>
+          - titulo: Abra <strong>Configurações do agente</strong>
+            onde: Agentes de IA › Edição do agente › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Na lista <strong>Configurações</strong>, clique na linha <strong>Configurações do agente</strong>. Em <strong>Nome do agente</strong>, dê um nome que ajude você a achar o agente depois.</p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/3
+                formato: jpg
+                alt: Edição de um assistente do checkout com o Resumo do agente à esquerda e a lista Configurações à direita
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.13
+                    topo: 52.06
+                    largura: 57.78
+                    altura: 12.61
+                  - letra: B
+                    esquerda: 42.92
+                    topo: 59.67
+                    largura: 47.59
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Linha <strong>Configurações do agente</strong>.
+                  - letra: B
+                    html: "<strong>Produtos</strong>: quantos produtos o agente atende."
+                claro: true
+          - titulo: Escolha os <strong>Produtos atendidos</strong>
+            onde: Edição do agente › Configurações do agente › Produtos atendidos
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Selecione um produto</strong>, escolha o produto. Ele entra na lista. Repita para cada produto que o agente vai atender.</p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/4
+                formato: jpg
+                alt: Janela Configurações do agente com a seção Produtos atendidos e a lista Selecione um produto (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.76
+                    topo: 34.67
+                    largura: 32.99
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 65.76
+                    topo: 51.33
+                    largura: 32.99
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Produtos que o agente já atende.
+                  - letra: B
+                    html: Lista <strong>Selecione um produto</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> sem produtos, o agente não aparece no checkout. E cada produto só pode ter um agente.</p>
+          - titulo: Ajuste a <strong>Aparência do chat</strong>
+            onde: Edição do agente › Configurações do agente › Aparência do chat
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Abrir</strong>, em <strong>Aparência do chat</strong>. Mude os textos do cabeçalho, a <strong>Foto do agente</strong>, a <strong>Cor principal</strong> e a <strong>Cor do header</strong>. Este passo é opcional.</p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/5
+                formato: jpg
+                alt: Seção Aparência do chat aberta com os campos de texto, Dados do visitante, Foto do agente e as cores
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.94
+                    topo: 21.67
+                    largura: 30.63
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 66.94
+                    topo: 35.11
+                    largura: 30.63
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 66.94
+                    topo: 66.67
+                    largura: 30.63
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: "<strong>Mensagem de CTA</strong>: a frase que chama o visitante. Vazio esconde a mensagem."
+                  - letra: B
+                    html: "<strong>Dados do visitante</strong>: o que o chat pede antes de começar. <strong>Nome</strong>, <strong>E-mail</strong> e <strong>Telefone</strong>."
+                  - letra: C
+                    html: "<strong>Cor principal</strong>: botão, enviar e balões do cliente."
+                claro: true
+          - titulo: Clique em <strong>Salvar configurações</strong>
+            onde: Edição do agente › Configurações do agente
+            blocos:
+              - tipo: texto
+                html: <p>Os produtos e a aparência só valem depois de salvar. Aparece a mensagem <strong>Configurações salvas.</strong></p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/4
+                formato: jpg
+                alt: Janela Configurações do agente com os botões Cancelar e Salvar configurações
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 86.52
+                    topo: 93.11
+                    largura: 12.23
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Salvar configurações</strong>.
+                claro: true
+          - titulo: Veja o chat e ligue o agente
+            onde: Agentes de IA › Edição do agente
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Visualizar widget</strong> para testar o chat na própria página. Quando estiver bom, ligue a chave <strong>Status</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-assistente-checkout/6
+                formato: jpg
+                alt: Edição do assistente do checkout com o chat aberto pelo botão Visualizar widget
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.29
+                    topo: 32.28
+                    largura: 10.62
+                    altura: 5.33
+                  - letra: B
+                    esquerda: 9.03
+                    topo: 66.11
+                    largura: 17.68
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Visualizar widget</strong>. Depois vira <strong>Fechar widget</strong>.
+                  - letra: B
+                    html: Chave <strong>Status</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O assistente aparece no checkout dos produtos escolhidos e responde quem tem dúvida. Agora <a href="guia:agentes-ia/base-de-conhecimento">preencha a base de conhecimento</a> para ele responder melhor.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso ter mais de um assistente do checkout?
+            html: <p>Pode. Você pode ter vários assistentes, um por produto ou funil. Só não dá para colocar o mesmo produto em dois agentes.</p>
+          - pergunta: O produto não aparece na lista. Por quê?
+            html: <p>Ele já pode estar com outro agente. Se todos estiverem ocupados, a tela mostra <strong>Todos os produtos da organização já têm um agente.</strong> Tire o produto do outro agente primeiro.</p>
+          - pergunta: Como tiro um produto do agente?
+            html: <p>Em <strong>Produtos atendidos</strong>, abra o menu do produto e clique em <strong>Remover</strong>. Depois, clique em <strong>Salvar configurações</strong>.</p>
+          - pergunta: Onde pego o código para colar o chat no meu site?
+            html: <p>Não precisa de código. O chat aparece sozinho no checkout dos produtos que você escolheu.</p>
+          - pergunta: O que é o cartão Venda assistida pela IA?
+            html: <p>Ele mostra o valor das vendas em que este agente ajudou. Veja mais em <a href="guia:agentes-ia/desempenho">como ler o desempenho</a>.</p>
+relacionados:
+  - agentes-ia/configurar-agente
+  - agentes-ia/base-de-conhecimento
+  - agentes-ia/desempenho
+  - produtos/criar-produto

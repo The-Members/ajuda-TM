@@ -1,0 +1,299 @@
+slug: crm/ia-regras-seguranca
+area: crm
+idioma: pt
+titulo: Como configurar a IA e as regras de segurança do CRM
+resumo: Ligue ou desligue os agentes de IA do CRM e escolha o horário e o limite de mensagens que valem para todas as automações e campanhas.
+resumo_busca: Em CRM › Configurações, ligue os agentes Recuperação, Tutor e Vendas na aba IA e ajuste a Janela de envio e o Teto por pessoa em Regras de segurança.
+palavras_chave:
+  - IA
+  - agentes
+  - agente de IA
+  - inteligência artificial
+  - base de conhecimento
+  - perguntas cobertas
+  - recuperação
+  - tutor
+  - vendas
+  - regras de segurança
+  - janela de envio
+  - horário de envio
+  - teto por pessoa
+  - limite de mensagens
+  - opt-out
+  - sair
+  - prioridade
+  - configurações do CRM
+  - CRM
+fatos:
+  - <b>3</b> agentes de IA
+  - Regras para <b>automações e campanhas</b>
+  - "Sem botão Salvar: <b>salva na hora</b>"
+  - Tudo já vem <b>pronto</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ligar ou desligar os agentes de IA que respondem no CRM. Depois, vai escolher o horário de envio e quantas mensagens cada pessoa pode receber por semana.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p>Tudo já vem pronto. Mude só se precisar.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ligar os agentes de IA
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>IA</strong>
+            onde: Menu › CRM › Configurações › IA
+            blocos:
+              - tipo: texto
+                html: <p>Abra a aba <strong>Configurações</strong> do CRM. Na fila de botões, clique em <strong>IA</strong>.</p>
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/1
+                formato: jpg
+                alt: Configurações do CRM com o botão IA escolhido e o quadro IA e agentes
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 5.8
+                    largura: 8.5
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 12.88
+                    topo: 24.6
+                    largura: 4
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+                  - letra: B
+                    html: O botão <strong>IA</strong>.
+          - titulo: Veja a base de conhecimento
+            onde: CRM › Configurações › IA › IA e agentes
+            blocos:
+              - tipo: texto
+                html: <p>A <strong>Base de conhecimento</strong> é o que os agentes sabem. Ela é criada dos seus produtos e da Central de Ajuda. <strong>Perguntas cobertas</strong> mostra quantas perguntas a IA já sabe responder.</p>
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/1
+                formato: jpg
+                alt: Cartões Base de conhecimento, com 8 temas, e Perguntas cobertas, com 7 de 75
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 48.2
+                    largura: 28.88
+                    altura: 13
+                  - letra: B
+                    esquerda: 37.5
+                    topo: 48.2
+                    largura: 28.88
+                    altura: 13
+                legenda:
+                  - letra: A
+                    html: "<strong>Base de conhecimento</strong>: quantos temas ela tem."
+                  - letra: B
+                    html: <strong>Perguntas cobertas</strong>. Clique em <strong>Ver as que faltam e ensinar</strong> para ensinar novas respostas (<a href="guia:agentes-ia/base-de-conhecimento">veja como acompanhar as bases de conhecimento</a>).
+          - titulo: Clique na chave do agente
+            onde: CRM › Configurações › IA › chave do agente
+            blocos:
+              - tipo: texto
+                html: '<p>São três agentes: <strong>Recuperação</strong> fala com quem abandonou o carrinho. <strong>Tutor</strong> tira dúvidas do aluno sobre o conteúdo. <strong>Vendas</strong> responde sobre acesso, pagamento e nota fiscal. Azul é ligado, cinza é desligado. Veja <a href="guia:agentes-ia/agentes">o que cada agente faz</a>.</p>'
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/1
+                formato: jpg
+                alt: Agentes Recuperação, ligado, Tutor e Vendas, desligados, cada um com a sua chave
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 65.2
+                    largura: 3.88
+                    altura: 21.8
+                legenda:
+                  - letra: A
+                    html: As chaves de <strong>Recuperação</strong>, <strong>Tutor</strong> e <strong>Vendas</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> a chave salva na hora. Não há botão de salvar.</p>
+          - titulo: Clique em <strong>Testar</strong>
+            onde: CRM › Configurações › IA › Testar
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página dos <strong>Agentes de IA</strong>, onde você testa o agente antes de ele falar com os clientes (veja <a href="guia:agentes-ia/agentes">como começar com os Agentes de IA</a>).</p>
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/1
+                formato: jpg
+                alt: Link Testar na linha do agente Recuperação
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.5
+                    topo: 65.2
+                    largura: 3.88
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: <strong>Testar</strong>.
+          - titulo: Veja o uso do mês
+            onde: CRM › Configurações › IA › Ver uso e limites
+            blocos:
+              - tipo: texto
+                html: <p>A barra ao lado de cada agente mostra quanto ele já usou no mês, como <strong>0 de 250</strong>. Para ver as respostas, os tokens e o WhatsApp usados, clique em <strong>Ver uso e limites</strong> (veja <a href="guia:crm/desenvolvedor">como acompanhar o uso</a>).</p>
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/1
+                formato: jpg
+                alt: Barra de uso 0 de 250 do agente Recuperação e o link Ver uso e limites
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.12
+                    topo: 65.6
+                    largura: 10.5
+                    altura: 3.6
+                  - letra: B
+                    esquerda: 57.88
+                    topo: 90.2
+                    largura: 8.5
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: O uso do mês do agente.
+                  - letra: B
+                    html: <strong>Ver uso e limites</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os agentes que você quer estão ligados e já respondem no CRM.</p>
+  - id: regras
+    rotulo: Outra tarefa
+    titulo: Ajustar as regras de segurança
+    nota: As regras valem para todas as automações e campanhas ao mesmo tempo. Elas protegem o seu número de WhatsApp.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Regras de segurança</strong>
+            onde: Menu › CRM › Configurações › Regras de segurança
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica ao lado de <strong>IA</strong>. Na tela <strong>Automações</strong>, o botão <strong>Regras de segurança</strong> abre o mesmo lugar.</p>
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/2
+                formato: jpg
+                alt: Configurações do CRM com o botão Regras de segurança escolhido e o quadro com as quatro regras
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.38
+                    topo: 31.8
+                    largura: 12.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Regras de segurança</strong>.
+          - titulo: Escolha a <strong>Janela de envio</strong>
+            onde: CRM › Configurações › Regras de segurança › Janela de envio
+            blocos:
+              - tipo: texto
+                html: "<p>É o horário em que as mensagens saem: <strong>9h às 20h</strong>, <strong>8h às 18h</strong> ou <strong>10h às 19h</strong>. Fora dele, a mensagem fica na fila e sai no próximo horário.</p>"
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/2
+                formato: jpg
+                alt: Campo Janela de envio com 9h às 20h escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.62
+                    topo: 55.2
+                    largura: 9.75
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Janela de envio</strong>.
+          - titulo: Escolha o <strong>Teto por pessoa</strong>
+            onde: CRM › Configurações › Regras de segurança › Teto por pessoa
+            blocos:
+              - tipo: texto
+                html: "<p>É o máximo de mensagens que cada pessoa recebe por semana, somando automação e campanha: <strong>2</strong>, <strong>4</strong>, <strong>7</strong> ou <strong>10 a cada 7 dias</strong>.</p>"
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/2
+                formato: jpg
+                alt: Campo Teto por pessoa com 4 a cada 7 dias escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 54.25
+                    topo: 64
+                    largura: 12.12
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Teto por pessoa</strong>.
+          - titulo: Veja as regras fixas
+            onde: CRM › Configurações › Regras de segurança › Opt-out e Prioridade
+            blocos:
+              - tipo: texto
+                html: "<p>Estas duas não mudam. <strong>Opt-out</strong>: quem responde “sair” nunca mais recebe. <strong>Prioridade</strong>: a mesma pessoa nunca recebe duas réguas ao mesmo tempo, e o carrinho vem primeiro.</p>"
+              - tipo: figura
+                imagem: crm-ia-regras-seguranca/2
+                formato: jpg
+                alt: Regras Opt-out, em Automático, e Prioridade, em Carrinho primeiro, e o aviso de que as regras não podem ser desligadas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 56.38
+                    topo: 72.8
+                    largura: 10
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 53.75
+                    topo: 81.6
+                    largura: 12.62
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 7.12
+                    topo: 88
+                    largura: 60.75
+                    altura: 7.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Opt-out</strong>: <strong>Automático</strong>."
+                  - letra: B
+                    html: "<strong>Prioridade</strong>: <strong>Carrinho primeiro</strong>."
+                  - letra: C
+                    html: "O aviso: as regras vêm ligadas e não podem ser desligadas por inteiro."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A escolha salva na hora e já vale para todas as automações e campanhas.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que a mensagem não saiu na hora?
+            html: <p>Ela pode estar fora da <strong>Janela de envio</strong>. Nesse caso, fica na fila e sai quando o horário começar.</p>
+          - pergunta: Posso desligar as regras de segurança?
+            html: <p>Não por inteiro. Sem elas, o envio em massa pode bloquear o seu número. Você só escolhe o horário e o teto.</p>
+          - pergunta: De onde vem a base de conhecimento?
+            html: <p>Ela é criada sozinha a partir dos seus produtos e da Central de Ajuda. Para ensinar o que falta, clique em <strong>Ver as que faltam e ensinar</strong>.</p>
+relacionados:
+  - crm/criar-automacao
+  - crm/campanha-whatsapp
+  - crm/conversas
+  - crm/aparencia-avisos

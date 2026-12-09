@@ -1,0 +1,206 @@
+slug: crm/webhooks-leads
+area: crm
+idioma: pt
+titulo: Como receber leads de outras ferramentas por webhook
+resumo: Receba no CRM os leads do Leadster, RD Station, Zapier, formulários do site e outras ferramentas. Cada webhook tem um link para colar na ferramenta.
+resumo_busca: Em CRM › Configurações › Webhooks, digite o Nome e clique em Criar webhook. Clique em Copiar, cole o link na ferramenta com o método POST e use Enviar lead de teste.
+palavras_chave:
+  - webhook
+  - webhooks
+  - leads
+  - receber leads
+  - integração
+  - leadster
+  - rd station
+  - zapier
+  - n8n
+  - formulário do site
+  - link do webhook
+  - enviar lead de teste
+  - ajustar campos
+  - trocar link
+  - chegou por webhook
+  - utm
+fatos:
+  - Até <b>20</b> webhooks por conta
+  - O lead precisa de <b>telefone ou e-mail</b>
+  - A ferramenta envia pelo método <b>POST</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um webhook, colar o link dele na sua ferramenta e mandar um lead de teste. Depois, vai escolher em qual funil os leads viram negócio.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Acesso à ferramenta que vai mandar os leads, na parte de webhook.
+          - Um funil para receber os leads. <a href="guia:crm/configurar-funil-campos">Veja como criar um funil</a>.
+          - Um celular só de teste, que não seja de um cliente.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Webhooks</strong>
+            onde: Menu › Clientes › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No CRM, clique na aba <strong>Configurações</strong>. Depois, clique em <strong>Webhooks</strong>.</p>
+              - tipo: figura
+                imagem: crm-webhooks-leads/1
+                formato: jpg
+                alt: Configurações do CRM com as partes Canais, IA, Regras de segurança e o link Webhooks
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.12
+                    topo: 20.15
+                    largura: 7.57
+                    altura: 6.44
+                  - letra: B
+                    esquerda: 72.86
+                    topo: 36.85
+                    largura: 6.97
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Configurações</strong>.
+                  - letra: B
+                    html: Link <strong>Webhooks</strong>.
+                claro: true
+          - titulo: Clique em <strong>Criar webhook</strong>
+            onde: CRM › Configurações › Webhooks › Novo webhook
+            blocos:
+              - tipo: texto
+                html: <p>No cartão <strong>Novo webhook</strong>, digite o <strong>Nome</strong> da ferramenta, como Leadster ou Formulário do site. Clique em <strong>Criar webhook</strong>. Crie um por ferramenta. Assim você sabe de onde veio cada lead.</p>
+              - tipo: figura
+                imagem: crm-webhooks-leads/2
+                formato: jpg
+                alt: Tela Webhooks com os cartões Para onde vão os leads e Novo webhook, o campo Nome e o botão Criar webhook
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.71
+                    topo: 70
+                    largura: 50.65
+                    altura: 5.33
+                  - letra: B
+                    esquerda: 58.36
+                    topo: 70
+                    largura: 9.49
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome</strong>.
+                  - letra: B
+                    html: Botão <strong>Criar webhook</strong>.
+                claro: true
+          - titulo: Clique em <strong>Copiar</strong> e cole na ferramenta
+            onde: CRM › Configurações › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>O webhook novo aparece com o <strong>Link do webhook (POST)</strong>. Clique em <strong>Copiar</strong>. Na sua ferramenta, cole o link no campo de webhook e escolha o método <strong>POST</strong>. Vale JSON ou formulário.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Cuidado:</strong> quem tem o link consegue mandar leads. Não tem senha separada. Se o link vazar, clique em <strong>Trocar link</strong>.</p>
+          - titulo: Clique em <strong>Enviar lead de teste</strong>
+            onde: CRM › Configurações › Webhooks
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Celular que recebe o teste</strong>, digite um número com DDD. Clique em <strong>Enviar teste</strong>. O lead aparece em <strong>Últimos leads recebidos</strong> em alguns segundos, marcado como teste.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>O teste é de verdade:</strong> ele cria o contato, abre os negócios e liga as automações. Fica marcado como teste e fora dos relatórios.</p>
+          - titulo: Escolha o funil que recebe os leads
+            onde: CRM › Funil › Editar funil › Regras do funil
+            blocos:
+              - tipo: texto
+                html: <p>O destino não é escolhido na tela de Webhooks. Abra o funil, clique na engrenagem e, em <strong>Negócios entram sozinhos quando…</strong>, marque <strong>Chegou por webhook</strong>. Clique em <strong>Salvar</strong>. <a href="guia:crm/configurar-funil-campos">Veja como editar as regras do funil</a>.</p>
+              - tipo: figura
+                imagem: crm-webhooks-leads/5
+                formato: jpg
+                alt: Seção Regras do funil da tela Editar funil com a regra Negócios entram sozinhos quando… e a opção Chegou por webhook marcada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.57
+                    topo: 22.07
+                    largura: 42.92
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 10.14
+                    topo: 50.57
+                    largura: 18.13
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: Regra <strong>Negócios entram sozinhos quando…</strong>
+                  - letra: B
+                    html: Opção <strong>Chegou por webhook</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Cada lead que a ferramenta mandar vira contato e abre um negócio no funil. O cartão <strong>Para onde vão os leads</strong> mostra os funis que recebem.</p>
+  - id: campos
+    rotulo: Referência
+    titulo: O que a ferramenta pode mandar
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Nomes em português ou em inglês funcionam. O CRM acha os campos sozinho.</p>
+      - tipo: tabela
+        cabecalho:
+          - Dado
+          - Nomes aceitos, por exemplo
+        linhas:
+          - - Nome
+            - <code>nome</code>, <code>name</code>
+          - - Telefone
+            - <code>telefone</code>, <code>phone</code>, <code>whatsapp</code>, <code>celular</code>
+          - - E-mail
+            - <code>email</code>
+          - - Produto
+            - <code>produto</code>, <code>product</code>
+          - - Valor
+            - <code>valor</code>, <code>value</code>
+          - - Origem
+            - <code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>
+      - tipo: aviso
+        estilo: info
+        html: <p><strong>O seu formulário usa outros nomes?</strong> Clique em <strong>Ajustar campos</strong>, escreva o nome do campo como ele chega e clique em <strong>Salvar ajustes</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O lead chegou, mas nenhum negócio foi aberto. Por quê?
+            html: <p>Nenhum funil está marcado com <strong>Chegou por webhook</strong>. O lead vira contato, mas não abre negócio. Marque a opção nas regras do funil. Funil escondido também não recebe.</p>
+          - pergunta: O mesmo lead chegou duas vezes. Duplica?
+            html: <p>Não. O mesmo lead em menos de 10 minutos é ignorado.</p>
+          - pergunta: Como paro de receber de uma ferramenta?
+            html: <p>Clique em <strong>Pausar</strong> no webhook dela. Os leads enviados enquanto ele está pausado são recusados. Para voltar, clique em <strong>Ativar</strong>.</p>
+          - pergunta: O que acontece se eu clicar em Trocar link?
+            html: <p>O link antigo para de funcionar na hora. Você precisa colar o novo na ferramenta.</p>
+          - pergunta: Dá para mover o negócio quando a ferramenta manda um status?
+            html: <p>Dá. No webhook, clique em <strong>Criar automação com este webhook</strong>. Você diz para qual etapa o negócio vai em cada valor.</p>
+relacionados:
+  - crm/configurar-funil-campos
+  - crm/criar-automacao
+  - crm/clientes
+  - crm/funil

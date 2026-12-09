@@ -1,0 +1,286 @@
+slug: crm/conversas
+area: crm
+idioma: pt
+titulo: Como atender seus clientes na aba Conversas
+resumo: Todas as conversas do WhatsApp e do chat ficam em um lugar só. A IA atende, e você assume quando quiser. Veja como responder, anotar e devolver para a IA.
+resumo_busca: Em CRM › Conversas, clique em uma conversa e em Assumir. Escreva e aperte Enter. Use Nota interna para anotar e Devolver à IA quando terminar. Adiar e Fechar ficam em Mais.
+palavras_chave:
+  - conversas
+  - atendimento
+  - whatsapp
+  - assumir
+  - devolver à ia
+  - nota interna
+  - responder cliente
+  - esperando você
+  - janela de 24h
+  - enviar template
+  - nova conversa
+  - adiar
+  - fechar conversa
+  - transferir
+  - resposta rápida
+  - agendar mensagem
+fatos:
+  - Mensagens de até <b>2.000</b> letras
+  - Texto livre no WhatsApp só em <b>24h</b> depois da última mensagem do cliente
+  - Ao assumir, a IA pausa <b>só naquela conversa</b>
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir uma conversa, assumir o atendimento no lugar da IA, responder o cliente e devolver a conversa para a IA.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Pelo menos uma conversa. Elas chegam pelo WhatsApp, pelo checkout e pela área de membros.
+          - Para as conversas do WhatsApp, o seu número conectado. <a href="guia:crm/conectar-whatsapp">Veja como conectar o WhatsApp</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Conversas</strong>
+            onde: Menu › Clientes › CRM › Conversas
+            blocos:
+              - tipo: texto
+                html: <p>A lista da esquerda mostra as conversas abertas. O botão <strong>Esperando você</strong> mostra só as que estão com uma pessoa do time e ainda não foram lidas.</p>
+              - tipo: figura
+                imagem: crm-conversas/1
+                formato: jpg
+                alt: Aba Conversas com os filtros, a lista de conversas, a conversa aberta e a ficha do cliente (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.4
+                    topo: 6.22
+                    largura: 6.36
+                    altura: 6.44
+                  - letra: B
+                    esquerda: 26.16
+                    topo: 25.18
+                    largura: 7.52
+                    altura: 4.89
+                  - letra: C
+                    esquerda: 7.36
+                    topo: 36.4
+                    largura: 9.4
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Conversas</strong>.
+                  - letra: B
+                    html: "Filtro <strong>Status</strong>: <strong>Abertas</strong>, <strong>Adiadas</strong>, <strong>Fechadas</strong> ou <strong>Todas</strong>."
+                  - letra: C
+                    html: Botão <strong>Esperando você</strong>.
+                claro: true
+          - titulo: Clique em uma conversa
+            onde: CRM › Conversas
+            blocos:
+              - tipo: texto
+                html: <p>As mensagens abrem no meio da tela. As do cliente ficam à esquerda. As da IA e do time ficam à direita. No alto, você vê o nome, o canal e quem está atendendo.</p>
+              - tipo: figura
+                imagem: crm-conversas/1
+                formato: jpg
+                alt: Conversa aberta com as mensagens do cliente e da IA e o botão Assumir (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.9
+                    topo: 31.95
+                    largura: 5.58
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 68.87
+                    topo: 31.95
+                    largura: 5.36
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Assumir</strong>.
+                  - letra: B
+                    html: Menu <strong>Mais</strong>.
+                claro: true
+          - titulo: Clique em <strong>Assumir</strong>
+            onde: CRM › Conversas
+            blocos:
+              - tipo: texto
+                html: <p>A IA para de responder nesta conversa e o atendimento passa para você. O selo muda para <strong>Com</strong> e o seu nome. Não aparece confirmação.</p>
+              - tipo: figura
+                imagem: crm-conversas/2
+                formato: jpg
+                alt: Conversa assumida com o selo Com e o nome do atendente e o botão Devolver à IA (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.9
+                    topo: 31.95
+                    largura: 7.58
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Devolver à IA</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> se você só escrever e enviar em uma conversa que está com a IA, ela também passa para você.</p>
+          - titulo: Escreva a resposta e aperte <strong>Enter</strong>
+            onde: CRM › Conversas › Mensagem
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Mensagem</strong>, escreva no campo de baixo. <strong>Enter</strong> envia. <strong>Shift+Enter</strong> quebra a linha. No WhatsApp, o clipe anexa um arquivo.</p>
+              - tipo: figura
+                imagem: crm-conversas/5
+                formato: jpg
+                alt: Campo de mensagem da conversa com as abas Mensagem e Nota interna e o botão Enviar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.6
+                    topo: 82.62
+                    largura: 39.31
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 70.63
+                    topo: 82.62
+                    largura: 3.61
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo da mensagem.
+                  - letra: B
+                    html: Botão <strong>Enviar</strong>.
+                claro: true
+          - titulo: Clique em <strong>Devolver à IA</strong>
+            onde: CRM › Conversas
+            blocos:
+              - tipo: texto
+                html: <p>Quando terminar, clique em <strong>Devolver à IA</strong>. O atendimento manual acaba e a IA volta a responder as próximas mensagens desta conversa.</p>
+              - tipo: figura
+                imagem: crm-conversas/2
+                formato: jpg
+                alt: Alto da conversa com o botão Devolver à IA (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.9
+                    topo: 31.95
+                    largura: 7.58
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Devolver à IA</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O cliente foi atendido e a conversa voltou para a IA.</p>
+  - id: nota
+    rotulo: Outra tarefa
+    titulo: Anote, adie ou feche a conversa
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escreva uma <strong>Nota interna</strong>
+            onde: CRM › Conversas › Nota interna
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Nota interna</strong>, escreva e aperte <strong>Enter</strong>. A nota fica amarela e só o time vê. O cliente não recebe.</p>
+              - tipo: figura
+                imagem: crm-conversas/3
+                formato: jpg
+                alt: Conversa com a aba Nota interna aberta e uma nota amarela entre as mensagens (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.44
+                    topo: 82.84
+                    largura: 6.23
+                    altura: 4.06
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Nota interna</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> uma nota não pode ser editada nem apagada depois.</p>
+          - titulo: Abra o menu <strong>Mais</strong>
+            onde: CRM › Conversas › Mais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Transferir</strong>, escolha um colega. Em <strong>Adiar</strong>, escolha <strong>1 hora</strong>, <strong>4 horas</strong>, <strong>Amanhã às 9h</strong> ou <strong>3 dias</strong>. A conversa adiada volta sozinha para as abertas. Para encerrar, clique em <strong>Fechar</strong>.</p>
+              - tipo: figura
+                imagem: crm-conversas/4
+                formato: jpg
+                alt: Menu Mais da conversa com os grupos Transferir e Adiar e a opção Fechar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.14
+                    topo: 43.73
+                    largura: 14.03
+                    altura: 4.33
+                  - letra: B
+                    esquerda: 60.14
+                    topo: 62.73
+                    largura: 14.03
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Grupo <strong>Adiar</strong>.
+                  - letra: B
+                    html: <strong>Fechar</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> <strong>Fechar</strong> não pede confirmação. A conversa fechada volta para a IA.</p>
+  - id: janela
+    rotulo: Entenda
+    titulo: A janela de 24h do WhatsApp
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>O WhatsApp só deixa enviar texto livre até 24h depois da última mensagem do cliente. Fora desse prazo, a aba <strong>Mensagem</strong> some e fica só a <strong>Nota interna</strong>. Para voltar a falar com a pessoa, clique em <strong>Enviar template</strong>. Um template é uma mensagem aprovada pela Meta.</p>
+      - tipo: aviso
+        estilo: info
+        html: <p><strong>Para puxar assunto:</strong> clique em <strong>Nova conversa</strong>, digite o <strong>Telefone</strong>, escolha o <strong>Template</strong> e clique em <strong>Enviar template</strong>. Aparece <strong>Conversa iniciada.</strong></p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Não vejo o botão Assumir. Por quê?
+            html: <p>Ele aparece em conversa aberta que está com a IA. Se a conversa já está com um colega, use <strong>Mais</strong> e <strong>Transferir</strong>.</p>
+          - pergunta: Como reabro uma conversa fechada?
+            html: <p>Não existe botão de reabrir. A conversa reabre quando você transfere para alguém ou envia um template para o mesmo telefone em <strong>Nova conversa</strong>.</p>
+          - pergunta: Posso agendar uma mensagem?
+            html: <p>Pode. Escreva a mensagem e, em <strong>Agendar para</strong>, escolha <strong>Em 1 hora</strong>, <strong>Amanhã 9h</strong>, <strong>Segunda 9h</strong> ou <strong>Escolher</strong>. O envio só sai entre 9h e 20h e, no WhatsApp, dentro das 24h.</p>
+          - pergunta: Como guardo uma resposta para usar de novo?
+            html: <p>Escreva a mensagem, clique em <strong>Salvar resposta</strong>, dê um <strong>Nome curto</strong> e salve. Depois, digite <strong>/</strong> no campo para abrir a lista.</p>
+          - pergunta: Quem do time vê as conversas?
+            html: <p>Todas as pessoas da conta veem e podem agir em todas as conversas.</p>
+relacionados:
+  - crm/conectar-whatsapp
+  - crm/clientes
+  - crm/pagina-negocio
+  - agentes-ia/agentes

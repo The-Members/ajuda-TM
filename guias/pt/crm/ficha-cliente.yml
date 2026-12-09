@@ -1,0 +1,402 @@
+slug: crm/ficha-cliente
+area: crm
+idioma: pt
+titulo: Como usar a ficha do cliente
+resumo: Abra a ficha de um cliente para ver o que ele já pagou, os negócios dele e os últimos momentos. Dali você também corrige os dados, cria um negócio ou exclui o cliente.
+resumo_busca: "Em CRM › Clientes, abra a Ficha de um cliente: veja o resumo, os negócios e os momentos, edite nome, e-mail e telefone, crie um negócio num funil ou exclua o cliente."
+palavras_chave:
+  - ficha do cliente
+  - ficha
+  - cliente
+  - contato
+  - lead
+  - resumo
+  - já pagou
+  - negócios
+  - últimos momentos
+  - editar cliente
+  - mudar e-mail
+  - mudar telefone
+  - novo negócio
+  - excluir cliente
+  - apagar contato
+  - CRM
+fatos:
+  - Abre ao <b>clicar no cliente</b>
+  - Edita <b>nome, e-mail e telefone</b>
+  - Novo negócio em <b>qualquer funil</b>
+  - Excluir <b>não tem volta</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir a <strong>Ficha</strong> de um cliente e ler o que ela mostra. Depois, vai ver como editar os dados, criar um negócio e excluir o cliente.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Abrir e ler a ficha
+    nota: O destaque laranja mostra onde olhar ou clicar. Os nomes, e-mails e telefones dos prints são dados de exemplo.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique no cliente
+            onde: Menu › CRM › Clientes
+            blocos:
+              - tipo: texto
+                html: <p>Clique em qualquer parte da linha. Para achar alguém mais rápido, use a <strong>Busca</strong>. <a href="guia:crm/clientes">Veja como encontrar um cliente</a>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/1
+                formato: jpg
+                alt: Lista de clientes do CRM com a primeira linha em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.12
+                    topo: 62.6
+                    largura: 90.12
+                    altura: 9.4
+                legenda:
+                  - letra: A
+                    html: A linha do cliente.
+          - titulo: Veja quem é o cliente
+            onde: CRM › Clientes › Ficha
+            blocos:
+              - tipo: texto
+                html: <p>A <strong>Ficha</strong> abre à direita. No topo estão o nome, o telefone e o e-mail. Logo abaixo, o <strong>Momento</strong> mostra a etapa mais recente da jornada, por exemplo <strong>Abandonou o checkout</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/2
+                formato: jpg
+                alt: Ficha do cliente aberta com o nome, o momento, o resumo e um negócio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.75
+                    topo: 14.4
+                    largura: 24.25
+                    altura: 7.6
+                  - letra: B
+                    esquerda: 96.38
+                    topo: 7
+                    largura: 3.5
+                    altura: 5.6
+                  - letra: C
+                    esquerda: 65.88
+                    topo: 23.6
+                    largura: 15.62
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: Nome, telefone e e-mail.
+                  - letra: B
+                    html: O <strong>X</strong> fecha a ficha.
+                  - letra: C
+                    html: O <strong>Momento</strong> do cliente.
+          - titulo: Confira o <strong>Resumo</strong>
+            onde: CRM › Clientes › Ficha › Resumo
+            blocos:
+              - tipo: texto
+                html: <p>Ele mostra quanto o cliente <strong>Já pagou</strong>, os <strong>Produtos comprados</strong> e a <strong>Última interação</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/2
+                formato: jpg
+                alt: Bloco Resumo da ficha com Já pagou, Produtos comprados e Última interação (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.62
+                    topo: 29.6
+                    largura: 33.88
+                    altura: 14.8
+                legenda:
+                  - letra: A
+                    html: O <strong>Resumo</strong>.
+          - titulo: Veja os <strong>Negócios</strong> do cliente
+            onde: CRM › Clientes › Ficha › Negócios
+            blocos:
+              - tipo: texto
+                html: <p>Cada negócio mostra o funil, a etapa e se está <strong>Aberto</strong>. Também traz o <strong>Produto</strong>, o <strong>Valor</strong>, o <strong>Responsável</strong> e as <strong>Tarefas</strong>. Para ver o negócio completo, clique em <strong>Abrir negócio</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/2
+                formato: jpg
+                alt: Um negócio na ficha, no funil Recuperação, com o botão Abrir negócio (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 49.2
+                    largura: 33.38
+                    altura: 18
+                  - letra: B
+                    esquerda: 66.88
+                    topo: 66.8
+                    largura: 8.5
+                    altura: 5
+                legenda:
+                  - letra: A
+                    html: Um negócio do cliente.
+                  - letra: B
+                    html: <strong>Abrir negócio</strong>.
+          - titulo: Role até <strong>Últimos momentos</strong>
+            onde: CRM › Clientes › Ficha › Últimos momentos
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra as últimas etapas da jornada, da mais nova para a mais antiga. Mais abaixo ficam os <strong>Dados</strong> e as <strong>Ações</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/3
+                formato: jpg
+                alt: Ficha rolada até Últimos momentos, Dados e Ações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.62
+                    topo: 58.8
+                    largura: 33.88
+                    altura: 10
+                legenda:
+                  - letra: A
+                    html: <strong>Últimos momentos</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você viu tudo o que a ficha mostra sobre o cliente. Para fechar, clique no <strong>X</strong>.</p>
+  - id: editar
+    rotulo: Outra tarefa
+    titulo: Editar os dados do cliente
+    nota: Use para corrigir o nome, o e-mail ou o telefone.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Editar</strong>
+            onde: CRM › Clientes › Ficha › Dados
+            blocos:
+              - tipo: figura
+                imagem: ficha-cliente/3
+                formato: jpg
+                alt: Botão Editar ao lado do título Dados na ficha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 95.38
+                    topo: 70.6
+                    largura: 3.75
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Corrija o <strong>Nome</strong>, o <strong>E-mail</strong> ou o <strong>Telefone</strong>
+            onde: CRM › Clientes › Ficha › Dados
+            blocos:
+              - tipo: figura
+                imagem: ficha-cliente/4
+                formato: jpg
+                alt: Campos Nome, E-mail e Telefone abertos para edição, com Cancelar e Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 63.4
+                    largura: 33.25
+                    altura: 15.8
+                legenda:
+                  - letra: A
+                    html: Os campos <strong>Nome</strong>, <strong>E-mail</strong> e <strong>Telefone</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: CRM › Clientes › Ficha › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/4
+                formato: jpg
+                alt: Botões Cancelar e Salvar abaixo dos dados do cliente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 78.8
+                    largura: 6.88
+                    altura: 5.6
+                  - letra: B
+                    esquerda: 72.38
+                    topo: 78.8
+                    largura: 5.5
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cancelar</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Os dados novos aparecem na ficha e na lista de clientes.</p>
+  - id: novo-negocio
+    rotulo: Outra tarefa
+    titulo: Criar um negócio para o cliente
+    nota: Um negócio é uma oportunidade de venda ou de atendimento que anda pelas etapas de um funil.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Novo negócio</strong>
+            onde: CRM › Clientes › Ficha › Ações
+            blocos:
+              - tipo: figura
+                imagem: ficha-cliente/3
+                formato: jpg
+                alt: Botão Novo negócio em Ações, no fim da ficha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 89.6
+                    largura: 10
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Novo negócio</strong>.
+          - titulo: Clique no funil do negócio
+            onde: CRM › Clientes › Ficha › Novo negócio
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra todos os funis da conta, como <strong>Pré-vendas</strong>, <strong>Recuperação</strong> e <strong>Vendas</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/5
+                formato: jpg
+                alt: Lista de funis aberta sobre o botão Novo negócio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 65.88
+                    topo: 65.4
+                    largura: 16
+                    altura: 25.2
+                legenda:
+                  - letra: A
+                    html: A lista de funis.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O negócio novo vai para o funil que você escolheu. <a href="guia:crm/funil">Veja como acompanhar os negócios no funil</a>.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Excluir um cliente
+    nota: Excluir não tem volta. Leia a janela com atenção antes de confirmar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Excluir cliente</strong>
+            onde: CRM › Clientes › Ficha › Ações
+            blocos:
+              - tipo: figura
+                imagem: ficha-cliente/3
+                formato: jpg
+                alt: Link Excluir cliente no fim da ficha
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 91.75
+                    topo: 95
+                    largura: 7.38
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir cliente</strong>.
+          - titulo: Leia o que some e o que fica
+            onde: CRM › Clientes › Excluir cliente
+            blocos:
+              - tipo: texto
+                html: <p>Somem o cliente, os dados, os momentos, os negócios, as tarefas e a linha do tempo. Ficam as conversas e as vendas. Se a pessoa voltar, ela entra como cliente novo.</p>
+              - tipo: figura
+                imagem: ficha-cliente/6
+                formato: jpg
+                alt: Janela Excluir cliente com o aviso do que some e do que fica (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.12
+                    topo: 40.8
+                    largura: 28.25
+                    altura: 20.4
+                legenda:
+                  - letra: A
+                    html: O que some e o que fica.
+          - titulo: Digite <strong>excluir</strong> no campo
+            onde: CRM › Clientes › Excluir cliente
+            blocos:
+              - tipo: texto
+                html: <p>O botão de confirmar só funciona depois disso.</p>
+              - tipo: figura
+                imagem: ficha-cliente/6
+                formato: jpg
+                alt: Campo para digitar excluir na janela Excluir cliente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.38
+                    topo: 64.2
+                    largura: 27.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo de confirmação.
+          - titulo: Clique em <strong>Excluir cliente e o negócio</strong>
+            onde: CRM › Clientes › Excluir cliente
+            blocos:
+              - tipo: texto
+                html: <p>Esse é o nome do botão quando o cliente tem um negócio. Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: ficha-cliente/6
+                formato: jpg
+                alt: Botões Cancelar e Excluir cliente e o negócio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 41.5
+                    topo: 71.2
+                    largura: 8.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 49.62
+                    topo: 71.2
+                    largura: 16.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cancelar</strong>.
+                  - letra: B
+                    html: <strong>Excluir cliente e o negócio</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O cliente sai do CRM. A exclusão fica registrada na <a href="guia:crm/auditoria">Auditoria</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O que quer dizer o Momento?
+            html: <p>É a etapa mais recente da jornada do cliente, como <strong>Novo interesse</strong> ou <strong>Comprou</strong>. Ele muda sozinho. <a href="guia:crm/clientes">Veja como filtrar os clientes pelo momento</a>.</p>
+          - pergunta: Excluir o cliente apaga as conversas e as vendas?
+            html: <p>Não. As conversas e as vendas ficam. Saem o cliente, os dados, os momentos, os negócios, as tarefas e a linha do tempo.</p>
+          - pergunta: Como sei quem excluiu um cliente?
+            html: <p>Abra <strong>Configurações › Auditoria</strong>. <a href="guia:crm/auditoria">Veja como usar a Auditoria</a>.</p>
+relacionados:
+  - crm/clientes
+  - crm/funil
+  - crm/auditoria
+  - crm/importar-exportar-clientes

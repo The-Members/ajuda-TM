@@ -1,0 +1,239 @@
+slug: crm/relatorios
+area: crm
+idioma: pt
+titulo: Como ler os relatórios do CRM e definir a meta do mês
+resumo: Cada funil tem um painel com a receita ganha, o que está em aberto, a conversão por etapa e os motivos de perda. Defina uma meta e veja quanto falta.
+resumo_busca: Em CRM › Relatórios, escolha o funil e o Período. Veja Receita ganha, Em aberto, Conversão etapa a etapa, Ranking por dono e Motivos de perda. Clique em Definir meta.
+palavras_chave:
+  - relatórios
+  - relatório do crm
+  - receita ganha
+  - em aberto
+  - previsão ponderada
+  - sla
+  - conversão etapa a etapa
+  - meta do mês
+  - definir meta
+  - ranking por dono
+  - motivos de perda
+  - recuperação por origem
+  - período
+fatos:
+  - <b>1</b> painel por funil
+  - Períodos de <b>7, 30 ou 90 dias</b> ou <b>este mês</b>
+  - A meta é <b>mensal</b>, em reais
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai abrir os <strong>Relatórios</strong>, escolher um funil e um período e ler os números. Depois, vai definir a meta do mês do funil.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um funil com negócios. <a href="guia:crm/funil">Veja como criar negócios</a>.
+          - O valor que o funil precisa ganhar por mês, se quiser usar a meta.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Relatórios</strong>
+            onde: Menu › Clientes › CRM › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>Clique na aba <strong>Relatórios</strong>. Clique no nome do funil que você quer ver. Em <strong>Período</strong>, escolha o tempo. A tela já abre em <strong>Últimos 30 dias</strong>.</p>
+              - tipo: figura
+                imagem: crm-relatorios/1
+                formato: jpg
+                alt: Aba Relatórios com os botões de funil, a lista Período e os cartões Receita ganha, Em aberto e Previsão ponderada (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 38.66
+                    topo: 20.15
+                    largura: 5.49
+                    altura: 6.44
+                  - letra: B
+                    esquerda: 32.25
+                    topo: 36.85
+                    largura: 5.18
+                    altura: 4.89
+                  - letra: C
+                    esquerda: 86.7
+                    topo: 28.38
+                    largura: 10.31
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Relatórios</strong>.
+                  - letra: B
+                    html: Os funis. Clique para trocar.
+                  - letra: C
+                    html: Lista <strong>Período</strong>.
+                claro: true
+          - titulo: Leia os cartões do alto
+            onde: CRM › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p><strong>Receita ganha</strong> soma os negócios ganhos no período e compara com o período anterior. <strong>Em aberto</strong> mostra o que ainda está no funil.</p>
+              - tipo: figura
+                imagem: crm-relatorios/1
+                formato: jpg
+                alt: Cartões Receita ganha, Em aberto, Previsão ponderada e % dentro do SLA (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.43
+                    topo: 44.3
+                    largura: 20.38
+                    altura: 3.17
+                  - letra: B
+                    esquerda: 30.31
+                    topo: 44.3
+                    largura: 20.38
+                    altura: 3.17
+                  - letra: C
+                    esquerda: 53.19
+                    topo: 44.3
+                    largura: 20.38
+                    altura: 3.17
+                legenda:
+                  - letra: A
+                    html: <strong>Receita ganha</strong>.
+                  - letra: B
+                    html: <strong>Em aberto</strong>.
+                  - letra: C
+                    html: "<strong>Previsão ponderada</strong>: o valor de cada negócio vezes a chance da etapa."
+                claro: true
+          - titulo: Veja a <strong>Conversão etapa a etapa</strong>
+            onde: CRM › Relatórios › Conversão etapa a etapa
+            blocos:
+              - tipo: texto
+                html: <p>Cada barra mostra quantos negócios chegaram até aquela etapa. A coluna da direita é a passagem de uma etapa para a seguinte. Uma queda grande mostra onde os negócios travam.</p>
+              - tipo: figura
+                imagem: crm-relatorios/2
+                formato: jpg
+                alt: Blocos Conversão etapa a etapa e Receita ganha por semana (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.71
+                    topo: 30.8
+                    largura: 12.46
+                    altura: 3.83
+                  - letra: B
+                    esquerda: 7.71
+                    topo: 60.41
+                    largura: 13.06
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: <strong>Conversão etapa a etapa</strong>.
+                  - letra: B
+                    html: "<strong>Receita ganha por semana</strong>: as últimas 12 semanas."
+                claro: true
+          - titulo: Veja quem vendeu e por que perdeu
+            onde: CRM › Relatórios › Ranking por dono
+            blocos:
+              - tipo: texto
+                html: <p><strong>Ranking por dono</strong> mostra quem ganhou mais no mês. <strong>Motivos de perda</strong> mostra por que os negócios foram perdidos no período.</p>
+              - tipo: figura
+                imagem: crm-relatorios/3
+                formato: jpg
+                alt: Blocos Meta do mês, Ranking por dono e Motivos de perda (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.71
+                    topo: 80.46
+                    largura: 8.87
+                    altura: 3.83
+                  - letra: B
+                    esquerda: 53.47
+                    topo: 80.46
+                    largura: 8.81
+                    altura: 3.83
+                legenda:
+                  - letra: A
+                    html: <strong>Ranking por dono</strong>.
+                  - letra: B
+                    html: <strong>Motivos de perda</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você sabe quanto o funil ganhou, onde os negócios travam e por que são perdidos.</p>
+  - id: meta
+    rotulo: Outra tarefa
+    titulo: Defina a meta do mês
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Definir meta</strong>
+            onde: CRM › Relatórios › Meta do mês
+            blocos:
+              - tipo: texto
+                html: <p>No bloco <strong>Meta do mês</strong>, clique em <strong>Definir meta</strong>. Em <strong>Meta mensal (R$)</strong>, digite o valor e clique em <strong>Salvar meta</strong>. Aparece <strong>Meta salva.</strong></p>
+              - tipo: figura
+                imagem: crm-relatorios/4
+                formato: jpg
+                alt: Janela Meta do mês com o campo Meta mensal (R$) e os botões Cancelar e Salvar meta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.49
+                    topo: 49.78
+                    largura: 29.03
+                    altura: 5.78
+                  - letra: B
+                    esquerda: 56.23
+                    topo: 57.89
+                    largura: 8.28
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Meta mensal (R$)</strong>.
+                  - letra: B
+                    html: Botão <strong>Salvar meta</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> para tirar a meta, clique em <strong>Mudar meta</strong>, deixe o campo vazio e salve.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O bloco mostra quanto falta, a parte da meta já feita e o ritmo necessário por dia.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O meu funil não mostra receita nem meta. Por quê?
+            html: <p>O painel nasce junto com o funil. Funil de venda mostra receita, previsão e meta. Os outros, como Suporte, mostram quantidade. Recuperação mostra a taxa por origem.</p>
+          - pergunta: O Ranking por dono segue o período que escolhi?
+            html: <p>Não. O ranking é sempre do mês atual.</p>
+          - pergunta: O que é % dentro do SLA?
+            html: <p>É a parte dos negócios em que alguém do time falou com a pessoa dentro do prazo. O cartão só aparece se o <strong>SLA de primeiro contato</strong> está ligado no funil.</p>
+          - pergunta: Dá para exportar o relatório?
+            html: <p>Não. O relatório é só para consulta na tela.</p>
+relacionados:
+  - crm/funil
+  - crm/configurar-funil-campos
+  - agentes-ia/desempenho

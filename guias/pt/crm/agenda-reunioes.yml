@@ -1,0 +1,146 @@
+slug: crm/agenda-reunioes
+area: crm
+idioma: pt
+titulo: Como conectar sua agenda e o Zoom ao CRM
+resumo: Conecte o seu Google Agenda e o seu Zoom para receber as calls marcadas pela IA nos seus horários livres.
+resumo_busca: Em CRM › Configurações › Agenda e reuniões, clique em Conectar no Google Agenda e no Zoom para receber as calls do SDR.
+palavras_chave:
+  - agenda
+  - agenda e reuniões
+  - Google Agenda
+  - Google Calendar
+  - Google Meet
+  - Zoom
+  - calls
+  - reunião
+  - SDR
+  - marcar reunião
+  - horários livres
+  - conectar agenda
+fatos:
+  - "<b>2</b> contas: Google Agenda e Zoom"
+  - Cada pessoa conecta <b>a própria</b>
+  - A IA só usa seus <b>horários livres</b>
+  - Separada da agenda da <b>Mentoria</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai conectar o seu <strong>Google Agenda</strong> e o seu <strong>Zoom</strong> ao CRM. Assim, a IA marca calls com seus clientes só nos horários em que você está livre.</p>
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong> do CRM
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>CRM</strong>. Depois, clique na aba <strong>Configurações</strong>.</p>
+              - tipo: figura
+                imagem: crm-agenda-reunioes/1
+                formato: jpg
+                alt: Página Configurações do CRM com a aba Configurações e a fileira de botões das seções
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Agenda e reuniões</strong>
+            onde: CRM › Configurações › Agenda e reuniões
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica na fileira do topo. A página <strong>Agenda e reuniões</strong> abre.</p>
+              - tipo: figura
+                imagem: crm-agenda-reunioes/1
+                formato: jpg
+                alt: Botão Agenda e reuniões na fileira de botões das Configurações do CRM
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 46.4
+                    largura: 11.62
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Agenda e reuniões</strong>.
+          - titulo: Clique em <strong>Conectar</strong> no <strong>Google Agenda</strong>
+            onde: CRM › Configurações › Agenda e reuniões › Google Agenda
+            blocos:
+              - tipo: texto
+                html: <p>A IA só oferece horários livres da sua agenda. Cada call marcada entra nela, com o link do Google Meet.</p>
+              - tipo: figura
+                imagem: crm-agenda-reunioes/2
+                formato: jpg
+                alt: Página Agenda e reuniões com o Google Agenda e o Zoom, cada um com o botão Conectar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.5
+                    topo: 48.6
+                    largura: 7.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar</strong> o Google Agenda.
+          - titulo: Entre na sua conta Google e permita o acesso
+            onde: Tela do Google
+            blocos:
+              - tipo: texto
+                html: <p>Escolha a conta Google da sua agenda e confirme o acesso. Depois, você volta sozinho para a página <strong>Agenda e reuniões</strong>.</p>
+          - titulo: Se usar Zoom, clique em <strong>Conectar</strong> no <strong>Zoom</strong>
+            onde: CRM › Configurações › Agenda e reuniões › Zoom
+            blocos:
+              - tipo: texto
+                html: <p>Assim, as calls ganham um link do Zoom, criado na sua conta. Entre no Zoom e permita o acesso, como no Google.</p>
+              - tipo: figura
+                imagem: crm-agenda-reunioes/2
+                formato: jpg
+                alt: Botão Conectar do Zoom na página Agenda e reuniões
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 58.5
+                    topo: 59.2
+                    largura: 7.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar</strong> o Zoom.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Sua agenda está conectada. As calls marcadas pela IA entram nela, nos seus horários livres.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem recebe as calls marcadas pela IA?
+            html: <p>Quem configura o SDR escolhe quem atende as calls. O SDR é o agente de IA que conversa com o cliente e marca a call (veja <a href="guia:agentes-ia/criar-sdr">como criar um SDR</a>). Enquanto ninguém escolher você, a página mostra <strong>Você ainda não atende calls de nenhum SDR.</strong></p>
+          - pergunta: Cada pessoa do time precisa conectar a própria agenda?
+            html: <p>Sim. Cada pessoa entra no CRM com o próprio acesso e conecta as próprias contas nesta página.</p>
+          - pergunta: Já conectei o Google na Mentoria. Preciso conectar de novo?
+            html: <p>Sim. A conexão da Mentoria é separada desta. Para a Mentoria, veja <a href="guia:plataformas/conectar-google-calendar">como conectar o Google Calendar</a>.</p>
+relacionados:
+  - agentes-ia/criar-sdr
+  - crm/configuracoes
+  - crm/conectar-whatsapp
+  - plataformas/conectar-google-calendar

@@ -1,0 +1,597 @@
+slug: crm/automacoes-recuperar-vendas
+area: crm
+idioma: pt
+titulo: Como recuperar vendas com as automações do CRM
+resumo: Mande mensagens automáticas pelo WhatsApp para quem abandonou o carrinho, não pagou o Pix ou o boleto, ou teve o pagamento recusado.
+resumo_busca: Em CRM › Automações › Antes da compra, ajuste e ligue as réguas de Carrinho abandonado, Pix não pago, Boleto não pago e Pagamento recusado, uma por produto. Veja também o histórico e como excluir uma régua.
+palavras_chave:
+  - carrinho abandonado
+  - recuperar carrinho
+  - recuperar vendas
+  - recuperação de vendas
+  - pix não pago
+  - pix gerado
+  - boleto não pago
+  - boleto emitido
+  - pagamento recusado
+  - pagamento falhou
+  - cartão recusado
+  - régua
+  - réguas
+  - construtor
+  - tempo de espera
+  - histórico de execuções
+  - automações
+  - WhatsApp
+  - CRM
+fatos:
+  - "<b>4</b> automações: carrinho, Pix, boleto e pagamento recusado"
+  - <b>Uma régua</b> por produto
+  - A régua para sozinha quando a pessoa <b>compra</b>
+  - <b>Ativar</b> e <b>Pausar</b> salvam na hora
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ajustar e ligar as mensagens que o CRM manda para quem quase comprou. Elas saem pelo WhatsApp e param assim que a pessoa paga.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Entenda as réguas
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Cada automação tem uma <strong>régua</strong> por produto: uma sequência de mensagens com tempos de espera entre elas. São quatro automações:</p>"
+      - tipo: pilares
+        itens:
+          - titulo: Carrinho abandonado
+            html: <p>Quem chegou no checkout e não pagou.</p>
+          - titulo: Pix não pago
+            html: <p>Pix gerado e ainda sem pagamento.</p>
+          - titulo: Boleto não pago
+            html: <p>Boleto emitido e ainda sem pagamento.</p>
+          - titulo: Pagamento recusado
+            html: <p>Cartão negado ou pagamento vencido. A tela dela se chama <strong>Pagamento falhou</strong>.</p>
+      - tipo: texto
+        html: <p>Uma régua funciona assim:</p>
+      - tipo: sequencia
+        itens:
+          - A pessoa abandona a compra (o <strong>gatilho</strong>).
+          - O CRM espera um tempo, por exemplo <strong>20 minutos</strong>.
+          - "Ele confere: <strong>A pessoa comprou?</strong>"
+          - <strong>Se sim</strong>, a régua acaba. <strong>Se não</strong>, ele manda uma mensagem.
+          - "A régua repete: espera mais, confere de novo e manda a próxima mensagem."
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto vendido pelo checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - 'Opcional: o seu número de WhatsApp conectado, para usar os seus próprios textos. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Ajustar e ligar a régua de um produto
+    nota: O destaque laranja mostra onde olhar ou clicar. O exemplo usa o <strong>Carrinho abandonado</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> ao lado de <strong>Carrinho abandonado</strong>
+            onde: Menu › CRM › Automações › Antes da compra
+            blocos:
+              - tipo: texto
+                html: <p>As quatro automações ficam no topo do grupo <strong>Antes da compra</strong>. A chave à esquerda liga ou desliga a automação para todos os produtos e salva na hora.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/1
+                formato: jpg
+                alt: Grupo Antes da compra com Carrinho abandonado, Pix não pago, Boleto não pago e Pagamento recusado, cada um com uma chave e o link Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 12.4
+                    largura: 90.38
+                    altura: 32.8
+                  - letra: B
+                    esquerda: 8.62
+                    topo: 15.2
+                    largura: 3.88
+                    altura: 4
+                  - letra: C
+                    esquerda: 89.88
+                    topo: 15.2
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: As quatro automações de recuperação.
+                  - letra: B
+                    html: A chave da automação.
+                  - letra: C
+                    html: <strong>Configurar</strong>.
+          - titulo: Encontre o produto na lista
+            onde: CRM › Automações › Recuperar carrinho
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é a régua de um produto. A coluna <strong>Status</strong> mostra se ela está <strong>Ligada</strong> ou <strong>Desligada</strong>.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/2
+                formato: jpg
+                alt: Tela Recuperar carrinho com a lista de réguas por produto, o status e o botão Ações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 82.4
+                    largura: 24.5
+                    altura: 6.4
+                  - letra: B
+                    esquerda: 45.25
+                    topo: 83.4
+                    largura: 5.12
+                    altura: 4.4
+                  - letra: C
+                    esquerda: 88.25
+                    topo: 82.8
+                    largura: 7.75
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: O produto da régua.
+                  - letra: B
+                    html: O status.
+                  - letra: C
+                    html: <strong>Ações</strong>.
+          - titulo: Clique em <strong>Ações</strong> e depois em <strong>Editar</strong>
+            onde: CRM › Automações › Recuperar carrinho › Ações › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Abre o <strong>Construtor</strong>, a tela da régua. Clicar no nome do produto também abre.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/3
+                formato: jpg
+                alt: Menu Ações aberto com Ativar, Editar, Histórico e Excluir (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 77
+                    largura: 15.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Confira o <strong>Produto no checkout</strong>
+            onde: CRM › Automações › Recuperar carrinho › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>É o produto que inicia a régua. Para trocar, clique na caixa e escolha outro. O <strong>Gatilho</strong> já vem certo para cada automação.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/4
+                formato: jpg
+                alt: Construtor da régua com o Produto no checkout, o Gatilho Carrinho abandonado e os botões Cancelar e Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.25
+                    topo: 58.6
+                    largura: 37.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 31.75
+                    topo: 73.8
+                    largura: 41
+                    altura: 10.8
+                legenda:
+                  - letra: A
+                    html: <strong>Produto no checkout</strong>.
+                  - letra: B
+                    html: "O <strong>Gatilho</strong>: <strong>Carrinho abandonado</strong>."
+          - titulo: Role a tela e veja as etapas
+            onde: CRM › Automações › Recuperar carrinho › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>As etapas já vêm prontas. Cada <strong>Esperar</strong> é seguido da pergunta <strong>A pessoa comprou?</strong> e de dois caminhos.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/5
+                formato: jpg
+                alt: "Etapas da régua: Esperar 20 minutos, Condição A pessoa comprou?, Se sim Encerrar automação e Se não Enviar mensagem"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.25
+                    topo: 16.8
+                    largura: 45.88
+                    altura: 10.4
+                  - letra: B
+                    esquerda: 29.25
+                    topo: 29.8
+                    largura: 45.88
+                    altura: 10.4
+                  - letra: C
+                    esquerda: 29.25
+                    topo: 41.8
+                    largura: 22.88
+                    altura: 11.8
+                  - letra: D
+                    esquerda: 52.25
+                    topo: 41.8
+                    largura: 22.88
+                    altura: 11.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Esperar</strong>: o tempo até a próxima etapa."
+                  - letra: B
+                    html: <strong>A pessoa comprou?</strong>
+                  - letra: C
+                    html: "<strong>Se sim</strong>: <strong>Encerrar automação</strong>."
+                  - letra: D
+                    html: "<strong>Se não</strong>: <strong>Enviar mensagem</strong>."
+          - titulo: Clique em <strong>Configurar</strong> no <strong>Esperar</strong> que quer mudar
+            onde: CRM › Automações › Recuperar carrinho › Construtor › Esperar
+            blocos:
+              - tipo: texto
+                html: <p>Abre a janela <strong>Configurar etapa</strong>.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/5
+                formato: jpg
+                alt: Link Configurar na etapa Esperar 20 minutos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 68.38
+                    topo: 20
+                    largura: 5.5
+                    altura: 3.8
+                legenda:
+                  - letra: A
+                    html: <strong>Configurar</strong>.
+          - titulo: Mude o <strong>Tempo de espera</strong> e clique em <strong>Salvar etapa</strong>
+            onde: CRM › Automações › Construtor › Configurar etapa
+            blocos:
+              - tipo: texto
+                html: "<p>Digite o número e escolha a unidade: <strong>minutos</strong>, <strong>horas</strong>, <strong>dias</strong> e outras.</p>"
+              - tipo: figura
+                imagem: crm-recuperar-vendas/6
+                formato: jpg
+                alt: Janela Configurar etapa com o Tempo de espera 20 minutos e o botão Salvar etapa
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 20
+                    largura: 37.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 89
+                    topo: 92.2
+                    largura: 9.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: "<strong>Tempo de espera</strong>: número e unidade."
+                  - letra: B
+                    html: <strong>Salvar etapa</strong>.
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no rodapé. Ao lado, <strong>Etapas configuradas</strong> mostra quantas etapas estão prontas. <strong>Cancelar</strong> desfaz o que você mudou.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/4
+                formato: jpg
+                alt: Rodapé do Construtor com Etapas configuradas 17/17 e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.75
+                    topo: 94
+                    largura: 14.5
+                    altura: 4
+                  - letra: B
+                    esquerda: 76.12
+                    topo: 92.8
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Etapas configuradas</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+          - titulo: Volte para a lista e clique em <strong>Ações</strong> › <strong>Ativar</strong>
+            onde: CRM › Automações › Recuperar carrinho › Ações › Ativar
+            blocos:
+              - tipo: texto
+                html: <p>Se a régua já estiver ligada, o menu mostra <strong>Pausar</strong> no lugar. A mudança salva na hora.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/3
+                formato: jpg
+                alt: Opção Ativar no menu Ações de uma régua desligada (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 72.6
+                    largura: 15.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A régua aparece como <strong>Ligada</strong>. Quem abandonar a compra desse produto começa a receber as mensagens.</p>
+  - id: nova
+    rotulo: Outra tarefa
+    titulo: Criar a régua de outro produto
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Nova automação</strong>
+            onde: CRM › Automações › Recuperar carrinho › Nova automação
+            blocos:
+              - tipo: texto
+                html: <p>O CRM cria uma régua nova, com as etapas prontas e ainda sem produto. Na lista, ela aparece como <strong>Produto não definido</strong>.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/2
+                formato: jpg
+                alt: Botão Nova automação na tela Recuperar carrinho
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.38
+                    topo: 34.2
+                    largura: 12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+          - titulo: Escolha o produto e clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor › Produto no checkout
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o produto na caixa <strong>Produto no checkout</strong>. Depois ligue a régua em <strong>Ações</strong> › <strong>Ativar</strong>.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/4
+                formato: jpg
+                alt: Caixa Produto no checkout e botão Salvar no Construtor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.25
+                    topo: 58.6
+                    largura: 37.88
+                    altura: 7
+                  - letra: B
+                    esquerda: 76.12
+                    topo: 92.8
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Produto no checkout</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O novo produto tem a sua própria régua.</p>
+  - id: outros-tipos
+    rotulo: Outra tarefa
+    titulo: Fazer o mesmo para Pix, boleto e pagamento recusado
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> na automação que quer
+            onde: CRM › Automações › Antes da compra
+            blocos:
+              - tipo: texto
+                html: <p>O exemplo usa <strong>Pix não pago</strong>. <strong>Boleto não pago</strong> e <strong>Pagamento recusado</strong> ficam logo abaixo.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/1
+                formato: jpg
+                alt: Link Configurar na linha Pix não pago
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.88
+                    topo: 23.2
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Configurar</strong> em <strong>Pix não pago</strong>.
+          - titulo: Repita os passos para cada produto
+            onde: CRM › Automações › Pix não pago
+            blocos:
+              - tipo: texto
+                html: "<p>A tela é igual à do carrinho: <strong>Nova automação</strong>, a lista por produto e o botão <strong>Ações</strong>.</p>"
+              - tipo: figura
+                imagem: crm-recuperar-vendas/7
+                formato: jpg
+                alt: Tela Pix não pago com a lista de réguas por produto (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 18.2
+                    largura: 16.38
+                    altura: 7.4
+                  - letra: B
+                    esquerda: 88.25
+                    topo: 67
+                    largura: 7.75
+                    altura: 5.8
+                legenda:
+                  - letra: A
+                    html: "O nome da automação: <strong>Pix não pago</strong>."
+                  - letra: B
+                    html: <strong>Ações</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> As quatro automações estão ajustadas para os seus produtos.</p>
+  - id: historico
+    rotulo: Outra tarefa
+    titulo: Ver quem entrou na régua
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ações</strong> › <strong>Histórico</strong>
+            onde: CRM › Automações › Recuperar carrinho › Ações › Histórico
+            blocos:
+              - tipo: figura
+                imagem: crm-recuperar-vendas/3
+                formato: jpg
+                alt: Opção Histórico no menu Ações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 81.6
+                    largura: 15.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Histórico</strong>.
+          - titulo: Use os filtros para achar uma pessoa
+            onde: CRM › Automações › Histórico
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é uma pessoa que entrou na régua. Busque por nome, telefone ou e-mail. Filtre por <strong>Status</strong> (<strong>Aguardando</strong>, <strong>Concluída</strong>, <strong>Parada</strong>) ou por <strong>Resultado</strong>, como <strong>Comprou</strong> ou <strong>Falha no envio</strong>.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/8
+                formato: jpg
+                alt: Tela Histórico com os filtros Busca, Status, Resultado, De e Até e a lista de execuções vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.38
+                    topo: 48.8
+                    largura: 43.88
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 52.12
+                    topo: 48.8
+                    largura: 43.88
+                    altura: 6.6
+                  - letra: C
+                    esquerda: 8.38
+                    topo: 57.8
+                    largura: 43.88
+                    altura: 6.6
+                  - letra: D
+                    esquerda: 7.12
+                    topo: 76
+                    largura: 90.12
+                    altura: 15.4
+                legenda:
+                  - letra: A
+                    html: <strong>Busca</strong>.
+                  - letra: B
+                    html: <strong>Status</strong>.
+                  - letra: C
+                    html: <strong>Resultado</strong>.
+                  - letra: D
+                    html: A lista. Vazia, ela mostra <strong>Ainda não há execuções neste fluxo.</strong>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Você vê quem recebeu as mensagens e quem comprou.</p>
+  - id: excluir
+    rotulo: Outra tarefa
+    titulo: Excluir uma régua
+    nota: Se quiser só parar os envios, use <strong>Ações</strong> › <strong>Pausar</strong>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Ações</strong> › <strong>Excluir</strong>
+            onde: CRM › Automações › Recuperar carrinho › Ações › Excluir
+            blocos:
+              - tipo: figura
+                imagem: crm-recuperar-vendas/3
+                formato: jpg
+                alt: Opção Excluir no menu Ações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 86
+                    largura: 15.88
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: <strong>Excluir</strong>.
+          - titulo: Clique em <strong>Excluir</strong> para confirmar
+            onde: CRM › Automações › Excluir automação
+            blocos:
+              - tipo: texto
+                html: <p><strong>Cancelar</strong> fecha a janela sem excluir.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/9
+                formato: jpg
+                alt: Janela Excluir automação com os botões Cancelar e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 83.62
+                    topo: 92.2
+                    largura: 8.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 91.75
+                    topo: 92.2
+                    largura: 6.88
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Cancelar</strong>.
+                  - letra: B
+                    html: <strong>Excluir</strong>.
+      - tipo: aviso
+        estilo: warn
+        html: <p>Não dá para desfazer. O histórico da régua também é apagado.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A régua sai da lista.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso mudar o texto das mensagens?
+            html: <p>Enquanto as mensagens saem pelo número da TheMembers, elas usam textos prontos. Para usar os seus textos, conecte o seu WhatsApp (<a href="guia:crm/conectar-whatsapp">veja como</a>). Os tempos de espera você muda sempre.</p>
+          - pergunta: O que é a janela “Faltam configurações”?
+            html: <p>Ela aparece ao clicar em <strong>Salvar</strong> quando alguma etapa não está pronta. Clique em <strong>Voltar</strong> para completar, ou em <strong>Salvar mesmo assim</strong>.</p>
+          - pergunta: Qual a diferença para o Recovery AI?
+            html: <p>As réguas mandam mensagens prontas em tempos fixos. O Recovery AI, em <strong>Vendas › Ferramentas</strong>, usa uma IA que conversa com a pessoa. <a href="guia:vendas/recovery-ai">Veja como ligar o Recovery AI</a>.</p>
+          - pergunta: Que outras formas de recuperar uma venda existem?
+            html: <p>Ofereça um preço menor ou um cupom pelas automações <a href="guia:crm/automacoes-oferta-cupom">Oferta menor e Cupom de urgência</a>. Mande e-mails ou SMS por outra ferramenta com um <a href="guia:vendas/webhooks-checkout">webhook do checkout</a> ou pelo <a href="guia:vendas/activecampaign-utmify">ActiveCampaign</a>. Na plataforma, ofereça uma entrada grátis com um <a href="guia:plataformas/convites">convite</a>, crie um <a href="guia:plataformas/funil-anuncios">funil de anúncios</a> ou mostre <a href="guia:plataformas/conteudo-gratuito-botao-compra">conteúdo bloqueado com botão de compra</a>. E aceite cartão, Pix e boleto (<a href="guia:produtos/checkout-pagamento">veja as formas de pagamento</a>).</p>
+relacionados:
+  - crm/automacoes-oferta-cupom
+  - crm/criar-automacao
+  - vendas/recovery-ai
+  - crm/conectar-whatsapp

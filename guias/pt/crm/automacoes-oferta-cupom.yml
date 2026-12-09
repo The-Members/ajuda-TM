@@ -1,0 +1,397 @@
+slug: crm/automacoes-oferta-cupom
+area: crm
+idioma: pt
+titulo: Como recuperar vendas com uma oferta menor ou um cupom
+resumo: Mande pelo WhatsApp uma oferta mais barata ou um cupom com prazo para quem abandonou a compra.
+resumo_busca: "Em CRM › Automações › Antes da compra, configure as réguas de Oferta menor e Cupom de urgência: escolha o produto do checkout, a oferta ou o cupom, salve e ligue a régua."
+palavras_chave:
+  - oferta menor
+  - downsell
+  - down sell
+  - oferta mais barata
+  - cupom de urgência
+  - enviar um cupom
+  - cupom de desconto
+  - urgência
+  - indecisos
+  - carrinho abandonado
+  - recuperar vendas
+  - régua
+  - construtor
+  - destino
+  - automações
+  - WhatsApp
+  - CRM
+fatos:
+  - "<b>2</b> automações: oferta menor e cupom de urgência"
+  - <b>Uma régua</b> por produto do checkout
+  - Nome e preço da oferta vêm da <b>TheBank</b> na hora do envio
+  - A régua para sozinha quando a pessoa <b>compra</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai preparar uma mensagem automática para quem quase comprou. Ela oferece um produto mais barato ou um cupom de desconto, pelo WhatsApp.</p>
+  - id: entenda
+    rotulo: Entenda
+    titulo: Entenda as duas automações
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>As duas ficam no grupo <strong>Antes da compra</strong>, logo abaixo das automações de <a href="guia:crm/automacoes-recuperar-vendas">carrinho abandonado, Pix e boleto</a>.</p>
+      - tipo: pilares
+        itens:
+          - titulo: Oferta menor
+            html: <p>Uma oferta menor para quem hesitou. A tela dela se chama <strong>Recuperar com uma oferta menor</strong>.</p>
+          - titulo: Cupom de urgência
+            html: <p>Último empurrão com prazo. A tela dela se chama <strong>Enviar um cupom</strong>.</p>
+      - tipo: texto
+        html: "<p>Cada uma tem uma <strong>régua</strong> por produto: o CRM espera um tempo, confere se a pessoa comprou e, se não comprou, manda a mensagem.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um produto vendido pelo checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - 'Para a oferta menor: o produto ou a oferta mais barata que você quer mandar. <a href="guia:produtos/ofertas">Veja como criar uma oferta</a>.'
+          - 'Para o cupom: um cupom de desconto criado. <a href="guia:vendas/cupons">Veja como criar um cupom</a>.'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Recuperar com uma oferta menor
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> ao lado de <strong>Oferta menor</strong>
+            onde: Menu › CRM › Automações › Antes da compra
+            blocos:
+              - tipo: texto
+                html: <p>Enquanto nenhuma régua tem produto, a linha mostra <strong>Desligada · falta escolher produto</strong> e a chave não funciona.</p>
+              - tipo: figura
+                imagem: crm-recuperar-vendas/1
+                formato: jpg
+                alt: Grupo Antes da compra com a linha Oferta menor, o status Desligada · falta escolher produto e o link Configurar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 44.6
+                    largura: 90.38
+                    altura: 9.4
+                  - letra: B
+                    esquerda: 73
+                    topo: 47.4
+                    largura: 16.88
+                    altura: 4
+                  - letra: C
+                    esquerda: 89.88
+                    topo: 47.2
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Oferta menor</strong>.
+                  - letra: B
+                    html: O status da automação.
+                  - letra: C
+                    html: <strong>Configurar</strong>.
+          - titulo: Clique em <strong>Nova automação</strong>
+            onde: CRM › Automações › Recuperar com uma oferta menor
+            blocos:
+              - tipo: texto
+                html: <p>O CRM cria uma régua com as etapas prontas. Ela aparece na lista como <strong>Produto não definido</strong> e <strong>Destino não definido</strong>, com o status <strong>Desligada</strong>.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/2
+                formato: jpg
+                alt: Tela Recuperar com uma oferta menor com o botão Nova automação e uma régua Produto não definido, Destino não definido, Desligada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.25
+                    topo: 34.2
+                    largura: 12.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 8.25
+                    topo: 66.6
+                    largura: 12.25
+                    altura: 6.4
+                  - letra: C
+                    esquerda: 45.25
+                    topo: 67.8
+                    largura: 6.62
+                    altura: 4.4
+                  - letra: D
+                    esquerda: 88.25
+                    topo: 66.8
+                    largura: 7.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+                  - letra: B
+                    html: "A régua: o produto e o destino."
+                  - letra: C
+                    html: O status.
+                  - letra: D
+                    html: <strong>Ações</strong>.
+          - titulo: Clique em <strong>Ações</strong> e depois em <strong>Editar</strong>
+            onde: CRM › Automações › Recuperar com uma oferta menor › Ações › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Abre o <strong>Construtor</strong>, a tela da régua. Clicar no nome da régua também abre.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/3
+                formato: jpg
+                alt: Menu Ações aberto com Ativar, Editar, Histórico e Excluir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 77
+                    largura: 15.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Editar</strong>.
+          - titulo: Escolha o <strong>Produto no checkout</strong>
+            onde: CRM › Automações › Recuperar com uma oferta menor › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>É o produto que a pessoa deixou de comprar. Clique em <strong>Selecionar produto</strong>, busque pelo nome e escolha.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/4
+                formato: jpg
+                alt: Construtor da régua com a caixa Produto no checkout e o campo Selecionar produto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 48.6
+                    largura: 40.88
+                    altura: 22.6
+                  - letra: B
+                    esquerda: 33.25
+                    topo: 61.6
+                    largura: 37.75
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>Produto no checkout</strong>.
+                  - letra: B
+                    html: <strong>Selecionar produto</strong>.
+          - titulo: Escolha a oferta menor em <strong>Destino</strong> e clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor › Produto ou oferta
+            blocos:
+              - tipo: texto
+                html: <p>Role a tela até <strong>Produto ou oferta</strong>. A lista mostra os seus produtos e as suas ofertas. Use o <strong>Salvar</strong> ao lado da lista.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/5
+                formato: jpg
+                alt: Caixa Produto ou oferta com a lista Destino em Nenhum produto adicional e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.25
+                    topo: 27.2
+                    largura: 31.25
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 64.5
+                    topo: 27
+                    largura: 6.5
+                    altura: 6.8
+                legenda:
+                  - letra: A
+                    html: "<strong>Destino</strong>: a oferta que a mensagem vai mostrar."
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>O CRM guarda só a escolha. O nome e o preço vêm da TheBank na hora do envio. Se você mudar o preço da oferta, a mensagem já sai com o preço novo.</p>
+          - titulo: Confira as etapas da régua
+            onde: CRM › Automações › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>As etapas já vêm prontas. Para mudar o tempo, clique em <strong>Configurar</strong> no <strong>Esperar</strong>. <a href="guia:crm/automacoes-recuperar-vendas#passo-a-passo">Veja como mudar o tempo de espera</a>.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/5
+                formato: jpg
+                alt: "Etapas da régua: Gatilho Carrinho abandonado, Esperar 3 horas, Condição A pessoa comprou?, Se sim Encerrar automação e Se não Enviar mensagem"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 31.75
+                    topo: 41.6
+                    largura: 40.88
+                    altura: 10.8
+                  - letra: B
+                    esquerda: 29.25
+                    topo: 55.2
+                    largura: 45.88
+                    altura: 10.2
+                  - letra: C
+                    esquerda: 29.25
+                    topo: 68.2
+                    largura: 45.88
+                    altura: 10.2
+                  - letra: D
+                    esquerda: 52.25
+                    topo: 80
+                    largura: 22.88
+                    altura: 12
+                legenda:
+                  - letra: A
+                    html: "O <strong>Gatilho</strong>: <strong>Carrinho abandonado</strong>."
+                  - letra: B
+                    html: "<strong>Esperar</strong>: o tempo antes da mensagem."
+                  - letra: C
+                    html: <strong>A pessoa comprou?</strong> Se sim, a régua acaba.
+                  - letra: D
+                    html: "<strong>Se não</strong>: <strong>Enviar mensagem</strong>."
+          - titulo: Clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Construtor
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no rodapé. Ao lado, <strong>Etapas configuradas</strong> mostra quantas etapas estão prontas. Enquanto falta algo, aparece <strong>Faltam configurações</strong>.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/5
+                formato: jpg
+                alt: Rodapé do Construtor com Faltam configurações · Etapas configuradas 3/6 e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 40.62
+                    topo: 93.8
+                    largura: 24.75
+                    altura: 4
+                  - letra: B
+                    esquerda: 76.12
+                    topo: 92.6
+                    largura: 6.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Etapas configuradas</strong>.
+                  - letra: B
+                    html: <strong>Salvar</strong>.
+          - titulo: Volte para a lista e clique em <strong>Ações</strong> › <strong>Ativar</strong>
+            onde: CRM › Automações › Recuperar com uma oferta menor › Ações › Ativar
+            blocos:
+              - tipo: texto
+                html: <p>Use <strong>Voltar para a lista</strong> no topo do Construtor. A mudança salva na hora. Se a régua já estiver ligada, o menu mostra <strong>Pausar</strong>.</p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/3
+                formato: jpg
+                alt: Opção Ativar no menu Ações de uma régua desligada
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.12
+                    topo: 72.6
+                    largura: 15.88
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: <strong>Ativar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A régua aparece como <strong>Ligada</strong>. Quem abandonar a compra desse produto recebe a oferta menor.</p>
+  - id: cupom
+    rotulo: Outra tarefa
+    titulo: Enviar um cupom de urgência
+    nota: Crie o cupom antes, em <strong>Vendas › Cupons</strong>. <a href="guia:vendas/cupons">Veja como criar um cupom</a>.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Configurar</strong> ao lado de <strong>Cupom de urgência</strong>
+            onde: Menu › CRM › Automações › Antes da compra
+            blocos:
+              - tipo: figura
+                imagem: crm-recuperar-vendas/1
+                formato: jpg
+                alt: Link Configurar na linha Cupom de urgência
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 89.88
+                    topo: 55.2
+                    largura: 5.88
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Configurar</strong> em <strong>Cupom de urgência</strong>.
+          - titulo: Clique em <strong>Nova automação</strong>
+            onde: CRM › Automações › Enviar um cupom
+            blocos:
+              - tipo: texto
+                html: <p>A tela é igual à da oferta menor. Sem nenhuma régua, a lista mostra <strong>Nenhuma automação cadastrada.</strong></p>
+              - tipo: figura
+                imagem: crm-oferta-cupom/6
+                formato: jpg
+                alt: Tela Enviar um cupom com o botão Nova automação e a lista vazia
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.25
+                    topo: 34.2
+                    largura: 12.12
+                    altura: 6.6
+                  - letra: B
+                    esquerda: 42.88
+                    topo: 70.2
+                    largura: 18.5
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: <strong>Nova automação</strong>.
+                  - letra: B
+                    html: A lista de réguas, ainda vazia.
+          - titulo: Abra a régua, escolha o produto e o cupom e clique em <strong>Salvar</strong>
+            onde: CRM › Automações › Enviar um cupom › Ações › Editar
+            blocos:
+              - tipo: texto
+                html: <p>Escolha o <strong>Produto no checkout</strong>, como na oferta menor. Depois escolha o cupom e salve. Por fim, clique em <strong>Salvar</strong> no rodapé.</p>
+          - titulo: Volte para a lista e clique em <strong>Ações</strong> › <strong>Ativar</strong>
+            onde: CRM › Automações › Enviar um cupom › Ações › Ativar
+            blocos:
+              - tipo: texto
+                html: <p>O menu é o mesmo da oferta menor. A mudança salva na hora.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Quem abandonar a compra desse produto recebe o cupom pelo WhatsApp.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso mudar o texto da mensagem?
+            html: <p>Enquanto as mensagens saem pelo número da TheMembers, elas usam os modelos padrão. Para usar os seus textos, conecte o seu WhatsApp (<a href="guia:crm/conectar-whatsapp">veja como</a>). Os tempos de espera você muda sempre.</p>
+          - pergunta: Posso ter uma oferta diferente para cada produto?
+            html: <p>Sim. Crie uma régua para cada produto com <strong>Nova automação</strong> e escolha um <strong>Destino</strong> diferente em cada uma.</p>
+          - pergunta: Qual a diferença para a régua de carrinho abandonado?
+            html: '<p>O <strong>Carrinho abandonado</strong> lembra a pessoa do mesmo produto. A <strong>Oferta menor</strong> e o <strong>Cupom de urgência</strong> dão um motivo a mais para comprar: um preço menor ou um desconto. <a href="guia:crm/automacoes-recuperar-vendas">Veja a régua de carrinho abandonado</a>.</p>'
+relacionados:
+  - crm/automacoes-recuperar-vendas
+  - crm/criar-automacao
+  - vendas/cupons
+  - produtos/ofertas

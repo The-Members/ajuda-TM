@@ -1,0 +1,235 @@
+slug: crm/ativar-crm
+area: crm
+idioma: pt
+titulo: Como ativar o CRM do seu jeito de vender
+resumo: Responda 4 perguntas e o CRM já nasce montado para a sua operação, com os funis, as automações e a IA certos.
+resumo_busca: Em Clientes › CRM, a ativação pergunta como as pessoas compram, em quais ofertas vale, quem atende e por onde as mensagens saem. No fim, clique em Ativar.
+palavras_chave:
+  - ativar crm
+  - ativação
+  - primeiro acesso
+  - tipo de venda
+  - recuperação
+  - automático
+  - atendimento
+  - comercial
+  - quem atende
+  - ofertas
+  - canais
+  - pular por agora
+  - convidar pessoa
+  - rodízio
+fatos:
+  - <b>4</b> passos, cerca de <b>2 minutos</b>
+  - Tudo tem <b>volta depois</b>
+  - Dá para <b>pular</b> e ativar mais tarde
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai contar ao CRM como as pessoas compram de você. Com isso, ele monta os funis, as automações de mensagem e liga a IA. Na primeira vez que o dono da conta abre o CRM, a ativação abre sozinha.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O checkout da TheMembers com as suas ofertas. <a href="guia:produtos/ofertas">Veja como criar ofertas</a>.
+          - Saber quem vai atender os clientes. Pode ser só a IA, você ou o seu time.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Escolha como as pessoas compram
+            onde: Menu › Clientes › CRM › Tipo de venda
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Como as pessoas compram de você hoje?</strong>, clique no cartão que mais parece com a sua operação. Depois, clique em <strong>Continuar</strong>.</p>
+              - tipo: figura
+                imagem: crm-ativar-crm/1
+                formato: jpg
+                alt: Passo 1 da ativação do CRM com os cartões Recuperação, Automático, Atendimento e Comercial
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.1
+                    topo: 53
+                    largura: 18.99
+                    altura: 8
+                  - letra: B
+                    esquerda: 31.98
+                    topo: 53
+                    largura: 18.99
+                    altura: 8
+                  - letra: C
+                    esquerda: 54.86
+                    topo: 53
+                    largura: 18.99
+                    altura: 8
+                  - letra: D
+                    esquerda: 77.74
+                    topo: 53
+                    largura: 18.99
+                    altura: 8
+                legenda:
+                  - letra: A
+                    html: "<strong>Recuperação</strong>: só recuperar quem não pagou."
+                  - letra: B
+                    html: "<strong>Automático</strong>: a pessoa compra sozinha no site."
+                  - letra: C
+                    html: "<strong>Atendimento</strong>: ela tira dúvida antes de comprar."
+                  - letra: D
+                    html: "<strong>Comercial</strong>: ela só compra falando com alguém."
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Na dúvida?</strong> Clique em <strong>Ver o que cada opção entrega</strong>. Dá para mudar depois e somar outra sem refazer nada.</p>
+          - titulo: Escolha as ofertas
+            onde: CRM › Ativação › Ofertas
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Em quais ofertas isso vale?</strong>, deixe <strong>Todas</strong>. Para escolher, clique em <strong>Escolher</strong> e marque as ofertas. Clique em <strong>Continuar</strong>.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Dica:</strong> comece por todas. Tirar uma oferta depois é um clique.</p>
+          - titulo: Diga quem atende
+            onde: CRM › Ativação › Quem atende
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Quem atende?</strong>, escolha uma opção. Se o time atende, a lista da equipe aparece. Clique em <strong>Convidar pessoa</strong> para chamar alguém novo. Depois, clique em <strong>Continuar</strong>.</p>
+              - tipo: figura
+                imagem: crm-ativar-crm/3
+                formato: jpg
+                alt: Passo 3 da ativação com as opções Só a IA, A IA e eu, Só eu e meu time, sem IA e A IA e meu time
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 10.07
+                    topo: 50.04
+                    largura: 18.85
+                    altura: 4.89
+                  - letra: B
+                    esquerda: 32.33
+                    topo: 50.04
+                    largura: 18.85
+                    altura: 4.89
+                  - letra: C
+                    esquerda: 54.58
+                    topo: 50.04
+                    largura: 18.85
+                    altura: 4.89
+                  - letra: D
+                    esquerda: 76.84
+                    topo: 50.04
+                    largura: 18.85
+                    altura: 4.89
+                legenda:
+                  - letra: A
+                    html: "<strong>Só a IA</strong>: ela responde tudo."
+                  - letra: B
+                    html: "<strong>A IA e eu</strong>: ela responde e passa para você o que travar."
+                  - letra: C
+                    html: "<strong>Só eu e meu time, sem IA</strong>: toda mensagem chega para o time."
+                  - letra: D
+                    html: "<strong>A IA e meu time</strong>: ela filtra e distribui."
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> em <strong>Só eu e meu time, sem IA</strong>, ninguém responde fora do horário do time. As automações continuam saindo.</p>
+          - titulo: Confira os canais
+            onde: CRM › Ativação › Canais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Por onde as mensagens saem?</strong>, o <strong>Número da TheMembers</strong> e o <strong>E-mail</strong> já estão prontos. Você não precisa fazer nada aqui para começar.</p>
+              - tipo: figura
+                imagem: crm-ativar-crm/4
+                formato: jpg
+                alt: Passo 4 da ativação com os canais Número da TheMembers, Meu WhatsApp e E-mail e a lista do que vai ser ativado
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.65
+                    topo: 45.1
+                    largura: 82.03
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 9.65
+                    topo: 52.49
+                    largura: 80.34
+                    altura: 3.5
+                  - letra: C
+                    esquerda: 9.65
+                    topo: 59.88
+                    largura: 82.81
+                    altura: 3.5
+                legenda:
+                  - letra: A
+                    html: "<strong>Número da TheMembers</strong>: pronto desde o primeiro dia."
+                  - letra: B
+                    html: "<strong>Meu WhatsApp</strong>: conecte o seu número, se quiser."
+                  - letra: C
+                    html: "<strong>E-mail</strong>: remetente padrão da TheMembers."
+                claro: true
+          - titulo: Clique em <strong>Ativar</strong>
+            onde: CRM › Ativação › Canais
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Pronto. É isso que vai passar a rodar.</strong>, leia a lista. Desligue a chave do que você não quer. Clique em <strong>Ativar</strong>.</p>
+              - tipo: figura
+                imagem: crm-ativar-crm/4
+                formato: jpg
+                alt: Lista Pronto. É isso que vai passar a rodar, com uma chave em cada item e o botão Ativar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.79
+                    topo: 78.87
+                    largura: 83.06
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 90.56
+                    topo: 70.46
+                    largura: 5.62
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Um item que vai ser ligado, com a chave dele.
+                  - letra: B
+                    html: Botão <strong>Ativar</strong>.
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Aparece <strong>Está no ar</strong> e o funil abre em 3 segundos. O CRM já trabalha do jeito que você escolheu.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Posso pular a ativação?
+            html: <p>Pode. Clique em <strong>Pular por agora</strong> ou em <strong>Pular e deixar tudo como está</strong>. O funil abre e nada muda.</p>
+          - pergunta: Pulei. Como ativo depois?
+            html: <p>Abra a aba <strong>Configurações</strong> do CRM e clique em <strong>Ativar o CRM</strong>. O link aparece enquanto a conta não ativou e não tem nenhum negócio.</p>
+          - pergunta: Escolhi a opção errada. Dá para mudar?
+            html: <p>Dá. Tudo tem volta depois. Você pode criar outros funis, ligar e desligar automações e mudar quem atende.</p>
+          - pergunta: Preciso conectar o meu WhatsApp para começar?
+            html: <p>Não. O número da TheMembers já funciona. Com o seu número, você ganha escala e o seu nome aparece. <a href="guia:crm/conectar-whatsapp">Veja como conectar o WhatsApp</a>.</p>
+relacionados:
+  - crm/funil
+  - crm/configurar-funil-campos
+  - crm/conectar-whatsapp
+  - agentes-ia/agentes

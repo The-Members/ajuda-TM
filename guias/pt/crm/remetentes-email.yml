@@ -1,0 +1,372 @@
+slug: crm/remetentes-email
+area: crm
+idioma: pt
+titulo: Como usar o seu próprio remetente de e-mail
+resumo: Veja de onde saem os e-mails do CRM e adicione o seu domínio ou o seu endereço como remetente, para os e-mails chegarem na caixa de entrada.
+resumo_busca: Em CRM › Configurações › Remetentes de e-mail, veja o remetente padrão e adicione o seu domínio (recomendado) ou um endereço de e-mail como remetente.
+palavras_chave:
+  - remetente
+  - remetentes de e-mail
+  - e-mail
+  - domínio
+  - DNS
+  - verificar domínio
+  - endereço de envio
+  - nome do remetente
+  - spam
+  - caixa de entrada
+  - SES
+  - nao-responda
+  - configurações do CRM
+  - CRM
+fatos:
+  - "Padrão: <b>nao-responda@themembers.com.br</b>, já pronto"
+  - "<b>Domínio</b>: melhor entrega, pede acesso ao DNS"
+  - "<b>Endereço de e-mail</b>: verificação por link"
+  - Campanhas de e-mail pedem um <b>remetente verificado</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai ver de onde saem os e-mails do CRM e adicionar o seu próprio remetente. Assim os e-mails saem com o seu nome e chegam na caixa de entrada, e não no spam.</p>
+  - id: antes
+    rotulo: Preparação
+    titulo: Antes de começar
+    nota: null
+    blocos:
+      - tipo: texto
+        html: '<li>Para usar um domínio: acesso ao DNS do domínio, no site onde você o comprou (Registro.br, GoDaddy, Hostgator…). <a href="guia:plataformas/apontar-dominio">Veja onde fica o DNS nesses sites</a>.</li> <li>Para usar um endereço de e-mail: acesso à caixa de entrada desse endereço.</li>'
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Adicionar o seu domínio
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Configurações</strong> do CRM
+            onde: Menu › CRM › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>As configurações do CRM aparecem.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/1
+                formato: jpg
+                alt: Configurações do CRM com a aba Configurações e o botão Remetentes de e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 50.75
+                    topo: 22.6
+                    largura: 8.5
+                    altura: 7.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Configurações</strong>.
+          - titulo: Clique em <strong>Remetentes de e-mail</strong>
+            onde: CRM › Configurações › Remetentes de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Abre a página dos remetentes.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/1
+                formato: jpg
+                alt: Botão Remetentes de e-mail nas Configurações do CRM
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 18.25
+                    topo: 46.4
+                    largura: 13.25
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Remetentes de e-mail</strong>.
+          - titulo: Veja o <strong>Remetente The Members</strong>
+            onde: CRM › Configurações › Remetentes de e-mail
+            blocos:
+              - tipo: texto
+                html: "<p>É o remetente <strong>Padrão</strong>: <strong>nao-responda@themembers.com.br</strong>. Ele já entrega e vale enquanto você não tiver outro.</p>"
+              - tipo: figura
+                imagem: crm-remetentes-email/2
+                formato: jpg
+                alt: Cartão Remetente The Members com nao-responda@themembers.com.br e a etiqueta Padrão
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 31.8
+                    largura: 61
+                    altura: 19.4
+                  - letra: B
+                    esquerda: 61.38
+                    topo: 43.8
+                    largura: 5
+                    altura: 4.2
+                legenda:
+                  - letra: A
+                    html: O <strong>Remetente The Members</strong>.
+                  - letra: B
+                    html: A etiqueta <strong>Padrão</strong>.
+          - titulo: Em <strong>Tipo</strong>, escolha <strong>Domínio</strong>
+            onde: Remetentes de e-mail › Adicionar remetente
+            blocos:
+              - tipo: texto
+                html: "<p>Ele já vem escolhido. É o tipo recomendado: os e-mails chegam melhor.</p>"
+              - tipo: figura
+                imagem: crm-remetentes-email/3
+                formato: jpg
+                alt: Formulário Adicionar remetente com o Tipo Domínio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 57
+                    largura: 57.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: "<strong>Tipo</strong>: <strong>Domínio</strong>."
+          - titulo: Digite o seu domínio em <strong>Domínio</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Domínio
+            blocos:
+              - tipo: texto
+                html: <p>Por exemplo <strong>seucliente.com.br</strong>.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/3
+                formato: jpg
+                alt: Campo Domínio do formulário Adicionar remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 69.8
+                    largura: 57.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Domínio</strong>.
+          - titulo: Digite o <strong>Nome do remetente</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Nome do remetente
+            blocos:
+              - tipo: texto
+                html: <p>É o nome que o cliente vê, como <strong>Equipe</strong> ou o nome da sua escola.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/3
+                formato: jpg
+                alt: Campo Nome do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 79.6
+                    largura: 28.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Nome do remetente</strong>.
+          - titulo: Digite o <strong>Endereço de envio</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Endereço de envio
+            blocos:
+              - tipo: texto
+                html: <p>Use um endereço do seu domínio, por exemplo <strong>nao-responda@seucliente.com.br</strong>.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/3
+                formato: jpg
+                alt: Campo Endereço de envio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.62
+                    topo: 79.6
+                    largura: 28.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Endereço de envio</strong>.
+          - titulo: Clique em <strong>Adicionar remetente</strong>
+            onde: Remetentes de e-mail › Adicionar remetente
+            blocos:
+              - tipo: texto
+                html: <p>O seu domínio entra em <strong>Meus remetentes</strong>.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/3
+                formato: jpg
+                alt: Botão Adicionar remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.62
+                    topo: 86
+                    largura: 13.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar remetente</strong>.
+          - titulo: Verifique o domínio no DNS
+            onde: Remetentes de e-mail › Meus remetentes
+            blocos:
+              - tipo: texto
+                html: <p>Siga as instruções que aparecem em <strong>Meus remetentes</strong>, no DNS do site onde você comprou o domínio.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/2
+                formato: jpg
+                alt: Cartão Meus remetentes, ainda vazio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7
+                    topo: 52.2
+                    largura: 61
+                    altura: 19.2
+                legenda:
+                  - letra: A
+                    html: "<strong>Meus remetentes</strong>: o seu domínio aparece aqui."
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Com o domínio verificado, os e-mails saem com o seu nome e você pode fazer <a href="guia:crm/campanha-email">campanhas de e-mail</a>.</p>
+  - id: endereco
+    rotulo: Outra tarefa
+    titulo: Adicionar um endereço de e-mail
+    nota: Não tem acesso ao DNS? Use um endereço de e-mail. A verificação é rápida, por um link.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Em <strong>Tipo</strong>, escolha <strong>Endereço de e-mail</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Tipo
+            blocos:
+              - tipo: texto
+                html: <p>Os campos do formulário mudam.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/4
+                formato: jpg
+                alt: Formulário Adicionar remetente com o Tipo Endereço de e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 57
+                    largura: 57.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: "<strong>Tipo</strong>: <strong>Endereço de e-mail</strong>."
+          - titulo: Digite o endereço em <strong>Endereço de e-mail</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Endereço de e-mail
+            blocos:
+              - tipo: texto
+                html: <p>Por exemplo <strong>contato@seucliente.com.br</strong>.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/4
+                formato: jpg
+                alt: Campo Endereço de e-mail
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 69.8
+                    largura: 57.75
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Endereço de e-mail</strong>.
+          - titulo: Digite o <strong>Nome do remetente</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Nome do remetente
+            blocos:
+              - tipo: texto
+                html: <p>É o nome que o cliente vê.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/4
+                formato: jpg
+                alt: Campo Nome do remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.62
+                    topo: 79.6
+                    largura: 28.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Nome do remetente</strong>.
+          - titulo: Se quiser, preencha <strong>Endereço de envio (opcional)</strong>
+            onde: Remetentes de e-mail › Adicionar remetente › Endereço de envio (opcional)
+            blocos:
+              - tipo: texto
+                html: <p>Pode deixar em branco.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/4
+                formato: jpg
+                alt: Campo Endereço de envio (opcional)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 37.62
+                    topo: 79.6
+                    largura: 28.75
+                    altura: 6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Endereço de envio (opcional)</strong>.
+          - titulo: Clique em <strong>Adicionar remetente</strong>
+            onde: Remetentes de e-mail › Adicionar remetente
+            blocos:
+              - tipo: texto
+                html: <p>O endereço entra em <strong>Meus remetentes</strong>.</p>
+              - tipo: figura
+                imagem: crm-remetentes-email/4
+                formato: jpg
+                alt: Botão Adicionar remetente
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 52.62
+                    topo: 86
+                    largura: 13.75
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Adicionar remetente</strong>.
+          - titulo: Clique no link de verificação
+            onde: Caixa de entrada do endereço
+            blocos:
+              - tipo: texto
+                html: <p>Abra a caixa de entrada desse endereço e clique no link que chegou.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> Com o endereço verificado, ele aparece em <strong>Meus remetentes</strong> e você pode fazer <a href="guia:crm/campanha-email">campanhas de e-mail</a>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: "Domínio ou endereço de e-mail: qual escolher?"
+            html: <p>O <strong>Domínio</strong> entrega melhor, mas pede acesso ao DNS. O <strong>Endereço de e-mail</strong> é verificado por um link e é bom para começar.</p>
+          - pergunta: Preciso adicionar um remetente?
+            html: <p>Não. Sem remetente próprio, os e-mails saem do <strong>Remetente The Members</strong>. Para <a href="guia:crm/campanha-email">campanhas de e-mail</a>, o CRM pede um remetente verificado.</p>
+          - pergunta: Para onde vão as respostas?
+            html: <p>Com o <strong>Remetente The Members</strong>, a resposta vai para o e-mail de contato da sua organização.</p>
+relacionados:
+  - crm/campanha-email
+  - crm/campanha-whatsapp
+  - crm/conectar-whatsapp
+  - plataformas/email-boas-vindas

@@ -1,0 +1,332 @@
+slug: agentes-ia/criar-sdr
+area: agentes-ia
+idioma: pt
+titulo: Como criar um SDR de IA que marca calls para o time
+resumo: O SDR conversa com o lead no WhatsApp, vê se ele tem perfil e marca a call com o seu time. Crie o SDR, escolha o funil, o número e quem atende.
+resumo_busca: Em Agentes de IA, clique em Criar SDR. Depois, configure o Funil, o WhatsApp e as Calls, com quem atende e os horários do time.
+palavras_chave:
+  - sdr
+  - criar sdr
+  - novo sdr
+  - pré-vendas
+  - marcar call
+  - calls
+  - quem atende
+  - horário do time
+  - closer
+  - google agenda
+  - zoom
+  - funil do sdr
+  - página de horários
+  - mensagens do whatsapp
+  - rodízio
+fatos:
+  - Cada SDR tem <b>o seu número</b> e <b>o seu funil</b>
+  - A IA só oferece <b>horário livre de verdade</b>
+  - <b>8</b> modelos de mensagem criados na sua conta do WhatsApp
+atualizado_em: 2026-12-07
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai criar um <strong>SDR</strong>, o agente de pré-vendas. Ele nasce pronto, com padrões em tudo. Depois, você escolhe o funil, o número de WhatsApp e quem do time atende as calls.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um funil no CRM para os leads do SDR. <a href="guia:crm/configurar-funil-campos">Veja como criar um funil</a>.
+          - Um número de WhatsApp conectado e livre, só para este SDR. <a href="guia:crm/conectar-whatsapp">Veja como conectar o WhatsApp</a>.
+          - A Google Agenda de cada pessoa que vai atender as calls. Só a própria pessoa consegue conectar a agenda dela.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar ou digitar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Criar SDR</strong>
+            onde: Menu › Automação › Agentes de IA
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Agentes</strong>, clique em <strong>Criar SDR</strong> no cartão <strong>SDR</strong>. O agente é criado na hora e a edição abre.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/1
+                formato: jpg
+                alt: Aba Agentes com o cartão SDR, da área Pré-vendas, já criado e com o link Abrir
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 53.4
+                    topo: 93.71
+                    largura: 2.68
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>SDR</strong>. Antes de criar, o link é <strong>Criar SDR</strong>. Depois, vira <strong>Abrir</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Já tem um SDR?</strong> O cartão mostra <strong>Abrir</strong>. Para criar outro, abra a lista e clique em <strong>Novo SDR</strong>.</p>
+          - titulo: Escolha o <strong>Funil</strong>
+            onde: Agentes de IA › Edição do agente › Configurações › Funil
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha <strong>Funil</strong>. Em <strong>Em qual funil ele trabalha</strong>, marque o funil. Depois, escolha a etapa em que a conversa começa, a etapa para onde vai quem marcou a call e o motivo de perda de quem não tem perfil. Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/2
+                formato: jpg
+                alt: Janela Funil do SDR com a lista de funis, o caminho do lead e as listas de etapa (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.39
+                    topo: 26.78
+                    largura: 37.29
+                    altura: 8.33
+                  - letra: B
+                    esquerda: 61.32
+                    topo: 69.83
+                    largura: 37.43
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 61.32
+                    topo: 79.39
+                    largura: 37.43
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: <strong>Em qual funil ele trabalha</strong>.
+                  - letra: B
+                    html: <strong>Começa a conversar quando o negócio entra em</strong>.
+                  - letra: C
+                    html: <strong>Quando a call é marcada, o negócio vai para</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Atenção:</strong> cada funil tem um SDR só. Assim, duas IAs não falam com a mesma pessoa. Para outro produto, crie outro SDR com outro número.</p>
+          - titulo: Escolha o número de <strong>WhatsApp</strong>
+            onde: Edição do agente › Configurações › WhatsApp
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha <strong>WhatsApp</strong>. Em <strong>Número disponível</strong>, escolha o número e clique em <strong>Usar este número</strong>. É nele que os leads falam com a IA. Se aparecer <strong>Nenhum número próprio disponível</strong>, clique em <strong>Conectar conta WhatsApp própria</strong> primeiro.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/3
+                formato: jpg
+                alt: Painel WhatsApp do SDR com o aviso Este SDR ainda não tem número e o botão Conectar conta WhatsApp própria
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 66.94
+                    topo: 12
+                    largura: 30.63
+                    altura: 3.56
+                  - letra: B
+                    esquerda: 66.94
+                    topo: 35.78
+                    largura: 18.33
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Aviso de que o SDR ainda não tem número.
+                  - letra: B
+                    html: Botão <strong>Conectar conta WhatsApp própria</strong>, para quando não há número disponível.
+                claro: true
+          - titulo: Adicione quem atende as calls
+            onde: Edição do agente › Configurações › Calls › Quem atende
+            blocos:
+              - tipo: texto
+                html: <p>Clique na linha <strong>Calls</strong>. Em <strong>Quem atende</strong>, clique em <strong>+ Adicionar pessoa do time</strong>, escolha a pessoa e clique em <strong>Adicionar</strong>. Isso vale na hora.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/4
+                formato: jpg
+                alt: Janela Calls com o Horário do time, a lista Quem atende e o link Adicionar pessoa do time (nomes de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.32
+                    topo: 11.89
+                    largura: 37.43
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 61.32
+                    topo: 77.22
+                    largura: 37.43
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 79.55
+                    topo: 85.89
+                    largura: 11.2
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: "<strong>Horário do time</strong>: vale para quem não tem horário próprio."
+                  - letra: B
+                    html: "<strong>Quem atende</strong>: as pessoas e a situação da agenda de cada uma."
+                  - letra: C
+                    html: <strong>+ Adicionar pessoa do time</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: warn
+                html: <p><strong>Importante:</strong> quem não conectou a agenda não recebe call. Clique em <strong>Conectar minha agenda</strong> ou, para outra pessoa, em <strong>Pedir para conectar</strong>. Ela recebe um e-mail.</p>
+          - titulo: Ajuste o <strong>Horário do time</strong>
+            onde: Edição do agente › Configurações › Calls › Horário do time
+            blocos:
+              - tipo: texto
+                html: <p>Em cada dia, escolha a hora de início e de fim. Clique em <strong>+ horário</strong> para um segundo período no mesmo dia. Dia vazio mostra <strong>Sem atendimento</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/4
+                formato: jpg
+                alt: Grade Horário do time com os dias de segunda a domingo e os horários de início e fim
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.08
+                    topo: 17.56
+                    largura: 3.61
+                    altura: 4.17
+                  - letra: B
+                    esquerda: 81.27
+                    topo: 22.67
+                    largura: 4.22
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Horários de um dia.
+                  - letra: B
+                    html: <strong>+ horário</strong>.
+                claro: true
+          - titulo: Escolha como o lead marca o horário
+            onde: Edição do agente › Configurações › Calls › Como o lead escolhe o horário
+            blocos:
+              - tipo: texto
+                html: <p>Role até <strong>Como o lead escolhe o horário</strong> e escolha uma opção. Confira também as <strong>Regras desta call</strong>, como a <strong>Duração</strong>. Clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/5
+                formato: jpg
+                alt: Fim da janela Calls com as Regras desta call, as opções Na conversa, Por link e Os dois e o botão Salvar
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 62.22
+                    topo: 69.03
+                    largura: 10.86
+                    altura: 3.5
+                  - letra: B
+                    esquerda: 74.61
+                    topo: 69.03
+                    largura: 10.86
+                    altura: 3.5
+                  - letra: C
+                    esquerda: 86.99
+                    topo: 69.03
+                    largura: 10.86
+                    altura: 3.5
+                  - letra: D
+                    esquerda: 93.01
+                    topo: 93.11
+                    largura: 5.74
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: "<strong>Na conversa</strong>: a IA oferece os horários no WhatsApp."
+                  - letra: B
+                    html: "<strong>Por link</strong>: a IA manda um link com todos os horários livres."
+                  - letra: C
+                    html: "<strong>Os dois</strong>: horários na conversa e o link para ver outros. É o recomendado."
+                  - letra: D
+                    html: Botão <strong>Salvar</strong>.
+                claro: true
+          - titulo: Ligue a chave <strong>Status</strong>
+            onde: Agentes de IA › Edição do agente › Resumo do agente
+            blocos:
+              - tipo: texto
+                html: <p>Com funil, número e pelo menos uma pessoa com agenda, ligue a chave <strong>Status</strong>. O SDR passa a conversar com os leads no WhatsApp.</p>
+              - tipo: figura
+                imagem: agentes-ia-criar-sdr/6
+                formato: jpg
+                alt: Edição do SDR com o resumo Este mês, a Agenda dos closers, as Mensagens do WhatsApp e a chave Status
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.03
+                    topo: 47.56
+                    largura: 17.03
+                    altura: 3.11
+                  - letra: B
+                    esquerda: 9.03
+                    topo: 77.67
+                    largura: 25.49
+                    altura: 3.11
+                  - letra: C
+                    esquerda: 9.03
+                    topo: 91.56
+                    largura: 25.49
+                    altura: 3.11
+                legenda:
+                  - letra: A
+                    html: Chave <strong>Status</strong>.
+                  - letra: B
+                    html: "<strong>Agenda dos closers</strong>: quantas agendas estão conectadas."
+                  - letra: C
+                    html: "<strong>Mensagens do WhatsApp</strong>: quantos modelos a Meta já aprovou."
+                claro: true
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O SDR está no ar. Agora <a href="guia:agentes-ia/roteiro-sdr">escreva o roteiro</a> com as perguntas que ele faz ao lead.</p>
+  - id: outras-areas
+    rotulo: Referência
+    titulo: As outras áreas do SDR
+    nota: null
+    blocos:
+      - tipo: tabela
+        cabecalho:
+          - Área
+          - Para que serve
+        linhas:
+          - - <strong>O que descobrir</strong>
+            - "O roteiro que a IA segue: perguntas, pontos de cada resposta e o que fazer depois."
+          - - <strong>Página de horários</strong>
+            - O que o lead vê ao abrir o link. Escolha um modelo pronto, o logo, a cor e o título.
+          - - <strong>Mensagens do WhatsApp</strong>
+            - "Os 8 modelos que a IA usa para puxar conversa: primeiro contato, retomadas, confirmação e lembretes da call. Só para ver."
+          - - <strong>Persona</strong>
+            - O jeito de falar do SDR.
+          - - <strong>Base de conhecimento</strong>
+            - O que o SDR sabe sobre o produto.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Quem fica com a call?
+            html: <p>Quem está livre naquele horário, na vez do rodízio. A call entra na agenda dessa pessoa com o link, e o negócio passa a ser dela no CRM.</p>
+          - pergunta: Mudar os horários desmarca calls já marcadas?
+            html: <p>Não. Mudar horários nunca desmarca uma call que já existe.</p>
+          - pergunta: Preciso bloquear as reuniões da minha agenda?
+            html: <p>Não. Os compromissos da Google Agenda já tiram o horário da lista. Para férias ou folga, clique em <strong>Ajustar</strong> no nome da pessoa e use <strong>+ Bloquear datas</strong>.</p>
+          - pergunta: As Mensagens do WhatsApp mostram em análise. É normal?
+            html: <p>É. Para puxar conversa, o WhatsApp exige um modelo aprovado pela Meta. Os modelos são criados quando o SDR recebe o número e entram sozinhos quando a Meta aprova.</p>
+          - pergunta: O funil não aparece para escolher. Por quê?
+            html: <p>Ele já pode ter outro SDR, ser o funil da Sentinela ou estar escondido no CRM. Escolha outro funil ou crie um novo.</p>
+relacionados:
+  - agentes-ia/roteiro-sdr
+  - agentes-ia/configurar-agente
+  - crm/configurar-funil-campos
+  - crm/conectar-whatsapp
+  - crm/aparencia-avisos

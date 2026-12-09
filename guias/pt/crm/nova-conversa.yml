@@ -1,0 +1,247 @@
+slug: crm/nova-conversa
+area: crm
+idioma: pt
+titulo: Como iniciar uma conversa no WhatsApp
+resumo: Mande a primeira mensagem para uma pessoa no WhatsApp, direto da tela Conversas do CRM, com um template pronto.
+resumo_busca: Em CRM › Conversas › Nova conversa, digite o telefone, escolha um template, preencha as variáveis, confira a prévia e envie.
+palavras_chave:
+  - nova conversa
+  - iniciar conversa
+  - começar conversa
+  - mandar mensagem
+  - enviar mensagem
+  - WhatsApp
+  - template
+  - modelo de mensagem
+  - variáveis do template
+  - link do botão
+  - prévia
+  - enviar template
+  - falar com cliente
+  - CRM
+fatos:
+  - A conversa começa com um <b>template</b> do WhatsApp
+  - <b>Prévia</b> antes de enviar
+  - Telefone novo vira <b>contato</b>
+  - Precisa de um <b>número conectado</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: "<p>Você vai mandar a primeira mensagem para uma pessoa no WhatsApp. A mensagem é um <strong>template</strong>: um texto pronto, aprovado pelo WhatsApp.</p>"
+  - id: antes
+    rotulo: Antes de começar
+    titulo: O que você precisa
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um número de WhatsApp conectado ao CRM. <a href="guia:crm/conectar-whatsapp">Veja como conectar o seu WhatsApp</a>.
+          - Esse número ligado a um agente de IA. <a href="guia:agentes-ia/configurar-agente">Veja como usar o seu número em um agente</a>.
+          - O telefone da pessoa, com o código do país e o DDD.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Iniciar uma conversa
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Conversas</strong>
+            onde: Menu › CRM › Conversas
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique no ícone do <strong>CRM</strong>. Depois, clique na aba <strong>Conversas</strong>.</p>
+              - tipo: figura
+                imagem: nova-conversa/1
+                formato: jpg
+                alt: Tela Conversas do CRM com o botão Nova conversa acima da lista de conversas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 0.38
+                    topo: 52.8
+                    largura: 3.62
+                    altura: 6
+                  - letra: B
+                    esquerda: 11.62
+                    topo: 7.2
+                    largura: 7.25
+                    altura: 7
+                legenda:
+                  - letra: A
+                    html: <strong>CRM</strong>, no menu da esquerda.
+                  - letra: B
+                    html: Aba <strong>Conversas</strong>.
+          - titulo: Clique em <strong>Nova conversa</strong>
+            onde: Menu › CRM › Conversas
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica em cima da lista de conversas. A janela <strong>Nova conversa</strong> abre à direita.</p>
+              - tipo: figura
+                imagem: nova-conversa/1
+                formato: jpg
+                alt: Tela Conversas do CRM com o botão Nova conversa acima da lista de conversas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.25
+                    topo: 35.8
+                    largura: 22
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: <strong>Nova conversa</strong>.
+          - titulo: Digite o <strong>Telefone</strong>
+            onde: Menu › CRM › Conversas › Nova conversa
+            blocos:
+              - tipo: texto
+                html: "<p>Use só números, com o código do país e o DDD. Exemplo: <strong>5511999999999</strong>.</p>"
+              - tipo: figura
+                imagem: nova-conversa/2
+                formato: jpg
+                alt: Janela Nova conversa com os campos Telefone, Nome e Template e o aviso para conectar um número WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 19.6
+                    largura: 37.12
+                    altura: 8.8
+                  - letra: B
+                    esquerda: 61.5
+                    topo: 28.8
+                    largura: 37.12
+                    altura: 11.4
+                  - letra: C
+                    esquerda: 61.5
+                    topo: 40.6
+                    largura: 37.12
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Telefone</strong>.
+                  - letra: B
+                    html: "<strong>Nome</strong>: opcional. Se a pessoa já é um contato, o nome aparece sozinho."
+                  - letra: C
+                    html: Este aviso aparece quando falta um número conectado ou um agente ligado a ele (veja <a href="#antes">Antes de começar</a>).
+          - titulo: Digite o <strong>Nome</strong>, se quiser
+            onde: Menu › CRM › Conversas › Nova conversa
+            blocos:
+              - tipo: texto
+                html: <p>O nome é opcional. Ele ajuda a encontrar a pessoa depois nos seus contatos.</p>
+          - titulo: Escolha o <strong>Template</strong>
+            onde: Menu › CRM › Conversas › Nova conversa
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Escolha um template</strong> e escolha a mensagem que vai enviar.</p>
+              - tipo: figura
+                imagem: nova-conversa/2
+                formato: jpg
+                alt: Janela Nova conversa com os campos Telefone, Nome e Template e o aviso para conectar um número WhatsApp
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 47.6
+                    largura: 37.12
+                    altura: 9.6
+                legenda:
+                  - letra: A
+                    html: <strong>Template</strong>.
+          - titulo: Preencha as <strong>Variáveis do template</strong>
+            onde: Menu › CRM › Conversas › Nova conversa
+            blocos:
+              - tipo: texto
+                html: <p>As variáveis são as partes da mensagem que mudam, como o nome do produto. Preencha cada <strong>Variável</strong>. Se o template tem um botão, cole o endereço em <strong>Link do botão</strong>.</p>
+              - tipo: figura
+                imagem: nova-conversa/3
+                formato: jpg
+                alt: Janela Nova conversa com um template escolhido, a variável preenchida com Curso exemplo, o campo Link do botão e a prévia da mensagem no WhatsApp (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 28.6
+                    largura: 37.12
+                    altura: 11.8
+                  - letra: B
+                    esquerda: 61.5
+                    topo: 41.2
+                    largura: 37.12
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: <strong>Variáveis do template</strong>.
+                  - letra: B
+                    html: <strong>Link do botão</strong>.
+          - titulo: Confira a <strong>Prévia</strong>
+            onde: Menu › CRM › Conversas › Nova conversa
+            blocos:
+              - tipo: texto
+                html: <p>A prévia mostra a mensagem como a pessoa vai ver no WhatsApp. Nada é enviado ainda.</p>
+              - tipo: figura
+                imagem: nova-conversa/3
+                formato: jpg
+                alt: Janela Nova conversa com um template escolhido, a variável preenchida com Curso exemplo, o campo Link do botão e a prévia da mensagem no WhatsApp (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 61.5
+                    topo: 50
+                    largura: 37.12
+                    altura: 39.2
+                legenda:
+                  - letra: A
+                    html: <strong>Prévia · nada é enviado ainda</strong>.
+          - titulo: Clique em <strong>Enviar template</strong>
+            onde: Menu › CRM › Conversas › Nova conversa
+            blocos:
+              - tipo: texto
+                html: <p>Para desistir, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: nova-conversa/3
+                formato: jpg
+                alt: Janela Nova conversa com um template escolhido, a variável preenchida com Curso exemplo, o campo Link do botão e a prévia da mensagem no WhatsApp (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 87.38
+                    topo: 92.2
+                    largura: 11.25
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Enviar template</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O template vai para a pessoa no WhatsApp. Se o telefone era novo, ela fica salva nos <a href="guia:crm/clientes"><strong>Clientes</strong></a> do CRM.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que preciso usar um template?
+            html: <p>O WhatsApp só deixa a empresa começar uma conversa com uma mensagem aprovada por ele. Esse texto aprovado é o template. Veja os seus templates em <a href="guia:crm/conectar-whatsapp">Canais › Templates</a>.</p>
+          - pergunta: Aparece “Conecte um número WhatsApp e vincule a um agente”. O que faço?
+            html: <p>Conecte o seu número em <strong>CRM › Configurações › Canais</strong>. Depois, ligue esse número a um agente de IA em <strong>Agentes de IA</strong>.</p>
+          - pergunta: Quero mandar a mesma mensagem para muitas pessoas. Como faço?
+            html: <p>Use uma campanha. <a href="guia:crm/campanha-whatsapp">Veja como fazer uma campanha</a>.</p>
+relacionados:
+  - crm/conversas
+  - crm/conectar-whatsapp
+  - crm/clientes
+  - crm/campanha-whatsapp

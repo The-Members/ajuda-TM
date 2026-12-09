@@ -1,0 +1,13 @@
+# Construir com IA sem nenhuma IA conectada, com o endereço de produção do MCP. Dados fictícios.
+respostas:
+  - rota: /api/auth/admin/mcp
+    metodo: GET
+    corpo:
+      liberado: true
+      endereco: https://api.themembers.com.br/mcp/themembers-ai
+      escopos: []
+      apps: []
+      ao_vivo: null
+  - rota: /api/auth/admin/mcp/assistindo
+    metodo: POST
+    corpo: {}

@@ -1,0 +1,226 @@
+slug: crm/meta-do-mes
+area: crm
+idioma: pt
+titulo: Como definir a meta do mês
+resumo: Diga quanto um funil de venda precisa ganhar no mês. O relatório passa a mostrar quanto falta e o ritmo por dia.
+resumo_busca: Em CRM › Relatórios, escolha um funil de venda, clique em Definir meta, digite a Meta mensal (R$) e clique em Salvar meta. Para tirar a meta, salve o campo vazio.
+palavras_chave:
+  - meta
+  - meta do mês
+  - meta mensal
+  - definir meta
+  - salvar meta
+  - tirar meta
+  - objetivo
+  - ritmo por dia
+  - quanto falta
+  - relatórios
+  - funil de venda
+  - CRM
+fatos:
+  - <b>1</b> meta para cada funil de venda
+  - Valor em <b>R$</b> por mês
+  - Só nos funis de <b>venda</b>, como Vendas e Pré-vendas
+  - Campo vazio <b>tira a meta</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai pôr uma meta de dinheiro num funil de venda do CRM. Com a meta, o relatório mostra quanto falta para chegar lá.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um funil de venda no CRM, como <strong>Vendas</strong> ou <strong>Pré-vendas</strong>. <a href="guia:crm/configurar-funil-campos">Veja como criar um funil</a>.
+          - Saber abrir o relatório do funil. <a href="guia:crm/relatorios">Veja como ver os relatórios do CRM</a>.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Definir a meta do mês
+    nota: O destaque laranja mostra onde olhar ou clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Relatórios</strong>
+            onde: Menu › CRM › Relatórios
+            blocos:
+              - tipo: texto
+                html: <p>A tela mostra o painel de um dos seus funis.</p>
+              - tipo: figura
+                imagem: crm-meta-do-mes/1
+                formato: jpg
+                alt: Aba Relatórios do CRM com o painel do funil Vendas
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 43.5
+                    topo: 23.6
+                    largura: 6.25
+                    altura: 6.4
+                legenda:
+                  - letra: A
+                    html: A aba <strong>Relatórios</strong>.
+          - titulo: Clique num funil de venda
+            onde: CRM › Relatórios › funis
+            blocos:
+              - tipo: texto
+                html: <p>Só os funis de venda, como <strong>Vendas</strong> e <strong>Pré-vendas</strong>, têm o quadro <strong>Meta do mês</strong>.</p>
+              - tipo: figura
+                imagem: crm-meta-do-mes/1
+                formato: jpg
+                alt: Botões dos funis com Vendas escolhido
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 36.25
+                    topo: 41.4
+                    largura: 5.88
+                    altura: 5.6
+                legenda:
+                  - letra: A
+                    html: O funil <strong>Vendas</strong>.
+          - titulo: Clique em <strong>Definir meta</strong>
+            onde: CRM › Relatórios › Meta do mês
+            blocos:
+              - tipo: texto
+                html: <p>O link fica no quadro <strong>Meta do mês</strong>. Abre uma janela.</p>
+              - tipo: figura
+                imagem: crm-meta-do-mes/1
+                formato: jpg
+                alt: Quadro Meta do mês com o aviso Sem meta neste funil e o link Definir meta
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 60.75
+                    topo: 87.6
+                    largura: 7.5
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: O link <strong>Definir meta</strong>.
+          - titulo: Digite a meta em <strong>Meta mensal (R$)</strong>
+            onde: Meta do mês › Meta mensal (R$)
+            blocos:
+              - tipo: texto
+                html: <p>Digite quanto o funil precisa ganhar no mês, como <strong>50.000,00</strong>.</p>
+              - tipo: figura
+                imagem: crm-meta-do-mes/2
+                formato: jpg
+                alt: Janela Meta do mês com 50.000,00 no campo Meta mensal (R$) (dado de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.88
+                    topo: 52.8
+                    largura: 32.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O campo <strong>Meta mensal (R$)</strong>.
+          - titulo: Clique em <strong>Salvar meta</strong>
+            onde: Meta do mês › Salvar meta
+            blocos:
+              - tipo: texto
+                html: <p>Para fechar sem salvar, clique em <strong>Cancelar</strong>.</p>
+              - tipo: figura
+                imagem: crm-meta-do-mes/2
+                formato: jpg
+                alt: Botão Salvar meta na janela Meta do mês
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.12
+                    topo: 62
+                    largura: 9.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O botão <strong>Salvar meta</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A meta está salva. O quadro <strong>Meta do mês</strong> agora mostra quanto falta para a meta e o ritmo por dia.</p>
+  - id: tirar-meta
+    rotulo: Outra tarefa
+    titulo: Tirar a meta
+    nota: null
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Apague o valor de <strong>Meta mensal (R$)</strong>
+            onde: CRM › Relatórios › Meta do mês
+            blocos:
+              - tipo: texto
+                html: <p>Abra a janela <strong>Meta do mês</strong> do funil, como no passo a passo, e deixe o campo vazio.</p>
+              - tipo: figura
+                imagem: crm-meta-do-mes/3
+                formato: jpg
+                alt: Janela Meta do mês com o campo Meta mensal (R$) vazio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.75
+                    topo: 41
+                    largura: 28.75
+                    altura: 7
+                  - letra: B
+                    esquerda: 35.88
+                    topo: 52.8
+                    largura: 32.62
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O aviso <strong>Deixe vazio para tirar a meta</strong>.
+                  - letra: B
+                    html: O campo <strong>Meta mensal (R$)</strong>, vazio.
+          - titulo: Clique em <strong>Salvar meta</strong>
+            onde: Meta do mês › Salvar meta
+            blocos:
+              - tipo: figura
+                imagem: crm-meta-do-mes/3
+                formato: jpg
+                alt: Botão Salvar meta na janela Meta do mês com o campo vazio
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 59.12
+                    topo: 62
+                    largura: 9.38
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: O botão <strong>Salvar meta</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O funil está sem meta. O quadro volta a mostrar <strong>Definir meta</strong>.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Por que não vejo o quadro Meta do mês?
+            html: <p>Você está num funil que conta negócios, como <strong>Suporte</strong> ou <strong>CS / retenção</strong>. Clique num funil de venda, como <strong>Vendas</strong>.</p>
+          - pergunta: Cada funil tem a sua meta?
+            html: <p>Sim. A meta vale só para o funil que você está vendo. Para outro funil de venda, clique nele e defina a meta dele.</p>
+          - pergunta: Abri a janela sem querer. Muda alguma coisa?
+            html: <p>Não. Só <strong>Salvar meta</strong> salva. Clique em <strong>Cancelar</strong> ou no <strong>X</strong> para fechar.</p>
+relacionados:
+  - crm/relatorios
+  - crm/funil
+  - crm/configurar-funil-campos
+  - primeiros-passos/metricas
