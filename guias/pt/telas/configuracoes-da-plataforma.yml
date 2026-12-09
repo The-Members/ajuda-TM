@@ -1,0 +1,97 @@
+slug: telas/configuracoes-da-plataforma
+area: telas
+idioma: pt
+titulo: Conheça as Configurações da plataforma
+resumo: "Um passeio rápido pela aba Configurações da área de membros: o menu, as integrações e os vídeos."
+resumo_busca: A aba Configurações da área de membros reúne Integrações, Multi-idiomas, Domínios, Tokens, Email de boas-vindas, Senha padrão, Primeiro acesso e Marca d'água dos PDFs, com as integrações internas e as plataformas de vídeo Cloudflare, Panda Video e Vimeo.
+palavras_chave:
+  - configurações da plataforma
+  - tour configurações
+  - integrações
+  - multi-idiomas
+  - domínios
+  - tokens
+  - email de boas-vindas
+  - senha padrão
+  - primeiro acesso
+  - marca d'água
+fatos:
+  - <b>8 ajustes</b> da área de membros
+  - Integrações de <b>vídeo</b> e de <b>venda</b>
+  - Domínio e e-mails <b>com a sua marca</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>O menu</strong>: os ajustes da área de membros"
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p><strong>Integrações</strong> liga a plataforma a outras ferramentas. <strong>Multi-idiomas</strong> e <strong>Domínios</strong> cuidam do idioma e do endereço. <strong>Email de boas-vindas</strong>, <strong>Senha padrão</strong> e <strong>Primeiro acesso</strong> definem como o aluno entra. <strong>Tokens</strong> e <strong>Marca d'água dos PDFs</strong> completam a lista.</p>
+              - tipo: figura
+                imagem: telas-configuracoes-da-plataforma/1
+                formato: jpg
+                alt: "Aba Configurações com o menu lateral em destaque: Integrações, Multi-idiomas, Domínios, Tokens, Email de boas-vindas, Senha padrão, Primeiro acesso e Marca d'água dos PDFs (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.44
+                    topo: 30
+                    largura: 17.22
+                    altura: 41.56
+                legenda:
+                  - letra: A
+                    html: Menu da aba <strong>Configurações</strong>.
+                claro: true
+          - titulo: "<strong>Integrações</strong>: ligue outras ferramentas"
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>A primeira tela do menu mostra as integrações. Clique em um cartão para abrir a integração e seguir os passos dela.</p>
+              - tipo: figura
+                imagem: telas-configuracoes-da-plataforma/1
+                formato: jpg
+                alt: Aba Configurações com o título Integrações em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.24
+                    topo: 32.33
+                    largura: 63.75
+                    altura: 6.33
+                legenda:
+                  - letra: A
+                    html: Tela <strong>Integrações</strong>.
+                claro: true
+          - titulo: "<strong>Plataformas de vídeo</strong>: onde ficam as aulas"
+            onde: Menu › Plataformas › Área de membros › Configurações
+            blocos:
+              - tipo: texto
+                html: <p>Se os seus vídeos estão na <strong>Cloudflare</strong>, na <strong>Panda Video</strong> ou no <strong>Vimeo</strong>, conecte a conta aqui para usar os vídeos nas aulas.</p>
+              - tipo: figura
+                imagem: telas-configuracoes-da-plataforma/1
+                formato: jpg
+                alt: Aba Configurações com o cartão Panda Video em destaque, entre Cloudflare e Vimeo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 45.31
+                    topo: 72.44
+                    largura: 15.52
+                    altura: 20.67
+                legenda:
+                  - letra: A
+                    html: Cartão de uma plataforma de vídeo.
+                claro: true
+relacionados:
+  - plataformas/integracoes
+  - plataformas/idiomas
+  - telas/conteudo

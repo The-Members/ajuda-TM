@@ -1,0 +1,124 @@
+slug: telas/ferramentas-do-checkout
+area: telas
+idioma: pt
+titulo: Conheça as Ferramentas do checkout
+resumo: "Um passeio rápido pela aba Ferramentas: os cartões, a busca e o que cada ferramenta faz."
+resumo_busca: A aba Ferramentas reúne Nome na fatura, Nome do autor, Checkout Builder, Campos customizados, Cupons, Webhooks e as integrações do checkout, cada uma em um cartão com o botão Configurar.
+palavras_chave:
+  - ferramentas
+  - tour das ferramentas
+  - nome na fatura
+  - checkout builder
+  - campos customizados
+  - cupons
+  - webhooks
+  - integrações
+  - chaves de api
+fatos:
+  - Uma ferramenta por <b>cartão</b>
+  - Busca pelo <b>nome</b>
+  - Abrir um cartão <b>não muda nada</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Os cartões</strong>: uma ferramenta em cada um"
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: "<p>Cada cartão é uma ferramenta do seu checkout, com o nome, uma linha que explica para que serve e o botão <strong>Configurar</strong>. Abrir um cartão só mostra a ferramenta: nada muda até você salvar lá dentro.</p>"
+              - tipo: figura
+                imagem: telas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas com os cartões Nome na fatura, Nome do autor, Checkout Builder, Campos customizados, Cupons e Webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 45.67
+                    largura: 24.63
+                    altura: 28.89
+                legenda:
+                  - letra: A
+                    html: Um cartão de ferramenta, com o nome, a explicação e o botão <strong>Configurar</strong>.
+                claro: true
+          - titulo: "<strong>Buscar ferramentas</strong>: ache pelo nome"
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome da ferramenta no campo <strong>Buscar ferramentas...</strong> e a tela mostra só os cartões que combinam.</p>
+              - tipo: figura
+                imagem: telas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas com o campo Buscar ferramentas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 70.35
+                    topo: 34.67
+                    largura: 18.68
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Buscar ferramentas...</strong>.
+                claro: true
+          - titulo: "<strong>Aparência do checkout</strong>: fatura, autor e modelo"
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p><strong>Nome na fatura</strong> define o nome que aparece na fatura do cartão do comprador. <strong>Nome do autor</strong> escolhe quem aparece como autor no checkout. <strong>Checkout Builder</strong> guarda os modelos de checkout que você aplica nos produtos.</p>
+              - tipo: figura
+                imagem: telas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Checkout Builder em destaque, ao lado de Nome na fatura e Nome do autor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 64.26
+                    topo: 45.67
+                    largura: 24.63
+                    altura: 28.89
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Checkout Builder</strong>. Antes dele, <strong>Nome na fatura</strong> e <strong>Nome do autor</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:vendas/nome-na-fatura">Veja como mudar o nome na fatura</a> e <a href="guia:vendas/checkout-builder">como montar um checkout</a>.</p>
+          - titulo: "<strong>Vender mais</strong>: campos, cupons e avisos"
+            onde: Menu › Vendas › Ferramentas
+            blocos:
+              - tipo: texto
+                html: <p><strong>Campos customizados</strong> cria perguntas extras no checkout. <strong>Cupons</strong> cria códigos de desconto. <strong>Webhooks</strong> avisa outros sistemas a cada venda. Role a página para ver as integrações prontas e as <strong>Chaves de Api</strong>.</p>
+              - tipo: figura
+                imagem: telas-ferramentas/1
+                formato: jpg
+                alt: Aba Ferramentas com o cartão Cupons em destaque, entre Campos customizados e Webhooks (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 39.63
+                    topo: 74.78
+                    largura: 24.63
+                    altura: 25.22
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Cupons</strong>. Ao lado, <strong>Campos customizados</strong> e <strong>Webhooks</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:vendas/ferramentas">Veja o guia completo das Ferramentas do checkout</a>.</p>
+relacionados:
+  - vendas/ferramentas
+  - vendas/cupons
+  - vendas/checkout-builder
+  - vendas/webhooks-checkout

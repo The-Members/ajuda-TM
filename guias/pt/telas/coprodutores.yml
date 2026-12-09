@@ -1,0 +1,119 @@
+slug: telas/coprodutores
+area: telas
+idioma: pt
+titulo: Conheça a tela Coprodutores
+resumo: "Um passeio rápido pela aba Coprodutores: quem divide as vendas com você, os convites e as suas coproduções."
+resumo_busca: A aba Coprodutores mostra os coprodutores adicionados, convidados e cancelados, o botão Novo coprodutor e as coproduções em que você é o coprodutor.
+palavras_chave:
+  - coprodutores
+  - tour de coprodutores
+  - coprodução
+  - comissão
+  - convite
+  - novo coprodutor
+  - minhas coproduções
+  - parceria
+fatos:
+  - "<b>3 listas</b>: adicionados, convidados e cancelados"
+  - Convite por <b>e-mail</b>
+  - Vale depois do <b>aceite</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: <strong>Meus coprodutores</strong> e <strong>Minhas coproduções</strong>
+            onde: Menu › Vendas › Coprodutores
+            blocos:
+              - tipo: texto
+                html: <p>A tela tem dois lados. Em <strong>Meus coprodutores</strong> ficam as pessoas que recebem uma parte das suas vendas. Em <strong>Minhas coproduções</strong> ficam os contratos em que você é o coprodutor de outro produtor.</p>
+              - tipo: figura
+                imagem: telas-coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores com o seletor Meus coprodutores e Minhas coproduções em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 45.67
+                    largura: 22.39
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Seletor <strong>Meus coprodutores</strong> e <strong>Minhas coproduções</strong>.
+                claro: true
+          - titulo: <strong>Adicionados</strong>, <strong>Convidados</strong> e <strong>Cancelados</strong>
+            onde: Menu › Vendas › Coprodutores
+            blocos:
+              - tipo: texto
+                html: <p><strong>Adicionados</strong> mostra quem já aceitou e está ativo. <strong>Convidados</strong> mostra os convites que ainda esperam resposta. <strong>Cancelados</strong> guarda as coproduções encerradas e os convites cancelados.</p>
+              - tipo: figura
+                imagem: telas-coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores com as abas Adicionados, Convidados e Cancelados em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.74
+                    topo: 56.89
+                    largura: 22.28
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Adicionados</strong>, <strong>Convidados</strong> e <strong>Cancelados</strong>.
+                claro: true
+          - titulo: "<strong>A lista</strong>: cada coprodutor em uma linha"
+            onde: Menu › Vendas › Coprodutores
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra o <strong>Coprodutor</strong>, o <strong>E-mail</strong>, o <strong>Status</strong> e os <strong>Produtos</strong> da parceria. Os filtros <strong>Status</strong> e <strong>Produtos</strong> e a busca encurtam a lista. Os três pontos no fim da linha abrem as ações de editar e de pedir o cancelamento.</p>
+              - tipo: figura
+                imagem: telas-coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores com a lista de coprodutores adicionados, com nome, e-mail, status e produtos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 70
+                    largura: 70.69
+                    altura: 27.11
+                legenda:
+                  - letra: A
+                    html: Lista de coprodutores adicionados.
+                claro: true
+          - titulo: "<strong>Novo coprodutor</strong>: convide alguém"
+            onde: Menu › Vendas › Coprodutores
+            blocos:
+              - tipo: texto
+                html: "<p>O botão <strong>Novo coprodutor</strong> abre o convite: você informa o e-mail, escolhe os produtos, a duração do contrato e a comissão. A coprodução só passa a valer depois que a pessoa aceita.</p>"
+              - tipo: figura
+                imagem: telas-coprodutores/1
+                formato: jpg
+                alt: Aba Coprodutores com o botão Novo coprodutor em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 76.74
+                    topo: 34.67
+                    largura: 12.28
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo coprodutor</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><a href="guia:vendas/coprodutores">Veja como convidar um coprodutor</a>.</p>
+relacionados:
+  - vendas/coprodutores
+  - telas/afiliados
+  - telas/vendas

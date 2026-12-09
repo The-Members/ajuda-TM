@@ -1,0 +1,132 @@
+# Aba Assinaturas com gráfico, cards de métricas (MRR R$ 19.923,00, 201 assinantes ativos) e 8 assinaturas em status e pagamentos variados. Valores fictícios.
+# Limite: a lista responde igual para qualquer filtro, busca ou ordenação. O detalhe de uma assinatura (clique na linha) não está simulado.
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: null }
+  - rota: /v1/kyc-status
+    corpo: { type: individual, status: approved }
+  # Lista (a rota com "?" só casa com a listagem, que sempre manda cursor; o detalhe /v1/subscriptions/<código> fica de fora).
+  - rota: /v1/subscriptions?
+    metodo: GET
+    corpo:
+      data:
+        - code: SUBk7m2p9xa
+          started_at: "2026-12-05 14:22:10"
+          status: { key: trial, label: Teste gratuito, reason: null }
+          product: { id: "7301100000000000004", title: Plano Anual, main_product: { id: "7301100000000000001", title: Comunidade Premium } }
+          subscriber: { name: Marina Souza Exemplo, email: marina.souza@exemplo.com }
+          payment: { amount: "0.00", method: credit_card, installments: 1, card_brand: Visa }
+          amounts: { to_receive: "0.00" }
+          is_owner: true
+        - code: SUBh4t8w1qc
+          started_at: "2026-12-02 09:48:31"
+          status: { key: active, label: Ativa, reason: null }
+          product: { id: "7301100000000000001", title: Comunidade Premium }
+          subscriber: { name: Rafael Lima Exemplo, email: rafael.lima@exemplo.com }
+          payment: { amount: "97.00", method: credit_card, installments: 1, card_brand: Mastercard }
+          amounts: { to_receive: "89.66" }
+          is_owner: true
+        - code: SUBd9r3n6vb
+          started_at: "2026-11-28 19:05:44"
+          status: { key: active, label: Ativa, reason: null }
+          product: { id: "7301100000000000002", title: Mentoria Escala 90 dias }
+          subscriber: { name: Camila Rocha Exemplo, email: camila.rocha@exemplo.com }
+          payment: { amount: "497.00", method: pix }
+          amounts: { to_receive: "485.12" }
+          is_owner: true
+        - code: SUBz2f5j8ye
+          started_at: "2026-11-24 11:30:02"
+          status: { key: past_due, label: Atrasada, reason: null }
+          product: { id: "7301100000000000001", title: Comunidade Premium }
+          subscriber: { name: Bruno Martins Exemplo, email: bruno.martins@exemplo.com }
+          payment: { amount: "97.00", method: boleto }
+          amounts: { to_receive: "91.58" }
+          is_owner: true
+        - code: SUBq6c1s4mf
+          started_at: "2026-11-21 16:12:55"
+          status: { key: waiting_cancel, label: Aguardando Cancelamento, reason: null }
+          product: { id: "7301100000000000004", title: Plano Anual, main_product: { id: "7301100000000000001", title: Comunidade Premium } }
+          subscriber: { name: Juliana Alves Exemplo, email: juliana.alves@exemplo.com }
+          payment: { amount: "970.00", method: credit_card, installments: 12, card_brand: Elo }
+          amounts: { to_receive: "896.60" }
+          is_owner: true
+        - code: SUBb8x7k2tg
+          started_at: "2026-11-18 08:40:19"
+          status: { key: canceled, label: Cancelada, reason: null }
+          product: { id: "7301100000000000003", title: Curso Fundamentos de Vendas }
+          subscriber: { name: Diego Ferreira Exemplo, email: diego.ferreira@exemplo.com }
+          payment: { amount: "67.00", method: credit_card, installments: 1, card_brand: Visa }
+          amounts: { to_receive: "61.16" }
+          is_owner: true
+        - code: SUBn3v9a5rh
+          started_at: "2026-11-14 21:27:38"
+          status: { key: suspended, label: Suspensa, reason: null }
+          product: { id: "7301100000000000001", title: Comunidade Premium }
+          subscriber: { name: Patrícia Gomes Exemplo, email: patricia.gomes@exemplo.com }
+          payment: { amount: "97.00", method: pix }
+          amounts: { to_receive: "94.07" }
+          is_owner: true
+        - code: SUBw5e2u7pj
+          started_at: "2026-11-10 13:03:27"
+          status: { key: active, label: Ativa, reason: null }
+          product: { id: "7301100000000000002", title: Mentoria Escala 90 dias }
+          subscriber: { name: Lucas Barbosa Exemplo, email: lucas.barbosa@exemplo.com }
+          payment: { amount: "497.00", method: credit_card, installments: 1, card_brand: Mastercard }
+          amounts: { to_receive: "469.70" }
+          is_owner: true
+      links: { first: null, last: null, prev: null, next: null }
+      meta: { path: "", per_page: 20, next_cursor: null, prev_cursor: null }
+  # Opções do filtro Status.
+  - rota: /v1/subscriptions/filters/status
+    corpo:
+      - { key: active, label: Ativa }
+      - { key: trial, label: Teste gratuito }
+      - { key: past_due, label: Atrasada }
+      - { key: suspended, label: Suspensa }
+      - { key: waiting_cancel, label: Aguardando Cancelamento }
+      - { key: canceled, label: Cancelada }
+      - { key: refundend, label: Reembolsada }
+      - { key: expired, label: Expirada }
+  # Gráfico "Visão Geral" (centavos por dia).
+  - rota: /v1/subscriptions/stats/revenues
+    corpo:
+      type: chart
+      code: revenues
+      title: Visão Geral
+      labels: { value: Receita de assinaturas }
+      counterpart: null
+      data:
+        - { date: "2026-11-10", value: 58200 }
+        - { date: "2026-11-12", value: 67900 }
+        - { date: "2026-11-14", value: 61400 }
+        - { date: "2026-11-16", value: 74700 }
+        - { date: "2026-11-18", value: 69800 }
+        - { date: "2026-11-20", value: 83400 }
+        - { date: "2026-11-22", value: 79100 }
+        - { date: "2026-11-24", value: 91200 }
+        - { date: "2026-11-26", value: 86300 }
+        - { date: "2026-11-28", value: 104700 }
+        - { date: "2026-11-30", value: 118900 }
+        - { date: "2026-12-02", value: 109200 }
+        - { date: "2026-12-04", value: 97000 }
+        - { date: "2026-12-06", value: 112500 }
+  # Cards de métricas (versão atual do painel). Dinheiro em centavos, taxas em percentual de 0 a 100.
+  - rota: /v1/subscriptions/stats/metrics
+    corpo:
+      period: { start: "2026-11-08T00:00:00-03:00", end: "2026-12-07T23:59:59-03:00", timezone: America/Sao_Paulo }
+      currency: BRL
+      mrr: 1992300
+      arr: 23907600
+      mrr_start: 1842000
+      active_start: 186
+      active_end: 201
+      movements: { new: 213400, new_subscribers: 22, reactivation: 19400, reactivation_subscribers: 2, expansion: 9700, contraction: 4900, churn: 87300 }
+      churn: { subscribers: 9, value: 87300, rate: 4.84, value_rate: 4.74, gross_mrr_rate: 5.01, voluntary: 6, involuntary: 3 }
+      retention: { grr: 94.99, nrr: 95.52, renewal_rate: 93.6, renewals_due: 172, renewals_completed: 161 }
+      at_risk: { value: 38800, subscribers: 4 }
+      counterpart: null
+  # Cards da versão antiga do painel (Assinaturas ativas e Cancelamentos), caso o print rode nela.
+  - rota: /v1/subscriptions/stats/active
+    corpo: { type: card, code: active-subscriptions, title: Assinaturas ativas, data: { sensitive: false, type: number, value: 201 }, caption: 24 novas no período }
+  - rota: /v1/subscriptions/stats/cancellations
+    corpo: { type: card, code: cancellations, title: Cancelamentos, data: { sensitive: false, type: number, value: 9 }, caption: 4,84% de churn }

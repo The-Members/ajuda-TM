@@ -1,0 +1,18 @@
+# Aba Reembolsos com 5 solicitações em status variados (solicitado, em negociação, processando, reembolsada e recusado). Valores fictícios, em centavos.
+# Limite: o detalhe (clique na linha) busca a venda em /v1/sales/<id>, que não está simulada aqui.
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: null }
+  - rota: /v1/kyc-status
+    corpo: { type: individual, status: approved }
+  - rota: /v1/refund-requests
+    metodo: GET
+    corpo:
+      data:
+        - { id: "7302200000000000005", customer_name: Marina Souza Exemplo, customer_email: marina.souza@exemplo.com, price: 49700, order_id: "7212345678901230005", status: requested, refund_at: "2026-12-12 15:00:00" }
+        - { id: "7302200000000000004", customer_name: Rafael Lima Exemplo, customer_email: rafael.lima@exemplo.com, price: 19700, order_id: "7212345678901230004", status: under_negotiation, refund_at: "2026-12-09 15:00:00" }
+        - { id: "7302200000000000003", customer_name: Camila Rocha Exemplo, customer_email: camila.rocha@exemplo.com, price: 9700, order_id: "7212345678901230003", status: refund_processing, refund_at: "2026-12-04 15:00:00" }
+        - { id: "7302200000000000002", customer_name: Bruno Martins Exemplo, customer_email: bruno.martins@exemplo.com, price: 29700, order_id: "7212345678901230002", status: refunded, refund_at: "2026-11-26 15:00:00" }
+        - { id: "7302200000000000001", customer_name: Juliana Alves Exemplo, customer_email: juliana.alves@exemplo.com, price: 6700, order_id: "7212345678901230001", status: refused, refund_at: "2026-11-17 15:00:00" }
+      links: { first: null, last: null, prev: null, next: null }
+      meta: { path: "", per_page: 15, next_cursor: null, prev_cursor: null }

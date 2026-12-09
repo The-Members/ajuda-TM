@@ -1,0 +1,135 @@
+# Aba Coprodutores: "Meus coprodutores" com 3 adicionados, 1 convidado e 1 cancelado; "Minhas coproduções" com 2 contratos ativos. Dados fictícios.
+# Limites: cada lista responde igual para qualquer filtro, busca ou ordenação. O seletor "Meus coprodutores / Minhas coproduções" só aparece com a flag checkout:my-coproductions ligada na organização (o cenário não mexe em flags). O detalhe de uma coprodução (/v1/my-coproductions/<id>) não está simulado.
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: null }
+  - rota: /v1/kyc-status
+    corpo: { type: individual, status: approved }
+  # Sub-aba Adicionados (a rota com "?" só casa com a listagem, que sempre manda cursor).
+  - rota: /v1/coproducer-contracts?
+    metodo: GET
+    corpo:
+      data:
+        - id: "7304400000000000003"
+          coproducer_id: "7304400000000000103"
+          name: Rafael Lima Exemplo
+          email: rafael.lima@exemplo.com
+          status: accepted
+          is_general: false
+          general_contract_expires_at: null
+          dashboard_role: support
+          invoice_mode: producer
+          products:
+            - { id: "7301100000000000003", contract_id: "7304400000000000003", name: Curso Fundamentos de Vendas, title: Curso Fundamentos de Vendas, commission_percentage: 30, contract_lifetime: true, contract_expires_at: null }
+            - { id: "7301100000000000001", contract_id: "7304400000000000003", name: Comunidade Premium, title: Comunidade Premium, commission_percentage: 20, contract_lifetime: true, contract_expires_at: null }
+          links:
+            request_cancel: /v1/coproducer-contracts/7304400000000000003
+            propose_changes: /v1/coproducer-contracts/7304400000000000003
+        - id: "7304400000000000002"
+          coproducer_id: "7304400000000000102"
+          name: Camila Rocha Exemplo
+          email: camila.rocha@exemplo.com
+          status: accepted
+          is_general: false
+          general_contract_expires_at: null
+          dashboard_role: director
+          invoice_mode: shared
+          products:
+            - { id: "7301100000000000002", contract_id: "7304400000000000002", name: Mentoria Escala 90 dias, title: Mentoria Escala 90 dias, commission_percentage: 40, contract_lifetime: false, contract_expires_at: "2027-06-30 23:59:59" }
+          links:
+            request_cancel: /v1/coproducer-contracts/7304400000000000002
+            propose_changes: /v1/coproducer-contracts/7304400000000000002
+        - id: "7304400000000000001"
+          coproducer_id: "7304400000000000101"
+          name: Bruno Martins Exemplo
+          email: bruno.martins@exemplo.com
+          status: pending
+          is_general: false
+          general_contract_expires_at: null
+          dashboard_role: designer
+          invoice_mode: producer
+          products:
+            - { id: "7301100000000000003", contract_id: "7304400000000000001", name: Curso Fundamentos de Vendas, title: Curso Fundamentos de Vendas, commission_percentage: 15, contract_lifetime: true, contract_expires_at: null }
+          links:
+            cancel_propose: /v1/coproducer-contracts/7304400000000000001/propose/cancel
+      meta: { path: "", per_page: 15, next_cursor: null, prev_cursor: null }
+  # Sub-aba Cancelados.
+  - rota: /v1/coproducer-contracts/inactives
+    metodo: GET
+    corpo:
+      data:
+        - id: "7304400000000000000"
+          coproducer_id: "7304400000000000100"
+          name: Diego Ferreira Exemplo
+          email: diego.ferreira@exemplo.com
+          status: canceled
+          is_general: false
+          general_contract_expires_at: null
+          dashboard_role: support
+          invoice_mode: producer
+          canceled_at: "2026-11-19T14:10:00.000000Z"
+          products:
+            - { id: "7301100000000000001", contract_id: "7304400000000000000", name: Comunidade Premium, title: Comunidade Premium, commission_percentage: 25, contract_lifetime: true, contract_expires_at: null }
+      meta: { path: "", per_page: 15, next_cursor: null, prev_cursor: null }
+  # Sub-aba Convidados.
+  - rota: /v1/coproducer-invites?
+    metodo: GET
+    corpo:
+      data:
+        - id: "7304500000000000001"
+          email: juliana.alves@exemplo.com
+          status: pending
+          is_general: false
+          general_contract_lifetime: false
+          general_contrat_expires_at: null
+          dashboard_role: support
+          invoice_mode: producer
+          created_at: "2026-12-04T14:20:00.000000Z"
+          accepted_at: null
+          products:
+            - { id: "7301100000000000002", name: Mentoria Escala 90 dias, title: Mentoria Escala 90 dias, commission_percentage: 35, contract_lifetime: true, contract_expires_at: null }
+            - { id: "7301100000000000001", name: Comunidade Premium, title: Comunidade Premium, commission_percentage: 20, contract_lifetime: true, contract_expires_at: null }
+      meta: { path: "", per_page: 15, next_cursor: null, prev_cursor: null }
+  # Minhas coproduções, aba Ativas (a rota com "?" deixa de fora o detalhe /v1/my-coproductions/<id>).
+  - rota: /v1/my-coproductions?
+    metodo: GET
+    corpo:
+      data:
+        - id: "7304600000000000002"
+          status: accepted
+          is_active: true
+          producer: { organization_id: "7531432014680480002", name: Patrícia Gomes Exemplo }
+          is_general: false
+          general_commission_percentage: null
+          general_contract_lifetime: false
+          general_contract_expires_at: null
+          invoice_mode: producer
+          accepted_at: "2026-11-12 10:00:00"
+          cancel_requested_at: null
+          ended_at: null
+          products:
+            - { id: "7301100000000000011", name: Curso Tráfego do Zero, is_offer: false, commission_percentage: 30, contract_lifetime: true, contract_expires_at: null, is_expired: false }
+            - { id: "7301100000000000012", name: Imersão Lançamento Enxuto, is_offer: false, commission_percentage: 20, contract_lifetime: true, contract_expires_at: null, is_expired: false }
+          pending_proposal: null
+        - id: "7304600000000000001"
+          status: accepted
+          is_active: true
+          producer: { organization_id: "7531432014680480001", name: Lucas Barbosa Exemplo }
+          is_general: true
+          general_commission_percentage: 25
+          general_contract_lifetime: false
+          general_contract_expires_at: "2027-11-24 23:59:59"
+          invoice_mode: shared
+          accepted_at: "2026-11-24 16:30:00"
+          cancel_requested_at: null
+          ended_at: null
+          products: []
+          pending_proposal: null
+      meta: { next_cursor: null }
+  # Minhas coproduções, aba Encerradas: vazia (as duas grafias cobrem o colchete codificado ou não na URL).
+  - rota: "state%5D=ended"
+    metodo: GET
+    corpo: { data: [], meta: { next_cursor: null } }
+  - rota: "state]=ended"
+    metodo: GET
+    corpo: { data: [], meta: { next_cursor: null } }

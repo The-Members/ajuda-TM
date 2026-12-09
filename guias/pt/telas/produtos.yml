@@ -1,0 +1,118 @@
+slug: telas/produtos
+area: telas
+idioma: pt
+titulo: Conheça a tela Produtos
+resumo: "Um passeio rápido pela tela Produtos: criar, filtrar, as colunas e as ações de cada produto."
+resumo_busca: A tela Produtos lista o que você vende, com ofertas, acesso, vendas e status de cada produto, a busca, a ordenação, os filtros Todos, Venda única, Recorrente, Ativos e Inativos e o botão Criar produto.
+palavras_chave:
+  - produtos
+  - tour produtos
+  - lista de produtos
+  - criar produto
+  - ofertas
+  - venda única
+  - recorrente
+  - produto ativo
+  - produto inativo
+fatos:
+  - Tudo o que você <b>vende</b>
+  - Filtre por <b>tipo</b> e <b>status</b>
+  - Vendas de <b>cada produto</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: <strong>Buscar, ordenar e criar</strong>
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Use <strong>Buscar produtos</strong> para achar pelo nome e <strong>Ordenar</strong> para ver primeiro os mais vendidos ou os mais recentes. <strong>Criar produto</strong> começa um produto novo.</p>
+              - tipo: figura
+                imagem: telas-produtos/1
+                formato: jpg
+                alt: Tela Produtos com a busca, a ordenação e o botão Criar produto em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.74
+                    topo: 31.89
+                    largura: 70.42
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Busca, <strong>Ordenar</strong> e <strong>Criar produto</strong>.
+                claro: true
+          - titulo: "<strong>Os filtros</strong>: tipo e status"
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p><strong>Venda única</strong> mostra os produtos pagos uma vez. <strong>Recorrente</strong> mostra as assinaturas. <strong>Ativos</strong> e <strong>Inativos</strong> separam o que está à venda do que está parado. O número ao lado de cada filtro é a quantidade de produtos.</p>
+              - tipo: figura
+                imagem: telas-produtos/1
+                formato: jpg
+                alt: Tela Produtos com os filtros Todos, Venda única, Recorrente, Ativos e Inativos em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.88
+                    topo: 38.78
+                    largura: 70.14
+                    altura: 4
+                legenda:
+                  - letra: A
+                    html: Filtros <strong>Todos</strong>, <strong>Venda única</strong>, <strong>Recorrente</strong>, <strong>Ativos</strong> e <strong>Inativos</strong>.
+                claro: true
+          - titulo: "<strong>As colunas</strong>: o resumo de cada produto"
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p><strong>Ofertas</strong> mostra quantas ofertas o produto tem e o menor preço. <strong>Acesso</strong> diz por quanto tempo o cliente fica com o conteúdo. <strong>Vendas</strong> é o total aprovado desde o começo. <strong>Status</strong> mostra se o produto está ativo.</p>
+              - tipo: figura
+                imagem: telas-produtos/1
+                formato: jpg
+                alt: "Tela Produtos com o cabeçalho da lista em destaque: Produto, Ofertas, Acesso, Vendas e Status (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.74
+                    topo: 44.11
+                    largura: 70.42
+                    altura: 7.17
+                legenda:
+                  - letra: A
+                    html: Colunas da lista de produtos.
+                claro: true
+          - titulo: <strong>Editar</strong> e mais ações
+            onde: Menu › Produtos
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Editar</strong> para abrir o produto e mexer nas ofertas, no checkout e na entrega. O botão <strong>···</strong> ao lado guarda as outras ações do produto.</p>
+              - tipo: figura
+                imagem: telas-produtos/1
+                formato: jpg
+                alt: Tela Produtos com a primeira linha da lista em destaque, com o botão Editar e o menu de ações (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.74
+                    topo: 50.39
+                    largura: 70.42
+                    altura: 9.44
+                legenda:
+                  - letra: A
+                    html: Um produto da lista, com <strong>Editar</strong> e o menu de ações.
+                claro: true
+relacionados:
+  - produtos/lista-produtos
+  - produtos/criar-produto
+  - produtos/ofertas
+  - telas/plataformas

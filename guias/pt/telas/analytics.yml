@@ -1,0 +1,127 @@
+slug: telas/analytics
+area: telas
+idioma: pt
+titulo: Conheça o Analytics
+resumo: "Um passeio rápido pelo Analytics do checkout: as abas, o período, o mapa do funil e a receita."
+resumo_busca: "O Analytics mostra o funil do seu checkout: checkouts, visitantes, taxa de vendas, carrinho abandonado, pagamentos aprovados por Pix, cartão e boleto, order bump, upsell, receita total do funil, ticket médio, reembolsos e chargeback."
+palavras_chave:
+  - analytics
+  - tour do analytics
+  - funil
+  - taxa de vendas
+  - carrinho abandonado
+  - order bump
+  - upsell
+  - receita total
+  - diagnóstico
+  - oportunidades
+fatos:
+  - Do <b>checkout</b> até a <b>receita</b>
+  - Compara com o <b>período anterior</b>
+  - <b>4 abas</b> de análise
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>As abas</strong>: quatro jeitos de olhar as vendas"
+            onde: Menu › Checkout › Analytics
+            blocos:
+              - tipo: texto
+                html: <p><strong>Visão geral</strong> mostra o funil inteiro. <strong>Diagnóstico</strong> aponta onde as vendas estão se perdendo. <strong>Oportunidades</strong> sugere o que fazer para vender mais. <strong>Assinaturas</strong> mostra os números das cobranças recorrentes.</p>
+              - tipo: figura
+                imagem: telas-analytics/1
+                formato: jpg
+                alt: Analytics com as abas Visão geral, Diagnóstico, Oportunidades e Assinaturas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 25.03
+                    topo: 0
+                    largura: 29.51
+                    altura: 7.56
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Visão geral</strong>, <strong>Diagnóstico</strong>, <strong>Oportunidades</strong> e <strong>Assinaturas</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>← Checkout</strong>, no canto, volta para as abas do checkout.</p>
+          - titulo: "<strong>Período e filtros</strong>: escolha o que analisar"
+            onde: Menu › Checkout › Analytics
+            blocos:
+              - tipo: texto
+                html: <p>Clique nas datas para trocar o período. Em <strong>Filtros</strong> você escolhe quais vendas entram na conta. Todos os números da tela seguem essa escolha.</p>
+              - tipo: figura
+                imagem: telas-analytics/1
+                formato: jpg
+                alt: Analytics com o campo de período e o botão Filtros em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8.75
+                    topo: 6.33
+                    largura: 82.5
+                    altura: 7.56
+                legenda:
+                  - letra: A
+                    html: Período e botão <strong>Filtros</strong>.
+                claro: true
+          - titulo: "<strong>O mapa do funil</strong>: leia da esquerda para a direita"
+            onde: Menu › Checkout › Analytics
+            blocos:
+              - tipo: texto
+                html: <p>O mapa começa em <strong>Checkouts</strong>, com quantas pessoas abriram o checkout e a taxa de vendas. Depois vêm as <strong>Vendas</strong>, os <strong>Pagamentos aprovados</strong> por Pix, cartão e boleto, e a <strong>Expansão</strong>, com order bump e upsell. <strong>Carrinho abandonado</strong> mostra quanto ficou pelo caminho.</p>
+              - tipo: figura
+                imagem: telas-analytics/1
+                formato: jpg
+                alt: Analytics com o quadro Checkouts do mapa do funil em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 6.22
+                    topo: 30.78
+                    largura: 19.31
+                    altura: 16.84
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Checkouts</strong>, o começo do funil.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O número colorido em cada quadro compara com o período anterior. Clique no <strong>?</strong> ao lado de um nome para ver como ele é calculado.</p>
+          - titulo: "<strong>Receita total do funil</strong>: quanto entrou"
+            onde: Menu › Checkout › Analytics
+            blocos:
+              - tipo: texto
+                html: <p>No fim do mapa fica a <strong>Receita total do funil</strong>, com o <strong>ticket médio</strong> e as <strong>compras por cliente</strong>. Logo abaixo, <strong>Reembolsos e chargeback</strong> mostra quanto foi devolvido.</p>
+              - tipo: figura
+                imagem: telas-analytics/1
+                formato: jpg
+                alt: Analytics com o quadro Receita total do funil em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 74.47
+                    topo: 30.78
+                    largura: 19.31
+                    altura: 17.04
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Receita total do funil</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p><strong>Tela cheia</strong> abre o mapa sozinho na tela, bom para apresentar.</p>
+relacionados:
+  - telas/vendas
+  - telas/inicio
+  - telas/assinaturas

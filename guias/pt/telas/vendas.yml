@@ -1,0 +1,123 @@
+slug: telas/vendas
+area: telas
+idioma: pt
+titulo: Conheça a tela Vendas
+resumo: "Um passeio rápido pela aba Vendas: período, filtros, números e o histórico de pedidos."
+resumo_busca: A aba Vendas mostra os números do período, os filtros de status, pagamento, produto e origem, e o histórico de pedidos com busca e exportação.
+palavras_chave:
+  - vendas
+  - tour de vendas
+  - histórico de pedidos
+  - filtros
+  - período
+  - exportar
+  - pedidos
+  - checkout
+fatos:
+  - <b>4 filtros</b> além do período
+  - Vendas <b>únicas</b> e <b>recorrentes</b>
+  - Relatório por <b>e-mail</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Período e filtros</strong>: escolha o que ver"
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>O primeiro botão define o período. Ao lado, <strong>Status</strong>, <strong>Pagamento</strong>, <strong>Produtos / Ofertas</strong> e <strong>Origem</strong> encurtam a lista. Tudo o que aparece na tela, números e pedidos, segue esses filtros. <strong>Limpar</strong> tira todos de uma vez.</p>
+              - tipo: figura
+                imagem: telas-vendas/1
+                formato: jpg
+                alt: Aba Vendas com o período e os filtros Status, Pagamento, Produtos / Ofertas e Origem em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.86
+                    topo: 44.56
+                    largura: 74.17
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Período e filtros <strong>Status</strong>, <strong>Pagamento</strong>, <strong>Produtos / Ofertas</strong> e <strong>Origem</strong>.
+                claro: true
+          - titulo: "<strong>Visão Geral</strong>: os números do período"
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>O gráfico mostra as vendas dia a dia. Os cartões ao lado mostram o total vendido, os reembolsos e a <strong>Taxa de aprovação do cartão</strong>. As setas do cartão trocam o número mostrado, e o olho esconde os valores.</p>
+              - tipo: figura
+                imagem: telas-vendas/1
+                formato: jpg
+                alt: Aba Vendas com o gráfico Visão Geral e os cartões de total vendido e taxa de aprovação em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 53.22
+                    largura: 36.67
+                    altura: 21.56
+                legenda:
+                  - letra: A
+                    html: Gráfico <strong>Visão Geral</strong>. À direita, os cartões com os números do período.
+                claro: true
+          - titulo: "<strong>Histórico de pedidos</strong>: cada venda em uma linha"
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra a data, o <strong>Status</strong>, o produto, o cliente, o pagamento, a origem e a <strong>Sua parte</strong>, que é o valor que fica com você. Use <strong>Vendas únicas</strong> e <strong>Recorrentes</strong> para trocar de lista, a busca para achar um pedido e <strong>Visualizar</strong> para escolher as colunas.</p>
+              - tipo: figura
+                imagem: telas-vendas/2
+                formato: jpg
+                alt: Aba Vendas rolada até o Histórico de pedidos, com as abas Vendas únicas e Recorrentes, a busca e a lista de pedidos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 0
+                    largura: 73.89
+                    altura: 100
+                legenda:
+                  - letra: A
+                    html: Bloco <strong>Histórico de pedidos</strong>, com a busca e a lista.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Clique em uma linha para abrir o pedido. <a href="guia:vendas/detalhes-pedido">Veja o que tem nos detalhes do pedido</a>.</p>
+          - titulo: "<strong>Exportar</strong>: leve os dados para uma planilha"
+            onde: Menu › Vendas › Vendas
+            blocos:
+              - tipo: texto
+                html: <p>O botão <strong>Exportar</strong> gera um relatório do período escolhido, de vendas, eventos de transação, assinaturas ou carrinhos abandonados. O arquivo chega no e-mail do seu cadastro.</p>
+              - tipo: figura
+                imagem: telas-vendas/1
+                formato: jpg
+                alt: Aba Vendas com o botão Exportar em destaque, ao lado dos filtros (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.38
+                    topo: 44.56
+                    largura: 8.65
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Exportar</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Cada relatório cobre até 365 dias. <a href="guia:vendas/historico-vendas">Veja como exportar um relatório</a>.</p>
+relacionados:
+  - vendas/historico-vendas
+  - vendas/detalhes-pedido
+  - vendas/reembolsos
+  - telas/assinaturas

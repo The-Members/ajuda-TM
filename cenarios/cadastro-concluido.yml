@@ -1,0 +1,9 @@
+# Cadastro do checkout concluído e identidade aprovada: a tela abre sem a faixa amarela "Seu cadastro está quase pronto".
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: null }
+  - rota: /v1/kyc-status
+    corpo: { type: individual, status: approved }
+# Papel Admin na organização: mostra todas as abas do Checkout, os cartões de resumo e o botão Exportar.
+cookies:
+  organization_role: Admin

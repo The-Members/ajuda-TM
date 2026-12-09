@@ -257,3 +257,46 @@ ondas:
         estado: publicado
       - slug: integracoes/voomp
         estado: publicado
+  - nome: 9. Tours das telas
+    motivo: "Pedido do Gabriel em 2026-12-08: cada tela ou aba com o seu tour curto, no botão Tour ao lado do título. Checkout primeiro, começando pela Carteira."
+    guias:
+      - slug: telas/carteira
+        estado: publicado
+      - slug: telas/vendas
+        estado: publicado
+      - slug: telas/ferramentas-do-checkout
+        estado: publicado
+      - slug: telas/assinaturas
+        estado: publicado
+      - slug: telas/reembolsos
+        estado: publicado
+      - slug: telas/chargeback
+        estado: publicado
+      - slug: telas/coprodutores
+        estado: publicado
+      - slug: telas/afiliados
+        estado: publicado
+      - slug: telas/inicio
+        estado: publicado
+      - slug: telas/ao-vivo
+        estado: publicado
+      - slug: telas/analytics
+        estado: publicado
+      - slug: telas/auditoria-carteira
+        estado: publicado
+      - slug: telas/teste-ab
+        estado: publicado
+      - slug: telas/plataformas
+        estado: publicado
+      - slug: telas/conteudo
+        estado: publicado
+      - slug: telas/produtos
+        estado: publicado
+      - slug: telas/alunos
+        estado: publicado
+      - slug: telas/configuracoes-da-plataforma
+        estado: publicado
+      - slug: telas/relatorios
+        estado: publicado
+      - slug: telas/ferramentas-da-plataforma
+        estado: publicado

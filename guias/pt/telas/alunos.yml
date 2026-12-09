@@ -1,0 +1,122 @@
+slug: telas/alunos
+area: telas
+idioma: pt
+titulo: Conheça a aba Alunos
+resumo: "Um passeio rápido pela aba Alunos da área de membros: o menu, como adicionar, a busca e a lista."
+resumo_busca: A aba Alunos da área de membros lista quem tem acesso, com e-mail, data de cadastro e último acesso, os botões Novo e Importar de CSV, a busca e o menu com Leads, Convites, Comentários, Publicações, Dúvidas, Suporte, Denúncias e Logs de e-mail.
+palavras_chave:
+  - alunos
+  - tour alunos
+  - lista de alunos
+  - adicionar aluno
+  - importar csv
+  - leads
+  - convites
+  - comentários
+  - dúvidas
+  - suporte
+  - logs de e-mail
+fatos:
+  - Todos os <b>alunos</b> da plataforma
+  - Adicione <b>um</b> ou <b>vários</b>
+  - Comentários, dúvidas e suporte <b>no mesmo lugar</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>O menu</strong>: tudo sobre a sua comunidade"
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p><strong>Alunos</strong> mostra quem tem acesso. <strong>Leads</strong> e <strong>Convites</strong> mostram quem ainda vai entrar. <strong>Comentários</strong>, <strong>Publicações</strong>, <strong>Dúvidas</strong>, <strong>Suporte</strong> e <strong>Denúncias</strong> reúnem o que os alunos escrevem. <strong>Logs de e-mail</strong> mostra os e-mails enviados.</p>
+              - tipo: figura
+                imagem: telas-alunos/1
+                formato: jpg
+                alt: "Aba Alunos com o menu lateral em destaque: Alunos, Leads, Convites, Comentários, Publicações, Dúvidas, Suporte, Denúncias e Logs de e-mail (dados de exemplo)"
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.44
+                    topo: 30
+                    largura: 17.22
+                    altura: 46.44
+                legenda:
+                  - letra: A
+                    html: Menu da aba <strong>Alunos</strong>.
+                claro: true
+          - titulo: "<strong>Novo</strong> e <strong>Importar de CSV</strong>: adicione alunos"
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p><strong>Novo</strong> cadastra um aluno por vez. <strong>Importar de CSV</strong> traz vários de uma planilha.</p>
+              - tipo: figura
+                imagem: telas-alunos/1
+                formato: jpg
+                alt: Aba Alunos com os botões Importar de CSV e Novo em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 75.12
+                    topo: 32.78
+                    largura: 17.59
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Botões <strong>Importar de CSV</strong> e <strong>Novo</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Quem compra pelo seu checkout entra sozinho. Estes botões servem para liberar acesso por fora da venda.</p>
+          - titulo: "<strong>A busca</strong>: ache um aluno"
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Digite o nome, o e-mail ou o CPF do aluno e clique na lupa. A lista passa a mostrar só quem combina com a busca.</p>
+              - tipo: figura
+                imagem: telas-alunos/1
+                formato: jpg
+                alt: Aba Alunos com o campo de busca de aluno em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.51
+                    topo: 46.67
+                    largura: 63.19
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Busca por nome, e-mail ou CPF.
+                claro: true
+          - titulo: "<strong>A lista</strong>: os dados de cada aluno"
+            onde: Menu › Plataformas › Área de membros › Alunos
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra o nome, o e-mail, a data de cadastro e o último acesso. Clique na <strong>engrenagem</strong> para abrir o aluno, ver os cursos dele e mudar o acesso.</p>
+              - tipo: figura
+                imagem: telas-alunos/1
+                formato: jpg
+                alt: Aba Alunos com a primeira linha da lista em destaque, com a engrenagem à direita (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 29.51
+                    topo: 58.28
+                    largura: 63.19
+                    altura: 8.11
+                legenda:
+                  - letra: A
+                    html: Um aluno da lista, com a engrenagem para abrir.
+                claro: true
+relacionados:
+  - plataformas/adicionar-alunos
+  - plataformas/gerenciar-aluno
+  - telas/conteudo

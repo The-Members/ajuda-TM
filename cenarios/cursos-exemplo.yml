@@ -1,0 +1,182 @@
+# Lista de cursos de exemplo da área de membros (seis cursos de música) e uso de vídeo, para os tours de Plataformas e Conteúdo. Dados fictícios.
+respostas:
+  - rota: /api/auth/cursos/index/1
+    corpo:
+      - id: 01820a80-2a72-4d94-879b-7c1a7d065555
+        tenant_id: 1
+        title: Violão do zero
+        status: 1
+        desc: Aprenda violão do zero, no seu ritmo.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: active
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: voluptas-reprehenderit-molestias-in-aut
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+        modules_count: 6
+        lessons_count: 42
+        students_count: 318
+      - id: f7227d1c-3a2d-4c32-8143-62b51b7dd933
+        tenant_id: 1
+        title: Teoria musical na prática
+        status: 1
+        desc: Entenda notas, escalas e acordes tocando.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: active
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: est-voluptatibus-deleniti-quia-nihil
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+        modules_count: 5
+        lessons_count: 30
+        students_count: 204
+      - id: 01cc832a-b89c-4fec-b4dc-b17422ae8872
+        tenant_id: 1
+        title: Canto para iniciantes
+        status: 1
+        desc: Respiração, afinação e as primeiras músicas.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: active
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: consequuntur-qui-et-expedita-voluptatem
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+        modules_count: 4
+        lessons_count: 24
+        students_count: 156
+      - id: 1d6f572a-bc2d-4fb3-bbe4-cab2d366d95a
+        tenant_id: 1
+        title: Piano popular
+        status: 0
+        desc: Toque suas músicas favoritas no piano.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: active
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: occaecati-perspiciatis-quasi-iste-temporibus
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+        modules_count: 8
+        lessons_count: 56
+        students_count: 97
+      - id: 2205b172-3039-4213-88ee-2ba4db58b406
+        tenant_id: 1
+        title: Ukulele em 30 dias
+        status: 0
+        desc: Um plano simples para tocar em um mês.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: active
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: eum-asperiores-porro-fugit-aut
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+        modules_count: 4
+        lessons_count: 30
+        students_count: 63
+      - id: 4bddf7e5-e1d1-484c-b8bf-de2f35dfed54
+        tenant_id: 1
+        title: Aulas ao vivo da turma
+        status: 0
+        desc: Encontros semanais com a turma.
+        url_upsell: null
+        text_upsell: null
+        blocked: inactive
+        published: inactive
+        release_date: null
+        wait_days: null
+        url_cover_retangulo: null
+        url_cover_vertical: null
+        slug: doloribus-deserunt-dolorem-earum
+        view_mode: null
+        url_image_free: null
+        url_image_square: null
+        url_image_triangle: null
+        url_image_circle: null
+        certificado_progress: null
+        certificado_publich: null
+        journey: 0
+        course_type: 1
+        created_at: 2026-11-24T22:35:26.000000Z
+        updated_at: 2026-11-24T22:35:26.000000Z
+        modules_count: 1
+        lessons_count: 12
+        students_count: 41
+  - rota: player-tm-extends.themembers.dev.br/api/tenant/1
+    corpo:
+      data:
+        id: 1
+        enabled: 1
+        storage_limit: 1000
+        traffic_limit: 1000
+        invoice:
+          storage: 312
+          traffic: 468

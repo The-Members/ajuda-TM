@@ -24,6 +24,7 @@ const AREAS: Record<string, { rotulo: string; titulo: string; descricao: string;
   'agentes-ia': { rotulo: 'Automação', titulo: 'Agentes de IA', descricao: 'Agentes que atendem e vendem por você.', onde: 'Menu › Agentes de IA' },
   mcp: { rotulo: 'Construir com IA', titulo: 'MCP', descricao: 'Conecte o Claude, o ChatGPT e outros apps de IA à sua plataforma.', onde: 'Menu › MCP' },
   integracoes: { rotulo: 'Conexões', titulo: 'Integrações', descricao: 'Ligue a The Members a outras plataformas de venda, vídeo e domínio.', onde: 'Menu › Plataformas › Ferramentas' },
+  telas: { rotulo: 'Tours', titulo: 'Tours das telas', descricao: 'Um passeio curto por cada tela do painel: o que é, o que cada parte mostra e o que dá para fazer ali.', onde: 'Botão Tour, ao lado do título de cada tela' },
   comprador: { rotulo: 'Quem comprou', titulo: 'Comprador', descricao: 'Acesso à compra, cancelamento e reembolso.', onde: 'Rodapé do checkout' },
 };
 

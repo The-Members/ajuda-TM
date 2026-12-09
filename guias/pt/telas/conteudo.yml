@@ -1,0 +1,126 @@
+slug: telas/conteudo
+area: telas
+idioma: pt
+titulo: Conheça a aba Conteúdo
+resumo: "Um passeio rápido pela aba Conteúdo da área de membros: as abas, os cursos e como achar um curso."
+resumo_busca: A aba Conteúdo da área de membros lista os seus cursos, com módulos, aulas e alunos de cada um, o botão Novo curso, a busca, a ordenação e os modos de visualização, além das abas Alunos, Configurações, Relatórios, Avaliações e Ferramentas.
+palavras_chave:
+  - conteúdo
+  - tour conteúdo
+  - área de membros
+  - cursos
+  - novo curso
+  - módulos
+  - aulas
+  - duplicar curso
+  - buscar curso
+fatos:
+  - Todos os <b>cursos</b> em um lugar
+  - <b>Novo curso</b> em um clique
+  - <b>3 jeitos</b> de ver a lista
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>As abas</strong>: tudo da área de membros"
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p><strong>Conteúdo</strong> guarda os cursos. <strong>Alunos</strong> mostra quem tem acesso. <strong>Configurações</strong> cuida da aparência e do domínio. <strong>Relatórios</strong>, <strong>Avaliações</strong> e <strong>Ferramentas</strong> completam o dia a dia.</p>
+              - tipo: figura
+                imagem: telas-conteudo/1
+                formato: jpg
+                alt: Área de membros com as abas Conteúdo, Alunos, Configurações, Relatórios, Avaliações e Ferramentas em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.58
+                    topo: 20.89
+                    largura: 84.72
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: Abas da área de membros.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O endereço abaixo do nome abre a sua área de membros como o aluno vê.</p>
+          - titulo: "<strong>Novo curso</strong>: comece por aqui"
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Novo curso</strong> para criar um curso. Depois você adiciona os módulos e as aulas dentro dele.</p>
+              - tipo: figura
+                imagem: telas-conteudo/1
+                formato: jpg
+                alt: Aba Conteúdo com o cartão Novo curso em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 9.44
+                    topo: 50
+                    largura: 20.42
+                    altura: 29.19
+                legenda:
+                  - letra: A
+                    html: Cartão <strong>Novo curso</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Os links acima da lista, como <strong>Como criar uma aula?</strong>, abrem o passo a passo de cada tarefa.</p>
+          - titulo: "<strong>Os cursos</strong>: um cartão para cada um"
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: <p>Cada cartão mostra a capa, o nome e se o curso está <strong>Publicado</strong>. Os números abaixo do nome são os módulos, as aulas e os alunos. Clique no cartão para abrir o curso.</p>
+              - tipo: figura
+                imagem: telas-conteudo/1
+                formato: jpg
+                alt: Aba Conteúdo com o cartão de um curso em destaque, com a etiqueta Publicado e os números de módulos, aulas e alunos (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 30.97
+                    topo: 50
+                    largura: 20.42
+                    altura: 29.19
+                legenda:
+                  - letra: A
+                    html: Cartão de um curso, com o estado e os números.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Os dois ícones ao lado do nome servem para duplicar e para excluir o curso.</p>
+          - titulo: "<strong>Busca e visualização</strong>: ache um curso rápido"
+            onde: Menu › Plataformas › Área de membros › Conteúdo
+            blocos:
+              - tipo: texto
+                html: "<p>Use <strong>Buscar curso</strong> para achar pelo nome. À direita, escolha a ordem da lista e como quer ver os cursos: cartões horizontais, cartões verticais ou lista.</p>"
+              - tipo: figura
+                imagem: telas-conteudo/1
+                formato: jpg
+                alt: Aba Conteúdo com os botões de visualização em destaque, ao lado da ordenação (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 85.69
+                    topo: 42.67
+                    largura: 8.75
+                    altura: 5.33
+                legenda:
+                  - letra: A
+                    html: "Modos de visualização: cartões horizontais, cartões verticais ou lista."
+                claro: true
+relacionados:
+  - plataformas/area-de-membros
+  - plataformas/criar-curso
+  - telas/plataformas

@@ -1,0 +1,120 @@
+slug: telas/afiliados
+area: telas
+idioma: pt
+titulo: Conheça a tela Afiliados
+resumo: "Um passeio rápido pela aba Afiliados: quem vende os seus produtos e os produtos que você vende como afiliado."
+resumo_busca: A aba Afiliados mostra Meus afiliados, com status, produto, vendas e comissão paga, e Minhas afiliações, com comissão, vendas e comissões dos últimos 30 dias.
+palavras_chave:
+  - afiliados
+  - tour de afiliados
+  - meus afiliados
+  - minhas afiliações
+  - comissão
+  - afiliação
+  - meus links
+fatos:
+  - "<b>2 lados</b>: afiliados e afiliações"
+  - Vendas e <b>comissão</b> por afiliado
+  - Aprovação fica em <b>cada produto</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: <strong>Meus afiliados</strong> e <strong>Minhas afiliações</strong>
+            onde: Menu › Vendas › Afiliados
+            blocos:
+              - tipo: texto
+                html: <p>A tela tem dois lados, cada um com o seu contador. <strong>Meus afiliados</strong> mostra quem vende os seus produtos. <strong>Minhas afiliações</strong> mostra os produtos de outros produtores que você vende como afiliado.</p>
+              - tipo: figura
+                imagem: telas-afiliados/1
+                formato: jpg
+                alt: Aba Afiliados com as abas Meus afiliados e Minhas afiliações em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.74
+                    topo: 48.44
+                    largura: 22.67
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Abas <strong>Meus afiliados</strong> e <strong>Minhas afiliações</strong>.
+                claro: true
+          - titulo: "<strong>Meus afiliados</strong>: quem vende para você"
+            onde: Menu › Vendas › Afiliados
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra o <strong>Afiliado</strong>, o <strong>Status</strong>, o <strong>Produto</strong>, as <strong>Vendas</strong> e a <strong>Comissão paga</strong>. <strong>Ver vendas</strong> abre as vendas daquele afiliado, e os três pontos permitem bloquear ou desbloquear.</p>
+              - tipo: figura
+                imagem: telas-afiliados/1
+                formato: jpg
+                alt: Aba Afiliados com a lista Meus afiliados, com afiliado, status, produto, vendas e comissão paga (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 61.56
+                    largura: 70.69
+                    altura: 31.67
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Meus afiliados</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Aprovar, recusar e configurar a comissão ficam em cada produto, na aba <strong>Afiliados</strong> do produto.</p>
+          - titulo: <strong>Status</strong>, <strong>Produtos</strong> e busca
+            onde: Menu › Vendas › Afiliados
+            blocos:
+              - tipo: texto
+                html: <p>Os filtros <strong>Status</strong> e <strong>Produtos</strong> e o campo <strong>Buscar afiliados</strong> encurtam a lista. O status pode ser <strong>Ativo</strong>, <strong>Pendente</strong> ou <strong>Bloqueado</strong>.</p>
+              - tipo: figura
+                imagem: telas-afiliados/1
+                formato: jpg
+                alt: Aba Afiliados com o filtro Status em destaque, ao lado do filtro Produtos e da busca (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 54.89
+                    largura: 7.14
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: Filtro <strong>Status</strong>. Ao lado, <strong>Produtos</strong> e a busca.
+                claro: true
+          - titulo: "<strong>Minhas afiliações</strong>: o que você vende como afiliado"
+            onde: Menu › Vendas › Afiliados
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha mostra o <strong>Produto</strong>, a <strong>Comissão</strong>, o <strong>Status</strong> e as <strong>Vendas</strong> e <strong>Comissões</strong> dos últimos 30 dias. Nas afiliações ativas, <strong>Meus links</strong> mostra os seus links de divulgação.</p>
+              - tipo: figura
+                imagem: telas-afiliados/2
+                formato: jpg
+                alt: Aba Afiliados em Minhas afiliações, com produto, comissão, status, vendas e comissões de 30 dias (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.6
+                    topo: 61.56
+                    largura: 70.69
+                    altura: 25.11
+                legenda:
+                  - letra: A
+                    html: Lista <strong>Minhas afiliações</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Para se afiliar a um produto, use o link ou o convite enviado pelo produtor.</p>
+relacionados:
+  - telas/coprodutores
+  - telas/vendas

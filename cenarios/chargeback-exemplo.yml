@@ -1,0 +1,108 @@
+# Aba Chargeback com 4 disputas (evidências pendentes, submetido, ganhou e perdeu), cada uma com data limite de resposta. Valores fictícios, em centavos.
+# A disputa com evidências pendentes também acende o aviso amarelo "Chargebacks em aberto" no topo do Checkout.
+respostas:
+  - rota: /v1/organizations/status
+    corpo: { status: completed, message: Todos os dados foram fornecidos e validados., registration_review_status: null }
+  - rota: /v1/kyc-status
+    corpo: { type: individual, status: approved }
+  # Lista (resposta é um array puro, sem paginação).
+  - rota: /v1/chargebacks
+    metodo: GET
+    corpo:
+      - &aberta
+        id: "7303300000000000004"
+        transaction_id: "7212345678901240004"
+        subscription_code: null
+        subscription_invoice_code: null
+        order_id: "7212345678901230014"
+        buyer_email: marina.souza@exemplo.com
+        status: pending_evidence
+        jira_issue_key: null
+        amount: 49700
+        accepted_terms_and_costs: false
+        responsible_name: null
+        deadline_at: "2026-12-15T15:00:00.000000Z"
+        submitted_at: null
+        resolved_at: null
+        reason_code: "10.4"
+        reason_description: FRAUD
+        card_network: Visa
+        decision_reason: null
+        evidences: []
+      - &enviada
+        id: "7303300000000000003"
+        transaction_id: "7212345678901240003"
+        subscription_code: null
+        subscription_invoice_code: null
+        order_id: "7212345678901230013"
+        buyer_email: rafael.lima@exemplo.com
+        status: submitted
+        jira_issue_key: null
+        amount: 19700
+        accepted_terms_and_costs: true
+        responsible_name: Marina Souza Exemplo
+        deadline_at: "2026-12-09T15:00:00.000000Z"
+        submitted_at: "2026-12-03T17:42:00.000000Z"
+        resolved_at: null
+        reason_code: "13.1"
+        reason_description: NOT_RECEIVED
+        card_network: Visa
+        decision_reason: null
+        evidences:
+          - { name: comprovante-de-acesso.pdf, size: 184320, mime_type: application/pdf, url: "https://exemplo.com/evidencias/comprovante-de-acesso.pdf" }
+          - { name: conversa-com-o-cliente.png, size: 96256, mime_type: image/png, url: "https://exemplo.com/evidencias/conversa-com-o-cliente.png" }
+      - &ganha
+        id: "7303300000000000002"
+        transaction_id: "7212345678901240002"
+        subscription_code: null
+        subscription_invoice_code: null
+        order_id: "7212345678901230012"
+        buyer_email: camila.rocha@exemplo.com
+        status: won
+        jira_issue_key: null
+        amount: 9700
+        accepted_terms_and_costs: true
+        responsible_name: Marina Souza Exemplo
+        deadline_at: "2026-11-27T15:00:00.000000Z"
+        submitted_at: "2026-11-22T13:10:00.000000Z"
+        resolved_at: "2026-12-01T14:30:00.000000Z"
+        reason_code: "4853"
+        reason_description: CONSUMER_DISPUTE
+        card_network: Mastercard
+        decision_reason: As evidências comprovaram o acesso do cliente ao conteúdo.
+        evidences:
+          - { name: registro-de-acessos.pdf, size: 143360, mime_type: application/pdf, url: "https://exemplo.com/evidencias/registro-de-acessos.pdf" }
+      - &perdida
+        id: "7303300000000000001"
+        transaction_id: "7212345678901240001"
+        subscription_code: null
+        subscription_invoice_code: null
+        order_id: "7212345678901230011"
+        buyer_email: bruno.martins@exemplo.com
+        status: lost
+        jira_issue_key: null
+        amount: 29700
+        accepted_terms_and_costs: true
+        responsible_name: Marina Souza Exemplo
+        deadline_at: "2026-11-19T15:00:00.000000Z"
+        submitted_at: "2026-11-16T12:05:00.000000Z"
+        resolved_at: "2026-11-25T14:30:00.000000Z"
+        reason_code: "10.4"
+        reason_description: FRAUD
+        card_network: Visa
+        decision_reason: O emissor do cartão manteve a contestação do titular.
+        evidences:
+          - { name: termo-de-compra.pdf, size: 120832, mime_type: application/pdf, url: "https://exemplo.com/evidencias/termo-de-compra.pdf" }
+  # Detalhe de cada disputa (clique na linha).
+  - rota: /v1/chargebacks/7303300000000000004
+    metodo: GET
+    corpo: *aberta
+  - rota: /v1/chargebacks/7303300000000000003
+    metodo: GET
+    corpo: *enviada
+  - rota: /v1/chargebacks/7303300000000000002
+    metodo: GET
+    corpo: *ganha
+  - rota: /v1/chargebacks/7303300000000000001
+    metodo: GET
+    corpo: *perdida

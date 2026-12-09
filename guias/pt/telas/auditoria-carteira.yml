@@ -1,0 +1,121 @@
+slug: telas/auditoria-carteira
+area: telas
+idioma: pt
+titulo: Conheça a Auditoria da carteira
+resumo: "Um passeio rápido pela Auditoria: os números da conta, as taxas, os pedidos e saques e a memória de cálculo."
+resumo_busca: "A Auditoria da carteira mostra como a reserva de segurança é calculada: valor disponível, disponível para saque, reserva de segurança, percentual e janela de retenção, taxas por forma de pagamento, pedidos e saques e a memória de cálculo."
+palavras_chave:
+  - auditoria
+  - tour da auditoria
+  - reserva de segurança
+  - retenção
+  - janela de retenção
+  - memória de cálculo
+  - taxas
+  - pedidos e saques
+fatos:
+  - Mostra a <b>conta</b> da reserva
+  - Suas <b>taxas</b> em um lugar
+  - Dados atualizados a cada <b>60 segundos</b>
+atualizado_em: 2026-12-08
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Os números da conta</strong>: saldo e retenção"
+            onde: Menu › Checkout › Carteira › Ver detalhes de Auditoria
+            blocos:
+              - tipo: texto
+                html: <p><strong>Valor disponível</strong> é o seu saldo. <strong>Disponível para saque</strong> é quanto você pode sacar agora. <strong>Reserva de Segurança</strong> é a parte guardada para cobrir reembolsos e chargebacks. <strong>% Retenção</strong> e <strong>Janela de retenção</strong> são as regras usadas nessa conta.</p>
+              - tipo: figura
+                imagem: telas-auditoria-carteira/1
+                formato: jpg
+                alt: Auditoria com os cartões Valor disponível, Disponível para saque, Reserva de Segurança, % Retenção e Janela de retenção em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 53.22
+                    largura: 73.89
+                    altura: 18
+                legenda:
+                  - letra: A
+                    html: Cartões com o saldo, o valor para saque e a reserva de segurança.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>O <strong>?</strong> em cada cartão explica o número.</p>
+          - titulo: "<strong>Taxas por forma de pagamento</strong>: quanto você paga"
+            onde: Menu › Checkout › Carteira › Ver detalhes de Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>Aqui ficam as taxas da sua conta para <strong>cartão de crédito</strong>, <strong>Pix</strong>, <strong>boleto</strong> e as outras formas de pagamento, além da <strong>taxa de saque</strong>.</p>
+              - tipo: figura
+                imagem: telas-auditoria-carteira/1
+                formato: jpg
+                alt: Auditoria com o quadro Taxas por forma de pagamento em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 15
+                    topo: 73
+                    largura: 73.89
+                    altura: 27
+                legenda:
+                  - letra: A
+                    html: Quadro <strong>Taxas por forma de pagamento</strong>.
+                claro: true
+          - titulo: "<strong>Pedidos e saques</strong>: o que entrou na conta"
+            onde: Menu › Checkout › Carteira › Ver detalhes de Auditoria
+            blocos:
+              - tipo: texto
+                html: <p>A lista mostra cada pedido e cada saque do período, com status, forma de pagamento, data e valor. A coluna <strong>Reserva de Segurança</strong> diz se aquele item entrou no cálculo. <strong>Filtrar</strong> troca o período e <strong>Solicitar Auditoria</strong> pede um relatório.</p>
+              - tipo: figura
+                imagem: telas-auditoria-carteira/2
+                formato: jpg
+                alt: Auditoria rolada até o quadro Pedidos e saques, com os botões Filtrar e Solicitar Auditoria (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.74
+                    topo: 47.11
+                    largura: 70.42
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: Título e botões do quadro <strong>Pedidos e saques</strong>.
+                claro: true
+          - titulo: "<strong>Memória de cálculo</strong>: a conta passo a passo"
+            onde: Menu › Checkout › Carteira › Ver detalhes de Auditoria
+            blocos:
+              - tipo: texto
+                html: "<p>No fim da página, a <strong>memória de cálculo</strong> mostra em três passos como a reserva foi calculada: o volume líquido da janela, o saldo de retenção e o disponível para saque.</p>"
+              - tipo: figura
+                imagem: telas-auditoria-carteira/3
+                formato: jpg
+                alt: Auditoria rolada até a Memória de cálculo da Reserva de Segurança (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 16.53
+                    topo: 47.72
+                    largura: 70.83
+                    altura: 4.44
+                legenda:
+                  - letra: A
+                    html: <strong>Memória de cálculo da Reserva de Segurança</strong>.
+                claro: true
+              - tipo: aviso
+                estilo: info
+                html: <p>Os dados ficam guardados por 60 segundos. Clique em <strong>Atualizar</strong>, no topo, para ver os valores mais recentes.</p>
+relacionados:
+  - financeiro/auditoria-carteira
+  - telas/carteira
