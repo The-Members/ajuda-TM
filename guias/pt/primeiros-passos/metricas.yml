@@ -1,9 +1,9 @@
 slug: primeiros-passos/metricas
 area: primeiros-passos
 idioma: pt
-titulo: Onde ver as métricas do seu negócio
-resumo: Veja quanto você vendeu, como os alunos usam os cursos e como anda o seu funil. Cada número fica em uma área do painel.
-resumo_busca: Onde ficam os números de vendas, de uso dos cursos e do CRM, e como abrir um relatório.
+titulo: 'Onde ver as métricas do seu negócio'
+resumo: 'Veja quanto você vendeu, como os alunos usam os cursos e como anda o seu funil. Cada número fica em uma área própria do painel.'
+resumo_busca: 'Onde ficam os números de vendas, de uso dos cursos e do CRM, e como abrir um relatório.'
 palavras_chave:
   - métricas
   - metricas
@@ -12,259 +12,324 @@ palavras_chave:
   - números
   - estatísticas
   - engajamento
-  - alunos mais engajados
-  - aulas mais curtidas
-  - aulas menos curtidas
-  - cursos mais populares
+  - 'alunos mais engajados'
+  - 'aulas mais curtidas'
+  - 'aulas menos curtidas'
+  - 'cursos mais populares'
   - progresso
   - consumo
   - receita
-  - ticket médio
+  - 'ticket médio'
   - vendas
   - funil
   - analytics
 fatos:
-  - <b>3</b> lugares com métricas
-  - <b>16</b> relatórios da Área de membros
-  - Números atualizados <b>a cada poucos minutos</b>
-atualizado_em: 2026-12-06
+  - '<b>3</b> lugares com métricas'
+  - '<b>16</b> relatórios da Área de membros'
+  - 'Números atualizados <b>a cada poucos minutos</b>'
+atualizado_em: '2026-12-10'
 secoes:
-  - id: o-que-vai-fazer
-    rotulo: Visão geral
-    titulo: O que você vai fazer
+  -
+    id: o-que-vai-fazer
+    rotulo: 'Visão geral'
+    titulo: 'O que você vai fazer'
     nota: null
     blocos:
-      - tipo: texto
-        html: "<p>Você vai abrir os 3 lugares com números: <strong>Vendas</strong>, os <strong>Relatórios</strong> da Área de membros e os <strong>Relatórios</strong> do CRM.</p>"
-  - id: passo-a-passo
-    rotulo: Como fazer
-    titulo: Passo a passo
-    nota: O destaque laranja mostra onde olhar ou clicar.
+      -
+        tipo: texto
+        html: '<p>Você vai abrir os 3 lugares com números: <strong>Vendas</strong>, os <strong>Relatórios</strong> da Área de membros e os <strong>Relatórios</strong> do CRM.</p>'
+  -
+    id: passo-a-passo
+    rotulo: 'Como fazer'
+    titulo: 'Passo a passo'
+    nota: 'O destaque laranja mostra onde olhar ou clicar.'
     blocos:
-      - tipo: passos
+      -
+        tipo: passos
         itens:
-          - titulo: Veja quanto você vendeu
-            onde: Menu › Vendas › Dashboard
+          -
+            titulo: 'Veja quanto você vendeu'
+            onde: 'Menu › Vendas › Dashboard'
             blocos:
-              - tipo: texto
-                html: <p>Clique em <strong>Vendas</strong> no menu. A aba <strong>Dashboard</strong> mostra o total vendido. Clique na data para ver outros dias.</p>
-              - tipo: figura
+              -
+                tipo: texto
+                html: '<p>Clique em <strong>Vendas</strong> no menu. A aba <strong>Dashboard</strong> mostra o total vendido. Clique na data para ver outros dias.</p>'
+              -
+                tipo: figura
                 imagem: metricas/1
                 formato: jpg
-                alt: Tela Vendas na aba Dashboard, com os cartões Receita gerada, Número de vendas e Ticket médio
+                alt: 'Tela Vendas na aba Dashboard, com os cartões Receita gerada, Número de vendas e Ticket médio'
                 largura: 800
                 altura: 500
                 marcas:
-                  - letra: A
+                  -
+                    letra: A
                     esquerda: 9.75
                     topo: 26
                     largura: 10.5
                     altura: 6.2
-                  - letra: B
+                  -
+                    letra: B
                     esquerda: 78
                     topo: 35.8
                     largura: 17
                     altura: 6.6
-                  - letra: C
+                  -
+                    letra: C
                     esquerda: 9.62
                     topo: 43.2
                     largura: 85.38
                     altura: 14
                 legenda:
-                  - letra: A
-                    html: Aba <strong>Dashboard</strong>.
-                  - letra: B
-                    html: Data dos números.
-                  - letra: C
-                    html: <strong>Receita gerada</strong>, <strong>Número de vendas</strong> e <strong>Ticket médio</strong> (valor médio de cada venda).
-          - titulo: Abra a aba <strong>Relatórios</strong> da Área de membros
-            onde: Menu › Plataformas › Área de membros › Relatórios
+                  -
+                    letra: A
+                    html: 'Aba <strong>Dashboard</strong>.'
+                  -
+                    letra: B
+                    html: 'Data dos números.'
+                  -
+                    letra: C
+                    html: '<strong>Receita gerada</strong>, <strong>Número de vendas</strong> e <strong>Ticket médio</strong> (valor médio de cada venda).'
+          -
+            titulo: 'Abra a aba <strong>Relatórios</strong> da Área de membros'
+            onde: 'Menu › Plataformas › Área de membros › Relatórios'
             blocos:
-              - tipo: texto
-                html: <p>Aqui ficam os números dos seus cursos e alunos. Para chegar na Área de membros, veja <a href="guia:plataformas/area-de-membros">as abas da Área de membros</a>.</p>
-              - tipo: figura
+              -
+                tipo: texto
+                html: '<p>Aqui ficam os números dos seus cursos e alunos. Para chegar na Área de membros, veja <a href="guia:plataformas/area-de-membros">as abas da Área de membros</a>.</p>'
+              -
+                tipo: figura
                 imagem: metricas/2
                 formato: jpg
-                alt: Área de membros na aba Relatórios, com a Central de Relatórios e os filtros por tipo
+                alt: 'Área de membros na aba Relatórios, com a Central de Relatórios e os filtros por tipo'
                 largura: 800
                 altura: 500
                 marcas:
-                  - letra: A
+                  -
+                    letra: A
                     esquerda: 27.5
                     topo: 24
                     largura: 6.25
                     altura: 5.4
-                  - letra: B
+                  -
+                    letra: B
                     esquerda: 60.88
                     topo: 58.4
                     largura: 37
                     altura: 6.8
-                  - letra: C
+                  -
+                    letra: C
                     esquerda: 6.38
                     topo: 67.4
                     largura: 91.5
                     altura: 7
                 legenda:
-                  - letra: A
-                    html: Aba <strong>Relatórios</strong>.
-                  - letra: B
-                    html: "Tipos: <strong>Consumo</strong>, <strong>Avaliações</strong>, <strong>Alunos</strong> e <strong>Comunidade</strong>."
-                  - letra: C
-                    html: "Aviso: os números se atualizam a cada poucos minutos."
-          - titulo: Clique em <strong>Abrir</strong> no relatório que você quer
-            onde: Relatórios › Catálogo
+                  -
+                    letra: A
+                    html: 'Aba <strong>Relatórios</strong>.'
+                  -
+                    letra: B
+                    html: 'Tipos: <strong>Consumo</strong>, <strong>Avaliações</strong>, <strong>Alunos</strong> e <strong>Comunidade</strong>.'
+                  -
+                    letra: C
+                    html: 'Aviso: os números se atualizam a cada poucos minutos.'
+          -
+            titulo: 'Clique em <strong>Abrir</strong> no relatório que você quer'
+            onde: 'Relatórios › Catálogo'
             blocos:
-              - tipo: texto
-                html: "<p>Exemplo: <strong>Alunos mais engajados</strong> mostra quem mais concluiu aulas. Para as aulas que os alunos mais gostaram, abra <strong>Aulas mais e menos curtidas</strong>.</p>"
-              - tipo: figura
+              -
+                tipo: texto
+                html: '<p>Exemplo: <strong>Alunos mais engajados</strong> mostra quem mais concluiu aulas. Para as aulas que os alunos mais gostaram, abra <strong>Aulas mais e menos curtidas</strong>.</p>'
+              -
+                tipo: figura
                 imagem: metricas/3
                 formato: jpg
-                alt: Cartões de relatório do tipo Consumo, como Progresso por curso e Alunos mais engajados
+                alt: 'Cartões de relatório do tipo Consumo, como Progresso por curso e Alunos mais engajados'
                 largura: 800
                 altura: 500
                 marcas:
-                  - letra: A
+                  -
+                    letra: A
                     esquerda: 37.12
                     topo: 34.8
                     largura: 30.12
                     altura: 28.8
-                  - letra: B
+                  -
+                    letra: B
                     esquerda: 6.38
                     topo: 64.4
                     largura: 30.25
                     altura: 29
-                  - letra: C
+                  -
+                    letra: C
                     esquerda: 37.12
                     topo: 64.4
                     largura: 30.12
                     altura: 29
-                  - letra: D
+                  -
+                    letra: D
                     esquerda: 60.5
                     topo: 86.4
                     largura: 5.5
                     altura: 4.8
                 legenda:
-                  - letra: A
-                    html: "<strong>Progresso por curso</strong>: quanto cada aluno já concluiu de cada curso."
-                  - letra: B
-                    html: "<strong>Aulas mais e menos curtidas</strong>: curtidas e descurtidas de cada aula."
-                  - letra: C
-                    html: "<strong>Alunos mais engajados</strong>: quem mais concluiu aulas."
-                  - letra: D
-                    html: Botão <strong>Abrir</strong>.
-          - titulo: Escolha o período
-            onde: Relatório › Filtros
+                  -
+                    letra: A
+                    html: '<strong>Progresso por curso</strong>: quanto cada aluno já concluiu de cada curso.'
+                  -
+                    letra: B
+                    html: '<strong>Aulas mais e menos curtidas</strong>: curtidas e descurtidas de cada aula.'
+                  -
+                    letra: C
+                    html: '<strong>Alunos mais engajados</strong>: quem mais concluiu aulas.'
+                  -
+                    letra: D
+                    html: 'Botão <strong>Abrir</strong>.'
+          -
+            titulo: 'Escolha o período'
+            onde: 'Relatório › Filtros'
             blocos:
-              - tipo: texto
-                html: <p>Clique em <strong>7 dias</strong>, <strong>30 dias</strong> ou outro período. Depois clique em <strong>Aplicar filtros</strong>, no fim da lista.</p>
-              - tipo: figura
+              -
+                tipo: texto
+                html: '<p>Clique em <strong>7 dias</strong>, <strong>30 dias</strong> ou outro período. Depois clique em <strong>Aplicar filtros</strong>, no fim da lista.</p>'
+              -
+                tipo: figura
                 imagem: metricas/4
                 formato: jpg
-                alt: Relatório Alunos mais engajados com os filtros de período à esquerda (dados de exemplo)
+                alt: 'Relatório Alunos mais engajados com os filtros de período à esquerda (dados de exemplo)'
                 largura: 800
                 altura: 500
                 marcas:
-                  - letra: A
+                  -
+                    letra: A
                     esquerda: 7.75
                     topo: 54.4
                     largura: 23.12
                     altura: 19.2
                 legenda:
-                  - letra: A
-                    html: "Período: <strong>Data de conclusão</strong>."
-          - titulo: Veja o resultado
+                  -
+                    letra: A
+                    html: 'Período: <strong>Data de conclusão</strong>.'
+          -
+            titulo: 'Veja o resultado'
             onde: Relatório
             blocos:
-              - tipo: texto
-                html: <p>Os cartões mostram os totais. A tabela mostra cada aluno. O botão <strong>Baixar</strong> gera um arquivo com tudo. <a href="guia:plataformas/exportar-alunos">Veja como exportar a base de alunos</a>.</p>
-              - tipo: figura
+              -
+                tipo: texto
+                html: '<p>Os cartões mostram os totais. A tabela mostra cada aluno. O botão <strong>Baixar</strong> gera um arquivo com tudo. <a href="guia:plataformas/exportar-alunos">Veja como exportar a base de alunos</a>.</p>'
+              -
+                tipo: figura
                 imagem: metricas/4
                 formato: jpg
-                alt: Totais do relatório e tabela com aluno, e-mail e aulas concluídas (dados de exemplo)
+                alt: 'Totais do relatório e tabela com aluno, e-mail e aulas concluídas (dados de exemplo)'
                 largura: 800
                 altura: 500
                 marcas:
-                  - letra: A
+                  -
+                    letra: A
                     esquerda: 89.38
                     topo: 45.4
                     largura: 8.62
                     altura: 6.6
-                  - letra: B
+                  -
+                    letra: B
                     esquerda: 33.25
                     topo: 53.2
                     largura: 64.75
                     altura: 31.2
-                  - letra: C
+                  -
+                    letra: C
                     esquerda: 33.25
                     topo: 84.8
                     largura: 64.75
                     altura: 15.2
                 legenda:
-                  - letra: A
-                    html: Botão <strong>Baixar</strong>.
-                  - letra: B
-                    html: Totais do período.
-                  - letra: C
-                    html: Uma linha por aluno.
-          - titulo: Veja os números do seu funil
-            onde: Menu › CRM › Relatórios
+                  -
+                    letra: A
+                    html: 'Botão <strong>Baixar</strong>.'
+                  -
+                    letra: B
+                    html: 'Totais do período.'
+                  -
+                    letra: C
+                    html: 'Uma linha por aluno.'
+          -
+            titulo: 'Veja os números do seu funil'
+            onde: 'Menu › CRM › Relatórios'
             blocos:
-              - tipo: texto
-                html: <p>Clique em <strong>CRM</strong> no menu e depois em <strong>Relatórios</strong>. Escolha o funil e o período.</p>
-              - tipo: figura
+              -
+                tipo: texto
+                html: '<p>Clique em <strong>CRM</strong> no menu e depois em <strong>Relatórios</strong>. Escolha o funil e o período.</p>'
+              -
+                tipo: figura
                 imagem: metricas/5
                 formato: jpg
-                alt: CRM na aba Relatórios, com os funis, o período e os cartões Receita ganha, Em aberto e Previsão ponderada
+                alt: 'CRM na aba Relatórios, com os funis, o período e os cartões Receita ganha, Em aberto e Previsão ponderada'
                 largura: 800
                 altura: 500
                 marcas:
-                  - letra: A
+                  -
+                    letra: A
                     esquerda: 43.62
                     topo: 23.6
                     largura: 6
                     altura: 5.4
-                  - letra: B
+                  -
+                    letra: B
                     esquerda: 78.62
                     topo: 31.6
                     largura: 18.62
                     altura: 6
-                  - letra: C
+                  -
+                    letra: C
                     esquerda: 7
                     topo: 41.4
                     largura: 35.12
                     altura: 5.6
-                  - letra: D
+                  -
+                    letra: D
                     esquerda: 7
                     topo: 47.8
                     largura: 90.25
                     altura: 26
                 legenda:
-                  - letra: A
-                    html: Aba <strong>Relatórios</strong>.
-                  - letra: B
-                    html: <strong>Período</strong>.
-                  - letra: C
-                    html: "Funis. Exemplo: <strong>Vendas</strong>."
-                  - letra: D
-                    html: <strong>Receita ganha</strong>, <strong>Em aberto</strong> e <strong>Previsão ponderada</strong>.
-      - tipo: aviso
+                  -
+                    letra: A
+                    html: 'Aba <strong>Relatórios</strong>.'
+                  -
+                    letra: B
+                    html: '<strong>Período</strong>.'
+                  -
+                    letra: C
+                    html: 'Funis. Exemplo: <strong>Vendas</strong>.'
+                  -
+                    letra: D
+                    html: '<strong>Receita ganha</strong>, <strong>Em aberto</strong> e <strong>Previsão ponderada</strong>.'
+      -
+        tipo: aviso
         estilo: done
-        html: <p><strong>Pronto!</strong> Agora você sabe onde ver suas vendas, o uso dos cursos e o seu funil.</p>
-  - id: duvidas
+        html: '<p><strong>Pronto!</strong> Agora você sabe onde ver suas vendas, o uso dos cursos e o seu funil.</p>'
+  -
+    id: duvidas
     rotulo: Dúvidas
-    titulo: Perguntas frequentes
+    titulo: 'Perguntas frequentes'
     nota: null
     blocos:
-      - tipo: duvidas
+      -
+        tipo: duvidas
         itens:
-          - pergunta: Onde estão os rankings que ficavam na tela Início?
-            html: <p>Agora eles são relatórios. Abra <strong>Alunos mais engajados</strong> ou <strong>Aulas mais e menos curtidas</strong> em Área de membros › Relatórios. <a href="guia:plataformas/relatorios-engajamento">Veja como ler esses relatórios</a>.</p>
-          - pergunta: Algo aconteceu agora e não aparece. Por quê?
-            html: <p>Os números se atualizam a cada poucos minutos. Espere um pouco e abra o relatório de novo.</p>
-          - pergunta: Posso ver só um curso?
-            html: <p>Sim. Nos filtros do relatório, escolha o curso em <strong>Curso</strong> e clique em <strong>Aplicar filtros</strong>.</p>
-          - pergunta: Como vejo quanto cada aluno concluiu e quem acessou?
-            html: <p>Nos relatórios <strong>Progresso por curso</strong>, <strong>Consumo de um aluno</strong>, <strong>Alunos e matrículas</strong> e <strong>Acessos à plataforma</strong>. <a href="guia:plataformas/consumo-matriculas-acessos">Veja como ver o consumo, as matrículas e os acessos dos alunos</a>.</p>
+          -
+            pergunta: 'Onde estão os rankings que ficavam na tela Início?'
+            html: '<p>Agora eles são relatórios. Abra <strong>Alunos mais engajados</strong> ou <strong>Aulas mais e menos curtidas</strong> em Área de membros › Relatórios. <a href="guia:plataformas/relatorios-engajamento">Veja como ler esses relatórios</a>.</p>'
+          -
+            pergunta: 'Algo aconteceu agora e não aparece. Por quê?'
+            html: '<p>Os números se atualizam a cada poucos minutos. Espere um pouco e abra o relatório de novo.</p>'
+          -
+            pergunta: 'Posso ver só um curso?'
+            html: '<p>Sim. Nos filtros do relatório, escolha o curso em <strong>Curso</strong> e clique em <strong>Aplicar filtros</strong>.</p>'
+          -
+            pergunta: 'Como vejo quanto cada aluno concluiu e quem acessou?'
+            html: '<p>Nos relatórios <strong>Progresso por curso</strong>, <strong>Consumo de um aluno</strong>, <strong>Alunos e matrículas</strong> e <strong>Acessos à plataforma</strong>. <a href="guia:plataformas/consumo-matriculas-acessos">Veja como ver o consumo, as matrículas e os acessos dos alunos</a>.</p>'
 relacionados:
   - vendas/ao-vivo
   - vendas/historico-vendas
