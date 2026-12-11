@@ -1,0 +1,282 @@
+slug: plataformas/categorias-e-autores
+area: plataformas
+idioma: pt
+titulo: Como criar categorias e autores
+resumo: Cadastre as categorias e os autores da área de membros nova na aba Curadoria. Depois é só ligar cada conteúdo a eles.
+resumo_busca: "Na aba Curadoria da área de membros: clique em Nova categoria, preencha nome, descrição, cor, imagem de fundo e Aparece para os alunos e salve. Em Autores, clique em Novo autor, preencha nome, função, sobre e foto e salve. As setas mudam a ordem."
+palavras_chave:
+  - categoria
+  - categorias
+  - criar categoria
+  - autor
+  - autores
+  - criar autor
+  - professor
+  - curadoria
+  - área de membros nova
+  - ordem dos conteúdos
+  - trilha
+fatos:
+  - Só <b>Nome</b> é obrigatório
+  - Imagens até <b>2 MB</b>
+  - Vale para <b>cursos, módulos e aulas</b>
+atualizado_em: 2026-12-11
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai cadastrar as <strong>categorias</strong> (temas que agrupam os conteúdos) e os <strong>autores</strong> (quem ensina) na aba <strong>Curadoria</strong>.</p><p>Na área de membros nova, a categoria aparece nos cards, na fileira de categorias e numa página própria. Os autores aparecem nos cards e numa página própria.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - A sua Área de membros aberta. <a href="guia:plataformas/area-de-membros">Veja como abrir a Área de membros</a>.
+          - A área de membros nova liberada para a sua plataforma. Sem ela, a aba <strong>Curadoria</strong> não aparece.
+          - "Opcional: imagens em JPG, PNG ou WebP de até 2 MB para o fundo da categoria e a foto do autor."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Criar uma categoria
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a aba <strong>Curadoria</strong>
+            onde: Menu › Plataformas › Área de membros › Curadoria
+            blocos:
+              - tipo: texto
+                html: <p>Na sua Área de membros, clique na aba <strong>Curadoria</strong>. Ela abre em <strong>Categorias</strong>.</p>
+              - tipo: figura
+                imagem: curadoria/1
+                formato: jpg
+                alt: Aba Curadoria aberta na lista de categorias (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46
+                    topo: 20.7
+                    largura: 5.32
+                    altura: 6.3
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Curadoria</strong>.
+          - titulo: Clique em <strong>Nova categoria</strong>
+            onde: Curadoria › Categorias
+            blocos:
+              - tipo: texto
+                html: <p>O botão fica no alto da lista, à direita.</p>
+              - tipo: figura
+                imagem: curadoria/1
+                formato: jpg
+                alt: Botão Nova categoria em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 80.15
+                    topo: 32.51
+                    largura: 11.51
+                    altura: 6.3
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Nova categoria</strong>.
+          - titulo: Digite o nome e a descrição
+            onde: Nova categoria › Nome
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Nome</strong>, use até 28 letras, como <em>Marketing</em>. Em <strong>Descrição</strong> (opcional), escreva uma frase sobre o que o aluno encontra ali.</p>
+              - tipo: figura
+                imagem: curadoria/2
+                formato: jpg
+                alt: Janela Nova categoria com o campo Nome em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 12.3
+                    largura: 29
+                    altura: 10.5
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Nome</strong>.
+          - titulo: Escolha a cor
+            onde: Nova categoria › Cor
+            blocos:
+              - tipo: texto
+                html: <p>Clique numa das cores ou digite o código em <strong>Código da cor</strong>, no formato <code>#RRGGBB</code>. Em <strong>Como fica</strong> você vê a etiqueta pronta.</p>
+              - tipo: figura
+                imagem: curadoria/2
+                formato: jpg
+                alt: Cores prontas e o campo Código da cor em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 38.5
+                    largura: 29
+                    altura: 17.5
+                legenda:
+                  - letra: A
+                    html: <strong>Cor</strong> e <strong>Código da cor</strong>.
+          - titulo: Escolha a imagem de fundo (opcional)
+            onde: Nova categoria › Imagem de fundo
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Escolher imagem</strong>. Sem imagem, a área de membros usa a capa do primeiro curso da categoria.</p>
+              - tipo: figura
+                imagem: curadoria/2
+                formato: jpg
+                alt: Campo Imagem de fundo com o botão Escolher imagem em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 56.8
+                    largura: 29
+                    altura: 13
+                legenda:
+                  - letra: A
+                    html: <strong>Imagem de fundo</strong>.
+          - titulo: Confira <strong>Aparece para os alunos</strong> e clique em <strong>Salvar</strong>
+            onde: Nova categoria › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>Deixe <strong>Aparece para os alunos</strong> ligado para mostrar a categoria. Desligado, ela some da área de membros, mas os conteúdos continuam ligados a ela. Depois clique em <strong>Salvar</strong>.</p>
+              - tipo: figura
+                imagem: curadoria/2
+                formato: jpg
+                alt: Chave Aparece para os alunos e botão Salvar em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 70.5
+                    largura: 29
+                    altura: 7.2
+                  - letra: B
+                    esquerda: 56.89
+                    topo: 86.78
+                    largura: 5.26
+                    altura: 5.4
+                legenda:
+                  - letra: A
+                    html: <strong>Aparece para os alunos</strong>.
+                  - letra: B
+                    html: Botão <strong>Salvar</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> A categoria entra na lista. Agora ligue os conteúdos a ela. <a href="guia:plataformas/marcar-conteudo-area-nova">Veja como</a>.</p>
+  - id: autores
+    rotulo: Autores
+    titulo: Cadastrar um autor
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra <strong>Autores</strong> e clique em <strong>Novo autor</strong>
+            onde: Curadoria › Autores
+            blocos:
+              - tipo: texto
+                html: <p>No menu da esquerda, clique em <strong>Autores</strong>. Depois clique em <strong>Novo autor</strong>.</p>
+              - tipo: figura
+                imagem: curadoria/3
+                formato: jpg
+                alt: Lista de autores com o item Autores e o botão Novo autor em destaque (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 7.4
+                    topo: 36.4
+                    largura: 16
+                    altura: 5
+                  - letra: B
+                    esquerda: 81.9
+                    topo: 32.5
+                    largura: 9.6
+                    altura: 6.2
+                legenda:
+                  - letra: A
+                    html: Item <strong>Autores</strong>.
+                  - letra: B
+                    html: Botão <strong>Novo autor</strong>.
+          - titulo: Preencha os dados e clique em <strong>Salvar</strong>
+            onde: Novo autor
+            blocos:
+              - tipo: texto
+                html: '<p>Só o <strong>Nome</strong> é obrigatório. <strong>Função</strong> aparece abaixo do nome, como <em>Professora</em>. <strong>Sobre</strong> aceita até 280 letras. Em <strong>Foto</strong>, clique em <strong>Escolher imagem</strong>: ela fica redonda nos cards.</p>'
+              - tipo: figura
+                imagem: curadoria/4
+                formato: jpg
+                alt: Janela Novo autor com os campos Nome, Função, Sobre e Foto
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 27
+                    largura: 29
+                    altura: 18
+                  - letra: B
+                    esquerda: 33.5
+                    topo: 46
+                    largura: 29
+                    altura: 12.8
+                  - letra: C
+                    esquerda: 33.5
+                    topo: 59.8
+                    largura: 29
+                    altura: 11
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong> e <strong>Função</strong>.
+                  - letra: B
+                    html: <strong>Sobre</strong>.
+                  - letra: C
+                    html: <strong>Foto</strong>.
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O autor entra na lista e já pode ser escolhido nos conteúdos.</p>
+  - id: ordem
+    rotulo: Ordem
+    titulo: Mudar a ordem
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Na lista de <strong>Categorias</strong> ou de <strong>Autores</strong>, use as setas para subir ou descer. É a ordem em que aparecem na área de membros.
+          - Para mudar a ordem dos conteúdos de uma categoria, clique no lápis dela e use <strong>Ordem dos conteúdos</strong>. É a ordem dos passos no modelo Trilha da página da categoria. Cada mudança já fica salva.
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Não vejo a aba Curadoria. Por quê?
+            html: <p>A aba só aparece quando a área de membros nova está liberada para a sua plataforma.</p>
+          - pergunta: Cadastrei, mas os alunos não veem. Por quê?
+            html: <p>Categorias e autores só aparecem na área de membros nova. Se ela ainda não está ativa, abra o editor da plataforma, vá em <strong>Aparência e identidade</strong> e clique em <strong>Ativar área nova</strong>.</p>
+          - pergunta: O que acontece se eu apagar uma categoria?
+            html: <p>Ela sai da área de membros e os conteúdos dela ficam sem categoria. Não dá para desfazer. Para só esconder, desligue <strong>Aparece para os alunos</strong>.</p>
+          - pergunta: O que acontece se eu apagar um autor?
+            html: <p>Ele sai da área de membros e de todos os conteúdos em que aparecia. Não dá para desfazer.</p>
+          - pergunta: Existe um limite?
+            html: <p>Sim. Quando a plataforma chega ao máximo, a tela avisa e não deixa criar mais.</p>
+relacionados:
+  - plataformas/marcar-conteudo-area-nova
+  - telas/curadoria
+  - plataformas/criar-curso
+  - plataformas/aparencia

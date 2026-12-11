@@ -314,8 +314,11 @@ secoes:
             html: <p><strong>Ordem horizontal</strong> mostra os módulos lado a lado. <strong>Ordem cronológica</strong> mostra um abaixo do outro, como uma linha do tempo. Escolha o que combina com o seu curso.</p>
           - pergunta: O que faço depois de criar o curso?
             html: <p>Crie os módulos e, dentro deles, as aulas. Veja <a href="guia:plataformas/criar-modulo">como criar um módulo</a>. O guia <strong>Criar uma aula</strong> está em produção.</p>
+          - pergunta: Como escolho a categoria, o autor e o selo Novo do curso na área de membros nova?
+            html: <p>Depois de criar o curso, abra a edição. Na aba <strong>Informações</strong> do curso, use a seção <strong>Área de membros nova</strong>. <a href="guia:plataformas/marcar-conteudo-area-nova">Veja como</a>.</p>
 relacionados:
   - plataformas/criar-modulo
   - plataformas/publicar-duplicar-curso
   - plataformas/adicionar-alunos
   - primeiros-passos/organizacao
+  - plataformas/marcar-conteudo-area-nova

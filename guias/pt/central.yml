@@ -44,6 +44,7 @@ areas:
       - telas/configuracoes-da-plataforma
       - telas/relatorios
       - telas/ferramentas-da-plataforma
+      - telas/curadoria
   - slug: plataformas
     rotulo: Área de membros
     titulo: Plataformas
@@ -62,6 +63,8 @@ areas:
       - plataformas/jornada-obrigatoria
       - plataformas/publicar-duplicar-curso
       - plataformas/certificado-curso
+      - plataformas/categorias-e-autores
+      - plataformas/marcar-conteudo-area-nova
       - plataformas/conteudo-gratuito-botao-compra
       - plataformas/vitrine-cursos
       - plataformas/aparencia
