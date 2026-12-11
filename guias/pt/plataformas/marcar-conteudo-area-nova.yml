@@ -1,0 +1,212 @@
+slug: plataformas/marcar-conteudo-area-nova
+area: plataformas
+idioma: pt
+titulo: Como preparar um conteúdo para a área de membros nova
+resumo: "Em cada curso, módulo ou aula, escolha a categoria, os autores, o selo Novo, a etiqueta, o trailer e a capa da prévia que aparecem nos cards da área nova."
+resumo_busca: "Na seção Área de membros nova de um curso, módulo ou aula: escolha a Categoria e os Autores, o Selo Novo (Não mostrar, Mostrar sempre ou nos primeiros dias depois de publicado), a Etiqueta no canto da capa, o Trailer de até 30 segundos e a Capa da prévia. Depois clique em Salvar."
+palavras_chave:
+  - área de membros nova
+  - categoria do curso
+  - autor do curso
+  - selo novo
+  - etiqueta
+  - bônus
+  - trailer
+  - prévia
+  - capa da prévia
+  - card
+  - marcadores
+fatos:
+  - Vale para <b>curso, módulo e aula</b>
+  - Trailer de até <b>30 segundos</b>
+  - Salva <b>separado</b> do resto da tela
+atualizado_em: 2026-12-11
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai usar a seção <strong>Área de membros nova</strong> de um curso, módulo ou aula para escolher o que aparece no card daquele conteúdo e na janela que abre quando o aluno clica nele.</p><p>Tudo é opcional. Campo vazio não aparece para o aluno.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - O curso, módulo ou aula já criado. A seção só aparece na tela de edição.
+          - As categorias e os autores cadastrados. <a href="guia:plataformas/categorias-e-autores">Veja como criar categorias e autores</a>.
+          - "Para o trailer: um vídeo de até 30 segundos e o ThePlayer ativo na sua conta."
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar. Os prints são de um curso; em módulos e aulas a seção é igual.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Abra a seção <strong>Área de membros nova</strong>
+            onde: Curso › Informações, ou Editar módulo, ou Editar aula
+            blocos:
+              - tipo: texto
+                html: <p>No curso, abra a aba <strong>Informações</strong>. No módulo ou na aula, abra a edição. A seção fica no fim da página.</p>
+              - tipo: figura
+                imagem: area-nova-conteudo/1
+                formato: jpg
+                alt: Seção Área de membros nova no fim da aba Informações de um curso (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 12
+                    largura: 37.95
+                    altura: 9
+                  - letra: B
+                    esquerda: 36.06
+                    topo: 22.3
+                    largura: 5.16
+                    altura: 3
+                legenda:
+                  - letra: A
+                    html: Seção <strong>Área de membros nova</strong>.
+                  - letra: B
+                    html: Link para a aba <strong>Curadoria</strong>.
+          - titulo: Escolha a categoria e os autores
+            onde: Área de membros nova › Categoria e Autores
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Categoria</strong>, escolha uma da lista. Em <strong>Autores</strong>, clique em <strong>Adicionar autor…</strong> e escolha quantos quiser. <strong>+ Nova</strong> e <strong>+ Novo</strong> criam ali mesmo, só com nome, função ou cor.</p>
+              - tipo: figura
+                imagem: area-nova-conteudo/1
+                formato: jpg
+                alt: Campos Categoria e Autores com os botões + Nova e + Novo (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 26.2
+                    largura: 37.95
+                    altura: 18.9
+                legenda:
+                  - letra: A
+                    html: <strong>Categoria</strong> e <strong>Autores</strong>.
+          - titulo: Escolha o <strong>Selo “Novo”</strong>
+            onde: Área de membros nova › Selo “Novo”
+            blocos:
+              - tipo: texto
+                html: <p><strong>Mostrar sempre</strong> deixa o selo no card até você mudar. <strong>Mostrar nos primeiros dias depois de publicado</strong> pede <strong>Quantos dias</strong> e tira o selo sozinho.</p>
+              - tipo: figura
+                imagem: area-nova-conteudo/1
+                formato: jpg
+                alt: Opções do Selo Novo em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 45.9
+                    largura: 37.95
+                    altura: 18.2
+                legenda:
+                  - letra: A
+                    html: As três opções do <strong>Selo “Novo”</strong>.
+          - titulo: Escreva a etiqueta (opcional)
+            onde: Área de membros nova › Etiqueta
+            blocos:
+              - tipo: texto
+                html: <p>A <strong>Etiqueta</strong> é um texto curto no canto da capa, como <em>Bônus</em>. Em <strong>Some depois de</strong>, escolha uma data se ela deve sair sozinha.</p>
+              - tipo: figura
+                imagem: area-nova-conteudo/2
+                formato: jpg
+                alt: Campo Etiqueta em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 48.07
+                    largura: 37.95
+                    altura: 11.7
+                legenda:
+                  - letra: A
+                    html: Campo <strong>Etiqueta</strong>.
+          - titulo: Coloque o trailer (opcional)
+            onde: Área de membros nova › Trailer
+            blocos:
+              - tipo: texto
+                html: <p>O trailer toca sem som e em loop na janela que abre quando o aluno clica no card. Clique em <strong>Enviar trailer</strong> para subir um vídeo de até 30 segundos, ou em <strong>Escolher da lista</strong> para usar um que já está no ThePlayer.</p>
+              - tipo: figura
+                imagem: area-nova-conteudo/2
+                formato: jpg
+                alt: Campo Trailer com os botões Enviar trailer e Escolher da lista em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 60.33
+                    largura: 37.95
+                    altura: 13.64
+                legenda:
+                  - letra: A
+                    html: <strong>Enviar trailer</strong> e <strong>Escolher da lista</strong>.
+          - titulo: Escolha a capa da prévia e clique em <strong>Salvar</strong>
+            onde: Área de membros nova › Salvar
+            blocos:
+              - tipo: texto
+                html: <p>Em <strong>Capa da prévia</strong>, clique em <strong>Escolher imagem</strong> para a imagem da janela que abre no clique. Depois clique em <strong>Salvar</strong> desta seção. <strong>Descartar</strong> volta ao que estava salvo.</p>
+              - tipo: figura
+                imagem: area-nova-conteudo/2
+                formato: jpg
+                alt: Campo Capa da prévia e os botões Descartar e Salvar em destaque
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 8
+                    topo: 74.52
+                    largura: 37.95
+                    altura: 11.85
+                  - letra: B
+                    esquerda: 33.2
+                    topo: 86.9
+                    largura: 12.74
+                    altura: 6.6
+                legenda:
+                  - letra: A
+                    html: <strong>Capa da prévia</strong>.
+                  - letra: B
+                    html: <strong>Descartar</strong> e <strong>Salvar</strong>.
+              - tipo: aviso
+                estilo: warn
+                html: <p>Esta seção salva separado do resto da tela. O botão <strong>Salvar</strong> do curso, do módulo ou da aula não salva o que você mudou aqui.</p>
+      - tipo: aviso
+        estilo: done
+        html: <p><strong>Pronto!</strong> O card do conteúdo já mostra a categoria, os autores e o selo na área de membros nova.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Não vejo a seção Área de membros nova. Por quê?
+            html: <p>Ela só aparece na edição de um conteúdo já criado e quando a área de membros nova está liberada para a sua plataforma.</p>
+          - pergunta: Salvei, mas os alunos não veem. Por quê?
+            html: <p>Esses itens só aparecem na área de membros nova. Se ela ainda não está ativa, abra o editor da plataforma, vá em <strong>Aparência e identidade</strong> e clique em <strong>Ativar área nova</strong>.</p>
+          - pergunta: Posso usar o vídeo da aula como trailer?
+            html: <p>Não. O aluno receberia a aula inteira. Envie um trailer de até 30 segundos.</p>
+          - pergunta: Apareceu “Faz parte do ThePlayer”. O que fazer?
+            html: <p>O trailer usa o ThePlayer. Clique em <strong>Quero ativar</strong> para falar com o time e ativar na sua conta.</p>
+          - pergunta: Onde mudo a cor da categoria ou a foto do autor?
+            html: <p>Na aba <strong>Curadoria</strong> da plataforma. <a href="guia:plataformas/categorias-e-autores">Veja como</a>.</p>
+relacionados:
+  - plataformas/categorias-e-autores
+  - telas/curadoria
+  - plataformas/criar-curso
+  - plataformas/criar-modulo
+  - plataformas/criar-aula

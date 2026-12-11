@@ -483,8 +483,11 @@ secoes:
             html: <p>Não. Ele só leva para a etapa do banner. A aula é criada quando você clica em <strong>Enviar</strong>. Use <strong>Voltar</strong> para mudar algo antes.</p>
           - pergunta: Apareceu "Banners obrigatórios". O que faço?
             html: <p>Falta o <strong>Banner Horizontal</strong>. Envie uma imagem ou escolha uma cor em <strong>Padrão</strong>.</p>
+          - pergunta: Como escolho a categoria, o autor e o selo Novo da aula na área de membros nova?
+            html: <p>Depois de criar a aula, abra a edição. Na edição da aula, use a seção <strong>Área de membros nova</strong>. <a href="guia:plataformas/marcar-conteudo-area-nova">Veja como</a>.</p>
 relacionados:
   - plataformas/aula-pdf-link-embed
   - plataformas/criar-modulo
   - plataformas/theplayer-videos
   - plataformas/aula-avaliacao
+  - plataformas/marcar-conteudo-area-nova

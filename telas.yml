@@ -118,6 +118,18 @@
     - admin-TM/src/Templates/PlatformTools/usePlatformTools.ts
   flag: null
 
+- chave: admin:/plataformas/edit/:id#curation
+  slug: curadoria-plataforma
+  titulo_tela: Curadoria da plataforma
+  area: conteudo
+  prioridade: 2
+  fontes:
+    - admin-TM/src/features/MemberUiCuration/components/CurationTab.tsx
+    - admin-TM/src/features/MemberUiCuration/components/CategoriesPanel.tsx
+    - admin-TM/src/features/MemberUiCuration/components/AuthorsPanel.tsx
+    - admin-TM/src/features/MemberUiCuration/components/ImageField.tsx
+  flag: null
+
 # Conteúdo: cursos, módulos e aulas
 
 - chave: admin:/content/create/course

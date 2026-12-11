@@ -234,6 +234,19 @@ plataformas/marca-dagua:
     - admin:/plataformas/edit/:id#settings
   pedido_ia: null
   antigos: []
+plataformas/categorias-e-autores:
+  telas:
+    - admin:/plataformas/edit/:id#curation
+  pedido_ia: Crie a categoria Marketing, na cor azul, e o autor Ana Souza, professora
+  antigos: []
+plataformas/marcar-conteudo-area-nova:
+  telas:
+    - admin:/content/update/course
+    - admin:/content/update/module/:id
+    - admin:/content/update/module/:id/:id
+    - admin:/content/update/lesson
+  pedido_ia: null
+  antigos: []
 plataformas/relatorios:
   telas:
     - admin:/plataformas/edit/:id#reports
@@ -1257,6 +1270,11 @@ telas/conteudo:
   telas:
     - admin:/plataformas/edit/:id#conteudo
     - admin:/plataformas/edit/:id
+  pedido_ia: null
+  antigos: []
+telas/curadoria:
+  telas:
+    - admin:/plataformas/edit/:id#curation
   pedido_ia: null
   antigos: []
 telas/produtos:

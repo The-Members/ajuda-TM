@@ -1,0 +1,162 @@
+slug: telas/curadoria
+area: telas
+idioma: pt
+titulo: Conheça a aba Curadoria
+resumo: "Um passeio rápido pela aba Curadoria: as categorias e os autores que organizam a área de membros nova."
+resumo_busca: A aba Curadoria da área de membros cadastra as categorias (nome, descrição, cor, imagem de fundo e se aparece para os alunos) e os autores (nome, função, sobre e foto) que aparecem nos cards da área de membros nova.
+palavras_chave:
+  - curadoria
+  - tour curadoria
+  - categorias
+  - autores
+  - área de membros nova
+  - nova categoria
+  - novo autor
+fatos:
+  - <b>Categorias</b> e <b>autores</b> em um lugar
+  - Só aparece na <b>área nova</b>
+  - Cada mudança vale para <b>todos os conteúdos</b> ligados
+atualizado_em: 2026-12-11
+secoes:
+  - id: tour
+    rotulo: Tour
+    titulo: O que tem nesta tela
+    nota: O destaque laranja mostra a parte da tela de que o passo fala.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: "<strong>Curadoria</strong>: o que organiza a área nova"
+            onde: Menu › Plataformas › Área de membros › Curadoria
+            blocos:
+              - tipo: texto
+                html: <p>Aqui você cadastra as <strong>categorias</strong> e os <strong>autores</strong> da plataforma. Depois, em cada curso, módulo ou aula, você escolhe a categoria e os autores daquele conteúdo.</p>
+              - tipo: figura
+                imagem: curadoria/1
+                formato: jpg
+                alt: Aba Curadoria aberta, com o menu Categorias e Autores à esquerda (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 46
+                    topo: 20.7
+                    largura: 5.32
+                    altura: 6.3
+                  - letra: B
+                    esquerda: 6.84
+                    topo: 30.15
+                    largura: 17.71
+                    altura: 12.82
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Curadoria</strong>.
+                  - letra: B
+                    html: Troca entre <strong>Categorias</strong> e <strong>Autores</strong>.
+              - tipo: aviso
+                estilo: info
+                html: <p>Categorias e autores só aparecem para os alunos na área de membros nova.</p>
+          - titulo: "<strong>Categorias</strong>: agrupe os conteúdos por tema"
+            onde: Menu › Plataformas › Área de membros › Curadoria › Categorias
+            blocos:
+              - tipo: texto
+                html: <p>Cada linha é uma categoria, com a cor dela e quantos conteúdos estão ligados. Na área nova, a categoria aparece nos cards, na fileira de categorias e numa página própria.</p>
+              - tipo: figura
+                imagem: curadoria/1
+                formato: jpg
+                alt: Lista de categorias com a cor e o número de conteúdos de cada uma (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.01
+                    topo: 42.18
+                    largura: 64.52
+                    altura: 35.32
+                  - letra: B
+                    esquerda: 80
+                    topo: 43.6
+                    largura: 10
+                    altura: 4.8
+                legenda:
+                  - letra: A
+                    html: As categorias, na ordem em que aparecem.
+                  - letra: B
+                    html: Subir, descer, editar e apagar.
+              - tipo: aviso
+                estilo: info
+                html: <p>As setas mudam a ordem das categorias na área de membros.</p>
+          - titulo: "<strong>Nova categoria</strong>: nome, cor e imagem"
+            onde: Curadoria › Categorias › Nova categoria
+            blocos:
+              - tipo: texto
+                html: <p>Clique em <strong>Nova categoria</strong>. Dê um nome, escolha a cor e, se quiser, uma imagem de fundo. <strong>Aparece para os alunos</strong> desligado esconde a categoria sem soltar os conteúdos dela.</p>
+              - tipo: figura
+                imagem: curadoria/2
+                formato: jpg
+                alt: Janela Nova categoria com os campos Nome, Descrição, Cor, Imagem de fundo e Aparece para os alunos
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 33.5
+                    topo: 12.3
+                    largura: 29
+                    altura: 10.5
+                  - letra: B
+                    esquerda: 33.5
+                    topo: 38.5
+                    largura: 29
+                    altura: 17.5
+                  - letra: C
+                    esquerda: 33.5
+                    topo: 56.8
+                    largura: 29
+                    altura: 13
+                  - letra: D
+                    esquerda: 33.5
+                    topo: 70.5
+                    largura: 29
+                    altura: 7.2
+                legenda:
+                  - letra: A
+                    html: <strong>Nome</strong> da categoria.
+                  - letra: B
+                    html: <strong>Cor</strong> da etiqueta.
+                  - letra: C
+                    html: <strong>Imagem de fundo</strong> (opcional).
+                  - letra: D
+                    html: <strong>Aparece para os alunos</strong>.
+          - titulo: "<strong>Autores</strong>: quem ensina cada conteúdo"
+            onde: Menu › Plataformas › Área de membros › Curadoria › Autores
+            blocos:
+              - tipo: texto
+                html: '<p>Em <strong>Autores</strong>, cadastre quem ensina ou apresenta os conteúdos: nome, função, um texto curto e a foto. Na área nova, os autores aparecem nos cards e numa página própria.</p>'
+              - tipo: figura
+                imagem: curadoria/3
+                formato: jpg
+                alt: Lista de autores com o botão Novo autor (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 81.9
+                    topo: 32.5
+                    largura: 9.6
+                    altura: 6.2
+                  - letra: B
+                    esquerda: 27
+                    topo: 42
+                    largura: 64.5
+                    altura: 8.4
+                legenda:
+                  - letra: A
+                    html: Botão <strong>Novo autor</strong>.
+                  - letra: B
+                    html: Um autor, com a função e quantos conteúdos tem.
+              - tipo: aviso
+                estilo: info
+                html: <p>Para ligar a categoria e os autores a um conteúdo, abra o curso, o módulo ou a aula e use a seção <strong>Área de membros nova</strong>. <a href="guia:plataformas/marcar-conteudo-area-nova">Veja como</a>.</p>
+relacionados:
+  - plataformas/categorias-e-autores
+  - plataformas/marcar-conteudo-area-nova
+  - telas/conteudo

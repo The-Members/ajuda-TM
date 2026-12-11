@@ -287,8 +287,11 @@ secoes:
             html: <p>Sim. Se um produto já entrega o curso, o módulo novo é adicionado a ele sozinho.</p>
           - pergunta: Posso criar um submódulo?
             html: <p>Não. A TheMembers organiza o conteúdo em curso, módulo e aula. Para dividir mais, crie outro módulo.</p>
+          - pergunta: Como escolho a categoria, o autor e o selo Novo do módulo na área de membros nova?
+            html: <p>Depois de criar o módulo, abra a edição. Na edição do módulo, use a seção <strong>Área de membros nova</strong>. <a href="guia:plataformas/marcar-conteudo-area-nova">Veja como</a>.</p>
 relacionados:
   - plataformas/criar-aula
   - plataformas/criar-curso
   - primeiros-passos/organizacao
   - plataformas/conteudo-gratuito-botao-compra
+  - plataformas/marcar-conteudo-area-nova
