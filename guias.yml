@@ -806,6 +806,23 @@ conta/plano:
     - admin:/minhaconta#plan
   pedido_ia: null
   antigos: []
+anuncios/primeiro-anuncio:
+  setup: ads
+  telas:
+    - admin:/checkout/anuncios
+  pedido_ia: null
+  antigos: []
+anuncios/conectar-meta:
+  setup: ads
+  telas:
+    - admin:/checkout/anuncios
+  pedido_ia: null
+  antigos: []
+anuncios/utms-no-anuncio:
+  telas:
+    - admin:/checkout/anuncios
+  pedido_ia: null
+  antigos: []
 financeiro/cadastro-para-receber:
   setup: checkout
   telas:

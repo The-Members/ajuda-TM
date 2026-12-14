@@ -1,0 +1,147 @@
+slug: anuncios/conectar-meta
+area: anuncios
+idioma: pt
+titulo: Como conectar a Meta no The Ads
+resumo: Ligue a sua conta de anúncios da Meta ao The Ads. Leva cerca de um minuto e a conexão só lê os números.
+resumo_busca: Em The Ads, clique em Conectar Meta, entre com o perfil que administra as contas de anúncios na aba que abre, volte ao painel e escolha as contas de anúncio. Gasto, cliques e resultado passam a entrar sozinhos.
+palavras_chave:
+  - conectar meta
+  - conectar facebook
+  - conta de anúncios
+  - the ads
+  - meta ads
+  - já autorizei
+  - escolher contas de anúncio
+  - reconectar
+  - desconectar
+  - não aparece conta
+  - sincronização
+fatos:
+  - Leva cerca de <b>1 minuto</b>
+  - A conexão <b>só lê</b> os números
+  - Conecte <b>quantas contas</b> quiser
+atualizado_em: 2026-12-14
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai autorizar a leitura da sua conta de anúncios da Meta e escolher quais contas entram nos números do <strong>The Ads</strong>. Depois disso, gasto, cliques e resultado de cada anúncio entram sozinhos.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Uma conta de anúncios na Meta. Ainda não tem? Comece pelo <a href="guia:anuncios/primeiro-anuncio">checklist do primeiro anúncio</a>.
+          - O perfil do Facebook que administra essa conta de anúncios.
+          - Permissão de administrador no painel da The Members.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Passo a passo
+    nota: O destaque laranja mostra onde clicar.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Clique em <strong>Conectar Meta</strong>
+            onde: Menu › Vender › The Ads › Resumo
+            blocos:
+              - tipo: texto
+                html: <p>Na tela <strong>The Ads</strong>, clique em <strong>Conectar Meta</strong>. Uma aba nova se abre para você entrar na Meta. Os botões <strong>Google</strong> e <strong>TikTok</strong> ficam logo abaixo.</p>
+              - tipo: figura
+                imagem: conectar-meta/1
+                formato: jpg
+                alt: Tela The Ads com o botão Conectar Meta e os botões Google e TikTok abaixo
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.4
+                    topo: 52.64
+                    largura: 18.89
+                    altura: 6.67
+                  - letra: B
+                    esquerda: 73.4
+                    topo: 58.86
+                    largura: 9.58
+                    altura: 5.78
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar Meta</strong>.
+                  - letra: B
+                    html: <strong>Google</strong> e <strong>TikTok</strong>, quando você anunciar lá.
+                claro: true
+          - titulo: Autorize na aba que abriu
+            onde: Aba nova do navegador
+            blocos:
+              - tipo: texto
+                html: <p>Entre com o perfil do Facebook que administra a conta de anúncios e marque as contas que o The Ads pode ler. Quando aparecer a tela de agradecimento, feche a aba e volte para o painel.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Essa aba é do nosso parceiro de conexão com a Meta. Ele só lê os números da conta, não mexe nos anúncios.</p>
+          - titulo: Volte ao painel e espere a conferência
+            onde: Menu › Vender › The Ads
+            blocos:
+              - tipo: texto
+                html: "<p>O painel confere a autorização sozinho a cada poucos segundos. Se demorar, clique em <strong>Já autorizei</strong> no aviso do topo: <strong>Autorize suas contas da Meta na aba que abrimos e volte aqui</strong>.</p>"
+          - titulo: Marque as contas e clique em <strong>Salvar</strong>
+            onde: Menu › Vender › The Ads
+            blocos:
+              - tipo: texto
+                html: <p>Na janela <strong>Quais contas da Meta você quer acompanhar?</strong>, marque as contas que devem entrar nos números e clique em <strong>Salvar</strong>. Só as contas marcadas entram nos números. Dá para ligar, desligar e conectar outras depois.</p>
+              - tipo: figura
+                imagem: conectar-meta/2
+                formato: jpg
+                alt: Janela Quais contas da Meta você quer acompanhar, com as contas para marcar e o botão Salvar (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 35.07
+                    topo: 44.44
+                    largura: 29.5
+                    altura: 14
+                  - letra: B
+                    esquerda: 58.18
+                    topo: 59
+                    largura: 5.77
+                    altura: 4.67
+                legenda:
+                  - letra: A
+                    html: Marque as contas que entram nos números.
+                  - letra: B
+                    html: <strong>Salvar</strong> conclui a conexão.
+                claro: true
+              - tipo: aviso
+                estilo: done
+                html: <p>Pronto. A primeira leitura leva alguns minutos. O aviso do topo mostra quantas contas já estão prontas e a tela se atualiza sozinha.</p>
+  - id: depois
+    rotulo: Depois de conectar
+    titulo: Gerenciar as contas
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Na aba <strong>Campanhas</strong>, em <strong>Conexões</strong>, você conecta outra conta, liga e desliga as que já estão conectadas e clica em <strong>Reconectar</strong> quando a Meta pedir um novo acesso.</p>
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Autorizei, mas nenhuma conta apareceu para escolher. E agora?
+            html: <p>Confira se o perfil que você usou administra a conta de anúncios no portfólio empresarial. Depois clique em <strong>Conectar Meta</strong> de novo e marque as contas na aba de autorização.</p>
+          - pergunta: Apareceu "Não deu para salvar as contas escolhidas". O que faço?
+            html: <p>Clique em <strong>Conectar Meta</strong> e faça a conexão de novo. As contas que você já tinha escolhido continuam lá.</p>
+          - pergunta: A tela diz que não houve gasto no período. Está errado?
+            html: <p>Não. A conta foi lida, mas não gastou nada nos dias escolhidos. Use o botão do aviso para ver os 30 dias até o último gasto, ou troque o período.</p>
+          - pergunta: Como desconecto?
+            html: <p>Em <strong>Campanhas</strong> › <strong>Conexões</strong>, clique em <strong>Desconectar</strong>. O histórico que já entrou continua no The Ads.</p>
+relacionados:
+  - anuncios/primeiro-anuncio
+  - anuncios/utms-no-anuncio
+  - produtos/pixel-de-vendas

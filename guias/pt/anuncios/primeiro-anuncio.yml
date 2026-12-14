@@ -1,0 +1,177 @@
+slug: anuncios/primeiro-anuncio
+area: anuncios
+idioma: pt
+titulo: Como rodar seu primeiro anúncio na Meta com o The Ads
+resumo: O checklist completo, do zero até o primeiro anúncio no ar e medido. Siga na ordem e marque cada passo.
+resumo_busca: "Checklist do primeiro anúncio na Meta: portfólio empresarial, conta de anúncios, forma de pagamento, página e Instagram, pixel no produto, conectar a Meta no The Ads, UTMs no anúncio, criar a campanha e acompanhar o lucro."
+palavras_chave:
+  - primeiro anúncio
+  - checklist
+  - começar a anunciar
+  - the ads
+  - meta ads
+  - facebook ads
+  - instagram ads
+  - gerenciador de anúncios
+  - portfólio empresarial
+  - business manager
+  - conta de anúncios
+  - forma de pagamento
+  - pixel
+  - utm
+  - campanha de vendas
+  - tráfego pago
+fatos:
+  - <b>8</b> passos, na ordem
+  - Os passos <b>1 a 3</b> são feitos na Meta
+  - O The Ads só <b>lê</b> os números da sua conta
+atualizado_em: 2026-12-14
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai preparar a sua conta na Meta, ligar o pixel no produto, conectar a Meta no <strong>The Ads</strong> e publicar o primeiro anúncio já com as UTMs. No fim, o The Ads mostra quanto cada anúncio gastou, quanto vendeu e quanto sobrou de lucro.</p>
+      - tipo: sequencia
+        itens:
+          - Conta na Meta
+          - Pixel no produto
+          - Conectar no The Ads
+          - UTMs no anúncio
+          - Anúncio no ar
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um perfil pessoal no Facebook. É com ele que você entra na Meta.
+          - Um produto criado e com o checkout funcionando. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.
+          - Um cartão de crédito ou outra forma de pagamento aceita pela Meta, para pagar os anúncios.
+          - A arte ou o vídeo do anúncio e o texto que vai junto.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Checklist do primeiro anúncio
+    nota: Os passos 1, 2, 3 e 7 acontecem no site da Meta. Os outros, aqui no painel.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Crie o seu <strong>Portfólio empresarial</strong> na Meta
+            onde: business.facebook.com
+            blocos:
+              - tipo: texto
+                html: <p>O portfólio empresarial (antigo Gerenciador de Negócios) guarda a sua página, o Instagram, a conta de anúncios e o pixel em um só lugar. Entre em <strong>business.facebook.com</strong> com o seu Facebook e crie o portfólio com o nome da sua empresa.</p>
+              - tipo: aviso
+                estilo: info
+                html: <p>Já tem um portfólio? Use o que já existe. Não crie outro.</p>
+          - titulo: Crie a <strong>conta de anúncios</strong> e cadastre o pagamento
+            onde: Meta › Configurações do negócio › Contas › Contas de anúncios
+            blocos:
+              - tipo: texto
+                html: <p>Crie uma conta de anúncios dentro do portfólio. Escolha o fuso de <strong>São Paulo</strong> e a moeda <strong>Real</strong>, porque não dá para mudar depois. Em seguida, cadastre a forma de pagamento na área de cobrança da conta.</p>
+              - tipo: aviso
+                estilo: warn
+                html: <p>Sem forma de pagamento, a Meta não publica o anúncio.</p>
+          - titulo: Ligue a <strong>página do Facebook</strong> e o <strong>Instagram</strong>
+            onde: Meta › Configurações do negócio › Contas
+            blocos:
+              - tipo: texto
+                html: <p>O anúncio sai em nome de uma página do Facebook e, se você quiser, do seu Instagram. Adicione os dois ao portfólio. Confira se o seu perfil tem acesso total à página, à conta do Instagram e à conta de anúncios.</p>
+          - titulo: Coloque o <strong>pixel</strong> no produto
+            onde: Menu › Vender › Produtos › Editar › Configurações › Pixel de vendas
+            blocos:
+              - tipo: texto
+                html: <p>Crie o pixel (conjunto de dados) na Meta e cole o código dele no produto. O pixel avisa a Meta de cada venda e ajuda a Meta a achar mais compradores. <a href="guia:produtos/pixel-de-vendas">Veja como adicionar o pixel</a>.</p>
+          - titulo: Clique em <strong>Conectar Meta</strong> no The Ads
+            onde: Menu › Vender › The Ads › Resumo
+            blocos:
+              - tipo: texto
+                html: <p>Entre com o mesmo perfil que administra a conta de anúncios e escolha as contas. A partir daí, o gasto, os cliques e o resultado de cada anúncio entram sozinhos. <a href="guia:anuncios/conectar-meta">Veja como conectar a Meta</a>.</p>
+              - tipo: figura
+                imagem: the-ads-primeiro/1
+                formato: jpg
+                alt: Tela The Ads com o botão Conectar Meta e as abas Resumo, Campanhas, Inteligência e UTMs
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 73.4
+                    topo: 52.64
+                    largura: 18.89
+                    altura: 6.67
+                  - letra: B
+                    esquerda: 9.31
+                    topo: 17.33
+                    largura: 4.4
+                    altura: 6.22
+                legenda:
+                  - letra: A
+                    html: <strong>Conectar Meta</strong> liga a sua conta de anúncios.
+                  - letra: B
+                    html: A aba <strong>Resumo</strong> mostra faturamento, gasto e lucro juntos.
+                claro: true
+          - titulo: Copie as <strong>UTMs</strong> para o anúncio
+            onde: Gerenciador de Anúncios › Anúncio › Destino › Parâmetros de URL
+            blocos:
+              - tipo: texto
+                html: <p>As UTMs dizem de qual campanha, conjunto e anúncio veio cada venda. Sem elas, o The Ads vê o gasto, mas não sabe qual anúncio vendeu. <a href="guia:anuncios/utms-no-anuncio">Veja o texto para colar</a>.</p>
+          - titulo: Crie a campanha de <strong>Vendas</strong> com o link do checkout
+            onde: Gerenciador de Anúncios › Criar
+            blocos:
+              - tipo: texto
+                html: <p>No Gerenciador de Anúncios, clique em <strong>Criar</strong> e escolha o objetivo <strong>Vendas</strong>. No anúncio, use o link do checkout do seu produto como destino, cole as UTMs em <strong>Parâmetros de URL</strong> e publique.</p>
+              - tipo: aviso
+                estilo: done
+                html: <p>Comece com um orçamento diário que você aceite perder enquanto a Meta aprende. Deixe rodar alguns dias antes de mexer.</p>
+          - titulo: Acompanhe em <strong>Campanhas</strong>
+            onde: Menu › Vender › The Ads › Campanhas
+            blocos:
+              - tipo: texto
+                html: <p>Na aba <strong>Campanhas</strong>, cada linha mostra gasto, vendas, lucro e ROAS. Clique no nome para descer da campanha até o anúncio. Os números da Meta chegam alguns minutos depois do gasto.</p>
+              - tipo: figura
+                imagem: the-ads-primeiro/2
+                formato: jpg
+                alt: Aba Campanhas do The Ads com a tabela de gasto, vendas e lucro por campanha (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 14.54
+                    topo: 17.33
+                    largura: 6.22
+                    altura: 6.22
+                  - letra: B
+                    esquerda: 9.31
+                    topo: 38.44
+                    largura: 85.28
+                    altura: 21
+                legenda:
+                  - letra: A
+                    html: Aba <strong>Campanhas</strong>.
+                  - letra: B
+                    html: O lucro do tráfego no período, já sem o gasto com anúncios e o imposto.
+                claro: true
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: O The Ads muda alguma coisa nos meus anúncios?
+            html: <p>Não. A conexão só lê os números. Nada muda nos seus anúncios sem você mandar.</p>
+          - pergunta: Conectei e não aparece nenhum anúncio. O que faço?
+            html: <p>A primeira leitura leva alguns minutos e a tela se atualiza sozinha. Se a conta não teve gasto no período escolhido, o aviso mostra o dia do último gasto e um botão para ver esse período.</p>
+          - pergunta: Preciso pagar pelo The Ads?
+            html: <p>Não. Você paga só os anúncios, direto para a Meta.</p>
+          - pergunta: Posso usar o Google e o TikTok?
+            html: <p>Sim. Na tela The Ads, os botões <strong>Google</strong> e <strong>TikTok</strong> ficam logo abaixo de <strong>Conectar Meta</strong>. As UTMs de cada plataforma estão no <a href="guia:anuncios/utms-no-anuncio">guia de UTMs</a>.</p>
+relacionados:
+  - anuncios/conectar-meta
+  - anuncios/utms-no-anuncio
+  - produtos/pixel-de-vendas
+  - produtos/criar-produto

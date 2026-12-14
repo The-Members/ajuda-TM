@@ -1,0 +1,113 @@
+slug: anuncios/utms-no-anuncio
+area: anuncios
+idioma: pt
+titulo: Como colocar as UTMs nos seus anúncios
+resumo: Cole um texto pronto no anúncio da Meta, do Google ou do TikTok. Assim o The Ads sabe qual campanha, conjunto e anúncio fez cada venda.
+resumo_busca: Cole as UTMs no campo Parâmetros de URL do anúncio na Meta e no TikTok, ou no Sufixo do URL final no Google Ads. Os nomes e IDs entram sozinhos no clique. Depois, veja as vendas por UTM na aba UTMs do The Ads.
+palavras_chave:
+  - utm
+  - utms
+  - parâmetros de url
+  - sufixo do url final
+  - rastrear anúncio
+  - qual anúncio vendeu
+  - utm_source
+  - utm_campaign
+  - utm_content
+  - the ads
+  - meta ads
+  - google ads
+  - tiktok ads
+fatos:
+  - Um texto por <b>plataforma</b>, sem editar nada
+  - Nome e ID entram <b>sozinhos</b> no clique
+  - Vale para anúncios <b>novos e antigos</b>
+atualizado_em: 2026-12-14
+secoes:
+  - id: o-que-vai-fazer
+    rotulo: Visão geral
+    titulo: O que você vai fazer
+    nota: null
+    blocos:
+      - tipo: texto
+        html: <p>Você vai colar um texto pronto no anúncio. Na hora do clique, a plataforma troca os campos entre chaves pelo nome e pelo ID da campanha, do conjunto e do anúncio. O checkout guarda isso em cada venda, e o The Ads junta com o gasto.</p>
+  - id: antes
+    rotulo: Antes de começar
+    titulo: Você vai precisar de
+    nota: null
+    blocos:
+      - tipo: lista
+        ordenada: false
+        itens:
+          - Um anúncio criado, ou sendo criado, no gerenciador da plataforma.
+          - O link do checkout do seu produto como destino do anúncio.
+  - id: passo-a-passo
+    rotulo: Como fazer
+    titulo: Texto de cada plataforma
+    nota: Copie o texto inteiro, sem espaços no começo nem no fim.
+    blocos:
+      - tipo: passos
+        itens:
+          - titulo: Meta (Facebook e Instagram)
+            onde: Gerenciador de Anúncios › Anúncio › Destino › Parâmetros de URL
+            blocos:
+              - tipo: texto
+                html: <p>Abra o anúncio para editar. Em <strong>Destino</strong>, procure o campo <strong>Parâmetros de URL</strong>, logo abaixo do site. Cole este texto e publique:</p><p><code>utm_source=FB&amp;utm_campaign={{campaign.name}}|{{campaign.id}}&amp;utm_medium={{adset.name}}|{{adset.id}}&amp;utm_content={{ad.name}}|{{ad.id}}&amp;utm_term={{placement}}</code></p>
+              - tipo: aviso
+                estilo: warn
+                html: <p>Não cole no campo do link do site. O link fica como está; o texto vai só em <strong>Parâmetros de URL</strong>.</p>
+          - titulo: Google Ads
+            onde: Google Ads › Campanha › Configurações › Opções de URL da campanha
+            blocos:
+              - tipo: texto
+                html: <p>Abra a campanha e vá em <strong>Configurações</strong>. Em <strong>Opções de URL da campanha</strong>, cole no <strong>Sufixo do URL final</strong> e salve. Vale para todos os anúncios da campanha:</p><p><code>utm_source=google&amp;utm_campaign={campaignid}&amp;utm_medium={adgroupid}&amp;utm_content={creative}&amp;utm_term={keyword}</code></p>
+          - titulo: TikTok Ads
+            onde: TikTok Ads Manager › Anúncio › Destino › Parâmetros de URL
+            blocos:
+              - tipo: texto
+                html: <p>Abra o anúncio para editar. Em <strong>Destino</strong>, ative <strong>Parâmetros de URL</strong> e cole este texto:</p><p><code>utm_source=tiktok&amp;utm_campaign=__CAMPAIGN_NAME__|__CAMPAIGN_ID__&amp;utm_medium=__AID_NAME__|__AID__&amp;utm_content=__CID_NAME__|__CID__&amp;utm_term=__PLACEMENT__</code></p>
+          - titulo: Confira na aba <strong>UTMs</strong>
+            onde: Menu › Vender › The Ads › UTMs
+            blocos:
+              - tipo: texto
+                html: <p>Depois das primeiras visitas, abra a aba <strong>UTMs</strong>. Em <strong>Agrupar por</strong>, escolha <strong>utm_campaign</strong> para ver as vendas de cada campanha.</p>
+              - tipo: figura
+                imagem: utms-no-anuncio/1
+                formato: jpg
+                alt: Aba UTMs do The Ads com o seletor Agrupar por e a tabela de vendas por UTM (dados de exemplo)
+                largura: 800
+                altura: 500
+                marcas:
+                  - letra: A
+                    esquerda: 27.22
+                    topo: 28.22
+                    largura: 15.14
+                    altura: 5.11
+                  - letra: B
+                    esquerda: 10.49
+                    topo: 28.22
+                    largura: 17.01
+                    altura: 5.11
+                legenda:
+                  - letra: A
+                    html: <strong>Agrupar por</strong> troca a UTM que soma as vendas.
+                  - letra: B
+                    html: <strong>Contém o texto</strong> acha uma UTM pelo nome.
+                claro: true
+  - id: duvidas
+    rotulo: Dúvidas
+    titulo: Perguntas frequentes
+    nota: null
+    blocos:
+      - tipo: duvidas
+        itens:
+          - pergunta: Preciso trocar os campos entre chaves pelos nomes da minha campanha?
+            html: <p>Não. Cole o texto do jeito que está. A plataforma troca os campos sozinha na hora do clique.</p>
+          - pergunta: Já tenho anúncios rodando sem UTM. Posso colocar agora?
+            html: <p>Pode. As vendas novas passam a vir com a UTM. As vendas antigas continuam sem origem.</p>
+          - pergunta: Uso a UTMify. Posso manter o mesmo texto?
+            html: <p>Pode. O texto da Meta acima segue o mesmo modelo, então o The Ads e a UTMify leem as mesmas UTMs.</p>
+relacionados:
+  - anuncios/primeiro-anuncio
+  - anuncios/conectar-meta
+  - vendas/activecampaign-utmify
