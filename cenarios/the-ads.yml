@@ -1,0 +1,4 @@
+# The Ads em modo demonstração (?mock=1): o tour automático da tela já foi visto e a sugestão do MCP fica fechada, para não cobrir o print.
+armazenamento:
+  tm-anuncios:tour-visto: "1"
+  tm:mcp-nudges:v2: '{"stage":"connect","step":1,"touch":null,"lastEndedAt":4102444800000,"dismissals":1,"resumeAt":0}'

@@ -186,6 +186,15 @@ areas:
       - produtos/evento-presencial
       - produtos/entregaveis
       - produtos/mentorias-produto
+  - slug: anuncios
+    rotulo: Vender
+    titulo: The Ads
+    descricao: Conecte suas contas de anúncio e veja quanto cada anúncio vende e quanto sobra de lucro.
+    onde: Menu › Vender › The Ads
+    guias:
+      - anuncios/primeiro-anuncio
+      - anuncios/conectar-meta
+      - anuncios/utms-no-anuncio
   - slug: financeiro
     rotulo: Dinheiro
     titulo: Financeiro

@@ -430,6 +430,17 @@
     - admin-TM/src/features/Funnels/**
   flag: checkout:smart-links
 
+- chave: admin:/checkout/anuncios
+  slug: the-ads
+  titulo_tela: The Ads
+  area: vendas
+  prioridade: 1
+  fontes:
+    - admin-TM/src/pages/checkout/anuncios.tsx
+    - admin-TM/src/features/Funnels/components/AdsManager.tsx
+    - admin-TM/src/features/Funnels/components/ads/**
+  flag: checkout:funnels-ads
+
 # Checkout: abas (?tab=)
 
 - chave: admin:/checkout

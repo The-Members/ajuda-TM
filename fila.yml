@@ -300,3 +300,12 @@ ondas:
         estado: publicado
       - slug: telas/ferramentas-da-plataforma
         estado: publicado
+  - nome: 10. The Ads (primeiro anúncio)
+    motivo: "Muitos clientes vão rodar o primeiro anúncio pelo The Ads. O checklist leva do zero (portfólio, conta, pagamento, pixel) até o anúncio no ar e medido."
+    guias:
+      - slug: anuncios/primeiro-anuncio
+        estado: publicado
+      - slug: anuncios/conectar-meta
+        estado: publicado
+      - slug: anuncios/utms-no-anuncio
+        estado: publicado
