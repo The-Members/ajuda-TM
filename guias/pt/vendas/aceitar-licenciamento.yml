@@ -1,0 +1,298 @@
+slug: vendas/aceitar-licenciamento
+area: vendas
+idioma: pt
+titulo: 'Como aceitar um convite de licenciamento'
+resumo: 'Um produtor convidou você para receber uma parte das vendas dos produtos dele. Aceite o convite e acompanhe as suas licenças e as suas vendas.'
+resumo_busca: 'Recebi um convite de licenciamento: aceitar o convite, verificar identidade, ver Minhas licenças em Checkout › Licenciados e a minha parte nas vendas.'
+palavras_chave:
+  - licenciado
+  - licenciamento
+  - 'convite de licenciamento'
+  - 'aceitar convite'
+  - 'minhas licenças'
+  - licença
+  - 'participação nas vendas'
+  - 'receber parte das vendas'
+  - split
+  - 'sua parte'
+  - 'ver convite'
+  - 'agora não'
+  - 'verificar identidade'
+fatos:
+  - 'Convite válido por <b>7 dias</b>'
+  - 'Recebe na <b>Carteira</b>, a cada venda'
+  - 'Inclui as <b>renovações</b> de assinatura'
+atualizado_em: '2026-12-21'
+secoes:
+  -
+    id: o-que-vai-fazer
+    rotulo: 'Visão geral'
+    titulo: 'O que você vai fazer'
+    nota: null
+    blocos:
+      -
+        tipo: texto
+        html: '<p>Um produtor convidou você para receber uma parte das vendas dos produtos dele. Você vai aceitar o convite. Depois, cada venda desses produtos já separa a sua parte e manda para a sua Carteira.</p>'
+  -
+    id: antes
+    rotulo: 'Antes de começar'
+    titulo: 'Você vai precisar de'
+    nota: null
+    blocos:
+      -
+        tipo: lista
+        ordenada: false
+        itens:
+          - 'O e-mail do convite. Ele chega no e-mail que o produtor informou.'
+          - 'Uma conta TheMembers com o mesmo e-mail e o mesmo CPF ou CNPJ do convite. Se não tiver, você cria pelo convite.'
+          - 'A identidade verificada. <a href="guia:financeiro/verificar-identidade">Veja como verificar a sua identidade</a>.'
+          - 'O cadastro para receber completo, com conta bancária. <a href="guia:financeiro/cadastro-para-receber">Veja como concluir o cadastro</a>.'
+  -
+    id: passo-a-passo
+    rotulo: 'Passo a passo'
+    titulo: 'Aceite o convite'
+    nota: null
+    blocos:
+      -
+        tipo: passos
+        itens:
+          -
+            titulo: 'Abra o e-mail do convite'
+            onde: 'Seu e-mail'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>O e-mail traz o nome do produtor e as condições do contrato. Clique em <strong>Ver convite</strong>.</p>'
+              -
+                tipo: figura
+                imagem: licenciamento/email-convite
+                formato: webp
+                alt: 'E-mail Você recebeu um convite de licenciamento, com os produtos, a participação, o prazo, as taxas, o responsável por chargeback e o botão Ver convite'
+                largura: 1198
+                altura: 1554
+                marcas: []
+                legenda: []
+          -
+            titulo: 'Entre ou crie a sua conta'
+            onde: 'Página do convite'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>A página mostra as condições. Clique em <strong>Entrar</strong> se já tem conta, ou crie uma. Use o e-mail e o CPF ou CNPJ do convite. Depois do login, o painel abre o convite em <strong>Checkout</strong>.</p>'
+          -
+            titulo: 'Confira as condições'
+            onde: 'Checkout › Convite de licenciamento'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>A janela mostra os produtos e as condições do contrato.</p>'
+              -
+                tipo: figura
+                imagem: licenciamento/janela-convite
+                formato: webp
+                alt: 'Janela Convite de licenciamento com os produtos, a participação, as taxas, os juros, o responsável por chargeback, o prazo, a caixa de aceite dos termos e os botões Agora não e Aceitar convite'
+                largura: 1210
+                altura: 1018
+                marcas: []
+                legenda: []
+              -
+                tipo: tabela
+                cabecalho:
+                  - Condição
+                  - 'O que significa para você'
+                linhas:
+                  -
+                    - '<strong>Sua participação</strong>'
+                    - 'A % de cada venda dos produtos do contrato.'
+                  -
+                    - '<strong>Taxas de processamento</strong>'
+                    - '<strong>Proporcional à sua participação</strong>: você paga só a sua parte da taxa. <strong>Por sua conta, até o limite da sua parte</strong>: você paga a taxa inteira.'
+                  -
+                    - '<strong>Juros do parcelamento sem juros</strong>'
+                    - 'Quem paga os juros quando o comprador parcela sem juros. A regra é a mesma das taxas.'
+                  -
+                    - '<strong>Responde por chargeback</strong>'
+                    - 'Quem paga uma compra contestada. É sempre o produtor.'
+                  -
+                    - '<strong>Prazo do contrato</strong>'
+                    - 'Vitalício ou até uma data.'
+          -
+            titulo: 'Marque que leu e aceita os termos'
+            onde: 'Checkout › Convite de licenciamento'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Marque a caixa de aceite dos termos.</p>'
+              -
+                tipo: aviso
+                estilo: info
+                html: '<p>Se faltar algo, a janela mostra o botão certo: <strong>Verificar identidade</strong>, <strong>Ir para a Carteira</strong> (cadastro para receber incompleto) ou <strong>Entrar com outra conta</strong> (conta diferente da do convite).</p>'
+          -
+            titulo: 'Clique em <strong>Aceitar convite</strong>'
+            onde: 'Checkout › Convite de licenciamento'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Se você já recebe pelo mesmo provedor de pagamento do produtor, o contrato fica <strong>Ativo</strong> na hora. Senão, fica <strong>Em análise</strong> enquanto o seu cadastro é validado.</p>'
+      -
+        tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Você aceitou o convite. Com o contrato <strong>Ativo</strong>, cada venda dos produtos paga a sua parte.</p>'
+      -
+        tipo: aviso
+        estilo: info
+        html: '<p>O convite vale 7 dias. Se passar do prazo, peça ao produtor para reenviar. Clicou em <strong>Agora não</strong>? O convite fica guardado: no Checkout, o aviso <strong>Você tem um convite de licenciamento para responder</strong> traz o botão <strong>Ver convite</strong>. Não esperava o convite? Pode ignorar: nada acontece sem o seu aceite.</p>'
+  -
+    id: licencas
+    rotulo: 'Outra tarefa'
+    titulo: 'Acompanhe as suas licenças'
+    nota: null
+    blocos:
+      -
+        tipo: passos
+        itens:
+          -
+            titulo: 'Abra <strong>Minhas licenças</strong>'
+            onde: 'Menu › Checkout › Licenciados › Minhas licenças'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>No menu à esquerda, clique em <strong>Checkout</strong>. No topo, clique na aba <strong>Licenciados</strong> e depois em <strong>Minhas licenças</strong>. Cada contrato mostra o produtor, a participação, as condições, o prazo e o status.</p>'
+              -
+                tipo: figura
+                imagem: licenciamento/minhas-licencas
+                formato: webp
+                alt: 'Aba Minhas licenças com uma licença ativa, os produtos, o nome do produtor, a participação de 50 por cento, as condições e o prazo'
+                largura: 1600
+                altura: 628
+                marcas: []
+                legenda: []
+          -
+            titulo: 'Veja o status'
+            onde: 'Checkout › Licenciados › Minhas licenças'
+            blocos:
+              -
+                tipo: tabela
+                cabecalho:
+                  - Status
+                  - 'O que significa'
+                linhas:
+                  -
+                    - '<strong>Em análise</strong>'
+                    - 'O seu cadastro para receber está sendo validado. As vendas ainda não pagam você.'
+                  -
+                    - '<strong>Cadastro recusado</strong>'
+                    - 'O cadastro não foi aprovado. Revise os seus dados na <strong>Carteira</strong>.'
+                  -
+                    - '<strong>Ativo</strong>'
+                    - 'As vendas dos produtos do contrato pagam a sua parte.'
+                  -
+                    - '<strong>Cancelado</strong>'
+                    - 'O produtor encerrou o contrato.'
+                  -
+                    - '<strong>Encerrado</strong>'
+                    - 'O prazo do contrato terminou.'
+      -
+        tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Você viu como está cada licença.</p>'
+  -
+    id: vendas
+    rotulo: 'Outra tarefa'
+    titulo: 'Veja a sua parte nas vendas'
+    nota: null
+    blocos:
+      -
+        tipo: passos
+        itens:
+          -
+            titulo: 'Abra a aba <strong>Vendas</strong>'
+            onde: 'Menu › Checkout › Vendas'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Aparecem as vendas em que você participou. A coluna <strong>Origem</strong> mostra <strong>Licenciamento</strong> e o produtor. A coluna <strong>Sua parte</strong> mostra o que é seu.</p>'
+              -
+                tipo: figura
+                imagem: licenciamento/vendas
+                formato: webp
+                alt: 'Lista de vendas com uma venda paga de R$ 100,00, a origem Licenciamento com o nome do produtor e Sua parte de R$ 40,60'
+                largura: 1600
+                altura: 428
+                marcas: []
+                legenda: []
+          -
+            titulo: 'Clique na venda'
+            onde: 'Checkout › Vendas'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>O detalhe mostra os dados do comprador e só a sua parte.</p>'
+      -
+        tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> A sua parte entra na <strong>Carteira</strong>, no prazo de recebimento da sua conta. <a href="guia:financeiro/sacar">Veja como sacar</a>.</p>'
+  -
+    id: calculo
+    rotulo: Cálculo
+    titulo: 'Quanto você recebe'
+    nota: null
+    blocos:
+      -
+        tipo: texto
+        html: '<p>A sua participação é calculada sobre o valor do item, antes das taxas. Depois, sai a taxa que o contrato coloca por sua conta.</p>'
+      -
+        tipo: tabela
+        cabecalho:
+          - 'Venda de R$ 997,00 no Pix, participação de 10%'
+          - Você
+          - Produtor
+          - Taxas
+        linhas:
+          -
+            - 'Taxas proporcionais'
+            - 'R$ 96,47'
+            - 'R$ 868,22'
+            - 'R$ 32,31'
+          -
+            - 'Taxas por sua conta'
+            - 'R$ 67,39'
+            - 'R$ 897,30'
+            - 'R$ 32,31'
+      -
+        tipo: aviso
+        estilo: info
+        html: '<p>Exemplo com taxas de 2,99% + R$ 2,50. As taxas reais dependem da conta do produtor. A taxa nunca deixa a sua parte negativa: se passar, você fica com zero.</p>'
+  -
+    id: duvidas
+    rotulo: Dúvidas
+    titulo: 'Perguntas frequentes'
+    nota: null
+    blocos:
+      -
+        tipo: duvidas
+        itens:
+          -
+            pergunta: 'As renovações de assinatura também me pagam?'
+            html: '<p>Sim. Cada renovação cobrada enquanto o contrato está <strong>Ativo</strong> paga a sua parte.</p>'
+          -
+            pergunta: 'O que acontece num reembolso?'
+            html: '<p>A sua parte volta para o comprador. Se você já sacou, o seu saldo fica negativo.</p>'
+          -
+            pergunta: 'E num chargeback?'
+            html: '<p>O produtor responde pelo chargeback. A sua parte da venda não muda.</p>'
+          -
+            pergunta: 'Sou afiliado de um produto do convite. Posso aceitar?'
+            html: '<p>Não. Saia da afiliação antes de aceitar. Você não pode ser afiliado dos produtos desse produtor.</p>'
+          -
+            pergunta: 'Como saio do contrato ou mudo uma condição?'
+            html: '<p>Fale com o produtor. Só ele pode encerrar o contrato. As vendas já feitas não mudam.</p>'
+          -
+            pergunta: 'O link diz que o convite não é para mim.'
+            html: '<p>Entre com a conta do e-mail convidado e do CPF ou CNPJ que o produtor informou. Na janela, use <strong>Entrar com outra conta</strong>.</p>'
+relacionados:
+  - vendas/licenciados
+  - financeiro/verificar-identidade
+  - financeiro/cadastro-para-receber
+  - financeiro/sacar
+  - vendas/historico-vendas

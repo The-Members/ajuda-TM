@@ -1306,3 +1306,9 @@ vendas/licenciados:
     - 'admin:/checkout#licenciados'
   pedido_ia: null
   antigos: []
+vendas/aceitar-licenciamento:
+  telas:
+    - 'admin:/checkout#licenciados'
+    - 'admin:/checkout'
+  pedido_ia: null
+  antigos: []
