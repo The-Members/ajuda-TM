@@ -363,6 +363,7 @@ secoes:
             pergunta: 'Onde vejo os contratos em que eu sou o licenciado?'
             html: '<p>Em <strong>Checkout › Licenciados › Minhas licenças</strong>.</p>'
 relacionados:
+  - vendas/aceitar-licenciamento
   - vendas/coprodutores
   - vendas/historico-vendas
   - vendas/detalhes-pedido
