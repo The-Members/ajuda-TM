@@ -1,0 +1,369 @@
+slug: vendas/licenciados
+area: vendas
+idioma: pt
+titulo: 'Como convidar um licenciado para dividir as vendas'
+resumo: 'Convide uma empresa ou pessoa para receber uma parte das vendas dos seus produtos. Você escolhe os produtos, a participação e quem paga as taxas.'
+resumo_busca: 'Em Checkout › Licenciados: convide um licenciado pelo CPF ou CNPJ, escolha produtos, participação, taxas, juros e prazo, acompanhe o status e veja a parte dele em cada venda.'
+palavras_chave:
+  - licenciado
+  - licenciados
+  - licenciamento
+  - licença
+  - 'contrato de licenciamento'
+  - 'participação nas vendas'
+  - 'dividir vendas'
+  - split
+  - 'convidar licenciado'
+  - CPF
+  - CNPJ
+  - 'encerrar contrato'
+  - 'minhas licenças'
+  - 'meus licenciados'
+  - 'taxas de processamento'
+  - 'juros do parcelamento'
+fatos:
+  - 'Participação de <b>0,01% a 99%</b>'
+  - '<b>Um</b> licenciado por produto'
+  - 'Convite válido por <b>7 dias</b>'
+atualizado_em: '2026-12-21'
+secoes:
+  -
+    id: o-que-vai-fazer
+    rotulo: 'Visão geral'
+    titulo: 'O que você vai fazer'
+    nota: null
+    blocos:
+      -
+        tipo: texto
+        html: '<p>Você vai convidar um licenciado: uma empresa ou pessoa que recebe uma parte das vendas dos seus produtos. A parte dele sai sozinha em cada venda e vai direto para a Carteira dele. A sua vai para a sua.</p><p>Vale para venda única, assinatura e renovação.</p>'
+  -
+    id: antes
+    rotulo: 'Antes de começar'
+    titulo: 'Você vai precisar de'
+    nota: null
+    blocos:
+      -
+        tipo: lista
+        ordenada: false
+        itens:
+          - 'Um produto que vende pelo checkout da TheMembers. <a href="guia:produtos/criar-produto">Veja como criar um produto</a>.'
+          - 'O CPF ou CNPJ do licenciado.'
+          - 'Um produto sem coprodutor. Produto com coprodutor não pode ter licenciado. <a href="guia:vendas/coprodutores">Veja os coprodutores</a>.'
+          - 'O licenciado precisa de uma conta TheMembers com identidade verificada e conta bancária. Se ele não tiver, cria pelo link do convite. <a href="guia:financeiro/cadastro-para-receber">Veja o cadastro para receber</a>.'
+  -
+    id: passo-a-passo
+    rotulo: 'Passo a passo'
+    titulo: 'Convide um licenciado'
+    nota: null
+    blocos:
+      -
+        tipo: passos
+        itens:
+          -
+            titulo: 'Abra a aba <strong>Licenciados</strong>'
+            onde: 'Menu › Checkout › Licenciados'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>No menu à esquerda, clique em <strong>Checkout</strong>. No topo da página, clique na aba <strong>Licenciados</strong>. Fique em <strong>Meus licenciados</strong>.</p>'
+          -
+            titulo: 'Clique em <strong>Convidar licenciado</strong>'
+            onde: 'Checkout › Licenciados › Meus licenciados'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>O formulário do convite abre.</p>'
+          -
+            titulo: 'Digite o <strong>CPF ou CNPJ</strong>'
+            onde: 'Licenciados › Convidar licenciado'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Digite o documento da conta do licenciado. É por ele que a TheMembers acha a conta.</p>'
+              -
+                tipo: figura
+                imagem: licenciados/convite
+                formato: webp
+                alt: 'Formulário Convidar licenciado com os campos CPF ou CNPJ, Produtos, Participação nas vendas e as opções de taxas, juros e contrato vitalício'
+                largura: 1024
+                altura: 1952
+                marcas: []
+                legenda: []
+          -
+            titulo: 'Marque os produtos'
+            onde: 'Licenciados › Convidar licenciado'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Marque cada produto que o licenciado vai dividir com você. As ofertas de cada produto entram junto.</p>'
+              -
+                tipo: aviso
+                estilo: info
+                html: '<p>Produto bloqueado mostra o motivo. Ele já tem licenciado ou tem coprodutor. Cada produto aceita só um licenciado.</p>'
+          -
+            titulo: 'Digite a <strong>Participação nas vendas</strong>'
+            onde: 'Licenciados › Convidar licenciado'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Digite a parte de cada venda que vai para o licenciado: de 0,01% a 99%. É a mesma para todos os produtos do convite.</p>'
+          -
+            titulo: 'Escolha quem paga as taxas e os juros'
+            onde: 'Licenciados › Convidar licenciado'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Ligue <strong>Arca com as taxas de processamento</strong> se o licenciado paga a taxa inteira. Ligue <strong>Arca com os juros do parcelamento</strong> se ele paga os juros inteiros. Desligado, ele paga só a parte dele. <a href="#taxas">Veja as taxas e os juros</a>.</p>'
+          -
+            titulo: 'Escolha o prazo do contrato'
+            onde: 'Licenciados › Convidar licenciado'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Deixe <strong>Contrato vitalício</strong> ligado para o contrato não ter fim. Desligue para escolher a data limite. O contrato vale até o fim desse dia.</p>'
+          -
+            titulo: 'Clique em <strong>Enviar convite</strong>'
+            onde: 'Licenciados › Convidar licenciado'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Se a conta foi encontrada, você vê <strong>O convite foi enviado</strong>. O convite vai para o e-mail do dono da conta.</p><p>Se a conta não foi encontrada, o formulário pede o <strong>E-mail do licenciado</strong>. Digite o e-mail e clique em <strong>Enviar convite</strong> de novo.</p>'
+              -
+                tipo: figura
+                imagem: licenciados/convite-email
+                formato: webp
+                alt: 'Aviso Não encontramos uma conta com este CPF ou CNPJ e o campo E-mail do licenciado'
+                largura: 1024
+                altura: 338
+                marcas: []
+                legenda: []
+      -
+        tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> O convite foi enviado. As vendas passam a ser divididas quando o contrato ficar <strong>Ativo</strong>.</p>'
+      -
+        tipo: aviso
+        estilo: info
+        html: '<p>O link vale 7 dias. Ele só pode ser aceito com o e-mail convidado, numa conta com o mesmo CPF ou CNPJ. As condições não mudam depois do envio: para mudar, encerre o contrato e convide de novo.</p>'
+  -
+    id: taxas
+    rotulo: Condições
+    titulo: 'Entenda as taxas e os juros'
+    nota: null
+    blocos:
+      -
+        tipo: texto
+        html: '<p>Cada contrato tem a sua regra. São duas opções separadas:</p>'
+      -
+        tipo: tabela
+        cabecalho:
+          - Opção
+          - Ligada
+          - Desligada
+        linhas:
+          -
+            - '<strong>Arca com as taxas de processamento</strong>'
+            - 'O licenciado paga a taxa do checkout inteira, até o limite da parte dele.'
+            - 'O licenciado paga só a parte da taxa igual à participação dele. O resto fica com você.'
+          -
+            - '<strong>Arca com os juros do parcelamento</strong>'
+            - 'No parcelamento sem juros para o comprador, o licenciado paga os juros inteiros, até o limite da parte dele.'
+            - 'O licenciado paga só a parte dele dos juros.'
+      -
+        tipo: aviso
+        estilo: info
+        html: '<p>Quem responde por um chargeback é sempre você, o produtor. O convite mostra isso ao licenciado.</p>'
+  -
+    id: acompanhar
+    rotulo: 'Outra tarefa'
+    titulo: 'Acompanhe os licenciados'
+    nota: null
+    blocos:
+      -
+        tipo: passos
+        itens:
+          -
+            titulo: 'Abra <strong>Meus licenciados</strong>'
+            onde: 'Checkout › Licenciados › Meus licenciados'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>A lista mostra cada convite e contrato com o status. Filtre por status ou busque por nome, e-mail ou documento. Antes do aceite, a lista mostra só o documento e o e-mail do convite.</p>'
+              -
+                tipo: figura
+                imagem: licenciados/lista
+                formato: webp
+                alt: 'Lista Meus licenciados com um convite no status Convidado, com os botões Reenviar e Cancelar convite, e um licenciado Ativo com o botão Encerrar contrato'
+                largura: 1600
+                altura: 664
+                marcas: []
+                legenda: []
+          -
+            titulo: 'Veja o status e o que fazer'
+            onde: 'Checkout › Licenciados › Meus licenciados'
+            blocos:
+              -
+                tipo: tabela
+                cabecalho:
+                  - Status
+                  - 'O que significa'
+                  - 'O que você pode fazer'
+                linhas:
+                  -
+                    - '<strong>Convidado</strong>'
+                    - 'O convite espera a resposta.'
+                    - '<strong>Reenviar</strong> ou <strong>Cancelar convite</strong>.'
+                  -
+                    - '<strong>Convite expirado</strong>'
+                    - 'Passaram 7 dias sem resposta.'
+                    - '<strong>Reenviar</strong>, com um link novo e mais 7 dias.'
+                  -
+                    - '<strong>Em análise</strong>'
+                    - 'O licenciado aceitou. O cadastro de recebimento dele está sendo validado.'
+                    - 'Esperar ou <strong>Encerrar contrato</strong>.'
+                  -
+                    - '<strong>Cadastro recusado</strong>'
+                    - 'O cadastro de recebimento do licenciado não foi aprovado.'
+                    - 'Esperar o licenciado revisar ou <strong>Encerrar contrato</strong>.'
+                  -
+                    - '<strong>Ativo</strong>'
+                    - 'As vendas dos produtos do contrato pagam o licenciado.'
+                    - '<strong>Encerrar contrato</strong>.'
+                  -
+                    - '<strong>Cancelado</strong>'
+                    - 'Você cancelou o convite ou encerrou o contrato.'
+                    - 'Nada. Para voltar, convide de novo.'
+                  -
+                    - '<strong>Encerrado</strong>'
+                    - 'O contrato chegou à data limite.'
+                    - 'Nada. Para voltar, convide de novo.'
+      -
+        tipo: aviso
+        estilo: info
+        html: '<p><strong>Encerrar contrato</strong> tira o licenciado das próximas cobranças na hora, inclusive das renovações. As vendas já feitas não mudam, e o produto fica livre para outro licenciado.</p>'
+      -
+        tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Você viu como está cada licenciado.</p>'
+  -
+    id: vendas
+    rotulo: 'Outra tarefa'
+    titulo: 'Veja a parte do licenciado nas vendas'
+    nota: null
+    blocos:
+      -
+        tipo: passos
+        itens:
+          -
+            titulo: 'Abra a aba <strong>Vendas</strong>'
+            onde: 'Menu › Checkout › Vendas'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>Na coluna <strong>Origem</strong>, as vendas com licenciado mostram <strong>Com licenciado</strong>. A coluna <strong>Sua parte</strong> mostra o que fica com você.</p>'
+          -
+            titulo: 'Clique na venda'
+            onde: 'Checkout › Vendas'
+            blocos:
+              -
+                tipo: texto
+                html: '<p>No detalhe, o bloco <strong>Licenciados</strong> mostra a parte de cada licenciado. O <strong>Total</strong> é o que fica com você.</p>'
+              -
+                tipo: figura
+                imagem: licenciados/venda-detalhe
+                formato: webp
+                alt: 'Detalhe de uma venda de R$ 100,00 com o bloco Licenciados mostrando a parte do licenciado e o total que fica com o produtor'
+                largura: 978
+                altura: 1508
+                marcas: []
+                legenda: []
+      -
+        tipo: aviso
+        estilo: done
+        html: '<p><strong>Pronto!</strong> Você viu quanto ficou com você e com o licenciado.</p>'
+  -
+    id: calculo
+    rotulo: Cálculo
+    titulo: 'Como a parte é calculada'
+    nota: null
+    blocos:
+      -
+        tipo: texto
+        html: '<p>A participação é calculada sobre o valor do item, antes das taxas. Depois, sai da parte do licenciado a taxa que ele assume no contrato. A parte dele sai da sua.</p>'
+      -
+        tipo: tabela
+        cabecalho:
+          - 'Venda de R$ 997,00 no Pix, licenciado com 10%'
+          - Licenciado
+          - Você
+          - Taxas
+        linhas:
+          -
+            - 'Não arca com as taxas'
+            - 'R$ 96,47'
+            - 'R$ 868,22'
+            - 'R$ 32,31'
+          -
+            - 'Arca com as taxas'
+            - 'R$ 67,39'
+            - 'R$ 897,30'
+            - 'R$ 32,31'
+          -
+            - 'Venda de afiliado com 50% de comissão'
+            - 'R$ 48,24'
+            - 'R$ 434,11'
+            - 'R$ 32,31'
+      -
+        tipo: aviso
+        estilo: info
+        html: '<p>Exemplo com taxas de 2,99% + R$ 2,50. Os valores reais dependem das suas taxas. Com afiliado, a comissão dele sai antes. A taxa nunca deixa a parte do licenciado negativa: se passar, ele fica com zero e o resto volta para você.</p>'
+  -
+    id: duvidas
+    rotulo: Dúvidas
+    titulo: 'Perguntas frequentes'
+    nota: null
+    blocos:
+      -
+        tipo: duvidas
+        itens:
+          -
+            pergunta: 'Posso ter licenciado e coprodutor no mesmo produto?'
+            html: '<p>Não. Produto com coprodutor não aceita licenciado, e produto com licenciado não aceita coprodutor.</p>'
+          -
+            pergunta: 'Um afiliado pode ser licenciado?'
+            html: '<p>Não. Quem já é afiliado de um produto do convite não consegue aceitar: ele receberia duas vezes na mesma venda.</p>'
+          -
+            pergunta: 'Como mudo a participação ou as taxas?'
+            html: '<p>Encerre o contrato e convide de novo com as novas condições.</p>'
+          -
+            pergunta: 'As renovações de assinaturas antigas pagam o licenciado?'
+            html: '<p>Sim. Com o contrato <strong>Ativo</strong>, cada renovação paga o licenciado, mesmo de assinaturas vendidas antes do contrato.</p>'
+          -
+            pergunta: 'E num pedido com order bump?'
+            html: '<p>Cada item paga o licenciado do próprio produto. Cada produto do pedido pode ter um licenciado diferente.</p>'
+          -
+            pergunta: 'O que acontece num reembolso?'
+            html: '<p>A parte do licenciado volta junto com a sua. Se ele já sacou, o saldo dele fica negativo.</p>'
+          -
+            pergunta: 'E num chargeback?'
+            html: '<p>O valor contestado sai do seu saldo. A parte do licenciado não muda.</p>'
+          -
+            pergunta: 'O licenciado ainda não pode receber. Para onde vai a parte dele?'
+            html: '<p>Fica com você enquanto o contrato está <strong>Em análise</strong> ou com o <strong>Cadastro recusado</strong>.</p>'
+          -
+            pergunta: 'Vendas internacionais pagam o licenciado?'
+            html: '<p>Não. A divisão vale só para as vendas nacionais.</p>'
+          -
+            pergunta: 'Quando o licenciado recebe?'
+            html: '<p>No prazo de recebimento da conta dele. O seu prazo não muda.</p>'
+          -
+            pergunta: 'O licenciado vê as vendas?'
+            html: '<p>Sim. Em <strong>Vendas</strong>, ele vê as vendas em que participou, com a origem <strong>Licenciamento</strong>, só a parte dele e os dados do comprador.</p>'
+          -
+            pergunta: 'Onde vejo os contratos em que eu sou o licenciado?'
+            html: '<p>Em <strong>Checkout › Licenciados › Minhas licenças</strong>.</p>'
+relacionados:
+  - vendas/coprodutores
+  - vendas/historico-vendas
+  - vendas/detalhes-pedido
+  - financeiro/cadastro-para-receber

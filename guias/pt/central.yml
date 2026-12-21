@@ -6,11 +6,12 @@ comece_por_aqui:
   - primeiros-passos/antes-de-lancar
   - primeiros-passos/organizacao
 areas:
-  - slug: primeiros-passos
+  -
+    slug: primeiros-passos
     rotulo: Começar
-    titulo: Primeiros passos
-    descricao: O checklist da tela Início, a navegação do painel e o que fazer antes da primeira venda.
-    onde: Menu › Início
+    titulo: 'Primeiros passos'
+    descricao: 'O checklist da tela Início, a navegação do painel e o que fazer antes da primeira venda.'
+    onde: 'Menu › Início'
     guias:
       - primeiros-passos/inicio
       - primeiros-passos/ia-themembers
@@ -18,11 +19,12 @@ areas:
       - primeiros-passos/antes-de-lancar
       - primeiros-passos/organizacao
       - primeiros-passos/metricas
-  - slug: telas
+  -
+    slug: telas
     rotulo: Tours
-    titulo: Tours das telas
-    descricao: "Um passeio curto por cada tela do painel: o que é, o que cada parte mostra e o que dá para fazer ali."
-    onde: Botão Tour, ao lado do título de cada tela
+    titulo: 'Tours das telas'
+    descricao: 'Um passeio curto por cada tela do painel: o que é, o que cada parte mostra e o que dá para fazer ali.'
+    onde: 'Botão Tour, ao lado do título de cada tela'
     guias:
       - telas/carteira
       - telas/vendas
@@ -45,11 +47,12 @@ areas:
       - telas/relatorios
       - telas/ferramentas-da-plataforma
       - telas/curadoria
-  - slug: plataformas
-    rotulo: Área de membros
+  -
+    slug: plataformas
+    rotulo: 'Área de membros'
     titulo: Plataformas
-    descricao: Crie e personalize a área de membros onde os seus alunos acessam o conteúdo.
-    onde: Menu › Plataformas
+    descricao: 'Crie e personalize a área de membros onde os seus alunos acessam o conteúdo.'
+    onde: 'Menu › Plataformas'
     guias:
       - plataformas/visao-geral
       - plataformas/area-de-membros
@@ -136,11 +139,12 @@ areas:
       - plataformas/acesso-facil-sms
       - plataformas/notificacao-de-app
       - plataformas/theaccess
-  - slug: vendas
+  -
+    slug: vendas
     rotulo: Vender
     titulo: Vendas
-    descricao: Acompanhe pedidos, status de pagamento e o desempenho das suas vendas.
-    onde: Menu › Vender › Vendas
+    descricao: 'Acompanhe pedidos, status de pagamento e o desempenho das suas vendas.'
+    onde: 'Menu › Vender › Vendas'
     guias:
       - vendas/ao-vivo
       - vendas/historico-vendas
@@ -163,11 +167,13 @@ areas:
       - vendas/reembolsos
       - vendas/cancelamento-comprador
       - vendas/chargeback
-  - slug: produtos
+      - vendas/licenciados
+  -
+    slug: produtos
     rotulo: Vender
-    titulo: Produtos e checkout
-    descricao: Cadastre produtos e ofertas e configure o checkout e os meios de pagamento.
-    onde: Menu › Vender › Produtos
+    titulo: 'Produtos e checkout'
+    descricao: 'Cadastre produtos e ofertas e configure o checkout e os meios de pagamento.'
+    onde: 'Menu › Vender › Produtos'
     guias:
       - produtos/lista-produtos
       - produtos/criar-produto
@@ -186,20 +192,22 @@ areas:
       - produtos/evento-presencial
       - produtos/entregaveis
       - produtos/mentorias-produto
-  - slug: anuncios
+  -
+    slug: anuncios
     rotulo: Vender
-    titulo: The Ads
-    descricao: Conecte suas contas de anúncio e veja quanto cada anúncio vende e quanto sobra de lucro.
-    onde: Menu › Vender › The Ads
+    titulo: 'The Ads'
+    descricao: 'Conecte suas contas de anúncio e veja quanto cada anúncio vende e quanto sobra de lucro.'
+    onde: 'Menu › Vender › The Ads'
     guias:
       - anuncios/primeiro-anuncio
       - anuncios/conectar-meta
       - anuncios/utms-no-anuncio
-  - slug: financeiro
+  -
+    slug: financeiro
     rotulo: Dinheiro
     titulo: Financeiro
-    descricao: Conclua o cadastro para receber, acompanhe o saldo e faça saques.
-    onde: Menu › Dinheiro › Financeiro
+    descricao: 'Conclua o cadastro para receber, acompanhe o saldo e faça saques.'
+    onde: 'Menu › Dinheiro › Financeiro'
     guias:
       - financeiro/cadastro-para-receber
       - financeiro/verificar-identidade
@@ -212,11 +220,12 @@ areas:
       - financeiro/cancelar-conta-checkout
       - financeiro/conta-thebank
       - financeiro/auditoria-carteira
-  - slug: crm
+  -
+    slug: crm
     rotulo: Clientes
     titulo: CRM
-    descricao: Organize os seus clientes e leads e acompanhe cada relacionamento.
-    onde: Menu › Clientes › CRM
+    descricao: 'Organize os seus clientes e leads e acompanhe cada relacionamento.'
+    onde: 'Menu › Clientes › CRM'
     guias:
       - crm/ativar-crm
       - crm/funil
@@ -246,11 +255,12 @@ areas:
       - crm/agenda-reunioes
       - crm/desenvolvedor
       - crm/auditoria
-  - slug: agentes-ia
+  -
+    slug: agentes-ia
     rotulo: Automação
-    titulo: Agentes de IA
-    descricao: Configure agentes que atendem e vendem por você, com base no seu conteúdo.
-    onde: Menu › Automação › Agentes de IA
+    titulo: 'Agentes de IA'
+    descricao: 'Configure agentes que atendem e vendem por você, com base no seu conteúdo.'
+    onde: 'Menu › Automação › Agentes de IA'
     guias:
       - agentes-ia/agentes
       - agentes-ia/configurar-agente
@@ -260,20 +270,22 @@ areas:
       - agentes-ia/criar-sdr
       - agentes-ia/roteiro-sdr
       - agentes-ia/desempenho
-  - slug: mcp
-    rotulo: Construir com IA
+  -
+    slug: mcp
+    rotulo: 'Construir com IA'
     titulo: MCP
-    descricao: Conecte a sua conta TheMembers a assistentes de IA usando o MCP.
-    onde: Menu › Construir com IA › MCP
+    descricao: 'Conecte a sua conta TheMembers a assistentes de IA usando o MCP.'
+    onde: 'Menu › Construir com IA › MCP'
     guias:
       - mcp/conectar-ia
       - mcp/acompanhar-ia
       - mcp/desconectar-ia
-  - slug: conta
+  -
+    slug: conta
     rotulo: Configurações
-    titulo: Conta e equipe
-    descricao: Os seus dados de acesso, a equipe da empresa e as preferências do painel.
-    onde: Menu da conta › canto superior direito
+    titulo: 'Conta e equipe'
+    descricao: 'Os seus dados de acesso, a equipe da empresa e as preferências do painel.'
+    onde: 'Menu da conta › canto superior direito'
     guias:
       - conta/entrar-com-codigo
       - conta/recuperar-senha
@@ -282,11 +294,12 @@ areas:
       - conta/trocar-organizacao
       - conta/plano
       - conta/notificacoes
-  - slug: integracoes
+  -
+    slug: integracoes
     rotulo: Conexões
     titulo: Integrações
-    descricao: Ligue a The Members a outras plataformas de venda, vídeo e domínio.
-    onde: Menu › Plataformas › Ferramentas
+    descricao: 'Ligue a The Members a outras plataformas de venda, vídeo e domínio.'
+    onde: 'Menu › Plataformas › Ferramentas'
     guias:
       - integracoes/hotmart
       - integracoes/pandavideo
